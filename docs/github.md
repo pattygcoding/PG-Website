@@ -22,7 +22,7 @@ My work connects engineering decisions to business outcomes. From a construction
 
 <table>
   <tr>
-    <td width="120"><img src="https://www.pattygcoding.com/assets/images/takeoff.png" width="90" /></td>
+    <td width="120"><img src="https://www.pattygcoding.com/assets/images/takeoff.svg" width="90" /></td>
     <td>
       <a href="https://takeoffengine.com"><strong>Takeoff Engine</strong></a>: <code>SaaS</code> · <code>Full Website</code><br />
       Inconsistent spreadsheets in. Construction estimates and client-ready proposals out. A React + Express estimating SaaS built around the contractor's actual workflow, CSV/Excel ingestion, trench and earthwork calculations, labor/markup tracking, and polished PDF/Word proposals.
