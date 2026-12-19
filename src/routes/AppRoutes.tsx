@@ -13,6 +13,7 @@ const ErrorPage = lazy(() => import("@/pages/error/Error"));
 const Tiger = lazy(() => import("@/pages/projects/tiger/Tiger"));
 const Languages = lazy(() => import("@/pages/projects/languages/Languages"));
 const Formatter = lazy(() => import("@/pages/projects/formatter/Formatter"));
+const Credits = lazy(() => import("@/pages/credits/Credits"));
 
 // The arcade projects now live on their own subdomain, so their old on-site
 // routes redirect there. window.location.replace is used instead of <Navigate>
@@ -53,6 +54,7 @@ function AppRoutes() {
 					<Route path="/tiger" element={<Tiger />} />
 					<Route path="/languages" element={<Languages />} />
 					<Route path="/formatter" element={<Formatter />} />
+					<Route path="/credits" element={<Credits />} />
 					{arcadeRedirects.map(({ path: routePath, to }) => <Route key={routePath} path={routePath} element={<ArcadeRedirect to={to} />} />)}
 					<Route path="*" element={<Home />} />
 				</Routes>

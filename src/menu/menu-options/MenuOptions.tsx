@@ -1,8 +1,9 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { FiArrowUpRight, FiArrowRight, FiPlus, FiMinus } from "react-icons/fi";
+import { FiArrowUpRight, FiArrowRight, FiPlus, FiMinus, FiImage } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import l from "@/assets/links/links.json";
+import { LangAwareLink } from "@/components/lang-aware-link";
 import { useLang } from "@/lang/languageContext";
 import { projects } from "../projectCatalog";
 import type { ProjectCatalogEntry } from "../projectCatalog";
@@ -142,6 +143,9 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 						{[{ name: "GitHub", key: "github" as const, icon: FaGithub }, { name: "LinkedIn", key: "linkedin" as const, icon: FaLinkedin }].map(({ name, key, icon: Icon }) => (
 							<a key={key} href={l.social_media[key]} target="_blank" rel="noopener noreferrer" title={`${name} (opens in a new tab)`}><Icon aria-hidden="true" /><span>{name}</span><FiArrowUpRight aria-hidden="true" /></a>
 						))}
+						<LangAwareLink to="/credits" onClick={dismiss} title={t("credits.menu_label")}>
+							<FiImage aria-hidden="true" /><span>{t("credits.menu_label")}</span><FiArrowUpRight aria-hidden="true" />
+						</LangAwareLink>
 					</div>
 				</footer>
 			</div>
