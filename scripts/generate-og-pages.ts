@@ -14,6 +14,7 @@ const pages = [
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },
 	{ route: "formatter", title: t.formatter.title, description: t.formatter.description, image: IMG("formatter.png") },
 	{ route: "languages", title: t.languages.title, description: t.languages.description, image: IMG("map.png") },
+	{ route: "credits", title: t.credits.title, description: t.credits.description, image: IMG("logo.png") },
 ];
 
 const escapeAttr = (s: unknown): string => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
