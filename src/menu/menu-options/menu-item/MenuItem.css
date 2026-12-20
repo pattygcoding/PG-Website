@@ -47,6 +47,11 @@
     transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+.tech__menu_btn:focus-visible {
+    outline: 2px solid var(--text-color-3, var(--accent-color));
+    outline-offset: 2px;
+}
+
 .tech__menu_link:hover,
 .tech__menu_link:focus-visible,
 .tech__menu_link.is-active {
@@ -86,7 +91,7 @@
 }
 
 .tech__item_index {
-    font-family: 'Space Grotesk', monospace, sans-serif;
+    font-family: var(--font-sans);
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -125,7 +130,7 @@
 }
 
 .tech__item_label {
-    font-family: 'Sora', sans-serif;
+    font-family: var(--font-display);
     font-size: 1.15rem;
     font-weight: 600;
     color: var(--text-color);
@@ -135,7 +140,7 @@
 }
 
 .tech__item_desc {
-    font-family: 'Space Grotesk', monospace, sans-serif;
+    font-family: var(--font-sans);
     font-size: 0.72rem;
     color: var(--text-color);
     opacity: 0.55;
@@ -155,7 +160,7 @@
 }
 
 .tech__item_tag {
-    font-family: 'Space Grotesk', monospace, sans-serif;
+    font-family: var(--font-sans);
     font-size: 0.68rem;
     font-weight: 600;
     letter-spacing: 0.06em;

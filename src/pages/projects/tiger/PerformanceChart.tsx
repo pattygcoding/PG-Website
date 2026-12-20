@@ -9,6 +9,8 @@
  * live in the repository; it does not introduce new benchmark claims.
  */
 
+import { useLang } from "@/lang/languageContext";
+
 interface Section {
 	name: string;
 	speedup: number;
@@ -40,13 +42,15 @@ interface PerformanceChartProps {
 	className?: string;
 }
 
-const PerformanceChart = ({ className }: PerformanceChartProps) => (
+const PerformanceChart = ({ className }: PerformanceChartProps) => {
+	const { t } = useLang();
+	return (
 	<figure className={className ? `tiger-perf-card ${className}` : "tiger-perf-card"}>
 		<svg
 			className="tiger-perf-chart"
 			viewBox="0 0 440 302"
 			role="img"
-			aria-label="Tiger versus CPython: every asserted protocol section is at or ahead of CPython"
+			aria-label={t("tiger.chart_aria")}
 		>
 			<title>Tiger vs CPython: every asserted protocol section at or ahead of CPython</title>
 
@@ -107,6 +111,7 @@ const PerformanceChart = ({ className }: PerformanceChartProps) => (
 			<span className="tiger-perf-note">All eight asserted sections at or ahead of CPython.</span>
 		</figcaption>
 	</figure>
-);
+	);
+};
 
 export default PerformanceChart;

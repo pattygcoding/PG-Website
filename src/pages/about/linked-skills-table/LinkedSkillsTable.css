@@ -23,7 +23,7 @@
 
 .skill-explorer__heading span {
     color: var(--about-muted, #aaa);
-    font-family: monospace;
+    font-family: var(--font-mono);
     font-size: 0.65rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -148,7 +148,7 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-sans);
     font-size: 0.86rem;
     font-weight: 600;
 }
@@ -175,7 +175,7 @@
 
 .skill-detail__eyebrow {
     color: var(--about-accent, var(--accent-color));
-    font-family: monospace;
+    font-family: var(--font-mono);
     font-size: 0.65rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -216,7 +216,7 @@
 .skill-detail__section h5 {
     margin: 0 0 10px;
     color: var(--about-muted, #aaa);
-    font-family: monospace;
+    font-family: var(--font-mono);
     font-size: 0.65rem;
     font-weight: 400;
     letter-spacing: 0.1em;
@@ -251,7 +251,7 @@
 
 .skill-experience em {
     color: var(--about-muted, #aaa);
-    font-family: monospace;
+    font-family: var(--font-mono);
     font-size: 0.62rem;
     font-style: normal;
     letter-spacing: 0.08em;
@@ -292,7 +292,7 @@
     justify-content: space-between;
     gap: 10px;
     color: var(--text-color);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-sans);
     font-size: 0.95rem;
     font-weight: 700;
     text-decoration: none;
@@ -395,7 +395,7 @@
         justify-content: center;
         gap: 6px;
         color: var(--about-muted, #aaa);
-        font-family: monospace;
+        font-family: var(--font-mono);
         font-size: 0.62rem;
         letter-spacing: 0.08em;
         text-transform: uppercase;

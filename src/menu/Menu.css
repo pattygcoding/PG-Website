@@ -3,20 +3,20 @@
     padding-top: 10px;
     padding-left: 10px;
     padding-right: 10px;
-    z-index: 10005;
+    z-index: var(--z-header);
 }
 
 .header__container {
     width: 100%;
     position: relative;
-    z-index: 10001;
+    z-index: var(--z-header-inner);
 }
 
 .tech__brand {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    font-family: 'Space Grotesk', monospace, sans-serif !important;
+    font-family: var(--font-sans);
     font-size: 1.15rem;
     font-weight: 700;
     letter-spacing: 0;
@@ -26,7 +26,7 @@
 
 .brand__symbol {
     color: var(--text-color-3, var(--accent-color));
-    font-weight: 800;
+    font-weight: 700;
     font-size: 1.25rem;
 }
 
@@ -36,7 +36,7 @@
 
 .brand__blink {
     color: var(--text-color-3, var(--accent-color));
-    font-weight: 800;
+    font-weight: 700;
     animation: techBlink 1.2s infinite;
 }
 
@@ -114,12 +114,12 @@
     border: unset;
     background: var(--primary-color);
     font-size: 1.15rem;
-    font-family: 'Sora', sans-serif;
+    font-family: var(--font-display);
     color: var(--text-color-2);
     line-height: 2;
     height: 50px;
     font-weight: bold;
-    z-index: 1000;
+    z-index: var(--z-brand);
 }
 
 .nav_ac:hover {
@@ -139,7 +139,7 @@
     top: 0;
     width: 100%;
     visibility: hidden;
-    z-index: 10000;
+    z-index: var(--z-nav);
 }
 
 .menu__opend {

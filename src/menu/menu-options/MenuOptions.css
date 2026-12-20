@@ -9,7 +9,7 @@
     overscroll-behavior: contain;
     color: var(--menu-ink);
     background: #06090e;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-sans);
     letter-spacing: 0;
     scrollbar-width: thin;
     scrollbar-color: var(--menu-muted) transparent;
@@ -93,7 +93,7 @@
 .atlas-menu__preview-body { position: relative; min-height: 350px; display: flex; align-items: flex-end; padding: 110px 0 24px; animation: menu-preview 320ms ease both; }
 .atlas-menu__preview-copy { position: relative; width: 100%; }
 .atlas-menu__route { display: block; font-size: 12px; color: var(--menu-accent); margin-bottom: 14px; }
-.atlas-menu__preview h2 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.25; font-weight: 500; margin: 0 0 14px; overflow-wrap: anywhere; }
+.atlas-menu__preview h2 { font-family: var(--font-sans); font-size: 28px; line-height: 1.25; font-weight: 500; margin: 0 0 14px; overflow-wrap: anywhere; }
 .atlas-menu__preview p { max-width: 330px; font-size: 15px; line-height: 1.7; color: var(--menu-muted); min-height: 52px; margin: 0 0 20px; }
 .atlas-menu__preview-link { display: inline-flex; width: 48px; height: 48px; border: 1px solid var(--menu-line); border-radius: 50%; align-items: center; justify-content: center; color: var(--menu-ink); font-size: 22px; transition: background 180ms, color 180ms; }
 .atlas-menu__preview-link:hover { color: #06090e; background: var(--menu-accent); }

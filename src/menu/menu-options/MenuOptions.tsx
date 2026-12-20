@@ -55,11 +55,11 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			</div>
 			<div className="atlas-menu__content">
 				<div className="atlas-menu__masthead">
-					<div><span className="atlas-menu__eyebrow">Patrick Goodwin</span><span className="atlas-menu__profession">Senior Software Engineer</span></div>
+					<div><span className="atlas-menu__eyebrow">Patrick Goodwin</span><span className="atlas-menu__profession">{t("menu.profession")}</span></div>
 					<span className="atlas-menu__location">Orlando, FL <span aria-hidden="true">/</span> Remote</span>
 				</div>
 				<div className="atlas-menu__layout">
-					<nav className="atlas-menu__navigation" aria-label="Main navigation">
+					<nav className="atlas-menu__navigation" aria-label={t("menu.main_navigation")}>
 						<ul className="atlas-menu__destinations">
 							{destinations.map((destination, index) => {
 								const isProjects = destination.key === "projects";
@@ -123,7 +123,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 							})}
 						</ul>
 					</nav>
-					<aside className="atlas-menu__preview" aria-label="Destination preview">
+					<aside className="atlas-menu__preview" aria-label={t("menu.destination_preview")}>
 						<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
 						<div className="atlas-menu__preview-body" key={selected.key}>
 							<div className="atlas-menu__preview-copy">

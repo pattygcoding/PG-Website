@@ -37,7 +37,10 @@
     "portfolio_translator_description": "100+ language matrix & i18n",
     "formatter_description": "multi-format linter & formatter // WASM",
     "scripting_library_description": "automation scripts // 6 languages",
-    "contact_description": "open transmission // get in touch"
+    "contact_description": "open transmission // get in touch",
+    "main_navigation": "Main navigation",
+    "destination_preview": "Destination preview",
+    "profession": "Senior Software Engineer"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Product & Systems",
@@ -413,7 +416,11 @@
         "text": "{implementations} Turing Machine implementations across a range of languages. They test Turing completeness for each language and are reference programs for the Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       }
-    }
+    },
+    "sort_label": "Sort projects",
+    "view_group": "Project view",
+    "grid_view": "Grid view",
+    "list_view": "List view"
   },
   "tiger_programming_language": {
     "title": "Tiger Programming Language"
@@ -422,7 +429,8 @@
     "title": "Contact Me",
     "header": "Contact Information",
     "email": "pattygsocials@gmail.com",
-    "description": "I answer email and LinkedIn messages. If you have my number, I will call back; I prefer not to post it here."
+    "description": "I answer email and LinkedIn messages. If you have my number, I will call back; I prefer not to post it here.",
+    "social_aria": "Social contact links"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -440,7 +448,7 @@
     "invalid_yaml": "Invalid YAML",
     "empty_input": "Please enter some JSON, YAML, XML, HTML, TOML, CSV or TSV to lint.",
     "too_large": "Input too large (max 1MB allowed).",
-    "fixed_yaml_spacing": "⚠ YAML had invalid spacing/indentation but has been auto-fixed and formatted.",
+    "fixed_yaml_spacing": "YAML had invalid spacing/indentation but has been auto-fixed and formatted.",
     "loading": "Loading Auto-Linter...",
     "waiting_for_input": "Waiting for input...",
     "load_failed": "Unable to load Auto-Linter.",
@@ -460,7 +468,9 @@
     "run_tiger": "Run Tiger",
     "stop": "Stop",
     "program_input": "Program input",
-    "output": "Output:"
+    "output": "Output:",
+    "example_files": "Example files",
+    "chart_aria": "Tiger versus CPython: every asserted protocol section is at or ahead of CPython"
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,7 +478,10 @@
   },
   "copy": {
     "text": "Copy",
-    "copied": "Copied!"
+    "copied": "Copied!",
+    "label": "Copy to clipboard",
+    "copied_status": "Copied to clipboard.",
+    "error_status": "Unable to copy. Select the text and copy it manually."
   },
   "repo_button": {
     "label": "View source on GitHub"
@@ -477,7 +490,8 @@
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Follow me"
+    "text_strip": "Follow me",
+    "aria_label": "Social media links"
   },
   "languages": {
     "title": "Portfolio Translator",
@@ -547,7 +561,12 @@
     },
     "tooltips": {
       "no_language_support": "No language support"
-    }
+    },
+    "search_placeholder": "Search languages...",
+    "options_label": "Languages",
+    "choose": "Choose a language",
+    "search_label": "Search languages",
+    "available_count": "{count} available"
   },
   "credits": {
     "menu_label": "Media Credits",
@@ -560,5 +579,14 @@
       "adaptations": "Adaptations"
     }
   },
-  "logotext": "PATRICK"
+  "logotext": "PATRICK",
+  "common": {
+    "skip_to_content": "Skip to main content",
+    "loading_page": "Loading page...",
+    "redirecting": "Redirecting to"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "message": "The page could not be loaded. Try again, or use the navigation menu to open another page."
+  }
 }

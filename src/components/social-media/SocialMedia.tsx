@@ -9,7 +9,7 @@ const SocialMedia = () => {
 	const { t } = useLang();
 
 	return (
-		<nav className="stick_follow_icon" aria-label="Social media links">
+		<nav className="stick_follow_icon" aria-label={t("social_media.aria_label")}>
 			<div className="stick_follow_panel">
 				<ul>
 					<SocialIcon url={l.social_media.linkedin} Icon={FaLinkedin} label="LinkedIn" />

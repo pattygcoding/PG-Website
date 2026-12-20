@@ -267,11 +267,11 @@ const Tiger = () => {
 						</div>
 						<div className="tiger-toolbar-actions">
 							<label className="tiger-sample-picker">
-								<span>Example files</span>
+								<span>{t("tiger.example_files")}</span>
 								<select
 									value={selectedSample}
 									onChange={(event) => loadSample(event.target.value)}
-									aria-label="Example files"
+									aria-label={t("tiger.example_files")}
 								>
 									{tigerSamples.map((sampleName) => (
 										<option key={sampleName} value={sampleName}>{sampleName}</option>
