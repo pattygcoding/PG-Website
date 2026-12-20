@@ -1,6 +1,7 @@
 import React, { act } from "react";
 import { createRoot } from "react-dom/client";
 import CopyButton from "./CopyButton";
+import { LanguageProvider } from "@/lang/languageContext";
 
 test.each([true, false])("announces clipboard results (success: %s)", async (success) => {
 	global.IS_REACT_ACT_ENVIRONMENT = true;
@@ -11,7 +12,7 @@ test.each([true, false])("announces clipboard results (success: %s)", async (suc
 	document.body.appendChild(container);
 	const root = createRoot(container);
 	try {
-		act(() => root.render(<CopyButton textToCopy="Sample output" />));
+		act(() => root.render(<LanguageProvider><CopyButton textToCopy="Sample output" /></LanguageProvider>));
 		expect(container.querySelector('[role="status"]')!.textContent).toBe("");
 		await act(async () => container.querySelector<HTMLButtonElement>("button")!.click());
 		expect(writeText).toHaveBeenCalledWith("Sample output");

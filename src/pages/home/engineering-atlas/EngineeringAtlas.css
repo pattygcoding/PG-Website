@@ -21,7 +21,7 @@
 }
 
 .atlas-invitation small, .atlas-invitation strong { display: block; }
-.atlas-invitation small { color: var(--hero-muted); font-family: monospace; font-size: 0.65rem; margin-bottom: 3px; }
+.atlas-invitation small { color: var(--hero-muted); font-family: var(--font-mono); font-size: 0.65rem; margin-bottom: 3px; }
 .atlas-invitation strong { font-size: 0.88rem; font-weight: 500; }
 .atlas-invitation > svg { flex-shrink: 0; color: var(--hero-accent); transition: transform 180ms ease; }
 .atlas-invitation:hover > svg { transform: translateY(4px); }
@@ -76,7 +76,7 @@
 .atlas-search input::placeholder { color: var(--atlas-muted); opacity: 1; }
 .atlas-search:focus-within { border-color: var(--atlas-signal); }
 .atlas-view-switch { border-left: 1px solid var(--atlas-grid); padding-left: 8px; }
-.atlas-tools button { width: 40px; height: 40px; flex-shrink: 0; display: grid; place-items: center; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--atlas-muted); }
+.atlas-tools button { width: 44px; height: 44px; flex-shrink: 0; display: grid; place-items: center; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--atlas-muted); }
 .atlas-tools button[aria-pressed="true"], .atlas-tools button:hover { background: var(--atlas-node); color: var(--atlas-ink); border-color: var(--atlas-grid); }
 .engineering-atlas :is(button, a, input):focus-visible, .atlas-invitation:focus-visible { outline: 2px solid var(--hero-accent); outline-offset: 4px; }
 .atlas-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 330px; }

@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useEffect, useRef } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { SocialMedia } from "@/components/social-media";
 import links from "@/assets/links/links.json";
+import { useLang } from "@/lang/languageContext";
 
 // Lazy-load all page components so heavy deps (react-simple-maps, prismjs,
 // large JSON data) are split into separate chunks.
@@ -24,13 +25,15 @@ const arcadeRedirects = (Object.keys(links.arcade) as Array<keyof typeof links.a
 	.map((key) => ({ path: `/${key}`, to: links.arcade[key] }));
 
 function ArcadeRedirect({ to }: { to: string }) {
+	const { t } = useLang();
 	useEffect(() => {
 		window.location.replace(to);
 	}, [to]);
-	return <p className="visually-hidden">Redirecting to <a href={to}>{to}</a></p>;
+	return <p className="visually-hidden">{t("common.redirecting")} <a href={to}>{to}</a></p>;
 }
 
 function AppRoutes() {
+	const { t } = useLang();
 	const { pathname } = useLocation();
 	const previousPath = useRef(pathname);
 	const contentRef = useRef<HTMLDivElement>(null);
@@ -44,7 +47,7 @@ function AppRoutes() {
 
 	return (
 		<div className="s_c" id="main-content" tabIndex={-1} ref={contentRef}>
-			<Suspense fallback={<div role="status" className="visually-hidden">Loading page...</div>}>
+			<Suspense fallback={<div role="status" className="visually-hidden">{t("common.loading_page")}</div>}>
 				<Routes>
 					<Route path="/" element={<Home />} />
 					<Route path="/about" element={<About />} />

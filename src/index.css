@@ -15,6 +15,20 @@
     --hover-bg: rgba(255, 255, 255, 0.05);
     --collapse-bg: #333;
     --card-bg: #1a1a1a;
+    /* Font tokens: one UI sans, one display cut, one mono stack. */
+    --font-sans: 'Space Grotesk', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-display: 'Sora', var(--font-sans);
+    --font-mono: Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace;
+    /* Z-index scale. Only semantic layers, never raw integers in components. */
+    --z-base: 0;
+    --z-raised: 1;
+    --z-lang-toggle: 999;
+    --z-brand: 1000;
+    --z-nav: 10000;
+    --z-header-inner: 10001;
+    --z-header: 10005;
+    --z-skip-link: 10010;
+    --z-topmost: 10020;
 }
 
 [data-theme="light"] {
@@ -49,7 +63,7 @@ body {
     isolation: isolate;
     background-color: var(--bg-color);
     color: var(--text-color);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     padding-top: 60px;
@@ -70,7 +84,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: 'Sora', sans-serif;
+    font-family: var(--font-display);
     font-weight: 600;
 }
 
@@ -89,7 +103,7 @@ a:hover {
 }
 
 code {
-    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+    font-family: var(--font-mono);
 }
 
 .color_pr {

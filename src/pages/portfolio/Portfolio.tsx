@@ -179,10 +179,10 @@ const Portfolio = () => {
 					<div className="portfolio-results-line">
 						<span aria-live="polite" aria-atomic="true"><strong>{visibleEntries.length}</strong> / {Object.keys(entries).length} {t("home.atlas.projects")}</span>
 						<div className="portfolio-view-tools">
-							<select aria-label="Sort projects" value={sort} onChange={(event) => updateURL({ sort: event.target.value })}><option value="featured">{t("home.featured.title")}</option><option value="alphabetical">A - Z</option></select>
-							<div className="portfolio-view-switch" role="group" aria-label="Project view">
-								<button type="button" aria-label="Grid view" title="Grid view" aria-pressed={view === "grid"} onClick={() => updateURL({ view: "grid" })}><FiGrid /></button>
-								<button type="button" aria-label="List view" title="List view" aria-pressed={view === "list"} onClick={() => updateURL({ view: "list" })}><FiList /></button>
+							<select aria-label={t("portfolio.sort_label")} value={sort} onChange={(event) => updateURL({ sort: event.target.value })}><option value="featured">{t("home.featured.title")}</option><option value="alphabetical">A - Z</option></select>
+							<div className="portfolio-view-switch" role="group" aria-label={t("portfolio.view_group")}>
+								<button type="button" aria-label={t("portfolio.grid_view")} title={t("portfolio.grid_view")} aria-pressed={view === "grid"} onClick={() => updateURL({ view: "grid" })}><FiGrid /></button>
+								<button type="button" aria-label={t("portfolio.list_view")} title={t("portfolio.list_view")} aria-pressed={view === "list"} onClick={() => updateURL({ view: "list" })}><FiList /></button>
 							</div>
 						</div>
 					</div>

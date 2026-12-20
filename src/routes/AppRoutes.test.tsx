@@ -2,6 +2,7 @@ import React, { act } from "react";
 import { createRoot } from "react-dom/client";
 import { MemoryRouter, Link } from "react-router-dom";
 import AppRoutes from "./AppRoutes";
+import { LanguageProvider } from "@/lang/languageContext";
 
 vi.mock("@/components/social-media", () => ({ SocialMedia: () => null }));
 vi.mock("@/pages/home/Home", () => ({ default: () => <main><h1>Home</h1></main> }));
@@ -13,7 +14,7 @@ test("keeps initial focus and focuses content after navigation", async () => {
 	document.body.appendChild(container);
 	const root = createRoot(container);
 	try {
-		await act(async () => root.render(<MemoryRouter><Link to="/about">About</Link><AppRoutes /></MemoryRouter>));
+		await act(async () => root.render(<LanguageProvider><MemoryRouter><Link to="/about">About</Link><AppRoutes /></MemoryRouter></LanguageProvider>));
 		const content = container.querySelector<HTMLElement>("#main-content")!;
 		expect(content.tabIndex).toBe(-1);
 		expect(document.activeElement).not.toBe(content);
@@ -37,7 +38,7 @@ test("sends retired arcade routes to the arcade subdomain instead of the home pa
 	document.body.appendChild(container);
 	const root = createRoot(container);
 	try {
-		await act(async () => root.render(<MemoryRouter initialEntries={["/snake"]}><AppRoutes /></MemoryRouter>));
+		await act(async () => root.render(<LanguageProvider><MemoryRouter initialEntries={["/snake"]}><AppRoutes /></MemoryRouter></LanguageProvider>));
 		expect(container.querySelector('a[href="https://arcade.pattygcoding.com/snake"]')).not.toBeNull();
 		expect(container.querySelector("h1")).toBeNull();
 	} finally {

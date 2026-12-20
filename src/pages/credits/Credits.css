@@ -25,7 +25,7 @@
 .credit-entry__file {
 	display: block;
 	color: var(--page-accent);
-	font-family: monospace;
+	font-family: var(--font-mono);
 	font-size: 0.78rem;
 	overflow-wrap: anywhere;
 }
@@ -51,7 +51,7 @@
 
 .credit-entry__detail dt {
 	color: var(--page-muted);
-	font-family: monospace;
+	font-family: var(--font-mono);
 	font-size: 0.78rem;
 	line-height: 1.7;
 }

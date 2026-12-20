@@ -26,7 +26,7 @@ const Contact = () => {
 								<span>{t("contact.email")}</span><FiArrowUpRight aria-hidden="true" />
 							</a>
 						</div>
-						<nav className="contact-socials" aria-label="Social contact links">
+						<nav className="contact-socials" aria-label={t("contact.social_aria")}>
 							<a href={links.social_media.linkedin} target="_blank" rel="noopener noreferrer"><FiLinkedin /><span>LinkedIn</span><FiArrowUpRight /></a>
 							<a href={links.social_media.github} target="_blank" rel="noopener noreferrer"><FiGithub /><span>GitHub</span><FiArrowUpRight /></a>
 						</nav>

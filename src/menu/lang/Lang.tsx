@@ -125,7 +125,7 @@ const LanguageIcon = ({ option, className }: { option: LanguageOption; className
 
 
 const Lang = () => {
-	const { lang, setLang } = useLang();
+	const { lang, setLang, t } = useLang();
 	const [open, setOpen] = useState(false);
 	const [query, setQuery] = useState("");
 	const dropdownRef = useRef<HTMLDivElement>(null);
@@ -216,23 +216,23 @@ const Lang = () => {
 				}}>
 					<div className="lang-dropdown-header">
 						<div>
-							<strong>Choose a language</strong>
-							<span>{LANG_OPTIONS.length} available</span>
+							<strong>{t("languages.choose")}</strong>
+							<span>{t("languages.available_count").replace("{count}", String(LANG_OPTIONS.length))}</span>
 						</div>
 						<label className="lang-search">
 							<VscSearch aria-hidden="true" />
-							<span className="visually-hidden">Search languages</span>
+							<span className="visually-hidden">{t("languages.search_label")}</span>
 							<input
 								ref={searchRef}
 								type="search"
 								value={query}
 								onChange={(event) => setQuery(event.target.value)}
-								placeholder="Search languages..."
+								placeholder={t("languages.search_placeholder")}
 								autoComplete="off"
 							/>
 						</label>
 					</div>
-					<div id="language-options" className="lang-options" role="group" aria-label="Languages">
+					<div id="language-options" className="lang-options" role="group" aria-label={t("languages.options_label")}>
 					{filteredLanguages.map((option) => (
 						<button
 							type="button"

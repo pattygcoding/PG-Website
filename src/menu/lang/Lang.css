@@ -65,7 +65,7 @@
 	position: absolute;
 	top: calc(100% + 0.5rem);
 	right: 0;
-	z-index: 999;
+	z-index: var(--z-lang-toggle);
 	display: flex;
 	flex-direction: column;
 	width: min(22rem, calc(100vw - 2rem));
@@ -195,7 +195,11 @@
 .lang-option:focus-visible {
 	background-color: var(--hover-bg, rgba(255, 255, 255, 0.05));
 	color: var(--text-color);
-	outline: none;
+}
+
+.lang-option:focus-visible {
+	outline: 2px solid var(--text-color-3);
+	outline-offset: -2px;
 }
 
 .lang-option.active {

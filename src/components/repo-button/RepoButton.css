@@ -60,7 +60,7 @@
 }
 
 .repo-button__label {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-sans);
     font-size: 1.05rem;
     font-weight: 700;
     line-height: 1.2;
@@ -70,7 +70,7 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    font-family: monospace;
+    font-family: var(--font-mono);
     font-size: 0.75rem;
     opacity: 0.78;
 }
