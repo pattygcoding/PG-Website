@@ -1,0 +1,8 @@
+#!/bin/sh
+# Blocks commits that introduce banned phrasing in site copy.
+# Installed by `yarn install` via the "prepare" script (git core.hooksPath).
+node scripts/check-copy.mjs || {
+	echo ""
+	echo "Commit blocked: see docs/copy-rules.md, fix the copy, then commit again."
+	exit 1
+}
