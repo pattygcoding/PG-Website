@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulacija kemijskega laboratorija / WASM",
     "rustcraft_description": "voxel igra v slogu Minecraft / Rust in wgpu",
-    "suprememc_description": "predstavitev moda Minecraft / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "chess_engine": "Šahovski pogon",
     "chess_engine_description": "bitboard pogon / WASM in worker",
     "framework_trees": "Drevesa ogrodij",
@@ -43,34 +43,34 @@
     "title": "Senior Full-Stack inženir | Izdelek in sistemi",
     "animated": {
       "first": "Senior Full-Stack inženir",
-      "second": "Graditelj sistemov in arhitekture",
+      "second": "Inženir zalednih sistemov in sistemov",
       "third": "Produktni inženir SaaS",
-      "fourth": "Zanesljiva programska oprema, poslovni rezultati"
+      "fourth": "Inženir produkcijske programske opreme"
     },
-    "footer": "Spletna stran je zdaj prevedena in na voljo v več kot 100 jezikih!",
-    "descriptionA": "Višji inženir celotnega sklada s 6+ leti izkušenj pri prenosu izdelkov od dvoumnih zahtev do zanesljivih proizvodnih sistemov. Oblikujem arhitekturo za aplikacijami React, Angular, .NET, Node.js, Java, C#, Go in SQL: jasne meje storitev, trajni podatkovni modeli, vzorci varnega dostopa in Dostavne poti lahko ekipe delujejo samozavestno.",
-    "descriptionB": "Moje delo povezuje inženirske odločitve s poslovnimi rezultati. Od SaaS za ocenjevanje konstrukcije, ki podatke iz preglednic spremeni v predloge, pripravljene za odjemalca, do spletnih platform, ki ustvarjajo prihodek, gradim programsko opremo, ki temelji na delovnem toku, tveganju in merljiva vrednost, ki je pomembna za ljudi, ki jo uporabljajo.",
+    "footer": "To spletno mesto je na voljo v več kot 100 jezikih.",
+    "descriptionA": "Višji inženir celotnega sklopa s 6+ leti izkušenj pri gradnji produkcijskih spletnih aplikacij in sistemov za njimi. Večina mojega dela je v React, Angular, .NET, Node.js, Java, C#, Go in SQL: meje storitev, podatkovni modeli, avtentikacija in nadzor dostopa ter uvajanja in testi, ki jih ohranjajo v delovanju.",
+    "descriptionB": "Eden od primerov je SaaS za gradbeno ocenjevanje, ki podatke iz preglednic pretvori v predloge, pripravljene za stranke. Težavni deli so preslikavanje nedoslednih stolpcev, ohranjanje pravilnosti pravil izračuna in izdelava PDF-ja, ki ga lahko izvajalec pošlje stranki. Gradim okoli delovnega procesa, ki ga nadomeščam, in tega, kaj se zgodi, ko so številke napačne.",
     "portfolio_button": "Moj portfelj",
     "contact_button": "Kontaktiraj me",
     "about_button": "O meni",
     "featured": {
       "kicker": "Izbrani projekti",
       "title": "Izbrana dela",
-      "description": "Projekti, ki najbolje prikazujejo, kako ambiciozne ideje spremenim v izpiljeno, delujočo programsko opremo.",
-      "view_project": "Prikaži projekt",
-      "open_project": "Odpri živi projekt",
-      "view_all": "Raziščite celoten portfelj",
+      "description": "Nekaj projektov, ki bi jih izpostavil najprej. Vsak vodi do delujoče različice ali izvorne kode.",
+      "view_project": "Poglej projekt",
+      "open_project": "Odpri spletno stran",
+      "view_all": "Vsi projekti",
       "badges": {
         "saas": "SaaS",
         "full_website": "Polno spletno mesto",
-        "available_here": "Na voljo tukaj",
+        "available_here": "Teče tukaj",
         "minecraft_mod": "Mod Minecraft"
       }
     },
     "atlas": {
-      "invitation_kicker": "Drug pogled na delo",
-      "invitation": "Raziščite inženirski atlas",
-      "kicker": "Popoln portfelj / povezano razmišljanje",
+      "invitation_kicker": "Kako se delo povezuje",
+      "invitation": "Odpri inženirski atlas",
+      "kicker": "Vsi projekti / skupne tehnologije",
       "title": "Inženirski atlas",
       "projects": "Projekti",
       "technologies": "Tehnologije",
@@ -116,12 +116,12 @@
       "no_results": "Ni ujemajočih se projektov",
       "no_selection": "Ni izbranega projekta.",
       "reset": "Počisti filtre",
-      "engineering_lens": "Inženirski pogled",
+      "engineering_lens": "Tehnična opomba",
       "connected_work": "Povezano delo",
       "open_live": "Odpri živi projekt",
       "open_project": "Raziščite projekt",
-      "footer": "Različne domene. Ena povezana inženirska praksa.",
-      "contact": "Zgradimo tisto, kar prihaja naprej",
+      "footer": "Vsak projekt, povezan z orodji, ki jih deli.",
+      "contact": "Stopite v stik",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Nedosledne preglednice noter. Gradbene ocene in ponudbe, pripravljene za stranko, ven. Izdelek SaaS, zgrajen okoli dejanskega poteka dela izvajalca.",
-          "lens": "Prilagodljivi uvoziki zahtevajo strog notranji model: sprejemanje več formatov ne sme oslabiti pravil izračuna, od katerih je odvisna ponudba."
+          "summary": "Naloži CSV ali Excel popis del in vrne količine izkopa jarkov, stroške dela in pribitke ter ponudbo v PDF ali Word, pripravljeno za stranko.",
+          "lens": "Uvoz sprejema več postavitev preglednic, računska pravila pa ostanejo enaka za vse. Ponudba ne sme biti odvisna od tega, katere stolpce je uporabila cenilčeva datoteka."
         },
         "inventory_register": {
-          "summary": "Potek dela prodajnega mesta z Angular in Node.js, ki povezuje overjene uporabnike, natančnost zalog in simuliran potek plačila.",
-          "lens": "Blagajna je več kot zaslon za plačilo. Vloge, spremembe zalog in stanja plačil zahtevajo jasne meje, da potek dela ostane odgovoren."
+          "summary": "Aplikacija za prodajno mesto v Angular in Node.js s prijavo, dostopom glede na vlogo, sledenjem zalog in simuliranim potekom plačila.",
+          "lens": "Zaslon za plačilo je le majhen del. Vloge, spremembe zalog in stanja plačil potrebujejo vsako svojo jasno mejo v podatkovnem modelu."
         },
         "grocery_app": {
-          "summary": "Aplikacija .NET 9 Blazor z mejami krmilnika, storitve in skladišča, trajnostjo Entity Framework Core in obsežnim naborom testov.",
-          "lens": "Ločitev si zasluži svoje mesto, ko je mogoče poslovna pravila testirati neodvisno od vmesnika in plasti trajnosti."
+          "summary": "Aplikacija .NET 9 Blazor, razdeljena na krmilnike, storitve in repozitorije, s shranjevanjem prek Entity Framework Core in testi za poslovna pravila.",
+          "lens": "Razdelitev se izplača, ko je mogoče poslovna pravila testirati brez zagona podatkovne baze ali brskalnika."
         },
         "payrollobol": {
-          "summary": "Obdelava plač GnuCOBOL se sreča z glavno knjigo dvojnega knjigovodstva SQLite in operativno nadzorno ploščo Svelte.",
-          "lens": "Finančna pravilnost se začne s predstavitvijo: aritmetika v celih centih in uravnoteženi knjigovodski vpisi naredijo gibanje denarja eksplicitno."
+          "summary": "Obdelava plač v GnuCOBOL zapisuje v dvostavno glavno knjigo SQLite, s Svelte nadzorno ploščo za delovanje.",
+          "lens": "Denar je shranjen kot celoštevilski centi in vsaka knjižba je uravnotežen dnevniški vnos, zato se seštevki uskladijo brez zaokroževanja s plavajočo vejico."
         },
         "interop": {
-          "summary": "Večjezična referenca, ki zajema {languages} programskih jezikov in {patterns} vzorcev izvajanja ter raziskuje, kaj se dogaja na mejah izvajalnega okolja.",
-          "lens": "Težaven del je pogodba med izvajalnimi okolji: izmenjava podatkov, obnašanje procesov in ponovljivo izvajanje so pomembnejši od sintakse."
+          "summary": "Medjezikovna referenca, ki pokriva {languages} programskih jezikov in {patterns} vzorcev izvajanja, z izvedljivimi primeri, ko eno izvajalno okolje kliče drugo.",
+          "lens": "Pogodba med izvajalnimi okolji je tisti del, ki se pokvari: kako podatki prečkajo mejo, kako se procesi zaženejo in končajo ter ali enak vnos dvakrat da enak izhod."
         },
         "formatter": {
           "summary": "Linter in oblikovalnik za WebAssembly, napisan v Zig za JSON, YAML, XML, HTML, TOML, CSV in TSV. Preverjanje in oblikovanje se izvajata lokalno v brskalniku.",
-          "lens": "Oblikovanje je vprašanje zaupanja: razčlenjuj s pravo slovnico, ohrani avtorjevo besedilo in hrani podatke pri odjemljevcu."
+          "lens": "Oblikovalnik mora razčlenjevati s pravo slovnico, ohraniti komentarje in narekovaje ter dokumenta nikoli nikamor poslati."
         },
         "portfolio_website": {
-          "summary": "Spletno mesto, na katerem ste: React portfelj s 100+ jeziki, dostopnimi interakcijami in delujočimi orodji WebAssembly.",
-          "lens": "Statična uvedba ne pomeni nujno statične izkušnje. Bogate interakcije lahko živijo na odjemalcu brez aplikacijskega strežnika."
+          "summary": "Spletno mesto, ki ga berete zdaj: React, jezikovne datoteke za 100+ jezikov, ustvarjene iz enega angleškega vira, in orodja WebAssembly, ki tečejo v brskalniku.",
+          "lens": "GitHub Pages streže samo statične datoteke. Prevajalnik, šahovski motor in linter še vedno delujejo, ker je vsak od njih preveden v WebAssembly."
         },
         "biblioteca": {
           "summary": "Python lokalizacijski cevovod, ki spremeni en sam strukturiran vir vsebine v portfelj, dostopen v več kot 100 jezikih.",
-          "lens": "Globalni doseg je prav toliko problem vzdrževanja podatkov kot problem prevajanja. En sam vir resnice ohranja spremembe vsebine obvladljive."
+          "lens": "Ena datoteka en_us.json poganja vse jezike. Sprememba angleškega niza ne bi smela pomeniti ročnega urejanja 100 datotek."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "O meni",
     "personal_summary": {
       "title": "Osebni povzetek",
-      "text": "Sem višji inženir celotnega sklopa s sedežem v Orlandu, FL, ki ima v lasti pot od problema izdelka do rezultata proizvodnje. Izbiram tehnologijo v službi sistema: .NET in Entity Framework Core, ko sta pomembni močno strukturirana domena in obstojnost, ki jo je mogoče preizkusiti; Angular ali React, ko je kompleksen poteki dela potrebujejo vmesnik, ki ga je mogoče vzdrževati; Node.js ali Go, ko API, integracija ali visoko zmogljivo orodje potrebuje osredotočen čas izvajanja. Pri izdelkih SaaS, notranjih delovnih tokovih in platformah, namenjenih strankam, vodim z izrecnimi kompromisi, varno in prožno zasnovo, avtomatiziranim testiranjem in praksami dostave, ki pomagajte ekipam pošiljati dragoceno programsko opremo, ne da bi za seboj pustili operativne dolgove."
+      "text": "Sem višji inženir celotnega sklada v Orlandu na Floridi. Delo začnem pri produktnem problemu in ga pripeljem do nameščenega sistema. Pri projektih v .NET uporabljam Entity Framework Core, strukturiran domenski model in teste okoli poslovnih pravil. Če je čelni del v Angularju ali Reactu, je to zato, ker je delovni tok dovolj zapleten, da ga potrebuje. Node.js ali Go se običajno pojavi, ko API ali orodje, občutljivo na zmogljivost, potrebuje svoje izvajalno okolje. Delal sem na izdelkih SaaS, internih orodjih za delovne tokove in platformah za stranke. Raje imam izrecne kompromise in teste, ki tečejo pred namestitvijo."
     },
     "professional_experience": {
       "title": "Poklicne izkušnje",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "Vodim dostavo izdelkov od konca do konca: prevajanje poslovnih tokov dela v meje sistema, podatkovne modele, API-je in vmesnike, nato delo izvajam s testiranjem, uvajanjem, in ponovitev. Cilj je programska oprema, ki jo lahko razvija in upravlja ekipa, ne pa zbirka nepovezanih zaslonov."
+          "text": "Delovni tok pripeljem od zahtev do delujočega sistema: meje storitev, podatkovni modeli, API-ji in vmesnik, nato testi, namestitev in naslednji krog sprememb. Rezultat je ena aplikacija, ki jo lahko ekipa še naprej spreminja, z zasloni, povezanimi s podatki za njimi."
         },
         {
           "title": "Arhitektura izdelka in platforme",
-          "text": "Izberem platforme in vzorce glede na problem: večplastne storitve .NET za poslovne domene, aplikacije Angular ali React, ki temeljijo na komponentah, za kompleksne operacije, relacijske podatkovni modeli za odgovorne poteke dela in integracije, oblikovane z upoštevanjem načinov napak, nadzora dostopa in vzdržljivosti."
+          "text": "Izbira platforme izhaja iz problema. Slojevite storitve .NET, kadar je domena strukturirana; Angular ali React, usmerjen na komponente, kadar je delovni tok zapleten; relacijski modeli, kjer se morajo podatki ujemati; integracije, ki upoštevajo odpovedi, nadzor dostopa in kdo jih bo vzdrževal prihodnje leto."
         },
         {
           "title": "Dostava, pripravljena za proizvodnjo",
-          "text": "Gradim ob upoštevanju realnosti po zagonu: skrivnosti, ki so izven nadzora vira, eksplicitne poti selitve baze podatkov, avtorizacija na podlagi vlog, validacija na sistemskih mejah, avtomatizirani testi, zavedanje CI/CD in praktična opazljivost. To so podrobnosti, ki spremenijo prototip v zanesljivo programsko opremo."
+          "text": "Delo po izdaji je del gradnje: skrivnosti zunaj nadzora različic, pot migracije za podatkovno bazo, avtorizacija na podlagi vlog, validacija na mejah sistema ter dnevniki in meritve, ki odgovorijo na prvo vprašanje med incidentom. Ta seznam ločuje prototip od storitve."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteka JSON",
-        "text": "Lokalizacijski cevovod, ki temelji na Pythonu in spremeni en vir strukturirane vsebine v globalno dostopen portfelj. Podatke o prevodih obravnava kot sistem, ki ga je mogoče vzdrževati, in ne kot ročno podvojeno kopijo strani, kar spletnemu mestu omogoča razširitev v več kot 100 jezikov in omogoča globalni doseg operativna zmogljivost namesto enkratne funkcije.",
+        "text": "Pythonova cevovodna rešitev, ki prebere en strukturiran angleški vir in ustvari jezikovne datoteke za 100+ jezikov. En ključ, dodan v angleščini, postane ključ, ki ga lahko izpolni vsak jezik, zato se stran širi brez podvajanja besedila strani.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Poveži štiri",
-        "text": "Ogromna družina več kot {implementations} implementacij igre Štirje v vrsto. Projekt zajema več kot {languages} programskih jezikov, vključno z Java, C++, Python in JavaScript, skupaj z več kot {frameworks} različnimi ogrodji, knjižnicami, izvajalnimi okolji in podatkovnimi bazami – od React, Angular in Blazor do Django, Spring Boot, Phoenix, PostgreSQL in drugih.",
+        "text": "{implementations} implementacij igre Connect Four v {languages} programskih jezikih in {frameworks} ogrodjih, izvajalnih okoljih in podatkovnih bazah. Nabor vključuje različice v Javi, C++, Pythonu in JavaScriptu, s sprednjimi deli iz React, Angular in Blazor ter zalednimi deli iz Django, Spring Boot in Phoenix. Vsaka implementira ista pravila, da je mogoče primerjati sklope.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Aplikacija Trgovina z živili",
-        "text": "Celotna aplikacija .NET 9 Blazor Server, ki prikazuje namerno zaledno arhitekturo za poslovni potek dela. Razdelitev krmilnik/storitev/repozitorij omogoča neodvisno testiranje aplikacijskih pravil, dostopa do podatkov in predstavitve; Entity Framework Core zagotavlja trajno obstojnost; in obsežen nabor testov ščiti vedenje med razvojem izdelka.",
+        "text": "Aplikacija .NET 9 Blazor Server za potek naročanja živil, razdeljena na krmilnike, storitve in repozitorije. Poslovna pravila so v sloju storitev, Entity Framework Core skrbi za shranjevanje, testi pa pravila pokrivajo neposredno.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Interop projekt",
-        "text": "Referenca interoperabilnosti med jeziki, ki obsega {languages} programskih jezikov in {patterns} vzorcev izvajanja. Projekt raziskuje mejo, kjer sistemi pogosto postanejo krhki: procesne pogodbe, izmenjava podatkov, obnašanje med izvajanjem in ponovljive poti integracije. Odraža sistemsko razmišljanje, ki je potrebno, ko je izdelek večji od enega sklada.",
+        "text": "Medjezikovna referenca, ki pokriva {languages} programskih jezikov in {patterns} vzorcev izvajanja. Vsak primer prikazuje, kako en jezik kliče drugega: pogodbe procesov, izmenjavo podatkov in kaj izvajalno okolje naredi z vsakim. Prav na teh mejah se pojavi večina težav pri integraciji, zato ima vsak vzorec izvedljiv primer.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Register inventarja",
-        "text": "Celoten sklad POS in delovni tok inventarja, zgrajen z Angular 17+ in Node.js. Modelira operativne pomisleke sistema B2B: overjene uporabnike, nadzor dostopa na podlagi vlog, točnost inventarja in lažni tok plačil. Projekt je zasnovan okoli dejanskega dela, ki ga izvaja ekipa registra, ne le kataloga funkcij ogrodja.",
+        "text": "Aplikacija Angular 17+ in Node.js za prodajno mesto in zaloge. Pokriva prijavo, nadzor dostopa na podlagi vlog, prilagoditve zalog in simuliran potek plačila. Zasloni sledijo izmeni na blagajni: prijava, vnos naročila, prevzem plačila, posodobitev zaloge.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Lokalni sistem za obdelavo plač, zgrajen z GnuCOBOL, glavno knjigo dvojnega knjigovodstva SQLite in operativno nadzorno ploščo Svelte. Uporablja aritmetiko v celih centih, paketno obdelavo plač in ploščo s povratno zanko, da finančne poteke dela naredi eksplicitne, preizkusljive in operativno odgovorne.",
+        "text": "Lokalni sistem za obračun plač, zgrajen z GnuCOBOL, dvostavnim glavnim knjigovodstvom v SQLite in nadzorno ploščo za delovanje v Svelte. Paketi plač uporabljajo aritmetiko v celih centih in knjižijo uravnotežene dnevniške vnose, nadzorna plošča pa bere iz strežnika, dostopnega samo prek povratne zanke.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter je na brskalniku temelječ linter in formater za JSON, YAML, XML, HTML, TOML, CSV in TSV. Mehanizem Zig se prevaja v WebAssembly in v celoti deluje v brskalniku: preverja veljavnost s pravimi razčlenjevalniki, ponovno zamika dokumente brez prepisovanja njihove vsebine in ohranja komentarje, sidra, CDATA, navedbe in številčno natančnost. Projekt obsega tri izvedbe - Go, Rust in Zig - s starejšimi različicami, arhiviranimi za primerjavo.",
+        "text": "Auto-Linter v brskalniku preverja in oblikuje JSON, YAML, XML, HTML, TOML, CSV in TSV. Motor v Zig se prevede v WebAssembly, razčlenjuje s pravo slovnico, znova zamika dokumente ter ohranja komentarje, sidra, CDATA, narekovaje in številčno natančnost. Trenutni motor je tretja implementacija; prejšnji različici v Go in Rust sta arhivirani za primerjavo.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Motor za vzlet",
-        "text": "Konstrukcija, ki ocenjuje SaaS, zgrajena okoli dragega izvajalca, nagnjenega k napakam, poteka dela. Izdelek React + Express sprejme podatke CSV in Excel, preslika neskladne stolpce v uporaben model domene, izračuna količino izkopa jarkov in zemeljskih del, sledi delovni sili in označevanje in izdela predloge PDF in Word, pripravljene za odjemalce. To je inženiring celotnega življenjskega cikla izdelka: razčlenjevanje podatkov, pravila za izračun, dovršen potek dela operaterja in rezultati, ki podjetju pomagajo pri prehodu od neobdelanih vnosov k ponudbi.",
+        "text": "SaaS za ocenjevanje gradbenih del pri izkopih jarkov in zemeljskih delih. Aplikacija React in Express uvaža popise iz CSV in Excel, preslika nedosledne stolpce v en interni model, izračuna prostornine izkopa, spremlja delo in pribitke ter izvozi ponudbo kot PDF ali predlog v Wordu. Izvajalec lahko v eni seji pride od surove preglednice popisa do dokumenta s ponudbo.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON generator",
-        "text": "Lahek generator JSON, vgrajen v pakete virov in podatkov Python za Minecraft. Ta projekt se uporablja za ustvarjanje datotek JSON za modifikacije Minecrafta, vključno z elementi po meri, bloki in entitetami. Zelo uporabno ne samo za ustvarjanje paketov podatkov po meri, ampak tudi za modifikacije prek funkcije preklopa imena modifikacije.",
+        "text": "Skript Python, ki zapisuje datoteke JSON za vire in podatkovne pakete Minecraft: po meri narejene predmete, bloke in entitete. Stikalo za ime moda preklaplja izhod med imenskim prostorom datapacka in imenskim prostorom moda.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Moje izobraževalne izkušnje",
-        "text": "Poleg osebnih projektov sem pridobil tudi številna znanja iz izobraževalnih izkušenj. Kliknite tukaj za ogled mojega profila na LinkedInu za več informacij.",
+        "text": "Predmeti in študentski programi, na katerih temeljijo nekateri projekti na tej strani. Moj profil LinkedIn vsebuje šole, programe in datume.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Moje poklicne izkušnje",
-        "text": "Več kot šest let strokovnih inženirskih izkušenj v skupinah izdelkov, poslovnih platformah in programski opremi, namenjeni strankam. Moje delo je vključevalo gradnjo aplikacijskih slojev, ki jih je mogoče vzdrževati, sodelovanje med disciplinami dostave in sprejemanje tehničnih odločitev v življenjskem ciklu izdelka, tveganje in dolgoročno lastništvo.",
+        "text": "Več kot šest let kot poklicni programski inženir, večinoma v produktnih ekipah in na internih poslovnih platformah. Delo sega od aplikacijske kode do arhitekturnih in dostavnih odločitev; LinkedIn vsebuje celotno zgodovino zaposlitev.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Spletna stran portfelja Patricka Goodwina",
-        "text": "Proizvodno usmerjen portfelj React, ki obravnava dostopnost in globalni doseg kot inženirske zahteve. Vključuje cevovod za prevajanje za več kot 100 jezikov, interaktivna orodja, ki jih podpira WebAssembly, odzivne in dostopne vzorce uporabniškega vmesnika ter projektno arhitekturo zasnovan tako, da raste, ko je poslano novo delo.",
+        "text": "Izvorna koda te strani. React na Vite, objavljeno na GitHub Pages, z jezikovnimi datotekami za 100+ jezikov, ustvarjenimi iz enega angleškega vira. Strani z orodji izvajajo module WebAssembly, prevedene iz Zig in Rust: linter, šahovski motor, tolmač jezika Tiger in druge.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Knjižnica skript",
-        "text": "Konsolidirana knjižnica avtomatizacijskih skriptov z eno stranjo na jezik: VBA za Excelove preglednice, Lua za lahka orodja, PowerShell za administracijo Windows, Python za vsakodnevno delo s podatki in Ruby za skriptne poskuse. Vsak skript je napisan za ponovno uporabo, zato se zbirka vzdržuje kot en projekt namesto petih razpršenih skladišč.",
+        "text": "Ena stran skriptov za avtomatizacijo na jezik: VBA za Excel, Lua za lahka orodja, PowerShell za administracijo Windows, Python za delo s podatki in Ruby za skriptiranje. Skripti so v enem repozitoriju z dosledno strukturo, da je nalogo mogoče poiskati po jeziku.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "Moja osebna konfiguracija Neovim. Ta projekt se uporablja za konfiguracijo Neovim po mojih željah, vključno s prilagojenimi vezavami tipk, temami in vtičniki. Ta projekt se uporablja, da bi bil Neovim bolj uporabniku prijazen in učinkovit za mojo osebno uporabo.",
+        "text": "Moja nastavitev Neovima: bližnjice na tipkovnici, barvne sheme in vtičniki, ki jih uporabljam vsak dan.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patrick's Map Generator",
-        "text": "Orodje za geoprostorsko poročanje Python, izdelano z GeoPandas in Matplotlib za ustvarjanje zemljevidov okrožij in držav ZDA. Geografske podatke spremeni v berljive artefakte analize, ki prikazujejo miselnost podatkovnega cevovoda: izberite prave domenske knjižnice, normalizirajte vnose in ustvarite rezultate, ki podpirati jasne odločitve.",
+        "text": "Orodje v Pythonu, zgrajeno na GeoPandas in Matplotlib, ki iz tabelaričnih podatkov izriše zemljevide okrožij in zveznih držav ZDA. Najprej normalizira vhodne stolpce, nato jih izriše, tako da je pri novem naboru podatkov treba stolpce preslikati le enkrat.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Skills Builder",
-        "text": "Potek dela za ustvarjanje dokumentov, zgrajen s Pythonom, Pdfkitom, Jinja2, HTML in strukturiranimi podatki JSON. Ločuje podatke za večkratno uporabo od predstavitvenih predlog za dosledno ustvarjanje prilagojenih življenjepisov PDF, praktičen vzorec za zmanjšanje ročnega dela in izdelavo poslovnih dokumentov ponovljivo.",
+        "text": "Python, Pdfkit, Jinja2 in podatkovna datoteka JSON ustvarijo PDF življenjepis. Podatki in predloga HTML sta ločena, zato spreminjanje besedila ali postavitve ne pomeni ponovnega vnašanja vsebine.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Projekt šifriranja Rijndael",
-        "text": "Primerjalni niz implementacij {implementations} Rijndael v 128-, 192- in 256-bitnih različicah. Ponovna implementacija varnostno občutljivega algoritma med jeziki je disciplinirana vaja natančnih specifikacij, vedenja, ki ga je mogoče preizkusiti, in omejitev prenosljivosti na ravni jezika, kar je vse koristno za sisteme, ki obravnavajo občutljive podatke.",
+        "text": "{implementations} implementacij Rijndaela za velikosti ključev 128, 192 in 256 bitov. Vsaka se preveri glede na objavljene testne vektorje, kar pokaže, kje celoštevilska ali bajtna obdelava v jeziku ovira specifikacijo.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "Mod SupremeMC Minecraft",
-        "text": "Mod Minecraft, ki igri doda lastna orodja, oklepe, sovražnike, bloke, dimenzije in številne druge funkcije. Zgrajen predvsem z Java in Kotlin, s podporo za različice Minecraft 1.16 do 26.2.",
+        "text": "Mod za Minecraft, ki dodaja orodja, oklepe, pošasti, bloke in dimenzije. Napisan je večinoma v Javi in Kotlinu, z gradnjami za Minecraft 1.16 do 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Igra kača",
-        "text": "Izpiljen pogon igre Kača, zgrajen z Rust in Macroquad, preveden v WebAssembly in upodobljen prek HTML5 Canvas. Združuje deterministične igralne podtike po 0,12 sekunde z gladkim interpoliranim gibanjem, eksplicitnimi igralnimi fazami, odzivnim upravljanjem, obravnavo trkov in stanj zmage ter osredotočen nabor testov, ki pokriva osnovna pravila igre.",
+        "text": "Igra Snake, zgrajena v Rustu z macroquad, prevedena v WebAssembly in izrisana na platno HTML5. Koraki igre so fiksni na 0,12 sekunde z interpoliranim gibanjem med njimi; faze, trki in zmagovalna stanja so izrecni, testi pa pokrivajo osnovna pravila.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Voxel igra v slogu Minecrafta, zgrajena v Rustu z wgpu in prevedena v WebAssembly, tako da se predvaja neposredno v brskalniku. To je zgradba peskovnika arkade: kockasti teren in vokselski svet, narisan skozi sodoben grafični cevovod, napisan iz nič na orodni verigi Rust in ne na vrhu igralnega mehanizma.",
+        "text": "Vokselska igra v slogu Minecrafta, zgrajena v Rustu z wgpu in prevedena v WebAssembly, tako da se igra v brskalniku. To je peščeniška različica arkade: kockasto terenje in vokselski svet, izrisan skozi sodobni grafični cevovod, napisan neposredno na orodjarni Rustu brez igralnega pogona pod njim.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Programski jezik Tiger",
-        "text": "Programski jezik po meri in tolmač, vgrajen v Rust za raziskovanje zasnove izvajalnega okolja jezika, vedenja izvajanja in kompromisov glede zmogljivosti. Izvirni tolmač Go ostaja na voljo kot podedovana izvedba. Če ga prevedete v WebAssembly in ga vključite v portfelj, ustvarite resnično površino izdelka, ki jo je mogoče pregledati, za inženiring na sistemski ravni, namesto da bi delo prepustili samo eksperimentu v skladišču.",
+        "text": "Lasten programski jezik in tolmač, napisan v Rustu, ki raziskuje zasnovo izvajalnega okolja jezika, vedenje izvajanja in kompromise glede zmogljivosti. Prvotni tolmač v Go je še vedno na voljo kot zapuščena implementacija. Prevajanje tolmača v WebAssembly ga je uvrstilo v portfolio kot živo stran, kjer je mogoče poganjati programe.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Spletno mesto za profesionalce Tiger Tailgating",
-        "text": "Spletno mesto React, ki je bilo dostavljeno za podjetje, ki se ukvarja s prodajo v Clemsonu, SC. Delo prevede ponudbo malega podjetja v jasno pot do stranke in zanesljivo spletno prisotnost, z uporabo produktnega razmišljanja, ki pomaga pravi organizaciji pretvoriti zanimanje v poizvedbe in prihodke.",
+        "text": "Spletna stran v Reactu, zgrajena za podjetje za tailgating v Clemsonu v Južni Karolini. Predstavi meni in storitve ter obiskovalcem omogoči, da zaprosijo za ponudbo.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Projekt Turingov stroj",
-        "text": "Družina {implementations} implementacij Turingovega stroja. Uporablja se za prikaz turingove polnosti različnih programskih jezikov v raziskovalne namene, zlasti za programski jezik Tiger.",
+        "text": "{implementations} implementacij Turingovega stroja v različnih jezikih. Preizkušajo Turingovo popolnost vsakega jezika in so referenčni programi za Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 je projekt predelave: tisto, kar se je začelo kot napol dokončana igra CPSC 4160 na kolidžu - zgrabite zadnje zvitke toaletnega papirja in pridite do blagajne, preden vas klice izčrpajo - je bilo na novo izdelano iz nič kot sodoben motor C++20 na SDL2 in prevedeno v WebAssembly. Priloženih je deset stopenjskih prehodov z umetno inteligenco za patruljiranje in lovljenje mikrobov, prijemali, delci in kontrolami na dotik, nobena od bližnjic prvotnega prototipa."
+        "text": "Reclaim 4160 je projekt obnove: kar se je začelo kot nedokončana igra CPSC 4160 na fakulteti (poberi zadnje zvitke toaletnega papirja in pridi do blagajne, preden te klice premagajo), je bilo obnovljeno kot pogon C++20 na SDL2 in prevedeno v WebAssembly. Prinaša deset stopnjevanih hodnikov z AI klic, ki patruljirajo in zasledujejo, predmete za pobiranje, delce in upravljanje na dotik."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Determinističen mehanizem za ujemanje omejenih naročil in knjige, ki ga je mogoče ponovno igrati. Sam motor je čisti Ruby brez Rails v njem, služi pa Rails 8 prek ene same datoteke SQLite. Vsak ukaz je priložen dnevniku vnaprejšnjega pisanja, preden ga motor vidi, tako da je vsako preteklo stanje knjige enokrat stran, ponovitev pa se dokaže zvesto s primerjavo prstnih odtisov, posnetih, ko je trg deloval. Prioriteta cena-čas, GTC/IOC/FOK, popravki, ki ohranjajo ali izgubijo položaj v čakalni vrsti, in preprečevanje samotrgovanja se uveljavljajo s štirinajstimi invariantami po vsakem ukazu v sejanem paketu fuzz. Brskalnik dobi desetherčno lestvico prek Action Cable, medtem ko gredo ukazi navzgor prek HTTP.",
+        "text": "Deterministični in ponovljivi mehanizem ujemanja naročil v knjigi naročil. Mehanizem je čisti Ruby brez Railsov; Rails 8 ga streže prek ene same datoteke SQLite. Vsak ukaz se pred obdelavo v mehanizmu doda v dnevnik write-ahead, zato je vsako preteklo stanje knjige oddaljeno le eno zlaganje, ponovitev pa se preveri glede na prstne odtise, zabeležene med delovanjem trga v živo. Po vsakem ukazu v fuzz nizu z določenim semenom se izvede štirinajst invariant, ki pokrivajo prednost cena-čas, GTC/IOC/FOK, spremembe, ki ohranijo ali izgubijo položaj v vrsti, in preprečevanje samotrgovanja. Brskalnik prejema lestvico s 10 Hz prek Action Cable; ukazi se pošiljajo prek HTTP.",
         "title": "PIT pogon za ujemanje"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Kontaktiraj me",
     "header": "Kontaktni podatki",
     "email": "pattygsocials@gmail.com",
-    "description": "Odgovarjam na povpraševanja po e-pošti in sporočilih LinkedIn. Prav tako bom poklical nazaj, če bo moja številka navedena v življenjepisu ali kako drugače, čeprav raje ohranim svojo telefonsko številko zasebno."
+    "description": "Odgovarjam na e-pošto in sporočila na LinkedInu. Če imate mojo številko, bom poklical nazaj; raje je ne objavljam tukaj."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter je orodje za kakovost podatkov v brskalniku, ki preverja in formatira JSON, YAML, XML, HTML, TOML, CSV in TSV z motorjem Zig, prevedenim v WebAssembly. Razčlenjevanje ostane blizu uporabnika za hitre, zasebne povratne informacije, medtem ko uveljavlja prava sintaksna pravila na meji podatkov. Ohranja avtorjevo besedilo, zavrača napačno oblikovan vnos in prikazuje, kako lahko en majhen modul WebAssembly poganja zanesljiv potek dela razvijalca.",
+    "description": "Auto-Linter preverja in oblikuje JSON, YAML, XML, HTML, TOML, CSV in TSV z motorjem Zig, prevedenim v WebAssembly. Razčlenjevanje poteka v zavihku, zato se nič ne naloži in nepravilni vnos se zavrne glede na pravo slovnico. Oblikovanje znova zamakne dokument in pusti komentarje, narekovaje in številske vrednosti takšne, kot so zapisane.",
     "more_info1": "Za več informacij glejte README v",
     "more_info2": "Shramba Auto-Linter.",
     "format_as": "Oblikuj kot:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Tigrov jezik",
-    "description": "Tiger je produkcijski programski jezik po meri in tolmač Rust, izdelan za zmogljivost. Njegov preveden mehanizem bajtne kode in referenčni tolmač za hojo po drevesih ostajata v koraku s primerjalnim korpusom 44 programov, seznanjeni protokol v procesu pa ohranja čas izvajanja na ali pred CPythonom na vsakem uveljavljenem odseku, z zmogljivostjo, ki tekmuje neposredno s Pythonom in Rubyjem za vsakodnevno skriptiranje. Izvirni tolmač Go ostaja na voljo kot podedovana izvedba. Prevajanje tolmača v WebAssembly spremeni delovanje sistemov v interaktiven izdelek, ki temelji na brskalniku: uporabniki lahko neposredno izvajajo programe, medtem ko ostane izvajalno okolje prenosljivo in izolirano od gostiteljske aplikacije.",
+    "description": "Tiger je lasten programski jezik z tolmačem v Rustu. Bajtkodni motor in referenčni tolmač, ki hodi po drevesu, se preverjata drug proti drugemu na zbirki 44 programov za merjenje uspešnosti, protokol v procesu pa ohranja izvajalno okolje na ravni CPython ali pred njim v vsakem merjenem razdelku. Prvotni tolmač v Goju je še vedno na voljo kot zapuščena izvedba. Tolmač je preveden v WebAssembly, zato programi tečejo na tej strani.",
     "more_info1": "Za več informacij glejte README v",
     "more_info2": "Repozitorij programskega jezika Tiger GitHub.",
     "select_engine": "Izberite motor:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Višji inženir celotnega sklada s 6+ leti izkušenj z načrtovanjem izdelkov SaaS, proizvodnih sistemov in programske opreme za ustvarjanje prihodkov."
+    "description": "Višji inženir za celotni sklad z več kot 6 leti izkušenj pri gradnji izdelkov SaaS in produkcijskih spletnih sistemov."
   },
   "copy": {
     "text": "Kopiraj",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Prevajalec portfelja",
-    "description": "Odkrijte, kako je moj portfelj dostopen obiskovalcem z vsega sveta s podporo za več kot 100 jezikov.",
+    "description": "Kako je stran prevedena ter katere jezike in države pokriva.",
     "global_accessibility": {
-      "title": "Globalna dostopnost",
-      "description": "Moj portfelj je na voljo v več kot {count} jezikih, zaradi česar je dostopen obiskovalcem z vsega sveta. Ta večjezični pristop dokazuje mojo zavezanost inkluzivnosti in globalnemu dosegu pri razvoju programske opreme.",
+      "title": "Pokritost jezikov",
+      "description": "To portfelj je na voljo v {count}+ jezikih. Vsaka jezikovna različica je v svoji datoteki JSON, ustvarjeni iz enega angleškega vira, in izbirnik jezika ohrani vašo izbiro v URL-ju.",
       "stats": {
         "languages_supported": "Podprti jeziki",
         "countries_represented": "Zastopane države",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Prevajanje v realnem času:",
-          "description": "Z izbirnikom jezika takoj preklopite med jeziki"
+          "description": "Izbirnik jezika zamenja nize brez ponovnega nalaganja strani"
         },
         {
           "title": "Jezik, ki temelji na URL-ju:",
-          "description": "Jezikovne nastavitve so ohranjene v URL-ju"
+          "description": "Vaša izbira je ohranjena v URL-ju, zato se povezava odpre v istem jeziku"
         },
         {
           "title": "Podpora za izvorni skript:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kulturna občutljivost:",
-          "description": "Prevodi upoštevajo kulturni kontekst, ne le dobesednih pomenov"
+          "description": "Prevodi so napisani za jezikovno različico, ne dobesedno iz angleščine"
         },
         {
           "title": "SEO optimizirano:",
-          "description": "Vsaka jezikovna različica je optimizirana za iskalnike"
+          "description": "Vsaka jezikovna različica ima svoje metapodatke za iskalnike"
         }
       ]
     },

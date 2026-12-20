@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulazione laboratorio di chimica / WASM",
     "rustcraft_description": "gioco voxel stile Minecraft / Rust e wgpu",
-    "suprememc_description": "vetrina mod Minecraft / Java",
+    "suprememc_description": "Mod di Minecraft / Java",
     "chess_engine": "Motore scacchistico",
     "chess_engine_description": "motore bitboard / WASM e worker",
     "framework_trees": "Alberi di framework",
@@ -43,34 +43,34 @@
     "title": "Ingegnere full-stack senior | Prodotti e sistemi",
     "animated": {
       "first": "Ingegnere full-stack senior",
-      "second": "Costruttore di sistemi e architettura",
+      "second": "Ingegnere backend e sistemi",
       "third": "Ingegnere di prodotto SaaS",
-      "fourth": "Software affidabile, risultati aziendali"
+      "fourth": "Ingegnere software di produzione"
     },
-    "footer": "Sito web ora tradotto e disponibile in oltre 100 lingue!",
-    "descriptionA": "Ingegnere full-stack senior con oltre 6 anni di esperienza nel trasformare prodotti da requisiti ambigui a sistemi di produzione affidabili. Progetto l'architettura dietro le applicazioni React, Angular, .NET, Node.js, Java, C#, Go e SQL: confini chiari dei servizi, modelli di dati durevoli, modelli di accesso sicuri e percorsi di consegna che i team possono operare con sicurezza.",
-    "descriptionB": "Il mio lavoro collega le decisioni ingegneristiche ai risultati aziendali. Da un SaaS per la stima della costruzione che trasforma i dati dei fogli di calcolo in proposte pronte per il cliente a piattaforme web che generano entrate, creo software in base al flusso di lavoro, al rischio e valore misurabile che conta per le persone che lo utilizzano.",
+    "footer": "Questo sito è disponibile in 100+ lingue.",
+    "descriptionA": "Ingegnere full-stack senior con 6+ anni di esperienza nella creazione di applicazioni web di produzione e dei sistemi che le supportano. Gran parte del mio lavoro riguarda React, Angular, .NET, Node.js, Java, C#, Go e SQL: confini dei servizi, modelli di dati, autenticazione e controllo degli accessi, e distribuzioni e test che li mantengono in funzione.",
+    "descriptionB": "Un esempio è un SaaS di stima edile che trasforma dati di fogli di calcolo in proposte pronte per il cliente. Le parti difficili sono mappare colonne non coerenti, mantenere corrette le regole di calcolo e produrre un PDF che un appaltatore può inviare a un cliente. Costruisco attorno al flusso di lavoro che viene sostituito e a ciò che accade quando i numeri sono sbagliati.",
     "portfolio_button": "Il mio portafoglio",
     "contact_button": "Contattami",
     "about_button": "Su di me",
     "featured": {
       "kicker": "Progetti in evidenza",
       "title": "Lavoro selezionato",
-      "description": "Progetti che meglio rappresentano come trasformo idee ambiziose in software rifinito e funzionante.",
+      "description": "Alcuni progetti che citerei per primi. Ciascuno collega a una build in esecuzione o al codice sorgente.",
       "view_project": "Vedi progetto",
-      "open_project": "Apri progetto live",
-      "view_all": "Esplora il portfolio completo",
+      "open_project": "Apri sito live",
+      "view_all": "Vedi tutti i progetti",
       "badges": {
         "saas": "SaaS",
         "full_website": "Sito web completo",
-        "available_here": "Disponibile qui",
+        "available_here": "Esegue qui",
         "minecraft_mod": "Mod Minecraft"
       }
     },
     "atlas": {
-      "invitation_kicker": "Una prospettiva diversa sul lavoro",
-      "invitation": "Esplora l'atlante di ingegneria",
-      "kicker": "Portfolio completo / pensiero connesso",
+      "invitation_kicker": "Come si collega il lavoro",
+      "invitation": "Apri l'atlante di ingegneria",
+      "kicker": "Tutti i progetti / tecnologie condivise",
       "title": "Atlante di ingegneria",
       "projects": "Progetti",
       "technologies": "Tecnologie",
@@ -116,12 +116,12 @@
       "no_results": "Nessun progetto corrispondente",
       "no_selection": "Nessun progetto selezionato.",
       "reset": "Cancella i filtri",
-      "engineering_lens": "Prospettiva ingegneristica",
+      "engineering_lens": "Nota tecnica",
       "connected_work": "Lavoro connesso",
       "open_live": "Apri progetto live",
       "open_project": "Esplora il progetto",
-      "footer": "Domini diversi. Una pratica ingegneristica connessa.",
-      "contact": "Costruiamo ciò che verrà dopo",
+      "footer": "Ogni progetto, collegato dagli strumenti che condivide.",
+      "contact": "Contattami",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Fogli di calcolo incoerenti in ingresso. Preventivi di costruzione e proposte pronte per il cliente in uscita. Un prodotto SaaS costruito attorno al flusso di lavoro reale dell'appaltatore.",
-          "lens": "Le importazioni flessibili richiedono un modello interno rigoroso: accettare più formati non deve indebolire le regole di calcolo da cui dipende un'offerta."
+          "summary": "Carica un takeoff in CSV o Excel e restituisce volumi di scavo per trincee, manodopera e ricarico, e una proposta in PDF o Word pronta per il cliente.",
+          "lens": "Le importazioni accettano diversi layout di fogli di calcolo, e le regole di calcolo rimangono le stesse per tutti. Un'offerta non può dipendere dalle colonne che il file dello stimatore ha usato."
         },
         "inventory_register": {
-          "summary": "Un flusso di lavoro di punto vendita con Angular e Node.js che collega utenti autenticati, precisione dell'inventario e un flusso di pagamento simulato.",
-          "lens": "Un registratore è più di uno schermo di cassa. Ruoli, variazioni di stock e stati di pagamento richiedono confini espliciti per mantenere responsabile il flusso di lavoro."
+          "summary": "Un'app punto vendita Angular e Node.js con login, accesso basato sui ruoli, tracciamento delle scorte e un flusso di pagamento simulato.",
+          "lens": "La schermata di cassa è la parte minore. Ruoli, modifiche alle scorte e stati di pagamento richiedono ciascuno un confine chiaro nel modello di dati."
         },
         "grocery_app": {
-          "summary": "Un'applicazione .NET 9 Blazor con confini di controller, servizio e repository, persistenza di Entity Framework Core e una suite di test completa.",
-          "lens": "La separazione guadagna il suo posto quando le regole di business possono essere testate indipendentemente dall'interfaccia e dal livello di persistenza."
+          "summary": "Un'app .NET 9 Blazor suddivisa in controller, servizi e repository, con persistenza Entity Framework Core e test per le regole di business.",
+          "lens": "La suddivisione è utile quando le regole di business possono essere testate senza avviare un database o un browser."
         },
         "payrollobol": {
-          "summary": "L'elaborazione paghe GnuCOBOL incontra una contabilità a partita doppia SQLite e un dashboard operativo Svelte.",
-          "lens": "La correttezza finanziaria inizia con la rappresentazione: l'aritmetica in centesimi interi e le scritture bilanciate rendono espliciti i movimenti di denaro."
+          "summary": "Elaborazione paghe GnuCOBOL che scrive in un registro contabile a partita doppia SQLite, con una dashboard Svelte per le operazioni.",
+          "lens": "I soldi sono memorizzati come centesimi interi e ogni registrazione è una scrittura contabile bilanciata, quindi i totali si riconciliano senza arrotondamenti in virgola mobile."
         },
         "interop": {
-          "summary": "Un riferimento tra linguaggi che copre {languages} linguaggi di programmazione e {patterns} pattern di esecuzione, esplorando ciò che accade ai confini del runtime.",
-          "lens": "La parte difficile è il contratto tra i runtime: lo scambio di dati, il comportamento dei processi e l'esecuzione ripetibile contano più della sintassi."
+          "summary": "Un riferimento interlinguistico che copre {languages} linguaggi di programmazione e {patterns} modelli di esecuzione, con esempi eseguibili di un runtime che chiama un altro.",
+          "lens": "Il contratto tra i runtime è la parte che si rompe: come i dati attraversano il confine, come i processi si avviano ed escono, e se lo stesso input produce lo stesso output due volte."
         },
         "formatter": {
           "summary": "Un linter e formattatore WebAssembly scritto in Zig per JSON, YAML, XML, HTML, TOML, CSV e TSV. La validazione e la formattazione vengono eseguite localmente nel browser.",
-          "lens": "La formattazione è un problema di fiducia: fare il parsing con una grammatica reale, preservare il testo dell'autore e mantenere i dati sul client."
+          "lens": "Un formattatore deve analizzare con una grammatica reale, preservare commenti e virgolette, e non inviare mai il documento da nessuna parte."
         },
         "portfolio_website": {
-          "summary": "Il sito in cui ti trovi: un portfolio React con oltre 100 lingue, interazioni accessibili e strumenti WebAssembly funzionanti.",
-          "lens": "Una distribuzione statica non deve significare un'esperienza statica. Interazioni ricche possono vivere sul client senza un server applicativo."
+          "summary": "Il sito che stai leggendo ora: React, file di localizzazione per 100+ lingue generati da un'unica origine inglese, e strumenti WebAssembly che girano nel browser.",
+          "lens": "GitHub Pages serve solo file statici. Il compilatore, il motore scacchistico e il linter funzionano ancora perché ognuno è compilato in WebAssembly."
         },
         "biblioteca": {
           "summary": "Una pipeline di localizzazione Python che trasforma un'unica fonte di contenuto strutturato in un portfolio disponibile in oltre 100 lingue.",
-          "lens": "La portata globale è tanto un problema di manutenzione dei dati quanto un problema di traduzione. Un'unica fonte di verità mantiene gestibili i cambiamenti di contenuto."
+          "lens": "Un singolo file en_us.json guida ogni locale. Modificare una stringa inglese non dovrebbe significare modificare 100 file a mano."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Su di me",
     "personal_summary": {
       "title": "Riepilogo personale",
-      "text": "Sono un ingegnere full-stack senior con sede a Orlando, Florida, che segue il percorso dal problema del prodotto al risultato della produzione. Faccio scelte tecnologiche a servizio del sistema: .NET ed Entity Framework Core quando contano un dominio fortemente strutturato e una persistenza testabile; Angolare o Reagire quando complesso i flussi di lavoro necessitano di un'interfaccia gestibile; Node.js o Go quando un'API, un'integrazione o uno strumento ad alte prestazioni necessita di un runtime mirato. Attraverso i prodotti SaaS, i flussi di lavoro interni e le piattaforme rivolte ai clienti, guido con compromessi espliciti, progettazione sicura e resiliente, test automatizzati e pratiche di consegna che aiutare i team a fornire software prezioso senza lasciare dietro di sé debiti operativi."
+      "text": "Sono un senior full-stack engineer a Orlando, FL. Lavoro dal problema del prodotto fino al sistema distribuito. Nei progetti .NET uso Entity Framework Core, un modello di dominio strutturato e test attorno alle regole di business. Se il front end è Angular o React, è perché il flusso di lavoro è abbastanza complesso da richiederne uno. Node.js o Go compaiono di solito quando un'API o uno strumento sensibile alle prestazioni ha bisogno del proprio runtime. Ho lavorato su prodotti SaaS, strumenti di flusso di lavoro interni e piattaforme rivolte ai clienti. Preferisco tradeoff espliciti e test che girano prima del deploy."
     },
     "professional_experience": {
       "title": "Esperienza professionale",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Ingegneria dello stack completo",
-          "text": "Conduco la consegna del prodotto end-to-end: traduco i flussi di lavoro aziendali in confini del sistema, modelli di dati, API e interfacce, quindi svolgo il lavoro attraverso test, implementazione, e iterazione. L'obiettivo è un software che un team possa evolvere e far funzionare, non una raccolta di schermi sconnessi."
+          "text": "Prendo un flusso di lavoro dai requisiti a un sistema in esecuzione: confini dei servizi, modelli di dati, API e interfaccia, poi test, distribuzione e il ciclo successivo di modifiche. L'output è un'applicazione che un team può continuare a modificare, con le schermate collegate ai dati dietro di esse."
         },
         {
           "title": "Architettura del prodotto e della piattaforma",
-          "text": "Scelgo piattaforme e modelli in base al problema: servizi .NET stratificati per domini aziendali, applicazioni Angular o React basate su componenti per operazioni complesse, applicazioni relazionali modelli di dati per flussi di lavoro responsabili e integrazioni progettati tenendo conto delle modalità di errore, del controllo degli accessi e della manutenibilità."
+          "text": "Le scelte della piattaforma derivano dal problema. Servizi .NET a strati quando il dominio è strutturato; Angular o React guidati da componenti quando il flusso di lavoro è complesso; modelli relazionali dove i dati devono riconciliarsi; integrazioni che tengono conto del fallimento, del controllo di accesso e di chi le manterrà l'anno prossimo."
         },
         {
           "title": "Consegna pronta per la produzione",
-          "text": "Costruisco tenendo in considerazione le realtà successive al lancio: segreti tenuti fuori dal controllo del codice sorgente, percorsi espliciti di migrazione del database, autorizzazione basata sui ruoli, convalida ai limiti del sistema, test automatizzati, consapevolezza CI/CD e osservabilità pratica. Questi sono i dettagli che trasformano un prototipo in un software affidabile."
+          "text": "Il lavoro dopo il lancio fa parte della build: segreti fuori dal controllo del codice sorgente, un percorso di migrazione per il database, autorizzazione basata sui ruoli, validazione ai confini del sistema, e log e metriche che rispondono alla prima domanda durante un incidente. Questa lista è ciò che separa un prototipo da un servizio."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "BibliotecaJSON",
-        "text": "Una pipeline di localizzazione basata su Python che trasforma un'origine di contenuto strutturato in un portfolio accessibile a livello globale. Gestisce i dati di traduzione come un sistema gestibile anziché come copie di pagine duplicate manualmente, consentendo al sito di adattarsi a oltre 100 lingue e rendendo la portata globale un capacità operativa anziché una funzionalità una tantum.",
+        "text": "Una pipeline Python che legge una singola fonte strutturata in inglese e produce i file di localizzazione per 100+ lingue. Una chiave aggiunta in inglese diventa una chiave che ogni località può compilare, quindi il sito si scalda senza duplicare il testo delle pagine.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Collega quattro",
-        "text": "Un'enorme famiglia di {implementations} implementazioni del gioco Connect Four. Il progetto copre {languages} linguaggi di programmazione, tra cui Java, C++, Python e JavaScript, insieme a {frameworks} framework, librerie, runtime e database diversi, da React, Angular e Blazor a Django, Spring Boot, Phoenix, PostgreSQL e oltre.",
+        "text": "{implementations} implementazioni di Connect Four su {languages} linguaggi di programmazione e {frameworks} framework, runtime e database. Il set include build Java, C++, Python e JavaScript, con front-end React, Angular e Blazor e back-end Django, Spring Boot e Phoenix. Ciascuna implementa le stesse regole in modo che gli stack possano essere confrontati.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "App per la spesa",
-        "text": "Un'applicazione .NET 9 Blazor Server full-stack che dimostra un'architettura back-end intenzionale per un flusso di lavoro aziendale. La divisione controller/servizio/repository mantiene le regole dell'applicazione, l'accesso ai dati e la presentazione testabili in modo indipendente; Entity Framework Core fornisce persistenza duratura; e il una suite di test completa protegge il comportamento man mano che il prodotto si evolve.",
+        "text": "Un'applicazione .NET 9 Blazor Server per un flusso di lavoro di ordinazione di generi alimentari, suddivisa in controller, servizi e repository. Le regole di business risiedono nel layer di servizio, Entity Framework Core gestisce la persistenza e i test coprono le regole direttamente.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Progetto di interoperabilità",
-        "text": "Un riferimento di interoperabilità tra linguaggi che copre {languages} linguaggi di programmazione e {patterns} pattern di esecuzione. Il progetto indaga il confine dove i sistemi spesso diventano fragili: contratti di processo, scambio di dati, comportamento a runtime e percorsi di integrazione ripetibili. Riflette il pensiero sistemico necessario quando un prodotto è più grande di un singolo stack.",
+        "text": "Un riferimento interlinguistico che copre {languages} linguaggi di programmazione e {patterns} modelli di esecuzione. Ogni esempio mostra un linguaggio che ne chiama un altro: contratti di processo, scambio di dati e cosa fa il runtime con ciascuno. Questi confini sono dove emergono la maggior parte dei problemi di integrazione, quindi ogni modello ha un caso eseguibile.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Registro degli inventari",
-        "text": "Un flusso di lavoro POS e inventario full-stack creato con Angular 17+ e Node.js. Modella le preoccupazioni operative di un sistema B2B: utenti autenticati, controllo degli accessi basato sui ruoli, accuratezza dell'inventario e un flusso di pagamento fittizio. Il progetto è concepito in base al lavoro effettivo svolto da un team di registrazione, non solo a un catalogo di funzionalità della struttura.",
+        "text": "Un'applicazione punto vendita e inventario Angular 17+ e Node.js. Copre login, controllo di accesso basato sui ruoli, rettifiche di giacenza e un flusso di pagamento simulato. Le schermate seguono un turno di cassa: accedi, registra un ordine, ricevi il pagamento, aggiorna le giacenze.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Un sistema locale di elaborazione paghe costruito con GnuCOBOL, una contabilità a partita doppia SQLite e un dashboard operativo Svelte. Usa la matematica in centesimi interi, l'elaborazione paghe in batch e un dashboard loopback per rendere i flussi finanziari espliciti, testabili e operativamente responsabili.",
+        "text": "Un sistema di busta paga locale costruito con GnuCOBOL, un libro mastro a partita doppia SQLite e una dashboard operativa Svelte. I lotti di busta paga usano matematica incentrata sugli interi e registrano scritture contabili bilanciate, e la dashboard legge da un server solo loopback.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter è un linter e formattatore per JSON, YAML, XML, HTML, TOML, CSV e TSV che gira nel browser. Il motore Zig è compilato in WebAssembly e viene eseguito interamente nel browser: valida con parser reali, reindenta i documenti senza riscriverne il contenuto e conserva commenti, ancore, CDATA, virgolette e precisione numerica. Il progetto comprende tre implementazioni — Go, Rust e Zig — con le versioni precedenti archiviate per confronto.",
+        "text": "Auto-Linter esegue il lint e formatta JSON, YAML, XML, HTML, TOML, CSV e TSV nel browser. Il motore Zig compila in WebAssembly, analizza con una grammatica reale, rientra i documenti e mantiene intatti commenti, ancore, CDATA, virgolette e precisione numerica. Il motore attuale è la terza implementazione; le versioni precedenti in Go e Rust sono archiviate per confronto.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Motore di decollo",
-        "text": "Una stima della costruzione SaaS costruita attorno a un flusso di lavoro dell'appaltatore costoso e soggetto a errori. Il prodotto React + Express acquisisce dati CSV ed Excel, mappa colonne incoerenti in un modello di dominio utilizzabile, calcola i volumi di scavo di trincee e movimenti di terra, tiene traccia della manodopera e markup e produce proposte PDF e Word pronte per il cliente. Si tratta dell'ingegneria dell'intero ciclo di vita del prodotto: analisi dei dati, regole di calcolo, un flusso di lavoro raffinato dell'operatore e risultati finali che aiutano un'azienda a passare dagli input grezzi a un'offerta.",
+        "text": "Un SaaS di stima edile per offerte di scavo e movimento terra. L'app React ed Express importa takeoff CSV e Excel, mappa colonne incoerenti in un unico modello interno, calcola volumi di scavo, traccia manodopera e ricarico, ed esporta l'offerta come proposta PDF o Word. Un appaltatore può passare da un foglio di calcolo takeoff grezzo a un documento di offerta in una singola sessione.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Generatore JSON di Minecraft",
-        "text": "Generatore JSON leggero integrato in Python per pacchetti di risorse e dati Minecraft. Questo progetto viene utilizzato per generare file JSON per le mod di Minecraft, inclusi elementi, blocchi ed entità personalizzati. Molto utile non solo per creare pacchetti dati personalizzati, ma anche per le mod tramite la funzione di cambio del nome della mod.",
+        "text": "Uno script Python che scrive i file JSON per pacchetti di risorse e dati di Minecraft: oggetti, blocchi ed entità personalizzati. Un interruttore del nome del mod cambia l'output tra uno spazio dei nomi datapack e uno spazio dei nomi mod.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "La mia esperienza educativa",
-        "text": "Accanto ai miei progetti personali, ho acquisito numerose competenze anche attraverso esperienze formative. Clicca qui per visualizzare il mio profilo LinkedIn per ulteriori informazioni.",
+        "text": "Lavori di corso e programmi studenteschi dietro alcuni dei progetti su questo sito. Il mio profilo LinkedIn contiene scuole, programmi e date.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "La mia esperienza professionale",
-        "text": "Oltre sei anni di esperienza ingegneristica professionale in team di prodotto, piattaforme aziendali e software rivolti ai clienti. Il mio lavoro ha incluso la creazione di livelli applicativi mantenibili, la collaborazione tra discipline di distribuzione e la presa di decisioni tecniche relative al ciclo di vita del prodotto, alle rischio e proprietà a lungo termine in vista.",
+        "text": "Più di sei anni come ingegnere del software professionista, principalmente su team di prodotto e piattaforme aziendali interne. Il lavoro spazia dal codice applicativo alle decisioni di architettura e consegna; LinkedIn ha la cronologia completa dei lavori.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Sito web del portafoglio di Patrick Goodwin",
-        "text": "Un portafoglio React orientato alla produzione che tratta l'accessibilità e la portata globale come requisiti ingegneristici. Include una pipeline di traduzione gestibile per oltre 100 lingue, strumenti interattivi supportati da WebAssembly, modelli di interfaccia utente reattivi e accessibili e un'architettura di progetto progettato per crescere man mano che viene spedito nuovo lavoro.",
+        "text": "Il codice sorgente di questo sito. React su Vite, distribuito su GitHub Pages, con file di localizzazione per 100+ lingue generati da una singola fonte inglese. Le pagine degli strumenti eseguono moduli WebAssembly compilati da Zig e Rust: un linter, un motore di scacchi, un interprete del linguaggio Tiger e altri.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Libreria di script",
-        "text": "Una libreria consolidata di script di automazione, con una pagina per linguaggio: VBA per i fogli di calcolo Excel, Lua per strumenti leggeri, PowerShell per l'amministrazione di Windows, Python per il lavoro quotidiano sui dati e Ruby per esperimenti di scripting. Ogni script è scritto per essere riutilizzato, quindi la raccolta è mantenuta come un unico progetto invece di cinque repository sparsi.",
+        "text": "Una pagina di script di automazione per linguaggio: VBA per Excel, Lua per tooling leggero, PowerShell per amministrazione Windows, Python per elaborazione dati e Ruby per scripting. Gli script risiedono in un unico repository con struttura coerente in modo che un compito possa essere cercato per linguaggio.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Configurazione Neovim di Patrick",
-        "text": "La mia personale configurazione Neovim. Questo progetto viene utilizzato per configurare Neovim a mio piacimento, incluse combinazioni di tasti, temi e plugin personalizzati. Questo progetto viene utilizzato per rendere Neovim più facile da usare ed efficiente per il mio uso personale.",
+        "text": "La mia configurazione Neovim: associazioni di tasti, schemi colore e i plugin che uso quotidianamente.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Generatore di mappe di Patrick",
-        "text": "Uno strumento di reporting geospaziale Python creato con GeoPandas e Matplotlib per generare mappe di contee e stati degli Stati Uniti. Trasforma i dati geografici in artefatti di analisi leggibili, dimostrando una mentalità di pipeline di dati: selezionare le giuste librerie di dominio, normalizzare gli input e produrre output che sostenere decisioni chiare.",
+        "text": "Uno strumento Python basato su GeoPandas e Matplotlib che genera mappe di contee e stati statunitensi a partire da dati tabulari. Normalizza prima le colonne di input, poi le traccia, quindi un nuovo set di dati richiede solo il mapping delle colonne una volta.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Costruttore di competenze",
-        "text": "Un flusso di lavoro di generazione di documenti creato con dati Python, Pdfkit, Jinja2, HTML e JSON strutturati. Separa i dati riutilizzabili dai modelli di presentazione per generare in modo coerente curriculum PDF personalizzati, un modello pratico per ridurre il lavoro manuale e creare documenti aziendali ripetibile.",
+        "text": "Python, Pdfkit, Jinja2 e un file di dati JSON generano un PDF del curriculum. I dati e il template HTML sono separati, quindi modificare la formulazione o il layout non richiede di riscrivere il contenuto.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Progetto di cifratura Rijndael",
-        "text": "Una serie comparativa di {implementations} implementazioni di Rijndael nelle varianti a 128, 192 e 256 bit. Reimplementare un algoritmo sensibile alla sicurezza in più linguaggi è un esercizio disciplinato di specifiche esatte, comportamento verificabile e limiti della portabilità a livello di linguaggio, tutti istinti utili per i sistemi che gestiscono dati sensibili.",
+        "text": "{implementations} implementazioni di Rijndael per le dimensioni delle chiavi 128-, 192- e 256-bit. Ciascuna viene verificata rispetto ai vettori di test pubblicati, il che mostra dove gli interi o la gestione dei byte di un linguaggio ostacolano la specifica.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "Una mod Minecraft che aggiunge strumenti, armature, mob, blocchi, dimensioni e molte altre funzionalità personalizzate al gioco. Costruita principalmente con Java e Kotlin, con supporto per le versioni di Minecraft 1.16 fino a 26.2.",
+        "text": "Una mod per Minecraft che aggiunge strumenti, armature, mostri, blocchi e dimensioni. Scritta principalmente in Java e Kotlin, con build per Minecraft dalla 1.16 alla 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Gioco del serpente",
-        "text": "Un motore di Serpente rifinito costruito con Rust e Macroquad, compilato in WebAssembly e reso tramite Canvas HTML5. Combina tick di gioco deterministici da 0,12 secondi con movimento interpolato fluido, fasi di gioco esplicite, controlli reattivi, gestione di collisioni e stati di vittoria, e una suite di test mirata che copre le regole principali del gioco.",
+        "text": "Un gioco Snake costruito in Rust con macroquad, compilato in WebAssembly e disegnato su un canvas HTML5. I tick di gioco sono fissati a 0,12 secondi con movimento interpolato tra di essi; fasi, collisioni e stati di vittoria sono espliciti, e i test coprono le regole principali.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Un gioco voxel in stile Minecraft scritto in Rust con wgpu e compilato in WebAssembly, quindi si gioca direttamente nel browser. È la versione sandbox dell'arcade: terreno a blocchi e un mondo voxel disegnato attraverso una pipeline grafica moderna, scritto da zero sulla toolchain Rust invece che su un motore di gioco.",
+        "text": "Un gioco voxel in stile Minecraft costruito in Rust con wgpu e compilato in WebAssembly, quindi giocabile nel browser. È la build sandbox dell'arcade: terreno a blocchi e un mondo voxel disegnato tramite una pipeline grafica moderna, scritto direttamente sulla toolchain Rust senza un motore di gioco sottostante.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Linguaggio di programmazione Tiger",
-        "text": "Un linguaggio di programmazione e un interprete proprietari scritti in Rust per esplorare la progettazione del runtime, il comportamento di esecuzione e i compromessi prestazionali. L'interprete Go originale resta disponibile come implementazione legacy. Compilarlo in WebAssembly e integrarlo nel portfolio crea una superficie di prodotto reale e ispezionabile per l'ingegneria di sistema, invece di lasciare il lavoro come semplice esperimento da repository.",
+        "text": "Un linguaggio di programmazione personalizzato e un interprete scritti in Rust, che esplorano il design del runtime del linguaggio, il comportamento di esecuzione e i compromessi di prestazioni. L'interprete Go originale è ancora disponibile come implementazione legacy. La compilazione dell'interprete in WebAssembly lo ha inserito nel portfolio come una pagina live in cui è possibile eseguire programmi.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Sito web dei professionisti di Tiger Tailgating",
-        "text": "Un sito Web React consegnato per un'azienda di tailgating di Clemson, Carolina del Sud. Il lavoro traduce l'offerta di una piccola impresa in un chiaro percorso del cliente e in una presenza web affidabile, applicando il pensiero del prodotto per aiutare una vera organizzazione a convertire l'interesse in richieste e entrate.",
+        "text": "Un sito React realizzato per un'attività di tailgating a Clemson, SC. Presenta il menu e i servizi e offre ai visitatori un modo per richiedere un preventivo.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Progetto della macchina di Turing",
-        "text": "Famiglia di {implementations} implementazioni della Macchina di Turing. Usata per dimostrare la completezza di Turing per diversi linguaggi di programmazione a scopo di ricerca, specialmente per il linguaggio di programmazione Tiger.",
+        "text": "{implementations} implementazioni di Macchina di Turing in una gamma di linguaggi. Testano la completezza di Turing per ciascun linguaggio e sono programmi di riferimento per il Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 è un progetto di recupero: ciò che iniziò come un gioco CPSC 4160 incompiuto all'università — prendi gli ultimi rotoli di carta igienica e raggiungi la cassa prima che i germi ti sfiniscano — è stato ricostruito da zero come motore C++20 moderno su SDL2 e compilato in WebAssembly. Include dieci corsie progressive con IA di germi che pattugliano e inseguono, pickup, particelle e controlli touch, senza le scorciatoie del prototipo originale."
+        "text": "Reclaim 4160 è un progetto di recupero: ciò che iniziò come un gioco CPSC 4160 incompiuto al college (afferra gli ultimi rotoli di carta igienica e raggiungi la cassa prima che i germi ti sopraffanno) è stato ricostruito come un motore C++20 su SDL2 e compilato in WebAssembly. Include dieci corsie a difficoltà crescente con AI dei germi che pattugliano e inseguono, power-up, particelle e controlli touch."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Un motore di accoppiamento di ordini limite deterministico e ripetibile. Il motore stesso è Ruby puro senza Rails, servito da Rails 8 su un singolo file SQLite. Ogni ordine viene aggiunto a un log write-ahead prima che il motore lo veda, quindi qualsiasi stato passato del book è a un passo, e un replay è dimostrato fedele confrontando le impronte registrate mentre il mercato era live. La priorità prezzo-tempo, GTC/IOC/FOK, le modifiche che mantengono o perdono la posizione in coda e la prevenzione dell'auto-contrattazione sono verificate da quattordici invarianti dopo ogni ordine in una suite fuzz con seed. Il browser riceve una scala a dieci hertz via Action Cable, mentre gli ordini salgono via HTTP.",
+        "text": "Un motore di matching per libro ordini a limite deterministico e riproducibile. Il motore è puro Ruby senza Rails; Rails 8 lo espone tramite un singolo file SQLite. Ogni comando viene aggiunto a un write-ahead log prima che il motore lo veda, quindi qualsiasi stato passato del libro è a un fold di distanza, e una riproduzione viene verificata rispetto alle impronte registrate mentre il mercato era attivo. Quattordici invarianti vengono eseguite dopo ogni comando in una suite fuzz con seed, coprendo priorità prezzo-tempo, GTC/IOC/FOK, modifiche che mantengono o perdono la posizione in coda, e prevenzione dell'auto-trading. Il browser riceve una scala a 10 Hz tramite Action Cable; i comandi vengono inviati tramite HTTP.",
         "title": "Motore di accoppiamento PIT"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Contattami",
     "header": "Informazioni sui contatti",
     "email": "pattygsocials@gmail.com",
-    "description": "Rispondo alle richieste provenienti da e-mail e messaggi LinkedIn. Richiamerò anche se il mio numero viene fornito tramite curriculum o in altro modo, anche se preferisco mantenere privato il mio numero di telefono."
+    "description": "Rispondo a email e messaggi su LinkedIn. Se hai il mio numero, richiamo; preferisco non pubblicarlo qui."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter è uno strumento di qualità dei dati nel browser che valida e formatta JSON, YAML, XML, HTML, TOML, CSV e TSV con un motore Zig compilato in WebAssembly. Il parsing resta vicino all'utente per un feedback rapido e privato, mentre al confine dei dati vengono applicate regole di sintassi reali. Preserva il testo dell'autore, rifiuta gli input non validi e mostra come un piccolo modulo WebAssembly possa alimentare un flusso di lavoro affidabile per gli sviluppatori.",
+    "description": "Auto-Linter valida e formatta JSON, YAML, XML, HTML, TOML, CSV e TSV con un motore Zig compilato in WebAssembly. Il parsing viene eseguito nella scheda, quindi nulla viene caricato e l'input malformato viene rifiutato rispetto alla grammatica reale. La formattazione rientra il documento e lascia commenti, virgolette e valori numerici come scritti.",
     "more_info1": "Per maggiori informazioni consultare il file README nel",
     "more_info2": "Repository di Auto-Linter.",
     "format_as": "Formato come:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Linguaggio della tigre",
-    "description": "Tiger è un linguaggio di programmazione proprietario di livello produttivo e un interprete Rust creato per le prestazioni. Il motore bytecode compilato e l'interprete di riferimento che percorre l'albero restano allineati su un corpus di benchmark di 44 programmi, e il protocollo in-process abbinato mantiene il runtime all'altezza di CPython o oltre in ogni sezione verificata, con prestazioni che competono direttamente con Python e Ruby per lo scripting quotidiano. L'interprete Go originale resta disponibile come implementazione legacy. Compilare l'interprete in WebAssembly trasforma quel lavoro di sistema in un prodotto interattivo nel browser: gli utenti possono eseguire programmi direttamente mentre il runtime resta portabile e isolato dall'applicazione host.",
+    "description": "Tiger è un linguaggio di programmazione personalizzato con un interprete Rust. Un motore bytecode e un interprete di riferimento che cammina l'albero vengono verificati reciprocamente su un corpus di benchmark di 44 programmi, e il protocollo in-process mantiene il runtime pari o superiore a CPython in ogni sezione benchmarkata. L'interprete Go originale è ancora disponibile come implementazione legacy. L'interprete è compilato in WebAssembly così i programmi vengono eseguiti in questa pagina.",
     "more_info1": "Per maggiori informazioni consultare il file README nel",
     "more_info2": "Repository GitHub del linguaggio di programmazione Tiger.",
     "select_engine": "Seleziona motore:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Ingegnere full-stack senior con oltre 6 anni di esperienza nella progettazione di prodotti SaaS, sistemi di produzione e software che generano entrate."
+    "description": "Ingegnere software senior full-stack con 6+ anni di esperienza nello sviluppo di prodotti SaaS e sistemi web di produzione."
   },
   "copy": {
     "text": "Copia",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Traduttore di portfolio",
-    "description": "Scopri come il mio portfolio è accessibile ai visitatori di tutto il mondo con il supporto di oltre 100 lingue.",
+    "description": "Come il sito viene tradotto, e quali lingue e paesi copre.",
     "global_accessibility": {
-      "title": "Accessibilità globale",
-      "description": "Il mio portfolio è disponibile in oltre {count} lingue, rendendolo accessibile ai visitatori di tutto il mondo. Questo approccio multilingue dimostra il mio impegno per l'inclusività e la portata globale nello sviluppo di software.",
+      "title": "Copertura linguistica",
+      "description": "Questo portfolio è disponibile in {count}+ lingue. Ogni locale risiede nel proprio file JSON generato da un'unica fonte in inglese, e il selettore di lingua mantiene la tua scelta nell'URL.",
       "stats": {
         "languages_supported": "Lingue supportate",
         "countries_represented": "Paesi rappresentati",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Traduzione in tempo reale:",
-          "description": "Cambia lingua istantaneamente con il selettore della lingua"
+          "description": "Il selettore di lingua sostituisce le stringhe senza ricaricare la pagina"
         },
         {
           "title": "Lingua basata su URL:",
-          "description": "Le preferenze della lingua vengono conservate nell'URL"
+          "description": "La tua scelta viene mantenuta nell'URL così un link si apre nella stessa lingua"
         },
         {
           "title": "Supporto script nativi:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Sensibilità culturale:",
-          "description": "Le traduzioni considerano il contesto culturale, non solo i significati letterali"
+          "description": "Le traduzioni sono scritte per il locale, non parola per parola dall'inglese"
         },
         {
           "title": "Ottimizzato per il SEO:",
-          "description": "Ogni variante linguistica è ottimizzata per i motori di ricerca"
+          "description": "Ogni variante linguistica ha i propri metadati per i motori di ricerca"
         }
       ]
     },

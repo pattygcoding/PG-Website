@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "chemijos laboratorijos simuliacija / WASM",
     "rustcraft_description": "Minecraft stiliaus vokselių žaidimas / Rust ir wgpu",
-    "suprememc_description": "Minecraft modų vitrina / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "chess_engine": "Šachmatų variklis",
     "chess_engine_description": "bitboard variklis / WASM ir worker",
     "framework_trees": "Karkasų medžiai",
@@ -43,34 +43,34 @@
     "title": "Vyresnysis pilno krūvio inžinierius | Produktai ir sistemos",
     "animated": {
       "first": "Vyresnysis pilno krūvio inžinierius",
-      "second": "Sistemų ir architektūros kūrėjas",
+      "second": "Backend & Sisteminis inžinierius",
       "third": "SaaS produktų inžinierius",
-      "fourth": "Patikima programinė įranga, verslo rezultatai"
+      "fourth": "Gamybinio programinio įrangos inžinierius"
     },
-    "footer": "Svetainė dabar išversta ir prieinama daugiau nei 100 kalbų!",
-    "descriptionA": "Vyresnysis inžinierius, turintis 6 ir daugiau metų patirtį, perkeliantis produktus nuo dviprasmiškų reikalavimų iki patikimų gamybos sistemų. Kuriu React, Angular, .NET, Node.js, Java, C#, Go ir SQL programų architektūrą: aiškias paslaugų ribas, patvarius duomenų modelius, saugius prieigos modelius ir pristatymo kelius komandos gali veikti užtikrintai.",
-    "descriptionB": "Mano darbas sieja inžinerinius sprendimus su verslo rezultatais. Nuo konstravimo įvertinimo SaaS, kuris skaičiuoklės duomenis paverčia klientui paruoštais pasiūlymais, iki pajamas generuojančių žiniatinklio platformų, kuriu programinę įrangą atsižvelgiant į darbo eigą, riziką ir išmatuojama vertė, svarbi ją naudojantiems žmonėms.",
+    "footer": "Ši svetainė pasiekiama 100+ kalbomis.",
+    "descriptionA": "Seniore full-stack inžinierius su 6+ metų patirtis kūrėdamas gamybinius web programų įrankius ir sistemos, kurios jų palaiko. Daugiausia mano darbų yra React, Angular, .NET, Node.js, Java, C#, Go ir SQL: paslaugų ribos, duomenų modeliai, autentifikacija ir prieigos kontrolė, bei diegimai ir testai, kurie juos palaiko.",
+    "descriptionB": "Pavyzdys – statybos kainavimo SaaS, kuris paverčia lentelių duomenis klientams parengtas pasiūlymus. Sunkiausi dalys – nesuderinktų stulpelių susiejimas, skaičiavimo taisyklių teisingumas ir PDF kūrimas, kurį guntininkas gali siųsti klientui. Kuriu pagal pakeičiamą darbo eigą ir tai, kas vyksta, kai skaičiai neteisingi.",
     "portfolio_button": "Mano portfelis",
     "contact_button": "Susisiekite su manimi",
     "about_button": "Apie mane",
     "featured": {
       "kicker": "Išskirti projektai",
       "title": "Pasirinkti darbai",
-      "description": "Projektai, kurie geriausiai parodo, kaip ambicingas idėjas paverčiu tobula, veikiančia programine įranga.",
-      "view_project": "Peržiūrėti projektą",
-      "open_project": "Atidaryti tiesioginį projektą",
-      "view_all": "Tyrinėti visą portfelį",
+      "description": "Keli projektai, kuriuos paminėčiau pirmiausiai. Kiekvienas nuorodo į veikiančią versiją arba šaltinius.",
+      "view_project": "Žiūrėti projektą",
+      "open_project": "Atidaryti gyvą svetainę",
+      "view_all": "Žiūrėti visus projektus",
       "badges": {
         "saas": "SaaS",
         "full_website": "Visa svetainė",
-        "available_here": "Yra čia",
+        "available_here": "Vyksta čia",
         "minecraft_mod": "Minecraft modas"
       }
     },
     "atlas": {
-      "invitation_kicker": "Kitoks požiūris į darbą",
-      "invitation": "Tyrinėkite inžinerijos atlasą",
-      "kicker": "Pilnas portfelis / susietas mąstymas",
+      "invitation_kicker": "Kaip darbas susijęs",
+      "invitation": "Atidarykite inžinerijos atlasą",
+      "kicker": "Visi projektai / bendros technologijos",
       "title": "Inžinerijos atlasas",
       "projects": "Projektai",
       "technologies": "Technologijos",
@@ -116,12 +116,12 @@
       "no_results": "Nėra atitinkančių projektų",
       "no_selection": "Nepasirinktas projektas.",
       "reset": "Išvalyti filtrus",
-      "engineering_lens": "Inžinerijos perspektyva",
+      "engineering_lens": "Techninė pastaba",
       "connected_work": "Susietas darbas",
       "open_live": "Atidaryti tiesioginį projektą",
       "open_project": "Tyrinėti projektą",
-      "footer": "Skirtingos sritys. Viena susieta inžinerijos praktika.",
-      "contact": "Sukurkime tai, kas ateina vėliau",
+      "footer": "Kiekvienas projektas susietas pagal naudojamas įrankius.",
+      "contact": "Susisiekti",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Nenuoseklios skaičiuoklės į vidų. Statybos sąmatos ir klientui paruošti pasiūlymai į išorę. SaaS produktas, sukurtas aplink tikrąjį rangovo darbo srautą.",
-          "lens": "Lankstus importas reikalauja griežto vidinio modelio: priimant daugiau formatų negalima silpninti skaičiavimo taisyklių, nuo kurių priklauso pasiūlymas."
+          "summary": "Įkelia CSV arba Excel ataskaitą ir grąžina krovinių iškavimo tūrius, darbo išlaidas ir maržą, bei klientui parengtą PDF arba Word pasiūlymą.",
+          "lens": "Įvedimas palaiko kelias lentelių išdėstymų, o skaičiavimo taisyklės visoms jų yra tos pačios. Pasiūlymas negali priklausyti nuo to, kurias stulpelius įvertintojas naudoja."
         },
         "inventory_register": {
-          "summary": "Prekybos vietos darbo srautas su Angular ir Node.js, jungiantis autentifikuotus vartotojus, atsargų tikslumą ir imituotą mokėjimo srautą.",
-          "lens": "Kasa yra daugiau nei atsiskaitymo ekranas. Vaidmenims, atsargų pokyčiams ir mokėjimo būsenoms reikia aiškių ribų, kad darbo srautas išliktų atskaitingas."
+          "summary": "Angular ir Node.js taškų pardavimo programa su prisijungimu, rolėmis, atsargų sekimu ir maketu mokėjimo srautu.",
+          "lens": "Mokėjimo ekranas yra maža dalis. Rolės, atsargų kitimai ir mokėjimo būsenos kiekvienai reikia aiškios ribos duomenų modeliuose."
         },
         "grocery_app": {
-          "summary": ".NET 9 Blazor programa su valdiklio, paslaugos ir saugyklos ribomis, Entity Framework Core persistavimu ir išsamiu testų rinkiniu.",
-          "lens": "Atskyrimas nusipelno savo vietos, kai verslo taisykles galima testuoti nepriklausomai nuo sąsajos ir persistavimo sluoksnio."
+          "summary": ".NET 9 Blazor programa, padalinta į valdiklius, paslaugas ir saugyklas, su Entity Framework Core duomenų saugojimu ir verslo taisyklių testais.",
+          "lens": "Padalinimas išmoksta, kai verslo taisykles galima testuoti be duomenų bazės ar naršyklės paleidimo."
         },
         "payrollobol": {
-          "summary": "GnuCOBOL darbo užmokesčio apdorojimas susitinka su SQLite dvigubo įrašo buhalterija ir Svelte operacijų skydeliu.",
-          "lens": "Finansinis tikslumas prasideda nuo atvaizdavimo: visa centų aritmetika ir subalansuoti įrašai paverčia pinigų judėjimą aiškiu."
+          "summary": "GnuCOBOL atlyginimų skaičiavimas rašo į SQLite dvigubų įrašų knygą, su Svelte skydeliu operacijoms.",
+          "lens": "Pinigai saugomi kaip sveikieji centai, o kiekvienas įrašas yra sutampantis žurnalas, todėl sumos sutampa be kintantojo taško apvalinimo."
         },
         "interop": {
-          "summary": "Tarpkalbinė apžvalga, apimanti {languages} programavimo kalbų ir {patterns} vykdymo modelių, tirianti, kas vyksta vykdymo laiko ribose.",
-          "lens": "Sunki dalis yra sutartis tarp vykdymo aplinkų: duomenų apsikeitimas, procesų elgsena ir pakartojamas vykdymas svarbesni nei sintaksė."
+          "summary": "Kalbų tarpusavyje nuoroda, apimanti {languages} programavimo kalbas ir {patterns} vykdymo modelius, su paleidžiamaisiais pavyzdžiais, kur vienas vidikis kviečia kitą.",
+          "lens": "Sutartis tarp vidikių yra dalis, kuri sutrūksta: kaip duomenys pereina per ribą, kaip procesai paleidžiami ir baigiami, ir ar tas pats įvestis du kartus duoda tą patį išvestį."
         },
         "formatter": {
           "summary": "Zig parašytas WebAssembly linteris ir formuotojas JSON, YAML, XML, HTML, TOML, CSV ir TSV. Tikrinimas ir formatavimas vyksta lokaliai naršyklėje.",
-          "lens": "Formatavimas yra pasitikėjimo klausimas: analizuok tikra gramatika, išsaugok autoriaus tekstą ir laikyk duomenis kliente."
+          "lens": "Formatoriaus reikia analizuoti pagal tikrą gramatiką, išlaikyti komentarus ir citavimą, ir niekur neiųsti dokumento."
         },
         "portfolio_website": {
-          "summary": "Svetainė, kurioje esate: React portfelis su 100+ kalbų, prieinamomis sąveikomis ir veikiančiais WebAssembly įrankiais.",
-          "lens": "Statinis diegimas nebūtinai reiškia statinę patirtį. Turtingos sąveikos gali gyventi kliento pusėje be programų serverio."
+          "summary": "Šis puslapis, kurį skaitote dabar: React, 100+ kalbų lokalizacijos failai, sugeneruoti iš vieno anglų šaltinio, ir WebAssembly įrankiai, veikiančiai naršyklėje.",
+          "lens": "GitHub Pages tinka tik statiniams failams. Kompiliatorius, šachmų variklis ir linteras daro darą, nes kiekvienas iš jų kompiliuojamas į WebAssembly."
         },
         "biblioteca": {
           "summary": "Python lokalizavimo vamzdynas, paverčiantis vieną struktūruotą turinio šaltinį portfeliu, prieinamu 100+ kalbų.",
-          "lens": "Pasaulinis pasiekiamumas yra tiek duomenų priežiūros, tiek vertimo problema. Vienas tiesos šaltinis išlaiko turinio pakeitimus valdomais."
+          "lens": "Vienas en_us.json failas valdo visas kalbas. Anglų eilutės pakeitimas neturėtų reikšti 100 failų rankiniu būdu redagavimo."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Apie mane",
     "personal_summary": {
       "title": "Asmeninė santrauka",
-      "text": "Esu vyresnysis inžinierius, dirbantis Orlande, FL, kuriam priklauso kelias nuo produkto problemos iki gamybos rezultato. Renkuosi technologiją, kad aptarnautumėte sistemą: .NET ir Entity Framework Core, kai svarbus stiprios struktūros domenas ir išbandomas patvarumas; Kampinis arba reaguoti, kai sudėtinga darbo eigoms reikalinga prižiūrima sąsaja; Node.js arba Go, kai API, integravimo ar didelio našumo įrankiui reikia tikslaus vykdymo laiko. „SaaS“ produktuose, vidinėse darbo eigose ir klientams skirtose platformose vadovaujuosi aiškiais kompromisais, saugiu ir atspariu dizainu, automatizuotu testavimu ir pristatymo praktika. padėti komandoms išsiųsti vertingą programinę įrangą nepaliekant veiklos skolų."
+      "text": "Aš yrau senioris full-stack inžinierius Orlandose, FL. Dirbu nuo produkto problemos iki įdiegto sistemos. .NET projektuose naudoju Entity Framework Core, struktūrizuotą domeno modelį ir testus verslo taisyklėms. Jei frontend'as yra Angular arba React, tai dėl to, kad darbo sritis yra pakankamai sudėtinga, kad reikėtų vieno iš jų. Node.js arba Go dažnai pasireiškia, kai API arba sužaidumas jautrus į veikimo greitį reikalauja savo vidaus aplinkos. Darbau su SaaS produktams, vidiniams darbo įrankiams ir klientams skirtomis platformomis. Aš noriu aiškiai nustatytų kompromisų ir testų, kurie vyksta prieš įdiegimą."
     },
     "professional_experience": {
       "title": "Profesinė patirtis",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "Atlieku produktų pristatymą nuo galo iki galo: verslu verslo darbo eigas į sistemos ribas, duomenų modelius, API ir sąsajas, tada atlieku darbą atliekant testavimą, diegimą, ir iteracija. Tikslas yra programinė įranga, kurią komanda gali tobulinti ir valdyti, o ne atjungtų ekranų rinkinys."
+          "text": "Vedu darbo sritį nuo reikalavimų iki veikiančios sistemos: paslaugų ribos, duomenų modeliai, API ir sąsaja, tada testai, įdiegimas ir kitas pakeitimo kartas. Rezultatas – viena programa, kurią komanda gali toliau keisti, su ekranais, susijusiomis su duomenimis jų už."
         },
         {
           "title": "Produkto ir platformos architektūra",
-          "text": "Platformas ir modelius renkuosi pagal problemą: sluoksniuotos .NET paslaugos verslo domenams, komponentais valdomos Angular arba React programos sudėtingoms operacijoms, reliacinės atskaitingų darbo eigų duomenų modeliai ir integracijos, sukurtos atsižvelgiant į gedimų režimus, prieigos kontrolę ir techninę priežiūrą."
+          "text": "Platformos pasirinkimai iškeliama iš problemos. Vieluplėtiniai .NET paslaugos, kai domenas struktūruotas; komponentų pagrindinis Angular arba React, kai darbo sritis sudėtinga; relaciniai modeliai, kur duomenims reikia sutapti; integracijos, kurios skaičiuoja su klaidomis, prieigos kontrole ir kas jų tvars kitais metais."
         },
         {
           "title": "Gamybai paruoštas pristatymas",
-          "text": "Kuriu atsižvelgdamas į tikrovę po paleidimo: šaltinio nekontroliuojamos paslaptys, aiškūs duomenų bazės perkėlimo keliai, vaidmenimis pagrįstas autorizavimas, patvirtinimas prie sistemos ribų, automatizuoti testai, CI/CD suvokimas ir praktinis stebėjimas. Tai yra detalės, kurios prototipą paverčia patikima programine įranga."
+          "text": "Darbas po paleidimo yra dalis kūrimo: raktų iškvietimas iš verslo kontrole, duomenų bazės migracijos kelias, rolės pagrįstas autorizavimas, validacija sistemos ribose ir žurnalai bei metrikos, kurie atsakys į pirmą klausimą įvykiu metu. Šis sąrašas atskiria prototipą nuo paslaugos."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteca JSON",
-        "text": "„Python“ pagrindu sukurtas lokalizavimo vamzdynas, kuris vieną struktūrinio turinio šaltinį paverčia visame pasaulyje pasiekiamu aplanku. Jis tvarko vertimo duomenis kaip prižiūrimą sistemą, o ne rankiniu būdu kopijuojamą puslapio kopiją, todėl svetainė gali apimti daugiau nei 100 kalbų ir padaryti pasaulinį pasiekiamumą. operacinės galimybės, o ne vienkartinė funkcija.",
+        "text": "Python konvejeris, skaitantis vieną struktūrizuotą anglų šaltinį ir gamintis kalbų failams 100+ kalbų. Vienas raktas, pridėtas anglų, tampa raktu, kurį kiekviena kalba gali užpildyti, todėl svetainė skaloja be puslapių turinio dubliavimo.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Prijunkite keturis",
-        "text": "Didžiulė šeima, apimanti daugiau nei {implementations} Keturių eilėje žaidimo įgyvendinimų. Projektas apima daugiau nei {languages} programavimo kalbų, įskaitant Java, C++, Python ir JavaScript, bei daugiau nei {frameworks} skirtingų sistemų, bibliotekų, vykdymo aplinkų ir duomenų bazių – nuo React, Angular ir Blazor iki Django, Spring Boot, Phoenix, PostgreSQL ir kitų.",
+        "text": "{implementations} Connect Four įgyvendinimai {languages} programavimo kalbose ir {frameworks} platformose, aplinkybėse ir duomenų bazėse. Šiame rinkinyje yra Java, C++, Python ir JavaScript versijos, su React, Angular ir Blazor frontendais, o Django, Spring Boot ir Phoenix backendais. Kiekvienas įgyvendina tas pačias taisyklės, kad būtų galima palyginti stekus.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Bakalėjos programėlė",
-        "text": "Viso dėklo .NET 9 Blazor Server programa, demonstruojanti apgalvotą verslo darbo eigos fono architektūrą. Valdiklio / paslaugos / saugyklos padalijimas išlaiko programos taisykles, prieigą prie duomenų ir pateikimą nepriklausomai tikrinamus; „Entity Framework Core“ užtikrina patvarų patvarumą; ir Išsamus bandymų rinkinys apsaugo elgesį, kai produktas vystosi.",
+        "text": ".NET 9 Blazor Server programėlė prekių parduotuvės užsakymo darbo eigai, padalinta į valdiklius, paslaugas ir saugyklas. Verslo taisyklės yra paslaugų sluoksnyje, Entity Framework Core tvarko duomenų saugojimą, o testai apima taisyklės tiesiai.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Interop projektas",
-        "text": "Kelių kalbų sąveikumo nuoroda, apimanti {languages} programavimo kalbų ir {patterns} vykdymo modelių. Projektas tiria ribas, kuriose sistemos dažnai tampa trapios: procesų sutartys, keitimasis duomenimis, vykdymo laikas ir kartojami integracijos keliai. Tai atspindi sisteminį mąstymą, kurio reikia, kai produktas yra didesnis nei vienas krūvas.",
+        "text": "Kalbų tarpusavyje susijusi nuoroda, apimanti {languages} programavimo kalbas ir {patterns} vykdymo modelius. Kiekvienas pavyzdys rodo vieną kalbą kviečiant kitą: procesų sutartis, duomenų mainą ir kas vykdymo aplinkoje daro su kiekviena. Šios ribos yra vieta, kur dauguma integruavimo problemų pasireiškia, todėl kiekvienam modeliui yra vykdomas atvejis.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Inventoriaus registras",
-        "text": "Visiška POS ir atsargų darbo eiga, sukurta naudojant Angular 17+ ir Node.js. Jis modeliuoja B2B sistemos veikimo problemas: autentifikuotus vartotojus, vaidmenimis pagrįstą prieigos kontrolę, atsargų tikslumą ir netikrą mokėjimų srautą. Projektas sukurtas atsižvelgiant į faktinį registro komandos atliekamą darbą, o ne tik sistemos funkcijų katalogą.",
+        "text": "Angular 17+ ir Node.js taškų pardavimo ir atsargų programinė įranga. Ji apima prisijungimą, pagal rolį pagrįstą prieigos kontrolę, atsargų koregavimą ir modelinį mokėjimo srautą. Ekranai vyksta kaip kasos šypsena: prisijungti, užregistruoti užsakymą, gauti mokėjimą, atnaujinti atsargas.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Vietinė darbo užmokesčio apdorojimo sistema, sukurta su GnuCOBOL, SQLite dvigubo įrašo buhalterija ir Svelte operacijų skydeliu. Ji naudoja visą centų matematiką, paketinį darbo užmokesčio apdorojimą ir loopback skydelį, kad finansiniai darbo srautai būtų aiškūs, testuojami ir operatyviai atskaitingi.",
+        "text": "Lokalus atlyginimų skaičiavimo sistemą, sukurtą su GnuCOBOL, SQLite dvigubų įrašų žurnalu ir Svelte operacijos skydeliu. Atlyginimų paketai naudoja sveikųjų skaičių centų matematišką skaičiavimą ir įrašo susitvirtintus žurnalo įrašus, o skydelis skaito iš tiklo tik serverio.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "„Auto-Linter“ yra naršyklėje sukurtas JSON, YAML, XML, HTML, TOML, CSV ir TSV formatavimo įrankis. „Zig“ variklis kompiliuojamas į „WebAssembly“ ir veikia tik naršyklėje: jis patvirtina tikrus analizatorius, iš naujo įtraukia dokumentus neperrašydamas jų turinio ir išsaugo komentarus, inkarus, CDATA, citatas ir skaitinį tikslumą. Projektas apima tris įgyvendinimus – „Go“, „Rust“ ir „Zig“, o ankstesnės versijos suarchyvuotos palyginimui.",
+        "text": "Auto-Linter tikrina ir formatuoja JSON, YAML, XML, HTML, TOML, CSV ir TSV naršyklėje. Zig variklis kompiliuojamas į WebAssembly, analizuoja su realia gramatika, perskaičiuoja dokumentus ir išlaiko komentarus, kotvas, CDATA, citavimą ir skaitmeninį tikslumą. Dabartinis variklis yra trečias įgyvendinimas; ankstesnės Go ir Rust versijos archyvuojamos palyginimui.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Kilimo variklis",
-        "text": "Konstrukcija, įvertinanti SaaS, sukurta remiantis brangia rangovo darbo eiga, kurioje dažnai pasitaiko klaidų. Produktas „React + Express“ perima CSV ir „Excel“ duomenis, susieja nenuoseklius stulpelius į tinkamą domeno modelį, apskaičiuoja tranšėjos kasimo ir žemės darbų apimtį, seka darbą ir žymėjimą ir gamina klientui paruoštus PDF ir Word pasiūlymus. Tai viso produkto gyvavimo ciklo inžinerija: duomenų analizavimas, skaičiavimo taisyklės, patobulinta operatoriaus darbo eiga ir rezultatai, padedantys verslui pereiti nuo neapdorotų įvesties prie kainos pasiūlymo.",
+        "text": "Statybinių darbų kainavimo ir žemės darbų sutarčių SaaS. React ir Express programa importuoja CSV ir Excel išmatavimus, susieja nesuderintus stulpelius su vienu vidiniu modeliu, skaičiuoja iškavimo tūrius, seka darbo ir maržą, ir eksportuoja sutartį kaip PDF arba Word pasiūlymą. Statybininkas gali pereiti nuo rausio išmatavimo lentelės iki sutarties dokumento vienoje sesijoje.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON generatorius",
-        "text": "Lengvas JSON generatorius, sukurtas „Python“, skirtas „Minecraft“ išteklių ir duomenų paketams. Šis projektas naudojamas „Minecraft“ modifikacijų JSON failams generuoti, įskaitant pasirinktinius elementus, blokus ir objektus. Labai naudinga ne tik kuriant pasirinktinius duomenų paketus, bet ir modifikacijoms, naudojant modų pavadinimo perjungimo funkciją.",
+        "text": "Python skriptas, kurio pagalba kuriami Minecraft išteklių ir duomenų paketų JSON failai: pasirinktūs elementus, blokus ir objektus. Mod pavadinimo perjungimas keičia išvestį tarp duomenų paketo vardų sritis ir mod vardų sritis.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Mano mokymosi patirtis",
-        "text": "Be asmeninių projektų, aš taip pat įgijau daug įgūdžių iš mokymosi patirties. Spauskite čia norėdami peržiūrėti mano LinkedIn profilį ir gauti daugiau informacijos.",
+        "text": "Kursų darbai ir studentų programos, kurios yra šios svetainės projektų pagrindas. Mano LinkedIn profilyje yra mokyklos, programos ir datos.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Mano profesinė patirtis",
-        "text": "Daugiau nei šešerių metų profesionali inžinierių patirtis produktų komandose, verslo platformose ir klientams skirta programinė įranga. Mano darbas apėmė prižiūrimų taikomųjų programų sluoksnių kūrimą, bendradarbiavimą įvairiose pristatymo srityse ir techninių sprendimų priėmimą atsižvelgiant į produkto gyvavimo ciklą, rizika ir ilgalaikė nuosavybė.",
+        "text": "Šešios ir daugiau metų kaip profesionalus programuotojas, daugiausia produktų komandomose ir vidaus verslo platformose. Darbas apima programos kodą, architektūros ir pristatymo sprendimus; LinkedIn yra pilnas darbo istorija.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Patrick Goodwin portfelio svetainė",
-        "text": "Į gamybą orientuotas „React“ portfelis, kuriame prieinamumas ir pasaulinis pasiekiamumas laikomas inžineriniais reikalavimais. Tai apima prižiūrimą vertimo vamzdyną, skirtą daugiau nei 100 kalbų, interaktyvius įrankius, palaikomus WebAssembly, reaguojančius ir prieinamus vartotojo sąsajos modelius ir projekto architektūrą. sukurta augti, kai pristatomas naujas darbas.",
+        "text": "Šios svetainės šaltinis. React su Vite, įdiegtas GitHub Pages, su 100+ kalbų lokalizavimo failais, sugeneruotais iš vieno anglų šaltinio. Įrankiai puslapiuose vykdo WebAssembly modulius, kompiliuotus iš Zig ir Rust: tikrinimo įrankį, šachmų variklį, Tiger kalbos interpretatorių ir kitus.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Scenarijų biblioteka",
-        "text": "Konsoliduota automatizavimo scenarijų biblioteka su vienu puslapiu kiekvienai kalbai: VBA, skirta „Excel“ skaičiuoklėms, „Lua“, skirta lengviems įrankiams, „PowerShell“, skirta „Windows“ administravimui, „Python“ kasdieniniam duomenų darbui ir „Ruby“ scenarijų eksperimentams. Kiekvienas scenarijus yra parašytas pakartotiniam naudojimui, todėl kolekcija palaikoma kaip vienas projektas, o ne penkios išsklaidytos saugyklos.",
+        "text": "Vienas automatizavimo skriptų puslapis kalbėtinai: VBA Excel, Lua lengvai įrankiams, PowerShell Windows administravimui, Python duomenų darbams ir Ruby skriptams. Skriptai yra viename repozitoriume su vienodu struktūra, kad užduotį galėtų rasti pagal kalbą.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "Mano asmeninė Neovim konfigūracija. Šis projektas naudojamas konfigūruoti „Neovim“ pagal mano skonį, įskaitant pasirinktinius klavišų derinius, temas ir papildinius. Šis projektas naudojamas tam, kad „Neovim“ būtų patogesnis ir veiksmingesnis mano asmeniniam naudojimui.",
+        "text": "Mano Neovim konfigūracija: klavišų susiejimai, spalvų schemos ir įskiepiai, kuriuos naudoju kasdien.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patriko žemėlapių generatorius",
-        "text": "„Python“ geografinių ataskaitų teikimo įrankis, sukurtas naudojant „GeoPandas“ ir „Matplotlib“, skirtas JAV apskričių ir valstijų žemėlapiams generuoti. Jis paverčia geografinius duomenis į skaitomus analizės artefaktus, parodydamas duomenų srauto mąstymą: pasirinkite tinkamas domeno bibliotekas, normalizuokite įvestis ir sukurkite išvestis, kurios paremti aiškius sprendimus.",
+        "text": "Python įrankis, sukurtas naudojant GeoPandas ir Matplotlib, kuris atspausdina JAV valsčius ir šalių žemėlapius iš lentelinių duomenų. Pirmiausia jis normalizuoja įvesties stulpelius, tada juos braižo, todėl naujam duomenų rinkiniui stulpelius reikia susieti tik vieną kartą.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF įgūdžių kūrimo priemonė",
-        "text": "Dokumentų generavimo darbo eiga, sukurta naudojant Python, Pdfkit, Jinja2, HTML ir struktūrinius JSON duomenis. Jis atskiria daugkartinius duomenis nuo pristatymo šablonų, kad būtų nuosekliai generuojamos pritaikytos PDF gyvenimo aprašymai, o tai yra praktiškas modelis, leidžiantis sumažinti rankų darbą ir kurti verslo dokumentus. kartojamas.",
+        "text": "Python, Pdfkit, Jinja2 ir JSON duomenų failas sukuria PDF gyvenraštį. Duomenys ir HTML šablonas yra atskirti, todėl teksto ar išdėstymo pakeitimas neprivalo persirašyti turinio.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Rijndael šifravimo projektas",
-        "text": "Lyginamasis {implementations} Rijndael diegimų rinkinys 128, 192 ir 256 bitų variantuose. Saugumui jautraus algoritmo pakartotinis įdiegimas įvairiose kalbose yra disciplinuotas tikslių specifikacijų, tikrinamo elgesio ir kalbos lygio perkeliamumo ribų pratimas – visa tai naudinga instinktai sistemoms, kurios tvarko jautrius duomenis.",
+        "text": "{implementations} Rijndael įgyvendinimai 128-, 192- ir 256-bitų raktų dydžiams. Kiekvienas tikrinamas pagal viešai pateiktus testavimo vektorius, kuris rodo, kur kalbos sveikų skaičių ar baitų apdorojimas kyla specifikacijos keliui.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "Minecraft modas, pridedantis prie žaidimo pritaikytus įrankius, šarvus, mobus, blokus, dimensijas ir daugybę kitų funkcijų. Sukurtas daugiausia su Java ir Kotlin, palaikantis Minecraft versijas nuo 1.16 iki 26.2.",
+        "text": "Minecraft modas, pridedantis įrankius, kovačius, mobus, blokus ir dimensijas. Rašytas pagrindžiai Java ir Kotlin, su kūrimo versijomis Minecraft 1.16 iki 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Gyvatės žaidimas",
-        "text": "Išgrynintas Gyvatės variklis, sukurtas su Rust ir Macroquad, kompiliuotas į WebAssembly ir atvaizduojamas per HTML5 Canvas. Jis sujungia deterministinius 0,12 sekundės žaidimo taktus su sklandžiu interpoliuotu judėjimu, aiškiomis žaidimo fazėmis, reaguojančiu valdymu, susidūrimų ir pergalės būsenų apdorojimu bei fokusuotu testų rinkiniu, apimančiu pagrindines žaidimo taisykles.",
+        "text": "Žaidimas Snake, sukurtas Rust su macroquad, kompiliuotas į WebAssembly ir braižomas HTML5 canvas. Žaidimo tikslai fiksuoti 0.12 sekundėmis su interpoliuotu judrimu tarp jų; fazės, kūdikiai ir laimėjimo būsenos yra aiškūs, o testai apima pagrindines taisykles.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Minecraft stiliaus vokselių žaidimas, sukurtas „Rust“ su wgpu ir sukompiliuotas „WebAssembly“, todėl žaidžiamas tiesiai naršyklėje. Tai arkados smėlio dėžės konstrukcija: blokuotas reljefas ir vokselių pasaulis, nubrėžtas per šiuolaikinį grafikos vamzdyną, parašytas nuo nulio ant Rust įrankių grandinės, o ne ant žaidimo variklio.",
+        "text": "Minecraft stiliaus voxel žaidimas, sukurtas Rust su wgpu ir kompiliuotas į WebAssembly, todėl jis veikia naršyklėje. Tai arkado sandėlio versija: blokinis reliefas ir voxel pasaulis, braižomas per modernią grafikos kanalą, rašytas tiesiai Rust įrankių grandinei be žaidimo variklio po juo.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Tigro programavimo kalba",
-        "text": "Pasirinktinė programavimo kalba ir vertėjas, sukurtas „Rust“, siekiant ištirti kalbos vykdymo laiką, vykdymo elgseną ir našumo kompromisus. Originalus „Go“ vertėjas išlieka prieinamas kaip senas diegimas. Sukompiliavus jį į WebAssembly ir integravus į portfelį, sukuriamas tikras, apžiūrimas produkto paviršius, skirtas sistemų lygmens inžinerijai, o ne palikti darbą kaip tik saugyklos eksperimentą.",
+        "text": "Pasiruošta programavimo kalba ir interpretatorius, rašytas Rust, tyrantis kalbos vykdymo variklio dizainą, vykdymo elgesį ir produktumą. Originalus Go interpretatorius dar yra pasiekiamas kaip senosios realizacijos įgyvendinimas. Interpretatoriaus kompiliavimas į WebAssembly įdėjo jį į portfoliou kaip gyvą puslapį, kur gali būti vykdomos programos.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "„Tiger Tailgating Pros“ svetainė",
-        "text": "„React“ svetainė pristatyta „Clemson“, SC, galų gale. Šis darbas paverčia mažos įmonės pasiūlymą į aiškią klientų kelionę ir patikimą buvimą žiniatinklyje, taikant mąstymą apie produktą, kad padėtų tikrajai organizacijai susidomėti. užklausas ir pajamas.",
+        "text": "React svetainė, sukurta tailgating verslui Clemson, SC. Ji išdėsto meniu ir paslaugas ir suteikia apsilankymiesiems būdą prašyti kainos pasiūlymo.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Turingo mašinos projektas",
-        "text": "{implementations} Turingo mašinos realizacijų šeima. Naudojama demonstruojant įvairių programavimo kalbų turingiškumą tyrimams, ypač Tiger programavimo kalbai.",
+        "text": "{implementations} Turingo mašinos įgyvendinimai įvairiomis kalbomis. Jie tikrina Turingo pilnumą kiekvienai kalbai ir yra nuorodiniai programos Tiger Programavimo Kalbai.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 yra atkūrimo projektas: tai, kas prasidėjo kaip nebaigtas CPSC 4160 žaidimas koledže – čiupkite paskutinius tualetinio popieriaus ritinėlius ir pasiekite kasą, kol mikrobai nenusibodo – buvo nuo nulio atkurtas kaip modernus C++20 variklis SDL2 ir sukompiliuotas į WebAssembly. Jis pristato dešimt besiplečiančių koridorių su patruliuojančiu ir persekiojančiu AI, rinktuvais, dalelėmis ir jutikliniais valdikliais – nė viena iš pirminio prototipo nuorodų."
+        "text": "Reclaim 4160 yra reklamacijos projektas: kas pradėtasi kaip nebaigtas CPSC 4160 žaidimas kolegijoje (paimkite paskutinį tualeto popieriaus ruloną ir pasiekite kasą prieš mikrobiai jus nušaus) yra persukurtas kaip C++20 variklis su SDL2 ir kompiliuotas į WebAssembly. Jame yra dešimt didėjantių koridorų su patruliuojančiais ir traukiančiais mikrobiais AI, paimtimais, partikulais ir dotykiniais valdymais."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Deterministinis, pakartojamas limitų užsakymų knygos atitikimo variklis. Pats variklis yra grynas rubinas, kuriame nėra bėgių, o Rails 8 aptarnaujamas per vieną SQLite failą. Kiekviena komanda pridedama prie įrašymo į priekį žurnalo, kol variklis ją nepamatys, todėl bet kokia ankstesnė knygos būsena yra perlenkta, o pakartojimas įrodomas patikimas palyginus pirštų atspaudus, įrašytus rinkoje veikiant. Kainos ir laiko prioritetas, GTC/IOC/FOK, pataisos, kuriomis išlaikoma arba prarandama pozicija eilėje, ir savaiminio apsikeitimo prevencija yra tvirtinama keturiolika invariantų po kiekvienos komandos pradiniame fuzz rinkinyje. Naršyklė gauna dešimties hercų kopėčias per Action Cable, o komandos kyla per HTTP.",
+        "text": "Deterministinė, atkuriama limitų užsakymų knygos sutrikimo variklio. Variklis yra tik Ruby, be Rails; Rails 8 jį tarnauja per vieną SQLite failą. Kiekviena komanda įrašoma į įrašą prieš variklio įvykdymą, todėl bet kuris knygos praeities būsenas yra vienu sutrumpinimu, o atkūrimas tikrinamas pagal spaudinius, įrašytus, kai rinktis veikė. Keturiolikos nepasikeitimas tikrinamas po kiekvienos komandos įsejantį fuzavimo rinkinį, apimdama kainos-laiko prioritetą, GTC/IOC/FOK, pakeitimus, kurie išlaiko arba pralaimėja eilės vietą, ir saviraiškos prevenciją. Naršyklė gauna 10 Hz stiebę per Action Cable; komandos eina per HTTP.",
         "title": "PIT derinimo variklis"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Susisiekite su manimi",
     "header": "Kontaktinė informacija",
     "email": "pattygsocials@gmail.com",
-    "description": "Atsakau į užklausas el. paštu ir LinkedIn žinutėmis. Taip pat perskambinsiu, jei mano numeris bus pateiktas gyvenimo aprašyme ar kitaip, nors norėčiau, kad mano telefono numeris būtų privatus."
+    "description": "Atsakau į el. laškus ir LinkedIn žinutes. Jei turite mano numerį, skambinsiu atgal; noriu neįkelėti čia."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "„Auto-Linter“ yra naršyklėje pagrįstas duomenų kokybės įrankis, kuris patvirtina ir formatuoja JSON, YAML, XML, HTML, TOML, CSV ir TSV su Zig varikliu, sukompiliuotu į WebAssembly. Nagrinėjimas lieka šalia vartotojo, kad gautų greitą, privatų grįžtamąjį ryšį, o duomenų ribose įgyvendinamos tikros sintaksės taisyklės. Jis išsaugo autoriaus tekstą, atmeta netinkamai suformuotą įvestį ir parodo, kaip vienas mažas WebAssembly modulis gali užtikrinti patikimą kūrėjo darbo eigą.",
+    "description": "Auto-Linter patikrina ir formatuoja JSON, YAML, XML, HTML, TOML, CSV ir TSV su Zig varikliu, kompiliuotu į WebAssembly. Analizė vyksta skirtukoje, todėl nieko nusiunčiama ir neteisingas įvestis atmesta pagal tikrą gramatika. Formavimas perskaito dokumentą ir palieka komentarus, citavimą ir skaičiaus reikšmes taip, kaip jos rašytos.",
     "more_info1": "Norėdami gauti daugiau informacijos, žr. README, esančiame",
     "more_info2": "Auto-Linter saugykla.",
     "format_as": "Formatas kaip:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Tigro kalba",
-    "description": "„Tiger“ yra gamybinio lygio pritaikyta programavimo kalba ir „Rust“ vertėjas, sukurtas našumui. Jo sudarytas baitinio kodo variklis ir medžiu vaikščiojantis nuorodų interpretatorius veikia 44 programų etaloniniame korpuse, o suporuotas proceso protokolas užtikrina, kad kiekvienoje nurodytoje dalyje vykdymo laikas būtų toks pat kaip CPython arba prieš jį, o našumas tiesiogiai konkuruoja su Python ir Ruby dėl kasdienių scenarijų. Originalus „Go“ vertėjas išlieka prieinamas kaip senas diegimas. Sukompiliavus vertėją į WebAssembly, sistemos veikia į interaktyvų, naršyklės pagrindu sukurtą produktą: vartotojai gali vykdyti programas tiesiogiai, o vykdymo laikas išlieka nešiojamas ir atskirtas nuo pagrindinės programos.",
+    "description": "Tiger yra pasitašytas programavimo kalba su Rust interpretatoriu. Baitkodo variklis ir medžio eilės nuorodos interpretatorius palyginami vieni su kitais 44 programų testavimo korpuse, ir vidaus protokolas leidžia vykdymo laikiniam būti lygiam ar greitesniu nei CPython kiekviename testuojamame skyriuje. Originalus Go interpretatorius dar yra pasiekiamas kaip senos realizacijos. Interpretatorius kompiliuotas į WebAssembly, todėl programos vyksta šioje puslapyje.",
     "more_info1": "Norėdami gauti daugiau informacijos, žr. README, esančiame",
     "more_info2": "Tigro programavimo kalbos GitHub saugykla.",
     "select_engine": "Pasirinkite variklį:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrikas Gudvinas",
-    "description": "Vyresnysis inžinierius, turintis 6 ir daugiau metų patirtį kuriant SaaS produktus, gamybos sistemas ir pajamas generuojančią programinę įrangą."
+    "description": "Vyresnysis full-stack inžinierius su 6+ metų patirtis kuriant SaaS produktus ir gamybos web sistemas."
   },
   "copy": {
     "text": "Kopijuoti",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Portfelio vertėjas",
-    "description": "Sužinokite, kaip mano aplankas pasiekiamas lankytojams iš viso pasaulio, palaikydami daugiau nei 100 kalbų.",
+    "description": "Kaip puslapis verčiamas ir kokias kalbas ir šalis jis apima.",
     "global_accessibility": {
-      "title": "Pasaulinis prieinamumas",
-      "description": "Mano aplankas pasiekiamas daugiau nei {count} kalbomis, todėl jį gali pasiekti lankytojai iš viso pasaulio. Šis daugiakalbis požiūris įrodo mano įsipareigojimą įtraukti programinę įrangą ir pasiekti pasaulinį aprėptį.",
+      "title": "Kalbų apimtis",
+      "description": "Šis portfolias pasiekiamas {count}+ kalbomis. Kiekviena vietinė versija yra savo JSON faile, sukurtame iš vieno anglų šaltinio, ir kalbos pasirinktis išsaugojama URL.",
       "stats": {
         "languages_supported": "Palaikomos kalbos",
         "countries_represented": "Atstovaujamos šalys",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Vertimas realiuoju laiku:",
-          "description": "Nedelsdami perjunkite kalbas naudodami kalbos parinkiklį"
+          "description": "Kalbos pasirinktis keičia eilutes be puslapio perkrovimo"
         },
         {
           "title": "URL pagrįsta kalba:",
-          "description": "Kalbos nuostatos išsaugomos URL"
+          "description": "Jūsų pasirinktis išsaugojama URL, todėl nuoroda atidarytas toje pačioje kalboje"
         },
         {
           "title": "Vietinio scenarijaus palaikymas:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kultūrinis jautrumas:",
-          "description": "Vertimai atsižvelgia į kultūrinį kontekstą, o ne tik į tiesiogines reikšmes"
+          "description": "Vertimai rašomi vietinei versijai, ne žodį iš žodžio iš anglų"
         },
         {
           "title": "SEO optimizuotas:",
-          "description": "Kiekvienas kalbos variantas yra optimizuotas paieškos sistemoms"
+          "description": "Kiekviena kalbos variantas turi savo metaduomenis paieškos sistemoms"
         }
       ]
     },

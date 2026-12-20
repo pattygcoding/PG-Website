@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulering av kjemilaboratorium / WASM",
     "rustcraft_description": "Minecraft-lignende voxel-spill / Rust og wgpu",
-    "suprememc_description": "Minecraft-mod showcase / Java",
+    "suprememc_description": "Minecraft-mod / Java",
     "framework_trees": "Rammeverkstrær",
     "reclaim_4160": "Reclaim 4160",
     "rijndael_encryption": "Rijndael-kryptering",
@@ -43,34 +43,34 @@
     "title": "Senior full-stack ingeniør | Produkt og systemer",
     "animated": {
       "first": "Senior full-stack ingeniør",
-      "second": "System- og arkitekturbygger",
+      "second": "Backend- og systemingeniør",
       "third": "SaaS produktingeniør",
-      "fourth": "Pålitelig programvare, forretningsresultater"
+      "fourth": "Produksjonsprogramvareingeniør"
     },
-    "footer": "Nettstedet er nå oversatt og tilgjengelig på over 100 språk!",
-    "descriptionA": "Senior full-stack ingeniør med 6+ års erfaring med å ta produkter fra tvetydige krav til pålitelige produksjonssystemer. Jeg designer arkitekturen bak React, Angular, .NET, Node.js, Java, C#, Go og SQL-applikasjoner: klare tjenestegrenser, holdbare datamodeller, sikre tilgangsmønstre og leveringsveier team kan operere med selvtillit.",
-    "descriptionB": "Arbeidet mitt kobler ingeniørbeslutninger til forretningsresultater. Fra en konstruksjons-estimerende SaaS som gjør regnearkdata til klientklare forslag til inntektsgenererende webplattformer, bygger jeg programvare rundt arbeidsflyten, risikoen og målbare verdier som betyr noe for menneskene som bruker den.",
+    "footer": "Dette nettstedet er tilgjengelig på 100+ språk.",
+    "descriptionA": "Senior fullstack-ingeniør med 6+ års erfaring med å bygge produksjonswebapplikasjoner og systemene bak dem. Det meste av arbeidet mitt er i React, Angular, .NET, Node.js, Java, C#, Go og SQL: tjenestegrenser, datamodeller, autentisering og tilgangskontroll, og distribusjoner og tester som holder dem i drift.",
+    "descriptionB": "Ett eksempel er en SaaS for byggekostnadsberegning som omgjør regnearksdata til klientklare tilbud. De vanskelige delene er å kartlegge uensartede kolonner, holde beregningsreglene korrekte og lage en PDF en entreprenør kan sende til en klient. Jeg bygger rundt arbeidsflyten som erstattes og hva som skjer når tallene er feil.",
     "portfolio_button": "Min portefølje",
     "contact_button": "Kontakt meg",
     "about_button": "Om meg",
     "featured": {
       "kicker": "Utvalgte prosjekter",
       "title": "Utvalgte arbeider",
-      "description": "Prosjekter som best viser hvordan jeg gjør om ambisiøse ideer til polert, fungerende programvare.",
+      "description": "Noen prosjekter jeg ville pekt på først. Hvert enkelt linker til en kjørende bygd eller kilden.",
       "view_project": "Vis prosjekt",
-      "open_project": "Åpne live-prosjekt",
-      "view_all": "Utforsk hele porteføljen",
+      "open_project": "Åpne live-nettsted",
+      "view_all": "Se alle prosjekter",
       "badges": {
         "saas": "SaaS",
         "full_website": "Full nettsted",
-        "available_here": "Tilgjengelig her",
+        "available_here": "Kjører her",
         "minecraft_mod": "Minecraft-mod"
       }
     },
     "atlas": {
-      "invitation_kicker": "Et annet perspektiv på arbeidet",
-      "invitation": "Utforsk ingeniør-atlaset",
-      "kicker": "Komplett portefølje / tilkoblet tenkning",
+      "invitation_kicker": "Hvordan arbeidet henger sammen",
+      "invitation": "Åpne ingeniøratlasen",
+      "kicker": "Alle prosjekter / delt teknologi",
       "title": "Ingeniør-atlas",
       "projects": "Prosjekter",
       "technologies": "Teknologier",
@@ -116,12 +116,12 @@
       "no_results": "Ingen matchende prosjekter",
       "no_selection": "Ingen prosjekt valgt.",
       "reset": "Tøm filtre",
-      "engineering_lens": "Ingeniørperspektiv",
+      "engineering_lens": "Teknisk notat",
       "connected_work": "Tilkoblet arbeid",
       "open_live": "Åpne live-prosjekt",
       "open_project": "Utforsk prosjekt",
-      "footer": "Ulike domener. Én tilkoblet ingeniørpraksis.",
-      "contact": "La oss bygge det som kommer neste",
+      "footer": "Hvert prosjekt, koblet sammen av verktøyene det deler.",
+      "contact": "Ta kontakt",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Inkonsistente regneark inn. Byggeestimater og kundeklare forslag ut. Et SaaS-produkt bygget rundt entreprenørens faktiske arbeidsflyt.",
-          "lens": "Fleksible importer krever en streng intern modell: å akseptere flere formater må ikke svekke beregningsreglene et bud avhenger av."
+          "summary": "Laster opp en CSV- eller Excel-takeoff og returnerer gravingsvolumer for grøfter, arbeidskostnader og påslag, samt et klientferdig PDF- eller Word-forslag.",
+          "lens": "Importen aksepterer flere regnearksoppsett, og beregningsreglene er de samme for alle av dem. Et tilbud kan ikke avhenge av hvilke kolonner estimatøren tilfeldigvis brukte i filen."
         },
         "inventory_register": {
-          "summary": "En kassasystemarbeidsflyt med Angular og Node.js som kobler sammen autentiserte brukere, lagerpresisjon og en simulert betalingsstrøm.",
-          "lens": "En kasse er mer enn en betalingsskjerm. Roller, lagerendringer og betalingsstatuser trenger eksplisitte grenser for å holde arbeidsflyten ansvarlig."
+          "summary": "En Angular- og Node.js-salgsapp med innlogging, rollebasert tilgangskontroll, varebehandling og en simulerte betalingsflyt.",
+          "lens": "Kasseskjermen er den lille delen. Roller, vareendringer og betalingstilstander trenger hver en klar grense i datamodellen."
         },
         "grocery_app": {
-          "summary": "En .NET 9 Blazor-applikasjon med kontroller-, tjeneste- og repository-grenser, Entity Framework Core-persistens og en omfattende testsuite.",
-          "lens": "Separasjon fortjener sin plass når forretningsregler kan testes uavhengig av grensesnittet og persistenslaget."
+          "summary": "En .NET 9 Blazor-app delt i kontroller, tjenester og repositorier, med Entity Framework Core-lagring og tester for forretningsregler.",
+          "lens": "Delingen lønner seg når forretningsreglene kan testes uten å starte en database eller en nettleser."
         },
         "payrollobol": {
-          "summary": "GnuCOBOL-lønnshåndtering møter en SQLite-dobbeltført hovedbok og et Svelte-operasjonsdashboard.",
-          "lens": "Finansiell korrekthet starter med representasjon: helsernt-aritmetikk og balanserte bokføringer gjør pengebevegelser eksplisitte."
+          "summary": "GnuCOBOL-lønnbehandling som skriver til en SQLite dobbeltoppføringsbokføringsbok, med et Svelte-dashboard for drift.",
+          "lens": "Penger lagres som heltalls senter, og hver postering er en balansert journalføring, så summer stemmer uten flyttallavrunding."
         },
         "interop": {
-          "summary": "En tverrgående referanse over {languages} programmeringsspråk og {patterns} utførelsesmønstre som utforsker hva som skjer ved kjøretidsgrenser.",
-          "lens": "Det vanskelige er kontrakten mellom kjøretider: datautveksling, prosessatferd og repeterbar utførelse betyr mer enn syntaks."
+          "summary": "En krysslingvistisk referanse som dekker {languages} programmeringsspråk og {patterns} utførelsesmønstre, med kjørbare eksempler på én kjøretid som kaller en annen.",
+          "lens": "Kontrakten mellom kjøretider er delen som går i stykker: hvordan data krysser grensen, hvordan prosesser starter og avsluttes, og om samme input gir samme output to ganger."
         },
         "formatter": {
           "summary": "En Zig WebAssembly-linter og formatter for JSON, YAML, XML, HTML, TOML, CSV og TSV. Validering og formatering kjører lokalt i nettleseren.",
-          "lens": "Formatering er et tillidsspørsmål: parse med en ekte grammatikk, bevar forfatterens tekst, og hold dataene på klienten."
+          "lens": "En formaterer må tolke med en virkelig grammatikk, bevare kommentarer og sitater, og aldri sende dokumentet noe sted."
         },
         "portfolio_website": {
-          "summary": "Siden du er på: en React-portefølje med 100+ språk, tilgjengelige interaksjoner og fungerende WebAssembly-verktøy.",
-          "lens": "En statisk distribusjon trenger ikke bety en statisk opplevelse. Rike interaksjoner kan leve på klienten uten en applikasjonsserver."
+          "summary": "Nettsiden du leser nå: React, lokaliseringsfiler for 100+ språk generert fra én engelsk kilde, og WebAssembly-verktøy som kjører i nettleseren.",
+          "lens": "GitHub Pages tjener bare statiske filer. Kompilatoren, sjakk-motoren og linteren kjører fortsatt fordi hver enkelt er kompilert til WebAssembly."
         },
         "biblioteca": {
           "summary": "En Python-lokaliseringspipeline som forvandler én strukturert innholdskilde til en portefølje tilgjengelig på 100+ språk.",
-          "lens": "Global rekkevidde er like mye et datavedlikeholdsproblem som et oversettelsesproblem. Én sannhetskilde holder innholdsendringer håndterbare."
+          "lens": "En en_us.json-fil styrer alle lokaliseringer. Å endre en engelsk streng bør ikke bety å redigere 100 filer manuelt."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Om meg",
     "personal_summary": {
       "title": "Personlig sammendrag",
-      "text": "Jeg er en senior fullstack-ingeniør basert i Orlando, FL, som eier veien fra produktproblem til produksjonsresultat. Jeg tar teknologivalg i tjeneste for systemet: .NET og Entity Framework Core når et sterkt strukturert domene og testbar utholdenhet betyr noe; Kantet eller Reager når komplekst arbeidsflyter trenger et vedlikeholdbart grensesnitt; Node.js eller Go når et API, integrasjon eller høyytelsesverktøy trenger en fokusert kjøretid. På tvers av SaaS-produkter, interne arbeidsflyter og kundevendte plattformer leder jeg med eksplisitte avveininger, sikker og robust design, automatisert testing og leveringspraksis som hjelpe team med å sende verdifull programvare uten å legge igjen driftsgjeld."
+      "text": "Jeg er en senior fullstack-ingeniør i Orlando, FL. Jeg jobber fra produktproblemet gjennom til det driftsatte systemet. På .NET-prosjekter bruker jeg Entity Framework Core, en strukturert domene-modell og tester rundt forretningsreglene. Hvis frontenden er Angular eller React, er det fordi arbeidsflyten er kompleks nok til å kreve det. Node.js eller Go dukker vanligvis opp når et API eller et ytelsesfølsomt verktøy trenger sin egen kjøringsmiljø. Jeg har jobbet med SaaS-produkter, interne arbeidsflyt-verktøy og kundevendte plattformer. Jeg foretrekker eksplisitte avveininger og tester som kjører før deploy."
     },
     "professional_experience": {
       "title": "Profesjonell erfaring",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "Jeg leder ende-til-ende-produktlevering: oversetter forretningsarbeidsflyter til systemgrenser, datamodeller, APIer og grensesnitt, og bærer deretter arbeidet gjennom testing, distribusjon, og iterasjon. Målet er programvare som et team kan utvikle og betjene, ikke en samling frakoblede skjermer."
+          "text": "Jeg tar en arbeidsflyt fra krav til et kjørende system: tjenestegrenser, datamodeller, API-er og grensesnittet, deretter tester, distribusjon og neste runde med endringer. Outputet er én applikasjon et team kan fortsette å endre, med skjermer koblet til dataene bak dem."
         },
         {
           "title": "Produkt- og plattformarkitektur",
-          "text": "Jeg velger plattformer og mønstre basert på problemet: lagdelte .NET-tjenester for forretningsdomener, komponentdrevne Angular- eller React-applikasjoner for komplekse operasjoner, relasjonelle datamodeller for ansvarlige arbeidsflyter, og integrasjoner designet med tanke på feilmoduser, tilgangskontroll og vedlikehold."
+          "text": "Plattformvalg kommer ut av problemet. Lagrede .NET-tjenester når domenet er strukturert; komponentdrevet Angular eller React når arbeidsflyten er kompleks; relasjonelle modeller når dataene må avstemmes; integrasjoner som tar hensyn til feil, tilgangskontroll og hvem som vedlikeholder dem neste år."
         },
         {
           "title": "Produksjonsklar levering",
-          "text": "Jeg bygger med realitetene etter lansering i sikte: hemmeligheter holdt utenfor kildekontroll, eksplisitte databasemigrasjonsbaner, rollebasert autorisasjon, validering ved systemgrenser, automatiserte tester, CI/CD-bevissthet og praktisk observerbarhet. Dette er detaljene som gjør en prototype til pålitelig programvare."
+          "text": "Arbeidet etter lansering er en del av bygget: hemmeligheter utenfor kildekontroll, en migreringsvei for databasen, rollebasert autorisering, validering ved systemgrenser, og logg og målinger som svarer på det første spørsmålet under en hendelse. Den listen er det som skiller en prototype fra en tjeneste."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteca JSON",
-        "text": "En Python-basert lokaliseringspipeline som gjør én strukturert innholdskilde til en globalt tilgjengelig portefølje. Den håndterer oversettelsesdata som et vedlikeholdbart system i stedet for manuelt duplisert sidekopi, noe som lar nettstedet skalere over 100+ språk og gjøre global rekkevidde til en operativ evne i stedet for en engangsfunksjon.",
+        "text": "En Python-pipeline som leser én strukturert engelsk kilde og produserer lokaliseringsfiler for 100+ språk. Én nøkkel lagt til i engelsk blir en nøkkel hver lokalisering kan fylle ut, så nettstedet skalerer uten å duplisere sideinnhold.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Koble til fire",
-        "text": "En enorm familie av {implementations} implementasjoner av spillet Connect Four. Prosjektet dekker {languages} programmeringsspråk, inkludert Java, C++, Python og JavaScript, samt {frameworks} ulike rammeverk, biblioteker, kjøretidsmiljøer og databaser, fra React, Angular og Blazor til Django, Spring Boot, Phoenix, PostgreSQL og videre.",
+        "text": "{implementations} Connect Four-implementasjoner på {languages} programmeringsspråk og {frameworks} rammeverk, kjøringsmiljøer og databaser. Settet inkluderer Java, C++, Python og JavaScript-bygg, med frontend fra React, Angular og Blazor og backend fra Django, Spring Boot og Phoenix. Hver enkelt implementerer de samme reglene så stackene kan sammenlignes.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Dagligvare-app",
-        "text": "En fullstack .NET 9 Blazor Server-applikasjon som demonstrerer tilsiktet backend-arkitektur for en forretningsarbeidsflyt. Delingen av kontroller/tjeneste/lager holder applikasjonsregler, datatilgang og presentasjon uavhengig testbare; Entity Framework Core gir varig utholdenhet; og den omfattende testpakke beskytter atferd ettersom produktet utvikler seg.",
+        "text": "Et .NET 9 Blazor Server-program for en dagligvarebestillingsprosess, delt inn i kontrollerere, tjenester og repositorier. Forretningsregler ligger i tjenestelaget, Entity Framework Core håndterer lagring, og tester dekker reglene direkte.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Interop-prosjekt",
-        "text": "En tverrgående interoperabilitetsreferanse over {languages} programmeringsspråk og {patterns} utførelsesmønstre. Prosjektet undersøker grensen der systemer ofte blir skjøre: proseskontrakter, datautveksling, kjøretidsadferd og repeterbare integrasjonsveier. Det speiler systemtenkningen som kreves når et produkt er større enn én stakk.",
+        "text": "En kryss-språklig referanse som dekker {languages} programmeringsspråk og {patterns} utførelsesmønstre. Hvert eksempel viser ett språk som kaller et annet: prosesskontrakter, datautveksling og hva kjøringsmiljøet gjør med hvert. Disse grensene er der de fleste integrasjonsproblemer dukker opp, så hvert mønster har en kjørbar case.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Inventarregister",
-        "text": "En fullstack POS- og inventararbeidsflyt bygget med Angular 17+ og Node.js. Den modellerer de operasjonelle bekymringene til et B2B-system: autentiserte brukere, rollebasert tilgangskontroll, lagernøyaktighet og en falsk betalingsflyt. Prosjektet er designet rundt det faktiske arbeidet et registerteam utfører, ikke bare en katalog med rammefunksjoner.",
+        "text": "En Angular 17+ og Node.js salgs- og lagerapp. Den dekker innlogging, rollebasert tilgangskontroll, lagerjusteringer og en simulerte betalingsflyt. Skjermene følger en kassevakt: logg på, registrer en ordre, ta imot betaling, oppdater lager.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Et lokalt lønnshåndteringssystem bygget med GnuCOBOL, en SQLite-dobbeltført hovedbok og et Svelte-operasjonsdashboard. Det bruker helsernt-matemetikk, batch-lønnshåndtering og et loopback-dashboard for å gjøre finansielle arbeidsflyter eksplisitte, testbare og operasjonelt ansvarlige.",
+        "text": "Et lokalt lønnsystem bygget med GnuCOBOL, en SQLite dobbeltoppføringsbokføringsbok og et Svelte driftsdashboard. Lønnskjøringer bruker heltallsent-matematikk og posterer balanserte journalføringer, og dashboardet leser fra en loopback-bare server.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter er en nettleserbasert linter og formatter for JSON, YAML, XML, HTML, TOML, CSV og TSV. Zig-motoren kompileres til WebAssembly og kjører helt i nettleseren: den validerer med ekte parsere, indentrerer dokumenter på nytt uten å skrive om innholdet, og bevarer kommentarer, ankre, CDATA, anførselstegn og numerisk presisjon. Prosjektet omfatter tre implementasjoner – Go, Rust og Zig – der de tidligere versjonene er arkivert for sammenligning.",
+        "text": "Auto-Linter validerer og formaterer JSON, YAML, XML, HTML, TOML, CSV og TSV i nettleseren. Zig-motoren kompileres til WebAssembly, parser med en virkelig grammatikk, re-indenterer dokumenter og beholder kommentarer, ankre, CDATA, sitater og numerisk presisjon intakt. Den nåværende motoren er den tredje implementasjonen; de tidligere Go- og Rust-versjonene er arkivert for sammenligning.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Startmotor",
-        "text": "En konstruksjon som estimerer SaaS bygget rundt en kostbar, feilutsatt arbeidsflyt for entreprenører. React + Express-produktet inntar CSV- og Excel-data, kartlegger inkonsekvente kolonner til en brukbar domenemodell, beregner grøftegraving og jordarbeidsvolumer, sporer arbeid og markering, og produserer klientklare PDF- og Word-forslag. Dette er full produktlivssyklusteknikk: dataparsing, beregningsregler, en polert arbeidsflyt for operatører og leveranser som hjelper en virksomhet med å gå fra rå input til et bud.",
+        "text": "Et byggkostnads SaaS for grøfting og jordarbeidstilbud. React- og Express-appen importerer CSV- og Excel-uttrekk, mapper inkonsekvente kolonner til én intern modell, beregner utgrøvingsvolumer, sporer arbeid og påslag, og eksporterer tilbudet som PDF eller Word-forslag. En entreprenør kan gå fra et rått utrekksark til et tilbudsdokument i én sesjon.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON Generator",
-        "text": "Lett JSON-generator innebygd i Python for Minecraft ressurs- og datapakker. Dette prosjektet brukes til å generere JSON-filer for Minecraft-mods, inkludert tilpassede elementer, blokker og enheter. Veldig nyttig for ikke bare å lage tilpassede datapakker, men også for mods via funksjonen for bytte av modnavn.",
+        "text": "Et Python-skript som skriver JSON-filer for Minecraft ressurs- og datapakker: egne elementer, blokker og enheter. En mod-navn-bryter bytter outputet mellom et datapakke-navnerom og et mod-navnerom.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Min pedagogiske erfaring",
-        "text": "Ved siden av mine personlige prosjekter har jeg også tilegnet meg en rekke ferdigheter fra pedagogisk erfaring. Klikk her for å se min LinkedIn-profil for mer informasjon.",
+        "text": "Kursarbeid og studentprogrammer bak noen av prosjektene på dette nettstedet. Min LinkedIn-profil har skolene, programmene og datoene.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Min profesjonelle erfaring",
-        "text": "Seks år med profesjonell ingeniørerfaring på tvers av produktteam, forretningsplattformer og kundevendt programvare. Arbeidet mitt har inkludert å bygge vedlikeholdbare applikasjonslag, samarbeide på tvers av leveringsdisipliner og ta tekniske beslutninger med produktets livssyklus, operasjonell risiko og langsiktig eierskap i sikte.",
+        "text": "Seks pluss år som profesjonell programvareutvikler, hovedsakelig på produktteam og interne forretningsplattformer. Arbeidet spenner fra applikasjonskode til arkitektur- og leveringsbeslutninger; LinkedIn har den fullstendige jobbhistorikken.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Patrick Goodwins porteføljenettsted",
-        "text": "En produksjonsorientert React-portefølje som behandler tilgjengelighet og global rekkevidde som tekniske krav. Den inkluderer en vedlikeholdbar oversettelsespipeline for 100+ språk, interaktive verktøy støttet av WebAssembly, responsive og tilgjengelige UI-mønstre og en prosjektarkitektur designet for å vokse etter hvert som nytt arbeid sendes.",
+        "text": "Kildekoden for dette nettstedet. React på Vite, distribuert til GitHub Pages, med lokaliseringsfiler for 100+ språk generert fra én engelsk kilde. Verktøysidene kjører WebAssembly-moduler kompilerte fra Zig og Rust: en linter, en sjakk-motor, en Tiger-språk-tolker og andre.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Skriptbibliotek",
-        "text": "Et konsolidert bibliotek av automatiseringsskript med én side per språk: VBA for Excel-regneark, Lua for lette verktøy, PowerShell for Windows-administrasjon, Python for daglig dataarbeid og Ruby for skriptingseksperimenter. Hvert skript er skrevet for gjenbruk, så samlingen vedlikeholdes som ett prosjekt i stedet for fem spredte arkiver.",
+        "text": "En side med automatiseringsskript per språk: VBA for Excel, Lua for lett værktøy, PowerShell for Windows-administrasjon, Python for dataarbeid og Ruby for skripting. Skriptene ligger i ett repo med konsekvent struktur slik at en oppgave kan slås opp etter språk.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "Min personlige Neovim-konfigurasjon. Dette prosjektet brukes til å konfigurere Neovim etter min smak, inkludert tilpassede tastebindinger, temaer og plugins. Dette prosjektet brukes til å gjøre Neovim mer brukervennlig og effektiv for mitt personlige bruk.",
+        "text": "Min Neovim-oppsett: tastatursnarveier, fargeskjema og utvidelser jeg bruker daglig.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patricks kartgenerator",
-        "text": "Et Python geospatialt rapporteringsverktøy bygget med GeoPandas og Matplotlib for å generere amerikanske fylke- og statskart. Det gjør geografiske data til lesbare analyseartefakter, og demonstrerer en datapipeline-tankegang: velg de riktige domenebibliotekene, normaliser innganger og produserer utdata som støtte klare beslutninger.",
+        "text": "Et Python-verktøy bygget på GeoPandas og Matplotlib som gjengir amerikanske fylkes- og delstatskart fra tabelldata. Det normaliserer inndatakolonnene først, så plottet dem, slik at et nytt datasett bare trenger å mappes kolonner én gang.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Skills Builder",
-        "text": "En dokumentgenereringsarbeidsflyt bygget med Python, Pdfkit, Jinja2, HTML og strukturerte JSON-data. Den skiller gjenbrukbare data fra presentasjonsmaler for å generere skreddersydde PDF-CV konsekvent, et praktisk mønster for å redusere manuelt arbeid og lage forretningsdokumenter repeterbar.",
+        "text": "Python, Pdfkit, Jinja2 og en JSON-dataprodusent produserer et PDF-søknadsskjema. Dataene og HTML-malen er separate, så endring av formulering eller oppsett betyr ikke at innholdet må skrives på nytt.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Rijndael-krypteringsprosjekt",
-        "text": "Et sammenlignende sett av {implementations} Rijndael-implementasjoner i 128-, 192- og 256-bit-variantene. Å reimplementere en sikkerhetskritisk algoritme på tvers av språk er en disiplinert øvelse i presise spesifikasjoner, testbar adferd og grensene for porterbarhet på språknivå – alt nyttige instinkter for systemer som håndterer sensitive data.",
+        "text": "{implementations} implementasjoner av Rijndael over 128-, 192- og 256-bit nøkkelstørrelser. Hver enkelt sjekkes mot de publiserte testvektorene, som viser hvor et språk sine heltall eller bytehåndtering kommer i veien for spesifikasjonen.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "En Minecraft-mod som legger til tilpassede verktøy, rustninger, mobs, blokker, dimensjoner og mange flere funksjoner i spillet. Bygget primært med Java og Kotlin, med støtte for Minecraft-versjonene 1.16 til og med 26.2.",
+        "text": "En Minecraft-mod som legger til verktøy, rustning, mobs, blokker og dimensjoner. Skrevet hovedsakelig i Java og Kotlin, med bygger for Minecraft 1.16 gjennom 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Snake-spill",
-        "text": "En polert Snakemotor bygget med Rust og Macroquad, kompilert til WebAssembly og rendret gjennom HTML5 Canvas. Den kombinerer deterministiske 0,12-sekunders spilletikker med jevn interpolert bevegelse, eksplisitte spillefaser, responsivt input, håndtering av kollisjoner og seierstilstander, og en fokusert testsuite som dekker spillkjerne-reglene.",
+        "text": "Et Snake-spill bygget i Rust med macroquad, kompilert til WebAssembly, og tegnet på et HTML5-lærred. Spilltikk er fiksert til 0,12 sekunder med interpolert bevegelse mellom dem; faser, kollisjoner og vinntilstander er eksplisitte, og tester dekker kjerne reglene.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Et Minecraft-lignende voxelspill skrevet i Rust med wgpu og kompilert til WebAssembly, så det spilles direkte i nettleseren. Det er arkadens sandbox-bygg: blokkete terreng og en voxelverden tegnet gjennom en moderne grafikkpipel, skrevet fra grunnen av på Rust-verktøykjeden i stedet for oppå en spillmotor.",
+        "text": "Et Minecraft-lignende voxel-spill bygget i Rust med wgpu og kompilert til WebAssembly, så det spilles i nettleseren. Det er arkadens sandkassebygg: blokkete terreng og en voxel-verden tegnet gjennom en moderne grafikkpipeline, skrevet direkte på Rust-verktøykjeden uten spillmotor under.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Tiger programmeringsspråk",
-        "text": "Et egenutviklet programmeringsspråk og en tolk i Rust for å utforske kjøretidsdesign, utførelsesadferd og ytelseskompromisser. Den opprinnelige Go-tolken er fortsatt tilgjengelig som legacy-implementasjon. Å kompilere den til WebAssembly og integrere den i porteføljen skaper en reell, granskningsbar produktflate for systemteknikk i stedet for å la arbeidet være et rent kodebas-eksperiment.",
+        "text": "Et eget programmeringsspråk og tolker skrevet i Rust, som utforsker språk-kjøringsmiljødesign, utførelsesatferd og ytelsesavveininger. Den opprinnelige Go-tolkeren er fortsatt tilgjengelig som en arvet implementasjon. Å kompilere tolkeren til WebAssembly satte den i porteføljen som en live-side hvor programmer kan kjøres.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Nettsted for Tiger Tailgating Pros",
-        "text": "Et React-nettsted levert for en bagasjebedrift i Clemson, SC. Arbeidet oversetter en liten bedrifts tilbud til en tydelig kundereise og pålitelig tilstedeværelse på nettet, ved å bruke produkttenkning for å hjelpe en ekte organisasjon med å konvertere interesse i henvendelser og inntekter.",
+        "text": "Et React-nettsted bygget for en tailgating-virksomhet i Clemson, SC. Det legger ut menyen og tjenestene og gir besøkende en måte å be om et tilbud på.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Turing maskinprosjekt",
-        "text": "En familie av {implementations} implementasjoner av Turingmaskinen. Brukes til å demonstrere turingfullstendighet for ulike programmeringsspråk i forskningsøyemed, særlig for programmeringsspråket Tiger.",
+        "text": "{implementations} Turing-maskin-implementasjoner over en rekke språk. De tester Turing-fullstendighet for hvert språk og er referanseprogrammer for Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 er et gjenfinningsprosjekt: det som begynte som et halvferdig CPSC 4160-spill på college – ta de siste toalettpapirrullene og nå kassen før bakteriene sliter deg ned – er bygget på nytt fra grunnen av som en moderne C++20-motor på SDL2 og kompilert til WebAssembly. Det har ti eskalerende ganger med patruljerende og jagende bakterie-AI, plukkbart, partikler og touchkontroller, uten originalprototypens snarveier."
+        "text": "Reclaim 4160 er et gjenvinningprosjekt: det som begynte som et ufullstendig CPSC 4160-spill på college (grab de siste rullene med toalettpapir og nå kassen før bakteriene sliter deg ned) har blitt gjenopprettet som en C++20-motor på SDL2 og kompilert til WebAssembly. Den leverer ti eskalerende gang med patruljerende og jagende bakterie-AI, opphentninger, partikler og berøringskontroller."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "En deterministisk, avspillbar matchemotor for limit-orderbøker. Motoren er ren Ruby uten Rails og serveres av Rails 8 over én SQLite-fil. Hver ordre legges til en write-ahead-logg før motoren ser den, slik at enhver tidligere tilstand av boken er ett fold unna, og en avspilling bevises trofast ved å sammenligne fingeravtrykk registrert mens markedet var live. Pris-tid-prioritet, GTC/IOC/FOK, endringer som beholder eller mister køposisjon og forbud mot selvhandel verifiseres av fjorten invariabler etter hver ordre i et seedet fuzz-suite. Nettleseren får en ti-hertzstige over Action Cable, mens ordrer går opp over HTTP.",
+        "text": "En deterministisk, gjentagbar grenseordre-bok-matchingsmotor. Motoren er ren Ruby uten Rails; Rails 8 betjener den over én SQLite-fil. Hver kommando legges til i en forhåndsskriven logg før motoren ser den, så enhver tidligere tilstand av boken er én fold unna, og en gjentakelse kontrolleres mot fingeravtrykk registrert mens markedet var live. Fjorten invarianter kjører etter hver kommando i et frøet fuzz-sett, som dekker pris-tid-prioritet, GTC/IOC/FOK, endringer som beholder eller mister køposisjon, og forebygging av egenhandel. Nettleseren får en 10 Hz stige over Action Cable; kommandoer går opp over HTTP.",
         "title": "PIT-matchemotor"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Kontakt meg",
     "header": "Kontaktinformasjon",
     "email": "pattygsocials@gmail.com",
-    "description": "Jeg svarer på henvendelser fra e-post og LinkedIn-meldinger. Jeg vil også ringe tilbake hvis nummeret mitt er oppgitt via CV eller på annen måte, selv om jeg foretrekker å holde telefonnummeret mitt privat."
+    "description": "Jeg svarer på e-post og LinkedIn-meldinger. Hvis du har mitt nummer, ringer jeg tilbake; jeg foretrekker ikke å legge det ut her."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter er et nettleserbasert datakvalitetsverktøy som validerer og formaterer JSON, YAML, XML, HTML, TOML, CSV og TSV med en Zig-motor kompilert til WebAssembly. Parsingen holdes nær brukeren for rask, privat tilbakemelding, samtidig som ekte syntaksregler håndheves ved datagrensen. Det bevarer forfatterens tekst, avviser feilformet inndata og viser hvordan en liten WebAssembly-modul kan drive en pålitelig utviklerflyt.",
+    "description": "Auto-Linter validerer og formaterer JSON, YAML, XML, HTML, TOML, CSV og TSV med en Zig-motor kompilert til WebAssembly. Parsing kjører i fanen, så ingenting lastes opp og ugyldig inngang avvises mot den virkelige grammatikken. Formattering gjør om innrykk i dokumentet og lar kommentarer, sitater og tallverdier stå som de er.",
     "more_info1": "For mer informasjon, se README i",
     "more_info2": "Auto-Linter-arkiv.",
     "format_as": "Formater som:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Tigerspråk",
-    "description": "Tiger er et egenutviklet programmeringsspråk i produksjonskvalitet og en Rust-tolk bygget for ytelse. Den kompilerte bytekode-motoren og referenstolken som går over treet holdes i takt over et referansekorpus på 44 programmer, og den tilhørende in-process-protokollen holder kjøretiden på nivå med eller foran CPython i hvert verifiserte avsnitt, med ytelse som konkurrerer direkte med Python og Ruby til daglig scripting. Den opprinnelige Go-tolken er fortsatt tilgjengelig som legacy-implementasjon. Å kompilere tolken til WebAssembly gjør dette systemarbeidet til et interaktivt nettleserprodukt: brukere kan kjøre programmer direkte mens kjøretiden forblir portabel og isolert fra vertsapplikasjonen.",
+    "description": "Tiger er et eget programmeringsspråk med en Rust-tolker. En bytecode-motor og en referansetolker som går gjennom treet, sjekkes mot hverandre på et korpus med 44 programmer, og prosessprotokollen holder kjøretiden på eller foran CPython på hver testet del. Den opprinnelige Go-tolken er fortsatt tilgjengelig som en arvelig implementering. Tolkeren er kompilert til WebAssembly, så programmer kjører på denne siden.",
     "more_info1": "For mer informasjon, se README i",
     "more_info2": "Tiger-programmeringsspråk GitHub Repository.",
     "select_engine": "Velg motor:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior fullstack-ingeniør med 6+ års erfaring med å designe SaaS-produkter, produksjonssystemer og inntektsgenererende programvare."
+    "description": "Senior fullstack-utvikler med 6+ års erfaring med å bygge SaaS-produkter og produksjonssystemer på nett."
   },
   "copy": {
     "text": "Kopiere",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Porteføljeoversetter",
-    "description": "Oppdag hvordan porteføljen min er tilgjengelig for besøkende fra hele verden med støtte for over 100 språk.",
+    "description": "Hvordan nettstedet oversettes, og hvilke språk og land det dekker.",
     "global_accessibility": {
-      "title": "Global tilgjengelighet",
-      "description": "Porteføljen min er tilgjengelig på over {count} språk, noe som gjør den tilgjengelig for besøkende fra hele verden. Denne flerspråklige tilnærmingen viser mitt engasjement for inkludering og global rekkevidde innen programvareutvikling.",
+      "title": "Språkdekning",
+      "description": "Denne porteføljen er tilgjengelig på {count}+ språk. Hvert lokalområde ligger i sin egen JSON-fil generert fra én enkelt engelsk kilde, og språkvelgeren husker valget ditt i URL-en.",
       "stats": {
         "languages_supported": "Språk som støttes",
         "countries_represented": "Land som er representert",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Sanntidsoversettelse:",
-          "description": "Bytt språk umiddelbart med språkvelgeren"
+          "description": "Språkvelgeren bytter ut strengene uten å laste siden på nytt"
         },
         {
           "title": "URL-basert språk:",
-          "description": "Språkpreferansene er bevart i URL-en"
+          "description": "Valget ditt lagres i URL-en, så en lenke åpner på samme språk"
         },
         {
           "title": "Støtte for opprinnelig skript:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kulturell følsomhet:",
-          "description": "Oversettelser vurderer kulturell kontekst, ikke bare bokstavelige betydninger"
+          "description": "Oversettelsene er skrevet for lokalområdet, ikke ord for ord fra engelsk"
         },
         {
           "title": "SEO-optimalisert:",
-          "description": "Hver språkvariant er optimalisert for søkemotorer"
+          "description": "Hver språkvariant har sin egen metadata for søkemotorer"
         }
       ]
     },

@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "化學實驗室模擬 / WASM",
     "rustcraft_description": "Minecraft 風格體素遊戲 / Rust 與 wgpu",
-    "suprememc_description": "Minecraft 模組展示 / Java",
+    "suprememc_description": "Minecraft 模組 / Java",
     "framework_trees": "框架樹",
     "reclaim_4160": "Reclaim 4160",
     "rijndael_encryption": "Rijndael 加密",
@@ -43,34 +43,34 @@
     "title": "高級全端工程師|產品與系統",
     "animated": {
       "first": "高級全端工程師",
-      "second": "系統和架構建構器",
+      "second": "後端與系統工程師",
       "third": "SaaS產品工程師",
-      "fourth": "可靠的軟體，業務成果"
+      "fourth": "正式環境軟體工程師"
     },
-    "footer": "網站現已翻譯並提供 100 多種語言版本！",
-    "descriptionA": "資深全端工程師，擁有 6 年以上經驗，負責將產品從模糊的需求轉變為可靠的生產系統。 我設計了 React、Angular、.NET、Node.js、Java、C#、Go 和 SQL 應用程式背後的架構：清晰的服務邊界、持久的資料模型、安全的存取模式以及 交付路徑團隊可以充滿信心地運作。",
-    "descriptionB": "我的工作將工程決策與業務成果連結起來。 從將電子表格資料轉換為客戶就緒提案的施工估算 SaaS，到創造收入的 Web 平台，我圍繞工作流程、風險和 對使用它的人來說很重要的可衡量的價值。",
+    "footer": "本網站提供 100 多種語言版本。",
+    "descriptionA": "資深全端工程師，擁有 6 年以上建置正式環境網頁應用程式及其背後系統的經驗。我的工作大多使用 React、Angular、.NET、Node.js、Java、C#、Go 與 SQL：服務邊界、資料模型、身分驗證與存取控制，以及讓這些系統持續運作的部署與測試。",
+    "descriptionB": "其中一個例子是一套建築估算 SaaS，能將試算表資料轉換成可直接交給客戶的提案。困難之處在於對應不一致的欄位、確保計算規則正確，以及產出承包商可以寄給客戶的 PDF。我建置時會以被取代的工作流程為核心，並考量數字出錯時會發生什麼事。",
     "portfolio_button": "我的投資組合",
     "contact_button": "聯絡我",
     "about_button": "關於我",
     "featured": {
       "kicker": "精選專案",
       "title": "精選作品",
-      "description": "最能體現我如何把雄心勃勃的想法打磨成精緻可用軟體的幾個專案。",
+      "description": "幾個我會優先指出的專案。每個都連結到可執行的版本或原始碼。",
       "view_project": "檢視專案",
-      "open_project": "開啟線上專案",
-      "view_all": "探索完整作品集",
+      "open_project": "開啟線上網站",
+      "view_all": "查看所有專案",
       "badges": {
         "saas": "SaaS",
         "full_website": "完整網站",
-        "available_here": "在此可用",
+        "available_here": "可在此執行",
         "minecraft_mod": "Minecraft 模組"
       }
     },
     "atlas": {
-      "invitation_kicker": "對工作的另一種視角",
-      "invitation": "探索工程圖集",
-      "kicker": "完整作品集 / 關聯思維",
+      "invitation_kicker": "工作之間的關聯",
+      "invitation": "開啟工程圖譜",
+      "kicker": "所有專案 / 共用的技術",
       "title": "工程圖集",
       "projects": "專案",
       "technologies": "技術",
@@ -116,12 +116,12 @@
       "no_results": "沒有相符的專案",
       "no_selection": "未選取專案。",
       "reset": "清除篩選",
-      "engineering_lens": "工程視角",
+      "engineering_lens": "技術說明",
       "connected_work": "關聯工作",
       "open_live": "開啟線上專案",
       "open_project": "探索專案",
-      "footer": "不同領域。一項關聯的工程實踐。",
-      "contact": "讓我們一起建構未來",
+      "footer": "每個專案，透過共用的工具彼此連結。",
+      "contact": "聯絡我",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "輸入不一致的試算表，輸出建築估算與可直接交付客戶的提案。一款圍繞承包商真實工作流程建構的 SaaS 產品。",
-          "lens": "彈性的匯入需要嚴格的內部模型：接受更多格式絕不能削弱報價所依賴的計算規則。"
+          "summary": "上傳 CSV 或 Excel 工程量清單，回傳溝槽開挖體積、人工與加成，以及可直接交付客戶的 PDF 或 Word 提案。",
+          "lens": "匯入功能接受多種試算表版面，而計算規則對所有版面都保持一致。投標不應取決於估價人員的檔案剛好用了哪些欄位。"
         },
         "inventory_register": {
-          "summary": "一款基於 Angular 與 Node.js 的收銀工作流程，連接已驗證使用者、庫存準確性與模擬付款流程。",
-          "lens": "收銀機不僅是一個結帳介面。角色、庫存變動與付款狀態需要明確的邊界，以維持工作流程的可問責性。"
+          "summary": "一個 Angular 與 Node.js 的銷售點應用程式，具備登入、角色權限控管、庫存追蹤與模擬付款流程。",
+          "lens": "結帳畫面只是其中一小部分。角色、庫存變動與付款狀態各自都需要在資料模型中劃出清楚的界線。"
         },
         "grocery_app": {
-          "summary": "一款 .NET 9 Blazor 應用，具有控制器、服務與倉儲邊界、Entity Framework Core 持久化以及完整的測試套件。",
-          "lens": "當業務規則可以獨立於介面與持久化層進行測試時，分離就體現了價值。"
+          "summary": "一個 .NET 9 Blazor 應用程式，拆分為控制器、服務與儲存庫，以 Entity Framework Core 進行持久化，並為業務規則撰寫測試。",
+          "lens": "這種拆分的好處在於，業務規則不必啟動資料庫或瀏覽器就能測試。"
         },
         "payrollobol": {
-          "summary": "GnuCOBOL 薪資處理與 SQLite 複式記帳帳本及 Svelte 營運儀表板相結合。",
-          "lens": "財務正確性始於表達：整數分運算與平衡的記帳項目使資金流動清晰可見。"
+          "summary": "GnuCOBOL 薪資處理將資料寫入 SQLite 複式記帳分類帳，並以 Svelte 儀表板供營運使用。",
+          "lens": "金額以整數分儲存，每筆過帳都是借貸平衡的分錄，因此總計能對帳，不會有浮點數捨入誤差。"
         },
         "interop": {
-          "summary": "一份跨語言參考，涵蓋 {languages} 種程式語言與 {patterns} 種執行模式，探究執行環境邊界上發生的一切。",
-          "lens": "難點在於執行階段之間的契約：資料交換、程序行為與可重複執行比語法更重要。"
+          "summary": "一份跨語言參考資料，涵蓋 {languages} 種程式語言與 {patterns} 種執行模式，並附有可執行的範例，展示一個執行環境呼叫另一個執行環境。",
+          "lens": "執行環境之間的契約才是容易出問題的地方：資料如何跨越邊界、行程如何啟動與結束，以及相同輸入是否兩次都得到相同輸出。"
         },
         "formatter": {
           "summary": "一款以 Zig 撰寫的 WebAssembly linter 與格式化工具，支援 JSON、YAML、XML、HTML、TOML、CSV 和 TSV。驗證與格式化都在瀏覽器本機執行。",
-          "lens": "格式化是一個信任問題：以真正的文法解析、保留作者的文字，並把資料留在用戶端。"
+          "lens": "格式化工具必須以真正的文法進行解析、保留註解與引號，而且絕不將文件傳送到任何地方。"
         },
         "portfolio_website": {
-          "summary": "您目前所在的網站：一個支援 100+ 語言、無障礙互動與可用的 WebAssembly 工具的 React 作品集。",
-          "lens": "靜態部署不一定意味著靜態體驗。豐富的互動可以在沒有應用程式伺服器的情況下存在於用戶端。"
+          "summary": "你現在正在閱讀的網站：React、由單一英文來源產生 100 多種語言的語系檔，以及在瀏覽器中執行的 WebAssembly 工具。",
+          "lens": "GitHub Pages 只提供靜態檔案。編譯器、西洋棋引擎和 linter 仍能執行，因為它們各自都被編譯成 WebAssembly。"
         },
         "biblioteca": {
           "summary": "一個 Python 在地化管道，將單一結構化內容來源轉化為支援 100+ 語言的作品集。",
-          "lens": "全球涵蓋既是資料維護問題，也是翻譯問題。單一真實性來源使內容變更易於管理。"
+          "lens": "一個 en_us.json 檔案驅動所有語系。修改一個英文字串不應該意味著要手動編輯 100 個檔案。"
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "關於我",
     "personal_summary": {
       "title": "個人總結",
-      "text": "我是佛羅裡達州奧蘭多市的高級全端工程師，負責從產品問題到生產結果的整個過程。 我會為系統服務做出技術選擇：當強結構化域和可測試持久性很重要時，.NET 和 Entity Framework Core；複雜時使用 Angular 或 React 工作流程需要可維護的介面；當 API、整合或高效能工具需要專注的執行時間時，請使用 Node.js 或 Go。 在 SaaS 產品、內部工作流程和客戶導向的平台中，我透過明確的權衡、安全和彈性的設計、自動化測試和交付實踐來領導 幫助團隊交付有價值的軟體，而不會留下營運債務。"
+      "text": "我是佛羅里達州奧蘭多的資深全端工程師。我從產品問題一路做到已部署的系統。在 .NET 專案中，我使用 Entity Framework Core、結構化的領域模型，以及圍繞業務規則的測試。如果前端是 Angular 或 React，那是因為工作流程複雜到需要其中之一。當 API 或效能敏感的工具有自己的執行環境需求時，通常會出現 Node.js 或 Go。我參與過 SaaS 產品、內部工作流程工具和面向客戶的平台。我偏好明確的取捨，以及在部署前執行的測試。"
     },
     "professional_experience": {
       "title": "專業經驗",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "全端工程",
-          "text": "我領導端到端產品交付：將業務工作流程轉化為系統邊界、資料模型、API 和接口，然後通過測試、部署、 和迭代。我們的目標是團隊可以發展和操作的軟體，而不是斷開連接的螢幕的集合。"
+          "text": "我將工作流程從需求帶到可執行的系統：服務邊界、資料模型、API 和介面，接著是測試、部署和下一輪變更。產出是一個團隊能持續修改的應用程式，畫面與其背後的資料相連。"
         },
         {
           "title": "產品及平台架構",
-          "text": "我根據問題選擇平台和模式：用於業務領域的分層 .NET 服務、用於複雜操作的元件驅動的 Angular 或 React 應用程式、關係型應用程式 用於負責任的工作流程的資料模型，以及在設計時考慮到故障模式、存取控制和可維護性的整合。"
+          "text": "平台選擇源自問題本身。領域結構化時採用分層的 .NET 服務；工作流程複雜時採用元件驅動的 Angular 或 React；資料需要對帳時採用關聯式模型；整合則考量失敗處理、存取控制，以及明年由誰維護。"
         },
         {
           "title": "生產就緒交付",
-          "text": "我根據啟動後的實際情況進行建構：不受原始碼控制的秘密、明確的資料庫遷移路徑、基於角色的授權、系統邊界的驗證、 自動化測試、CI/CD 意識和實際可觀測性。這些是將原型轉變為可靠軟體的細節。"
+          "text": "上線後的工作也是建置的一部分：機密不進版本控制、資料庫有遷移路徑、以角色為基礎的授權、系統邊界上的驗證，以及能在事故發生時回答第一個問題的日誌與指標。這份清單正是原型與服務之間的差別。"
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "圖書館 JSON",
-        "text": "一種基於 Python 的在地化管道，可將一個結構化內容來源轉變為全球可存取的組合。 它將翻譯資料作為可維護的系統來處理，而不是手動複製頁面副本，從而使網站能夠跨 100 多種語言進行擴展，並使全球覆蓋範圍更廣。 操作能力而不是一次性功能。",
+        "text": "一條 Python 管線，讀取單一結構化英文來源，並產生 100 多種語系的語系檔案。在英文中新增一個鍵，就會成為每個語系都能填入的鍵，因此網站能擴展而不必重複頁面文案。",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "連接四",
-        "text": "Connect Four 這款遊戲的 {implementations} 個實作所組成的龐大系列。本專案涵蓋 {languages} 種程式語言，包括 Java、C++、Python 和 JavaScript，以及 {frameworks} 種不同的框架、函式庫、執行環境和資料庫，從 React、Angular 和 Blazor 到 Django、Spring Boot、Phoenix、PostgreSQL 等等。",
+        "text": "涵蓋 {languages} 種程式語言與 {frameworks} 個框架、執行環境及資料庫的 {implementations} 個 Connect Four 實作。這組實作包含 Java、C++、Python 與 JavaScript 版本，前端採用 React、Angular 與 Blazor，後端採用 Django、Spring Boot 與 Phoenix。每個實作都遵循相同的規則，以便比較各技術堆疊。",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "雜貨應用程式",
-        "text": "一個全端 .NET 9 Blazor Server 應用程序，演示了業務工作流程的有意後端架構。 控制器/服務/儲存庫的分離使應用程式規則、資料存取和表示保持可獨立測試； Entity Framework Core 提供持久的持久性；和 全面的測試套件可以隨著產品的發展而保護行為。",
+        "text": "一個用於雜貨訂購流程的 .NET 9 Blazor Server 應用程式，分為控制器、服務與儲存庫三層。業務規則位於服務層，Entity Framework Core 負責持久化，測試直接涵蓋這些規則。",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "互通項目",
-        "text": "一份跨語言互操作的參考，涵蓋 {languages} 種程式語言與 {patterns} 種執行模式。本專案探究系統經常變得脆弱的邊界：行程契約、資料交換、執行階段行為以及可重複的整合路徑。它體現了當產品大於單一技術堆疊時所需的系統性思維。",
+        "text": "一份跨語言參考資料，涵蓋 {languages} 種程式語言與 {patterns} 種執行模式。每個範例展示一種語言呼叫另一種語言：程序契約、資料交換，以及執行環境對各項的處理方式。這些邊界正是大多數整合問題出現的地方，因此每種模式都有一個可執行的案例。",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "庫存登記",
-        "text": "使用 Angular 17+ 和 Node.js 建立的全端 POS 和庫存工作流程。 它對 B2B 系統的操作問題進行建模：經過身份驗證的使用者、基於角色的存取控制、庫存準確性和模擬支付流程。 該專案是圍繞註冊團隊執行的實際工作而設計的，而不僅僅是框架功能的目錄。",
+        "text": "一個以 Angular 17+ 與 Node.js 打造的銷售點與庫存應用程式。涵蓋登入、角色型存取控制、庫存調整與模擬付款流程。畫面依收銀班次流程設計：登入、輸入訂單、收款、更新庫存。",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "一個使用 GnuCOBOL、SQLite 複式記帳帳本和 Svelte 營運儀表板建構的本機薪資處理系統。它利用整數分運算、批次薪資處理與回環儀表板，使財務工作流程明確、可測試且具有營運可問責性。",
+        "text": "一個以 GnuCOBOL 建置的本地薪資系統，搭配 SQLite 複式記帳分類帳與 Svelte 營運儀表板。薪資批次使用整數分運算並過帳平衡的分錄，儀表板則從僅限本機迴路的伺服器讀取資料。",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter 是一款瀏覽器端 linter 與格式化工具，支援 JSON、YAML、XML、HTML、TOML、CSV 和 TSV。Zig 引擎編譯為 WebAssembly 並完全在瀏覽器中執行：它以真正的解析器進行驗證，在不改寫內容的前提下重新縮排文件，並保留註解、錨點、CDATA、引號與數值精度。本專案包含三種實作——Go、Rust 和 Zig——早期版本已封存以便對比。",
+        "text": "Auto-Linter 在瀏覽器中對 JSON、YAML、XML、HTML、TOML、CSV 與 TSV 進行檢查與格式化。Zig 引擎編譯為 WebAssembly，以真正的文法解析、重新縮排文件，並保留註解、錨點、CDATA、引號與數值精度。目前的引擎是第三個實作；較早的 Go 與 Rust 版本已封存以供比較。",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "起飛發動機",
-        "text": "圍繞成本高昂且容易出錯的承包商工作流程建造的施工估算 SaaS。 React + Express 產品攝取 CSV 和 Excel 數據，將不一致的欄位對應到可用的領域模型中，計算溝槽開挖和土方量，追蹤勞動力和 標記，並產生可供客戶使用的 PDF 和 Word 提案。 這是完整的產品生命週期工程：資料解析、計算規則、完善的操作員工作流程以及幫助企業從原始輸入轉向投標的可交付成果。",
+        "text": "一個用於溝槽開挖與土方工程投標的建築估算 SaaS。React 與 Express 應用程式匯入 CSV 與 Excel 工程量清單，將不一致的欄位對應到單一內部模型，計算開挖體積、追蹤人工與加成，並將投標匯出為 PDF 或 Word 提案。承包商可以在一次作業中從原始工程量清單試算表完成投標文件。",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "我的世界 JSON 產生器",
-        "text": "用 Python 建構的輕量級 JSON 生成器，用於 Minecraft 資源和封包。 該專案用於為 Minecraft mod 生成 JSON 文件，包括自訂專案、區塊和實體。 不僅對於建立自訂資料包非常有用，而且對於透過 mod 名稱切換功能建立 mod 也非常有用。",
+        "text": "一個 Python 腳本，用於產生 Minecraft 資源包與資料包的 JSON 檔案：自訂物品、方塊與實體。模組名稱切換開關可在資料包命名空間與模組命名空間之間切換輸出。",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "我的教育經歷",
-        "text": "除了我的個人專案之外，我還從教育經驗中獲得了許多技能。點擊此處查看我的 LinkedIn 個人資料以了解更多資訊。",
+        "text": "本站部分專案背後的課程作業與學生程式。我的 LinkedIn 個人檔案列有學校、學程與日期。",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "我的職業經歷",
-        "text": "在產品團隊、業務平台和麵向客戶的軟體領域擁有六年多的專業工程經驗。 我的工作包括建立可維護的應用程式層、跨交付學科進行協作以及根據產品生命週期、運營 風險和長期所有權的考慮。",
+        "text": "擁有六年以上專業軟體工程師經驗，主要任職於產品團隊與內部業務平台。工作範圍從應用程式程式碼到架構與交付決策；LinkedIn 上有完整的任職紀錄。",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "派崔克古德溫作品集網站",
-        "text": "一個注重生產的 React 產品組合，將可訪問性和全球影響力視為工程要求。 它包括適用於 100 多種語言的可維護翻譯管道、WebAssembly 支援的互動式工具、響應式且可存取的 UI 模式以及專案架構 旨在隨著新作品的發布而增長。",
+        "text": "本站的原始碼。以 Vite 上的 React 建置，部署至 GitHub Pages，並由單一英文來源產生 100 多種語言的語系檔案。工具頁面執行由 Zig 與 Rust 編譯的 WebAssembly 模組：檢查器、西洋棋引擎、Tiger 語言直譯器及其他工具。",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "指令碼庫",
-        "text": "一套整合後的自動化指令碼庫，每種語言一個頁面：Excel 試算表用 VBA、輕量工具用 Lua、Windows 管理用 PowerShell、日常資料處理用 Python、指令碼實驗用 Ruby。每個指令碼都以可重用為目標撰寫，因此整個集合作為單一專案維護，而不是五個分散的儲存庫。",
+        "text": "每種語言一頁自動化腳本：VBA 用於 Excel、Lua 用於輕量工具、PowerShell 用於 Windows 系統管理、Python 用於資料處理、Ruby 用於腳本撰寫。這些腳本集中於同一個儲存庫並採用一致的結構，以便依語言查找任務。",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick 的 Neovim 配置",
-        "text": "我個人的 Neovim 配置。該項目用於根據我的喜好配置 Neovim，包括自訂鍵綁定、主題和插件。 這個專案是為了讓 Neovim 對我個人的使用更加用戶友好和高效。",
+        "text": "我的 Neovim 設定：按鍵綁定、配色方案，以及我日常使用的外掛。",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "派崔克的地圖產生器",
-        "text": "使用 GeoPandas 和 Matplotlib 建立的 Python 地理空間報告工具，用於產生美國縣和州地圖。 它將地理資料轉換為可讀的分析工件，展示了資料管道思維方式：選擇正確的域庫、標準化輸入並產生可滿足以下要求的輸出： 支持明確的決定。",
+        "text": "一個以 GeoPandas 和 Matplotlib 打造的 Python 工具，可從表格式資料繪製美國郡與州的地圖。它會先正規化輸入欄位，再進行繪製，因此新的資料集只需對應一次欄位即可。",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF 技能產生器",
-        "text": "使用 Python、Pdfkit、Jinja2、HTML 和結構化 JSON 資料建構的文件產生工作流程。 它將可重複使用的數據與演示模板分開，以一致地生成定制的 PDF 簡歷，這是減少手工工作和製作商業文件的實用模式 可重複的。",
+        "text": "以 Python、Pdfkit、Jinja2 和一個 JSON 資料檔產生 PDF 履歷。資料與 HTML 範本彼此分離，因此修改措辭或版面不必重新輸入內容。",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Rijndael 加密專案",
-        "text": "一套對照性的 Rijndael 實作集合，涵蓋 128 位元、192 位元和 256 位元變體的 {implementations} 個實作。以多種語言重新實作一個安全敏感演算法，是一次關於精確規格、可測試行為以及語言級可攜性邊界的嚴格訓練，這些對於處理敏感資料的系統都是有益的直覺。",
+        "text": "涵蓋 128、192 與 256 位元金鑰長度的 {implementations} 個 Rijndael 實作。每個實作都會與公開的測試向量進行比對，藉此顯示各語言的整數或位元組處理方式在哪些地方與規格產生衝突。",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft 模組",
-        "text": "一個為遊戲加入自訂工具、盔甲、生物、方塊、維度以及許多其他功能的 Minecraft 模組。主要使用 Java 和 Kotlin 建構，支援 Minecraft 1.16 至 26.2 版本。",
+        "text": "一個 Minecraft 模組，新增工具、盔甲、生物、方塊與維度。主要以 Java 和 Kotlin 撰寫，提供 Minecraft 1.16 到 26.2 的建置版本。",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "貪吃蛇遊戲",
-        "text": "一個用 Rust 和 Macroquad 建構、編譯為 WebAssembly 並透過 HTML5 Canvas 繪製的精良貪吃蛇引擎。它將確定性的 0.12 秒遊戲節拍與平滑插值移動、明確的遊戲階段、回應式控制、碰撞與勝利狀態處理以及涵蓋核心遊戲規則的針對性測試套件相結合。",
+        "text": "一個以 Rust 和 macroquad 打造的貪食蛇遊戲，編譯為 WebAssembly，並繪製於 HTML5 canvas 上。遊戲刻固定為 0.12 秒，刻與刻之間採用插值移動；階段、碰撞與勝利狀態皆明確定義，測試涵蓋核心規則。",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "一款 Minecraft 風格的體素遊戲，以 Rust 搭配 wgpu 撰寫並編譯為 WebAssembly，因此可以直接在瀏覽器中遊玩。它是電玩街的沙盒版本：塊狀地形與體素世界透過現代圖形管線繪製，完全以 Rust 工具鏈從零撰寫，而非建構於遊戲引擎之上。",
+        "text": "一個以 Rust 和 wgpu 打造的 Minecraft 風格體素遊戲，編譯為 WebAssembly，因此可在瀏覽器中遊玩。它是街機的沙盒版本：方塊狀地形與體素世界透過現代圖形管線繪製，直接建構於 Rust 工具鏈之上，底下沒有遊戲引擎。",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "老虎程式語言",
-        "text": "一套自研程式語言及其以 Rust 撰寫的直譯器，用於探索語言執行環境設計、執行行為與效能取捨。最初的 Go 直譯器仍作為遺留實作保留可用。將其編譯為 WebAssembly 並整合進作品集，為系統級工程創造了一個真實且可檢視的產品介面，而不是把工作只當作儲存庫裡的實驗。",
+        "text": "一個以 Rust 撰寫的自訂程式語言與直譯器，探索語言執行期設計、執行行為與效能取捨。原本的 Go 直譯器仍作為舊版實作保留。將直譯器編譯為 WebAssembly 後，它便以可執行程式的即時頁面形式呈現在作品集中。",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "老虎追撞專業網站",
-        "text": "為南卡羅來納州克萊姆森尾隨業務提供的 React 網站。 這項工作將小型企業的產品轉化為清晰的客戶旅程和可靠的網路形象，應用產品思維來幫助真正的組織轉化興趣 調查和收入。",
+        "text": "一個為南卡羅來納州 Clemson 的尾門派對（tailgating）商家打造的 React 網站。網站列出菜單與服務，並讓訪客能夠請求報價。",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "圖靈機項目",
-        "text": "圖靈機的 {implementations} 個實作系列。用於研究目的，示範不同程式語言（尤其是 Tiger 程式語言）的圖靈完備性。",
+        "text": "涵蓋多種語言的 {implementations} 個圖靈機實作。它們測試各語言的圖靈完備性，並作為 Tiger Programming Language 的參考程式。",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 是一個回收專案：它始於大學時期一個半完成的 CPSC 4160 遊戲——搶下最後的幾捲衛生紙，在細菌耗盡你的體力之前趕到收銀台——如今已用基於 SDL2 的現代 C++20 引擎從頭重寫並編譯為 WebAssembly。它包含十條難度遞增的走道，配有巡邏與追擊的細菌 AI、拾取物、粒子效果與觸控操作，沒有任何原型的偷工減料。"
+        "text": "Reclaim 4160 是一個重製專案：原本是大學時期未完成的 CPSC 4160 遊戲（搶下最後幾捲衛生紙，並在病菌把你拖垮之前抵達收銀台），如今已重建為以 SDL2 為基礎的 C++20 引擎，並編譯為 WebAssembly。它包含十個難度遞增的走道，具備巡邏與追逐的病菌 AI、拾取物、粒子效果與觸控操作。"
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "一個確定性、可回放的限價委託簿撮合引擎。引擎本身是不含 Rails 的純 Ruby，由 Rails 8 透過單一 SQLite 檔案對外服務。每條指令在引擎看到之前都會附加到預寫日誌，因此委託簿的任一歷史狀態都只需一次摺疊即可還原，回放是否忠實則透過比對市場即時運行時記錄的指紋來證明。價格-時間優先、GTC/IOC/FOK、保留或失去佇列位置的改單以及自我成交防範，都由具種子的模糊測試套件在每條指令後以十四條不變式來斷言。瀏覽器透過 Action Cable 取得十赫茲的行情階梯，而指令則透過 HTTP 上行。",
+        "text": "一個確定性、可重播的限價訂單簿撮合引擎。引擎本身是純 Ruby，不含 Rails；Rails 8 透過單一 SQLite 檔案提供服務。每個指令在引擎處理之前都會先附加到預寫日誌，因此訂單簿的任何過去狀態都只需一次摺疊即可取得，而重播結果會與市場運行期間記錄的指紋進行比對。在帶種子的模糊測試套件中，每個指令之後都會執行十四項不變量，涵蓋價格時間優先順序、GTC/IOC/FOK、保留或失去佇列位置的修改，以及自成交防範。瀏覽器透過 Action Cable 取得 10 Hz 的階梯報價；指令則透過 HTTP 上傳。",
         "title": "PIT 撮合引擎"
       }
     }
@@ -422,11 +422,11 @@
     "title": "聯絡我",
     "header": "聯絡資訊",
     "email": "pattygsocials@gmail.com",
-    "description": "我回覆電子郵件和 LinkedIn 訊息中的詢問。如果我的電話號碼是透過履歷或其他方式提供的，我也會回電，但我更願意保密我的電話號碼。"
+    "description": "我會回覆電子郵件和 LinkedIn 訊息。如果你有我的電話號碼，我會回電；我傾向不把號碼公布在這裡。"
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter 是一款瀏覽器端資料品質工具，使用編譯為 WebAssembly 的 Zig 引擎驗證並格式化 JSON、YAML、XML、HTML、TOML、CSV 和 TSV。解析始終貼近使用者，帶來快速而私密的回饋，同時在資料邊界上執行真正的語法規則。它保留作者的文字、拒絕格式錯誤的輸入，並展示一個小型 WebAssembly 模組如何支撐可靠的開發者工作流程。",
+    "description": "Auto-Linter 使用編譯為 WebAssembly 的 Zig 引擎，驗證並格式化 JSON、YAML、XML、HTML、TOML、CSV 和 TSV。解析在分頁中執行，因此不會上傳任何內容，格式錯誤的輸入會依實際文法被拒絕。格式化會重新縮排文件，並保留註解、引號寫法和數值原樣。",
     "more_info1": "有關更多信息，請參閱",
     "more_info2": "Auto-Linter 儲存庫。",
     "format_as": "格式為：",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "虎語",
-    "description": "Tiger 是一款生產級自研程式語言，搭配一個為效能而生的 Rust 直譯器。其編譯後的位元碼引擎與樹狀走訪參考直譯器在 44 個程式的基準語料上保持同步，配套的行程內協定讓執行環境在每個受測部分都不遜於或優於 CPython，效能足以在日常生活腳本場景中與 Python 和 Ruby 直接競爭。最初的 Go 直譯器仍作為遺留實作保留可用。將直譯器編譯為 WebAssembly，把這些系統層面的工作變成可互動的瀏覽器產品：使用者可以直接執行程式，而執行環境保持可攜且與宿主應用隔離。",
+    "description": "Tiger 是一門自訂程式語言，附有 Rust 解譯器。位元組碼引擎與樹狀遍歷參考解譯器會在包含 44 個程式的基準語料庫上互相驗證，而行程內協定讓執行環境在每個受測區段都達到或超越 CPython。原本的 Go 解譯器仍作為舊版實作提供。解譯器已編譯為 WebAssembly，因此程式可直接在此頁面執行。",
     "more_info1": "有關更多信息，請參閱",
     "more_info2": "Tiger 程式語言 GitHub 儲存庫。",
     "select_engine": "選擇引擎：",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "帕特里克·古德溫",
-    "description": "資深全端工程師，擁有 6 年以上設計 SaaS 產品、生產系統和創收軟體的經驗。"
+    "description": "資深全端工程師，擁有 6 年以上建構 SaaS 產品與正式環境網頁系統的經驗。"
   },
   "copy": {
     "text": "複製",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "作品集翻譯",
-    "description": "了解我的作品集如何為來自世界各地的訪客提供支援 100 多種語言的訪問。",
+    "description": "本網站如何翻譯，以及涵蓋哪些語言與國家。",
     "global_accessibility": {
-      "title": "全球無障礙",
-      "description": "我的作品集有 {count} 多種語言版本，可供來自世界各地的訪客使用。 這種多語言方法體現了我對軟體開發的包容性和全球影響力的承諾。",
+      "title": "語言涵蓋範圍",
+      "description": "本作品集提供 {count}+ 種語言。每個語系各自存放在由單一英文來源產生的 JSON 檔案中，語言選擇器會將你的選擇保留在 URL 中。",
       "stats": {
         "languages_supported": "支援的語言",
         "countries_represented": "代表國家",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "即時翻譯：",
-          "description": "使用語言選擇器即時切換語言"
+          "description": "語言選擇器會在不重新載入頁面的情況下切換字串"
         },
         {
           "title": "基於 URL 的語言：",
-          "description": "語言首選項保留在 URL 中"
+          "description": "你的選擇會保留在 URL 中，因此連結會以相同語言開啟"
         },
         {
           "title": "本機腳本支援：",
@@ -505,11 +505,11 @@
         },
         {
           "title": "文化敏感度：",
-          "description": "翻譯考慮文化背景，而不僅僅是字面意思"
+          "description": "翻譯是針對各語系撰寫，而非逐字從英文翻譯"
         },
         {
           "title": "SEO Optimized:",
-          "description": "Each language variant is optimized for search engines"
+          "description": "每種語言變體都有各自的搜尋引擎中繼資料"
         }
       ]
     },
