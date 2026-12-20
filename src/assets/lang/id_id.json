@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulasi laboratorium kimia / WASM",
     "rustcraft_description": "permainan voxel ala Minecraft / Rust dan wgpu",
-    "suprememc_description": "pameran mod Minecraft / Java",
+    "suprememc_description": "Mod Minecraft / Java",
     "chess_engine": "Mesin catur",
     "chess_engine_description": "mesin bitboard / WASM & worker",
     "framework_trees": "Pohon kerangka kerja",
@@ -43,34 +43,34 @@
     "title": "Insinyur Full-Stack Senior | Produk & Sistem",
     "animated": {
       "first": "Insinyur Full-Stack Senior",
-      "second": "Pembangun Sistem & Arsitektur",
+      "second": "Insinyur Backend & Sistem",
       "third": "Insinyur Produk SaaS",
-      "fourth": "Perangkat Lunak yang Andal, Hasil Bisnis"
+      "fourth": "Insinyur Perangkat Lunak Produksi"
     },
-    "footer": "Situs web sekarang diterjemahkan & tersedia dalam 100+ bahasa!",
-    "descriptionA": "Insinyur full-stack senior dengan pengalaman lebih dari 6 tahun dalam menangani produk mulai dari persyaratan ambigu hingga sistem produksi yang andal. Saya merancang arsitektur di balik aplikasi React, Angular, .NET, Node.js, Java, C#, Go, dan SQL: batasan layanan yang jelas, model data yang tahan lama, pola akses yang aman, dan tim jalur pengiriman dapat beroperasi dengan percaya diri.",
-    "descriptionB": "Pekerjaan saya menghubungkan keputusan teknik dengan hasil bisnis. Dari SaaS perkiraan konstruksi yang mengubah data spreadsheet menjadi proposal siap klien hingga platform web yang menghasilkan pendapatan, saya membangun perangkat lunak berdasarkan alur kerja, risiko, dan nilai terukur yang penting bagi orang yang menggunakannya.",
+    "footer": "Situs ini tersedia dalam 100+ bahasa.",
+    "descriptionA": "Insinyur full-stack senior dengan 6+ tahun pengalaman membangun aplikasi web produksi dan sistem di baliknya. Sebagian besar pekerjaan saya menggunakan React, Angular, .NET, Node.js, Java, C#, Go, dan SQL: batas layanan, model data, autentikasi dan kontrol akses, serta penerapan dan pengujian yang menjaga agar tetap berjalan.",
+    "descriptionB": "Salah satu contoh adalah SaaS estimasi konstruksi yang mengubah data spreadsheet menjadi proposal siap klien. Bagian yang sulit adalah memetakan kolom yang tidak konsisten, menjaga aturan perhitungan tetap benar, dan menghasilkan PDF yang dapat dikirim kontraktor kepada klien. Saya membangun di sekitar alur kerja yang digantikan dan apa yang terjadi ketika angkanya salah.",
     "portfolio_button": "Portofolio saya",
     "contact_button": "Hubungi saya",
     "about_button": "Tentang Saya",
     "featured": {
       "kicker": "Proyek unggulan",
       "title": "Karya terpilih",
-      "description": "Proyek yang paling menunjukkan bagaimana saya mengubah ide-ide ambisius menjadi perangkat lunak yang rapi dan berfungsi.",
+      "description": "Beberapa proyek yang akan saya tunjukkan terlebih dahulu. Setiap satu menautkan ke build yang berjalan atau sumbernya.",
       "view_project": "Lihat proyek",
-      "open_project": "Buka proyek langsung",
-      "view_all": "Jelajahi portofolio lengkap",
+      "open_project": "Buka situs langsung",
+      "view_all": "Lihat semua proyek",
       "badges": {
         "saas": "SaaS",
         "full_website": "Situs web lengkap",
-        "available_here": "Tersedia di sini",
+        "available_here": "Berjalan di sini",
         "minecraft_mod": "Mod Minecraft"
       }
     },
     "atlas": {
-      "invitation_kicker": "Perspektif berbeda tentang pekerjaan",
-      "invitation": "Jelajahi atlas teknik",
-      "kicker": "Portofolio lengkap / pemikiran terhubung",
+      "invitation_kicker": "Bagaimana pekerjaan terhubung",
+      "invitation": "Buka atlas teknik",
+      "kicker": "Semua proyek / teknologi bersama",
       "title": "Atlas Teknik",
       "projects": "Proyek",
       "technologies": "Teknologi",
@@ -116,12 +116,12 @@
       "no_results": "Tidak ada proyek yang cocok",
       "no_selection": "Tidak ada proyek dipilih.",
       "reset": "Bersihkan filter",
-      "engineering_lens": "Perspektif teknik",
+      "engineering_lens": "Catatan teknis",
       "connected_work": "Pekerjaan terhubung",
       "open_live": "Buka proyek langsung",
       "open_project": "Jelajahi proyek",
-      "footer": "Domain berbeda. Satu praktik teknik yang terhubung.",
-      "contact": "Mari bangun apa yang akan datang",
+      "footer": "Setiap proyek, terhubung oleh alat yang dibagikannya.",
+      "contact": "Hubungi kami",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Spreadsheet yang tidak konsisten masuk. Estimasi konstruksi dan proposal siap klien keluar. Produk SaaS yang dibangun di sekitar alur kerja kontraktor yang sebenarnya.",
-          "lens": "Impor yang fleksibel membutuhkan model internal yang ketat: menerima lebih banyak format tidak boleh melemahkan aturan perhitungan yang menjadi sandaran sebuah penawaran."
+          "summary": "Mengunggah takeoff CSV atau Excel dan mengembalikan volume penggalian parit, tenaga kerja dan markup, serta proposal PDF atau Word siap klien.",
+          "lens": "Impor menerima beberapa tata letak spreadsheet, dan aturan perhitungan tetap sama untuk semua. Sebuah penawaran tidak boleh bergantung pada kolom mana yang digunakan file estimator."
         },
         "inventory_register": {
-          "summary": "Alur kerja titik penjualan dengan Angular dan Node.js yang menghubungkan pengguna terautentikasi, keakuratan inventaris, dan alur pembayaran simulasi.",
-          "lens": "Kasir lebih dari sekadar layar pembayaran. Peran, perubahan stok, dan status pembayaran membutuhkan batasan yang jelas untuk menjaga alur kerja tetap bertanggung jawab."
+          "summary": "Aplikasi point-of-sale Angular dan Node.js dengan login, akses berbasis peran, pelacakan stok, dan alur pembayaran simulasi.",
+          "lens": "Layar checkout adalah bagian kecil. Peran, perubahan stok, dan status pembayaran masing-masing memerlukan batas yang jelas dalam model data."
         },
         "grocery_app": {
-          "summary": "Aplikasi Blazor .NET 9 dengan batasan pengontrol, layanan, dan repositori, persistensi Entity Framework Core, dan rangkaian pengujian yang komprehensif.",
-          "lens": "Pemisahan layak mendapat tempatnya ketika aturan bisnis dapat diuji secara independen dari antarmuka dan lapisan persistensi."
+          "summary": "Aplikasi .NET 9 Blazor yang dibagi menjadi controllers, services, dan repositories, dengan persistensi Entity Framework Core dan tes untuk aturan bisnis.",
+          "lens": "Pembagian ini terbukti berguna saat aturan bisnis dapat diuji tanpa memulai database atau browser."
         },
         "payrollobol": {
-          "summary": "Pemrosesan gaji GnuCOBOL bertemu dengan buku besar entri ganda SQLite dan dasbor operasi Svelte.",
-          "lens": "Korektif finansial dimulai dari representasi: aritmetika sen utuh dan entri buku besar yang seimbang membuat pergerakan uang eksplisit."
+          "summary": "Pemrosesan gaji GnuCOBOL menulis ke buku besar double-entry SQLite, dengan dasbor Svelte untuk operasi.",
+          "lens": "Uang disimpan sebagai cent integer dan setiap posting adalah entri jurnal yang seimbang, sehingga total dapat disamakan tanpa pembulatan floating-point."
         },
         "interop": {
-          "summary": "Referensi lintas bahasa yang mencakup {languages} bahasa pemrograman dan {patterns} pola eksekusi, menelusuri apa yang terjadi pada batas runtime.",
-          "lens": "Bagian yang sulit adalah kontrak antar runtime: pertukaran data, perilaku proses, dan eksekusi yang dapat diulang lebih penting daripada sintaks."
+          "summary": "Referensi lintas bahasa yang mencakup {languages} bahasa pemrograman dan {patterns} pola eksekusi, dengan contoh yang dapat dijalankan dari satu runtime yang memanggil runtime lain.",
+          "lens": "Kontrak antara runtime adalah bagian yang rusak: bagaimana data melintasi batas, bagaimana proses dimulai dan keluar, dan apakah input yang sama memberikan output yang sama dua kali."
         },
         "formatter": {
           "summary": "Linter dan pemformat WebAssembly yang ditulis dengan Zig untuk JSON, YAML, XML, HTML, TOML, CSV, dan TSV. Validasi dan pemformatan berjalan lokal di browser.",
-          "lens": "Pemformatan adalah masalah kepercayaan: uraikan dengan tata bahasa sungguhan, pertahankan teks penulis, dan jaga data tetap di klien."
+          "lens": "Formatter harus mem-parsing dengan tata bahasa yang sebenarnya, mempertahankan komentar dan penutupan, dan tidak pernah mengirim dokumen ke mana pun."
         },
         "portfolio_website": {
-          "summary": "Situs yang Anda kunjungi: portofolio React dengan 100+ bahasa, interaksi yang mudah diakses, dan alat WebAssembly yang berfungsi.",
-          "lens": "Penyebaran statis tidak harus berarti pengalaman statis. Interaksi kaya dapat hidup di klien tanpa server aplikasi."
+          "summary": "Situs yang Anda baca sekarang: React, file locale untuk 100+ bahasa yang dihasilkan dari satu sumber bahasa Inggris, dan alat WebAssembly yang berjalan di browser.",
+          "lens": "GitHub Pages hanya melayani file statis. Compiler, mesin catur, dan linter masih berjalan karena masing-masing dikompilasi ke WebAssembly."
         },
         "biblioteca": {
           "summary": "Pipa lokalisasi Python yang mengubah satu sumber konten terstruktur menjadi portofolio yang tersedia dalam 100+ bahasa.",
-          "lens": "Jangkauan global sama merupakan masalah pemeliharaan data maupun masalah penerjemahan. Satu sumber kebenaran membuat perubahan konten mudah dikelola."
+          "lens": "Satu file en_us.json menggerakkan setiap locale. Mengubah string bahasa Inggris tidak harus berarti mengedit 100 file secara manual."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Tentang Saya",
     "personal_summary": {
       "title": "Ringkasan Pribadi",
-      "text": "Saya seorang full-stack engineer senior yang berbasis di Orlando, FL yang menguasai jalur dari masalah produk hingga hasil produksi. Saya membuat pilihan teknologi untuk melayani sistem: .NET dan Entity Framework Core ketika domain yang sangat terstruktur dan persistensi yang dapat diuji penting; Angular atau Bereaksi ketika kompleks alur kerja memerlukan antarmuka yang dapat dipelihara; Node.js atau Go ketika API, integrasi, atau alat berperforma tinggi memerlukan waktu proses yang terfokus. Di seluruh produk SaaS, alur kerja internal, dan platform yang berhubungan dengan pelanggan, saya memimpin dengan pengorbanan yang jelas, desain yang aman dan tangguh, pengujian otomatis, dan praktik pengiriman yang membantu tim mengirimkan perangkat lunak yang berharga tanpa meninggalkan hutang operasional."
+      "text": "Saya adalah insinyur full-stack senior di Orlando, FL. Saya bekerja dari masalah produk hingga sistem yang diterapkan. Pada proyek .NET, saya menggunakan Entity Framework Core, model domain terstruktur, dan tes di sekitar aturan bisnis. Jika front-end adalah Angular atau React, itu karena alur kerja cukup kompleks untuk membutuhkannya. Node.js atau Go biasanya muncul ketika API atau alat yang sensitif terhadap performa membutuhkan runtime miliknya sendiri. Saya telah bekerja pada produk SaaS, alat alur kerja internal, dan platform yang menghadapi pelanggan. Saya menyukai tradeoff yang eksplisit dan tes yang berjalan sebelum deploy."
     },
     "professional_experience": {
       "title": "Pengalaman Profesional",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Rekayasa Tumpukan Penuh",
-          "text": "Saya memimpin pengiriman produk end-to-end: menerjemahkan alur kerja bisnis ke dalam batasan sistem, model data, API, dan antarmuka, kemudian melaksanakan pekerjaan melalui pengujian, penerapan, dan iterasi. Tujuannya adalah perangkat lunak yang dapat dikembangkan dan dioperasikan oleh tim, bukan kumpulan layar yang tidak terhubung."
+          "text": "Saya mengambil alur kerja dari kebutuhan hingga sistem yang berjalan: batas layanan, model data, API, dan antarmuka, lalu pengujian, penerapan, dan ronde perubahan berikutnya. Hasilnya adalah satu aplikasi yang dapat terus diubah oleh tim, dengan layar yang terhubung ke data di baliknya."
         },
         {
           "title": "Arsitektur Produk & Platform",
-          "text": "Saya memilih platform dan pola berdasarkan masalahnya: layanan .NET berlapis untuk domain bisnis, aplikasi Angular atau React berbasis komponen untuk operasi kompleks, relasional model data untuk alur kerja yang akuntabel, dan integrasi yang dirancang dengan mempertimbangkan mode kegagalan, kontrol akses, dan pemeliharaan."
+          "text": "Pemilihan platform muncul dari masalah. Layanan .NET bertingkat saat domain terstruktur; Angular atau React yang didorong komponen saat alur kerja kompleks; model relasional di mana data harus menyelaraskan; integrasi yang mempertimbangkan kegagalan, kontrol akses, dan siapa yang memeliharanya tahun depan."
         },
         {
           "title": "Pengiriman Siap Produksi",
-          "text": "Saya membangun dengan mempertimbangkan kenyataan setelah peluncuran: rahasia yang dijauhkan dari kendali sumber, jalur migrasi basis data yang eksplisit, otorisasi berbasis peran, validasi pada batas sistem, tes otomatis, kesadaran CI/CD, dan observasi praktis. Ini adalah detail yang mengubah prototipe menjadi perangkat lunak yang dapat diandalkan."
+          "text": "Pekerjaan setelah peluncuran adalah bagian dari pembuatan: rahasia di luar kontrol versi, jalur migrasi untuk database, otorisasi berbasis peran, validasi di batas sistem, dan log serta metrik yang menjawab pertanyaan pertama selama insiden. Daftar itulah yang membedakan prototipe dari layanan."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteca JSON",
-        "text": "Saluran pelokalan berbasis Python yang mengubah satu sumber konten terstruktur menjadi portofolio yang dapat diakses secara global. Ini menangani data terjemahan sebagai sistem yang dapat dipelihara daripada salinan halaman yang diduplikasi secara manual, sehingga memungkinkan situs untuk berkembang dalam lebih dari 100 bahasa dan menjadikan jangkauan global sebagai sebuah solusi. kemampuan operasional alih-alih fitur satu kali.",
+        "text": "Saluran Python yang membaca satu sumber bahasa Inggris terstruktur dan menghasilkan file lokal untuk 100+ bahasa. Satu kunci yang ditambahkan dalam bahasa Inggris menjadi kunci yang dapat diisi setiap lokal, sehingga situs dapat diskalakan tanpa menduplikasi salinan halaman.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Hubungkan Empat",
-        "text": "Keluarga besar {implementations} implementasi permainan Connect Four. Proyek ini mencakup {languages} bahasa pemrograman, termasuk Java, C++, Python, dan JavaScript, serta {frameworks} kerangka kerja, pustaka, runtime, dan basis data berbeda, dari React, Angular, dan Blazor hingga Django, Spring Boot, Phoenix, PostgreSQL, dan seterusnya.",
+        "text": "{implementations} implementasi Connect Four di seluruh {languages} bahasa pemrograman dan {frameworks} kerangka kerja, runtime, dan database. Kumpulan ini mencakup build Java, C++, Python, dan JavaScript, dengan front end dari React, Angular, dan Blazor serta back end dari Django, Spring Boot, dan Phoenix. Setiap satu mengimplementasikan aturan yang sama sehingga tumpukan dapat dibandingkan.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Aplikasi Kelontong",
-        "text": "Aplikasi .NET 9 Blazor Server full-stack yang menunjukkan arsitektur backend yang disengaja untuk alur kerja bisnis. Pemisahan pengontrol/layanan/repositori membuat aturan aplikasi, akses data, dan presentasi dapat diuji secara independen; Entity Framework Core memberikan persistensi yang tahan lama; dan itu rangkaian pengujian komprehensif melindungi perilaku seiring berkembangnya produk.",
+        "text": "Aplikasi .NET 9 Blazor Server untuk alur kerja pemesanan belanjaan, dibagi menjadi kontroler, layanan, dan repositori. Aturan bisnis tinggal di lapisan layanan, Entity Framework Core menangani persistensi, dan pengujian mencakup aturan secara langsung.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Proyek Interop",
-        "text": "Referensi interoperabilitas lintas bahasa yang mencakup {languages} bahasa pemrograman dan {patterns} pola eksekusi. Proyek ini menyelidiki batas tempat sistem sering menjadi rapuh: kontrak proses, pertukaran data, perilaku runtime, dan jalur integrasi yang dapat diulang. Ini mencerminkan pemikiran sistem yang diperlukan ketika sebuah produk lebih besar dari satu tumpukan teknologi.",
+        "text": "Referensi lintas bahasa yang mencakup {languages} bahasa pemrograman dan {patterns} pola eksekusi. Setiap contoh menunjukkan satu bahasa memanggil bahasa lain: kontrak proses, pertukaran data, dan apa yang dilakukan runtime dengan masing-masing. Batas-batas ini adalah tempat sebagian besar masalah integrasi muncul, sehingga setiap pola memiliki kasus yang dapat dijalankan.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Daftar Inventaris",
-        "text": "Alur kerja POS dan inventaris full-stack yang dibangun dengan Angular 17+ dan Node.js. Ini memodelkan masalah operasional sistem B2B: pengguna yang diautentikasi, kontrol akses berbasis peran, keakuratan inventaris, dan aliran pembayaran tiruan. Proyek ini dirancang berdasarkan pekerjaan sebenarnya yang dilakukan tim register, bukan hanya katalog fitur kerangka kerja.",
+        "text": "Aplikasi point-of-sale dan inventaris Angular 17+ dan Node.js. Ini mencakup login, kontrol akses berbasis peran, penyesuaian stok, dan alur pembayaran simulasi. Layar-layar mengikuti pergantian kasir: masuk, mencatat pesanan, menerima pembayaran, memperbarui stok.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Sistem pemrosesan gaji lokal yang dibangun dengan GnuCOBOL, buku besar entri ganda SQLite, dan dasbor operasi Svelte. Ia menggunakan matematika sen utuh, pemrosesan gaji batch, dan dasbor loopback untuk membuat alur keuangan eksplisit, dapat diuji, dan akuntabel secara operasional.",
+        "text": "Sistem gaji lokal yang dibangun dengan GnuCOBOL, buku besar double-entry SQLite, dan dasbor operasi Svelte. Batch gaji menggunakan matematika berpusat pada integer dan mencatat entri jurnal yang seimbang, dan dasbor membaca dari server loopback-only.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter adalah linter dan pemformat berbasis browser untuk JSON, YAML, XML, HTML, TOML, CSV, dan TSV. Mesin Zig dikompilasi ke WebAssembly dan berjalan sepenuhnya di browser: memvalidasi dengan parser sungguhan, memformat ulang indentasi dokumen tanpa menulis ulang isinya, serta mempertahankan komentar, anchor, CDATA, tanda kutip, dan presisi numerik. Proyek ini mencakup tiga implementasi — Go, Rust, dan Zig — dengan versi sebelumnya diarsipkan untuk perbandingan.",
+        "text": "Auto-Linter memeriksa dan memformat JSON, YAML, XML, HTML, TOML, CSV, dan TSV di browser. Mesin Zig dikompilasi ke WebAssembly, mengurai dengan tata bahasa asli, mengulang indentasi dokumen, dan menjaga komentar, anchor, CDATA, quoting, dan presisi numerik tetap utuh. Mesin saat ini adalah implementasi ketiga; versi Go dan Rust sebelumnya diarsipkan untuk perbandingan.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Mesin Lepas Landas",
-        "text": "SaaS yang memperkirakan konstruksi dibangun berdasarkan alur kerja kontraktor yang mahal dan rawan kesalahan. Produk React + Express menyerap data CSV dan Excel, memetakan kolom yang tidak konsisten ke dalam model domain yang dapat digunakan, menghitung volume penggalian parit dan pekerjaan tanah, melacak tenaga kerja dan markup, dan menghasilkan proposal PDF dan Word yang siap untuk klien. Ini adalah rekayasa siklus hidup produk yang lengkap: penguraian data, aturan penghitungan, alur kerja operator yang disempurnakan, dan hasil yang membantu bisnis beralih dari masukan mentah ke tawaran.",
+        "text": "SaaS estimasi konstruksi untuk penawaran penggalian parit dan pekerjaan tanah. Aplikasi React dan Express mengimpor takeoff CSV dan Excel, memetakan kolom yang tidak konsisten ke satu model internal, menghitung volume penggalian, melacak tenaga kerja dan markup, dan mengekspor penawaran sebagai proposal PDF atau Word. Kontraktor dapat pergi dari spreadsheet takeoff mentah ke dokumen penawaran dalam satu sesi.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Pembuat JSON Minecraft",
-        "text": "Generator JSON ringan yang dibangun dengan sumber daya & paket data Python untuk Minecraft. Proyek ini digunakan untuk menghasilkan file JSON untuk mod Minecraft, termasuk item khusus, blok, dan entitas. Sangat berguna tidak hanya untuk membuat paket data khusus, tetapi juga untuk mod melalui fitur peralihan nama mod.",
+        "text": "Skrip Python yang menulis file JSON untuk paket sumber dan data Minecraft: item, blok, dan entitas kustom. Tombol pengali nama mod mengalihkan output antara namespace datapack dan namespace mod.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Pengalaman Pendidikan Saya",
-        "text": "Di samping proyek pribadi saya, saya juga memperoleh banyak keterampilan dari pengalaman pendidikan. Klik di sini untuk melihat profil LinkedIn saya untuk informasi lebih lanjut.",
+        "text": "Tugas kuliah dan program mahasiswa di balik beberapa proyek di situs ini. Profil LinkedIn saya memiliki sekolah, program, dan tanggal.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Pengalaman Profesional Saya",
-        "text": "Pengalaman teknik profesional selama enam tahun lebih di tim produk, platform bisnis, dan perangkat lunak yang berhubungan dengan pelanggan. Pekerjaan saya mencakup membangun lapisan aplikasi yang dapat dipelihara, berkolaborasi lintas disiplin pengiriman, dan membuat keputusan teknis dengan siklus hidup produk, operasional risiko, dan kepemilikan jangka panjang.",
+        "text": "Lebih dari enam tahun sebagai insinyur perangkat lunak profesional, sebagian besar di tim produk dan platform bisnis internal. Pekerjaan berkisar dari kode aplikasi hingga arsitektur dan keputusan pengiriman; LinkedIn memiliki riwayat pekerjaan lengkap.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Situs Portofolio Patrick Goodwin",
-        "text": "Portofolio React yang berorientasi pada produksi yang memperlakukan aksesibilitas dan jangkauan global sebagai persyaratan teknik. Ini mencakup saluran terjemahan yang dapat dikelola untuk 100+ bahasa, alat interaktif yang didukung oleh WebAssembly, pola UI yang responsif dan dapat diakses, serta arsitektur proyek dirancang untuk tumbuh seiring dengan dikirimkannya pekerjaan baru.",
+        "text": "Sumber untuk situs ini. React di Vite, diterapkan ke GitHub Pages, dengan file lokal untuk 100+ bahasa yang dihasilkan dari satu sumber bahasa Inggris. Halaman alat menjalankan modul WebAssembly yang dikompilasi dari Zig dan Rust: pemeriksa kode, mesin catur, penerjemah bahasa Tiger, dan lainnya.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Pustaka skrip",
-        "text": "Pustaka skrip otomasi terpadu dengan satu halaman per bahasa: VBA untuk spreadsheet Excel, Lua untuk perkakas ringan, PowerShell untuk administrasi Windows, Python untuk pekerjaan data sehari-hari, dan Ruby untuk eksperimen skrip. Setiap skrip ditulis agar dapat digunakan ulang, sehingga koleksi ini dipelihara sebagai satu proyek, bukan lima repositori yang tersebar.",
+        "text": "Satu halaman skrip otomatisasi per bahasa: VBA untuk Excel, Lua untuk alat ringan, PowerShell untuk administrasi Windows, Python untuk pekerjaan data, dan Ruby untuk skrip. Skrip tinggal di satu repositori dengan struktur konsisten sehingga tugas dapat dicari berdasarkan bahasa.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Konfigurasi Neovim Patrick",
-        "text": "Konfigurasi Neovim pribadi saya. Proyek ini digunakan untuk mengonfigurasi Neovim sesuai keinginan saya, termasuk pengikatan tombol khusus, tema, dan plugin. Proyek ini digunakan untuk membuat Neovim lebih ramah pengguna dan efisien untuk penggunaan pribadi saya.",
+        "text": "Konfigurasi Neovim saya: keybindings, colorschemes, dan plugin yang saya gunakan sehari-hari.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Generator Peta Patrick",
-        "text": "Alat pelaporan geospasial Python yang dibuat dengan GeoPandas dan Matplotlib untuk menghasilkan peta wilayah dan negara bagian AS. Ini mengubah data geografis menjadi artefak analisis yang dapat dibaca, menunjukkan pola pikir saluran data: memilih pustaka domain yang tepat, menormalkan masukan, dan menghasilkan keluaran yang mendukung keputusan yang jelas.",
+        "text": "Alat Python yang dibangun di atas GeoPandas dan Matplotlib yang menampilkan peta kabupaten dan negara bagian Amerika Serikat dari data tabel. Ini menormalisasi kolom input terlebih dahulu, lalu menggambarnya, sehingga kumpulan data baru hanya perlu memetakan kolomnya sekali.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "Pembangun Keterampilan PDF",
-        "text": "Alur kerja pembuatan dokumen yang dibuat dengan Python, Pdfkit, Jinja2, HTML, dan data JSON terstruktur. Ini memisahkan data yang dapat digunakan kembali dari templat presentasi untuk menghasilkan resume PDF yang disesuaikan secara konsisten, sebuah pola praktis untuk mengurangi pekerjaan manual dan membuat dokumen bisnis dapat diulang.",
+        "text": "Python, Pdfkit, Jinja2, dan berkas data JSON menghasilkan berkas PDF resume. Data dan template HTML terpisah, sehingga mengubah kata-kata atau tata letak tidak berarti mengetik ulang konten.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Proyek enkripsi Rijndael",
-        "text": "Kumpulan perbandingan {implementations} implementasi Rijndael pada varian 128-, 192-, dan 256-bit. Menerapkan ulang algoritme sensitif keamanan di berbagai bahasa adalah latihan disiplin dalam spesifikasi tepat, perilaku yang dapat diuji, dan batas portabilitas tingkat bahasa — semua naluri yang berguna untuk sistem yang menangani data sensitif.",
+        "text": "{implementations} implementasi Rijndael untuk ukuran kunci 128-, 192-, dan 256-bit. Setiap satu diperiksa terhadap vektor uji yang dipublikasikan, yang menunjukkan di mana integer atau penanganan byte suatu bahasa menjadi hambatan terhadap spesifikasi.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "Mod Minecraft Tertinggi",
-        "text": "Mod Minecraft yang menambahkan alat, baju besi, mob, blok, dimensi, dan banyak fitur kustom lainnya ke dalam game. Dibangun terutama dengan Java dan Kotlin, dengan dukungan untuk versi Minecraft 1.16 hingga 26.2.",
+        "text": "Mod Minecraft yang menambahkan alat, armor, mobs, blok, dan dimensi. Ditulis terutama dalam Java dan Kotlin, dengan build untuk Minecraft 1.16 hingga 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Permainan ular",
-        "text": "Mesin Ular yang halus dibangun dengan Rust dan Macroquad, dikompilasi ke WebAssembly, dan dirender melalui Canvas HTML5. Ia menggabungkan tick game deterministik 0,12 detik dengan gerakan interpolasi yang halus, fase game yang eksplisit, kontrol responsif, penanganan tabrakan dan status kemenangan, serta rangkaian pengujian terfokus yang mencakup aturan inti game.",
+        "text": "Game Snake yang dibangun di Rust dengan macroquad, dikompilasi ke WebAssembly, dan digambar pada kanvas HTML5. Tick game tetap pada 0,12 detik dengan gerakan diinterpolasi di antaranya; fase, tabrakan, dan status kemenangan eksplisit, dan tes mencakup aturan inti.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Permainan voxel bergaya Minecraft yang ditulis dalam Rust dengan wgpu dan dikompilasi ke WebAssembly, sehingga dapat dimainkan langsung di browser. Ini adalah build sandbox arcade: medan berblok dan dunia voxel yang digambar melalui pipeline grafis modern, ditulis dari nol di atas toolchain Rust, bukan di atas mesin permainan.",
+        "text": "Game voxel gaya Minecraft yang dibangun di Rust dengan wgpu dan dikompilasi ke WebAssembly, sehingga dapat dimainkan di browser. Ini adalah build sandbox arcade: terren blok dan dunia voxel yang digambar melalui pipeline grafik modern, ditulis langsung pada toolchain Rust tanpa mesin game di bawahnya.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Bahasa Pemrograman Harimau",
-        "text": "Bahasa pemrograman khusus dan interpreter dalam Rust untuk menelusuri desain runtime, perilaku eksekusi, dan kompromi performa. Interpreter Go asli tetap tersedia sebagai implementasi lama. Mengompilasinya ke WebAssembly dan mengintegrasikannya ke portofolio menciptakan permukaan produk nyata yang dapat diperiksa untuk rekayasa sistem, alih-alih membiarkan pekerjaan sebagai eksperimen repositori saja.",
+        "text": "Bahasa pemrograman kustom dan interpreter yang ditulis di Rust, mengeksplorasi desain runtime bahasa, perilaku eksekusi, dan kompromi performa. Interpreter Go asli masih tersedia sebagai implementasi warisan. Kompilasi interpreter ke WebAssembly memasukkannya ke dalam portfolio sebagai halaman langsung di mana program dapat dijalankan.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Situs Web Pro Tiger Tailgating",
-        "text": "Situs web React yang dikirimkan untuk bisnis tailgating Clemson, SC. Pekerjaan ini menerjemahkan penawaran bisnis kecil ke dalam perjalanan pelanggan yang jelas dan kehadiran web yang dapat diandalkan, menerapkan pemikiran produk untuk membantu organisasi nyata mengubah minat menjadi pertanyaan dan pendapatan.",
+        "text": "Situs React yang dibangun untuk bisnis tailgating di Clemson, SC. Situs ini menata menu dan layanan serta memberikan cara bagi pengunjung untuk meminta penawaran.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Proyek Mesin Turing",
-        "text": "Keluarga {implementations} implementasi Mesin Turing. Digunakan untuk mendemonstrasikan keturingan lengkap berbagai bahasa pemrograman untuk keperluan penelitian, terutama untuk bahasa pemrograman Tiger.",
+        "text": "{implementations} implementasi Mesin Turing di berbagai bahasa. Mereka menguji kelengkapan Turing untuk setiap bahasa dan adalah program referensi untuk Bahasa Pemrograman Tiger.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 adalah proyek reklamasi: yang dimulai sebagai permainan CPSC 4160 setengah jadi di kuliah — ambil gulungan tisu toilet terakhir dan capai kasir sebelum kuman menghabiskan tenagamu — telah dibangun ulang dari nol sebagai mesin C++20 modern di atas SDL2 dan dikompilasi ke WebAssembly. Ini menghadirkan sepuluh lorong yang meningkat kesulitannya dengan AI kuman yang berpatroli dan mengejar, pickup, partikel, dan kontrol sentuh, tanpa jalan pintas prototipe asli."
+        "text": "Reclaim 4160 adalah proyek pengambilan kembali: yang dimulai sebagai game CPSC 4160 yang belum selesai di kampus (ambil gulir kertas toilet terakhir dan mencapai kasir sebelum kuman mengalahkan Anda) telah dibangun ulang sebagai mesin C++20 pada SDL2 dan dikompilasi ke WebAssembly. Ini menghadirkan sepuluh lorong yang semakin sulit dengan AI kuman yang berpatroli dan mengejar, item, partikel, dan kontrol sentuh."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Mesin pencocokan limit order book yang deterministik dan dapat diputar ulang. Mesinnya sendiri adalah Ruby murni tanpa Rails, dilayani oleh Rails 8 di atas satu berkas SQLite. Setiap perintah ditambahkan ke write-ahead log sebelum mesin melihatnya, sehingga setiap keadaan buku sebelumnya hanya satu lipatan jauhnya, dan pemutaran ulang dibuktikan setia dengan membandingkan sidik jari yang direkam saat pasar berjalan langsung. Prioritas harga-waktu, GTC/IOC/FOK, amandemen yang mempertahankan atau kehilangan posisi antrean, dan pencegahan perdagangan diri diverifikasi oleh empat belas invarian setelah setiap perintah dalam suite fuzz berbenih. Browser menerima tangga sepuluh hertz melalui Action Cable, sementara perintah naik melalui HTTP.",
+        "text": "Mesin pencocokan buku pesanan batas yang deterministik dan dapat diulang. Mesin ini murni Ruby tanpa Rails di dalamnya; Rails 8 melayani melalui satu berkas SQLite. Setiap perintah ditambahkan ke log tulisan di depan sebelum mesin melihatnya, sehingga setiap status buku di masa lalu adalah satu operasi lipatan jauh, dan pemutaran diperiksa terhadap sidik jari yang direkam saat pasar aktif. Belas invariabel berjalan setelah setiap perintah dalam suite fuzz yang di-seed, meliputi prioritas harga-waktu, GTC/IOC/FOK, pengubahan yang mempertahankan atau kehilangan posisi antrian, dan pencegahan perdagangan sendiri. Browser menerima papan harga 10 Hz melalui Action Cable; perintah dikirim melalui HTTP.",
         "title": "Mesin pencocokan PIT"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Hubungi saya",
     "header": "Informasi Kontak",
     "email": "pattygsocials@gmail.com",
-    "description": "Saya menanggapi pertanyaan dari email dan pesan LinkedIn. Saya juga akan menelepon kembali jika nomor saya diberikan melalui resume atau lainnya, meskipun saya lebih memilih merahasiakan nomor telepon saya."
+    "description": "Saya menjawab email dan pesan LinkedIn. Jika Anda memiliki nomor saya, saya akan menelpon kembali; saya lebih suka tidak mempostingnya di sini."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter adalah alat kualitas data berbasis browser yang memvalidasi dan memformat JSON, YAML, XML, HTML, TOML, CSV, dan TSV dengan mesin Zig yang dikompilasi ke WebAssembly. Penguraian tetap dekat dengan pengguna untuk umpan balik cepat dan privat, sementara aturan sintaksis sungguhan ditegakkan pada batas data. Ini mempertahankan teks penulis, menolak masukan cacat, dan menunjukkan bagaimana satu modul WebAssembly kecil dapat menopang alur kerja pengembang yang andal.",
+    "description": "Auto-Linter memvalidasi dan memformat JSON, YAML, XML, HTML, TOML, CSV, dan TSV dengan mesin Zig yang dikompilasi ke WebAssembly. Parsing berjalan di tab, sehingga tidak ada yang diunggah dan input yang rusak ditolak berdasarkan tata bahasa sebenarnya. Pemformatan mengulang indentasi dokumen dan membiarkan komentar, kutipan, dan nilai angka sebagaimana ditulis.",
     "more_info1": "Untuk informasi lebih lanjut, lihat README di",
     "more_info2": "Repositori Auto-Linter.",
     "format_as": "Format Sebagai:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Bahasa Harimau",
-    "description": "Tiger adalah bahasa pemrograman khusus kelas produksi dan interpreter Rust yang dibangun untuk performa. Mesin bytecode terkompilasi dan interpreter referensi penelusuran pohon tetap sinkron pada korpus tolok ukur 44 program, dan protokol in-process pendampingnya menjaga runtime setara atau melampaui CPython pada setiap bagian yang diuji, dengan performa yang bersaing langsung dengan Python dan Ruby untuk skrip sehari-hari. Interpreter Go asli tetap tersedia sebagai implementasi lama. Mengompilasi interpreter ke WebAssembly mengubah pekerjaan sistem ini menjadi produk interaktif berbasis browser: pengguna dapat menjalankan program secara langsung sementara runtime tetap portabel dan terisolasi dari aplikasi host.",
+    "description": "Tiger adalah bahasa pemrograman kustom dengan interpreter Rust. Mesin bytecode dan interpreter referensi yang melintasi pohon diperiksa satu sama lain pada korpus benchmark 44 program, dan protokol dalam proses menjaga runtime sama dengan atau di depan CPython pada setiap bagian yang dibenchmark. Interpreter Go asli masih tersedia sebagai implementasi warisan. Interpreter dikompilasi ke WebAssembly sehingga program berjalan di halaman ini.",
     "more_info1": "Untuk informasi lebih lanjut, lihat README di",
     "more_info2": "Repositori GitHub Bahasa Pemrograman Tiger.",
     "select_engine": "Pilih Mesin:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Insinyur full-stack senior dengan pengalaman lebih dari 6 tahun merancang produk SaaS, sistem produksi, dan perangkat lunak yang menghasilkan pendapatan."
+    "description": "Insinyur full-stack senior dengan 6+ tahun pengalaman membangun produk SaaS dan sistem web produksi."
   },
   "copy": {
     "text": "Menyalin",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Penerjemah Portofolio",
-    "description": "Temukan bagaimana portofolio saya dapat diakses oleh pengunjung dari seluruh dunia dengan dukungan lebih dari 100 bahasa.",
+    "description": "Bagaimana situs ini diterjemahkan, dan bahasa serta negara yang dicakupinya.",
     "global_accessibility": {
-      "title": "Aksesibilitas Global",
-      "description": "Portofolio saya tersedia dalam lebih dari {count} bahasa, sehingga dapat diakses oleh pengunjung dari seluruh dunia. Pendekatan multibahasa ini menunjukkan komitmen saya terhadap inklusivitas dan jangkauan global dalam pengembangan perangkat lunak.",
+      "title": "Cakupan bahasa",
+      "description": "Portfolio ini tersedia dalam {count}+ bahasa. Setiap locale berada dalam file JSON sendiri yang dihasilkan dari satu sumber bahasa Inggris, dan pemilih bahasa menyimpan pilihan Anda dalam URL.",
       "stats": {
         "languages_supported": "Bahasa yang Didukung",
         "countries_represented": "Negara-negara yang Diwakili",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Terjemahan Waktu Nyata:",
-          "description": "Beralih bahasa secara instan dengan pemilih bahasa"
+          "description": "Pemilih bahasa mengganti string tanpa memuat ulang halaman"
         },
         {
           "title": "Bahasa berbasis URL:",
-          "description": "Preferensi bahasa dipertahankan di URL"
+          "description": "Pilihan Anda disimpan dalam URL sehingga tautan membuka dalam bahasa yang sama"
         },
         {
           "title": "Dukungan Skrip Asli:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Sensitivitas Budaya:",
-          "description": "Penerjemahan mempertimbangkan konteks budaya, bukan hanya makna literal"
+          "description": "Terjemahan ditulis untuk locale, bukan kata per kata dari bahasa Inggris"
         },
         {
           "title": "SEO Dioptimalkan:",
-          "description": "Setiap varian bahasa dioptimalkan untuk mesin pencari"
+          "description": "Setiap varian bahasa memiliki metadata sendiri untuk mesin pencari"
         }
       ]
     },

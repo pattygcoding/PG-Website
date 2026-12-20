@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "chemielaboratorium-simulasie / WASM",
     "rustcraft_description": "Minecraft-styl voxel-speletjie / Rust & wgpu",
-    "suprememc_description": "Minecraft-mod-vertoning / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "chess_engine": "Skaak-enjin",
     "chess_engine_description": "bitboard-enjin / WASM en worker",
     "framework_trees": "Raamwerk-bome",
@@ -43,20 +43,20 @@
     "title": "Senior Full-Stack Ingenieur | Produk & Stelsels",
     "animated": {
       "first": "Senior Full-Stack Ingenieur",
-      "second": "Stelsel- en argitektuurbouer",
+      "second": "Achter-end & Stelselingenieur",
       "third": "SaaS-produkingenieur",
-      "fourth": "Betroubare sagteware, besigheidsuitkomste"
+      "fourth": "Produksiesoftware-ingenieur"
     },
-    "footer": "Webwerf is nou vertaal en beskikbaar in meer as 100 tale!",
-    "descriptionA": "Senior volstapel-ingenieur met 6+ jaar ondervinding om produkte van dubbelsinnige vereistes tot betroubare produksiestelsels te neem. Ek ontwerp die argitektuur agter React-, Angular-, .NET-, Node.js-, Java-, C#-, Go- en SQL-toepassings: duidelike diensgrense, duursame datamodelle, veilige toegangspatrone, en afleweringspaaie spanne kan met selfvertroue werk.",
-    "descriptionB": "My werk verbind ingenieursbesluite met besigheidsuitkomste. Van 'n konstruksie-skattende SaaS wat sigbladdata in kliëntgereed voorstelle verander tot inkomstegenererende webplatforms, bou ek sagteware rondom die werkvloei, risiko en meetbare waarde wat saak maak vir die mense wat dit gebruik.",
+    "footer": "Hierdie webwerf is beskikbaar in 100+ tale.",
+    "descriptionA": "Senior full-stack-ingenieur met 6+ jaar ervaring in die ontwikkeling van produksie-webtoepassings en die stelsels agter hulle. Die meeste van my werk is in React, Angular, .NET, Node.js, Java, C#, Go, en SQL: diensgrense, datamodelle, autentisering en toegangskontrole, en die uitrolle en toetse wat hulle laat loop.",
+    "descriptionB": "Een voorbeeld is 'n konstruksiekostraming-SaaS wat spreadsheetdata omskakel na klantgeregte voorstelle. Die moeilike dele is om onkonsekante kolomme te koppel, die berekeningsreëls korrek te hou, en 'n PDF te produseer wat 'n aannemer aan 'n kliënt kan stuur. Ek bouw om die werksvloei wat vervang word en wat gebeur wanneer die syfers verkeerd is.",
     "portfolio_button": "My Portefeulje",
     "contact_button": "Kontak My",
     "about_button": "Oor My",
     "atlas": {
-      "invitation_kicker": "'n Ander perspektief op die werk",
-      "invitation": "Verken die ingenieursatlas",
-      "kicker": "Volledige portefeulje / verbinde denke",
+      "invitation_kicker": "Hoe die werk verbind",
+      "invitation": "Oop die ingenieursatlas",
+      "kicker": "Alle prosjekte / gedeelde tegnologieë",
       "title": "Ingenieursatlas",
       "projects": "Projekte",
       "technologies": "Tegnologieë",
@@ -102,12 +102,12 @@
       "no_results": "Geen ooreenstemmende projekte nie",
       "no_selection": "Geen projek gekies nie.",
       "reset": "Maak filters skoon",
-      "engineering_lens": "Ingenieurs-perspektief",
+      "engineering_lens": "Tegniese noot",
       "connected_work": "Verbinde werk",
       "open_live": "Maak lewendige projek oop",
       "open_project": "Verken projek",
-      "footer": "Verskillende domeine. Een verbinde ingenieurs-praktyk.",
-      "contact": "Kom ons bou wat volgende kom",
+      "footer": "Elke prosjek, gekoppel deur die gereedskap wat dit deel.",
+      "contact": "Neem kontak op",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -131,50 +131,50 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Inkonsekwente sigblaaie in. Konstruksiebegrotings en kliëntgereed voorstelle uit. 'n SaaS-produk wat rondom die kontrakteur se werklike werksvloei gebou is.",
-          "lens": "Buigsame invoere benodig 'n streng interne model: om meer formate te aanvaar mag nie die berekeningsreëls verswak waarop 'n bod staatmaak nie."
+          "summary": "Laai 'n CSV- of Excel-afneem op en gee terug greufuitgravingsvolumes, arbeid en opslag, en 'n klantgeregte PDF- of Word-voorstel.",
+          "lens": "Invoere aanvaar verskeie spreadsheet-leggings, en die berekeningsreëls bly dieselfde vir elk van hulle. 'n Bod kan nie afhang van watter kolomme die ramingslêer toevallig gebruik het nie."
         },
         "inventory_register": {
-          "summary": "'n Angular- en Node.js-verkooppunt-werksvloei wat geverifieerde gebruikers, voorraadakkuraatheid en 'n skynbetalingsvloei verbind.",
-          "lens": "'n Register is meer as 'n betaalpunt-skerm. Rolle, voorraadveranderings en betalingstoestande benodig eksplisiete grense om die werksvloei aanspreeklik te hou."
+          "summary": "'n Angular- en Node.js-punt-of-verkoop-toepassing met inlog, rolgebaseerde toegang, voorraadvolging en 'n nagemaakte betalingsvloei.",
+          "lens": "Die afrekeningskerm is die klein deel. Rolle, voorraadveranderings en betalingstoestande elkeen het 'n duidelike grens in die datamodel nodig."
         },
         "grocery_app": {
-          "summary": "'n .NET 9 Blazor-toepassing met kontroleerder-, diens- en bewaarplek-grense, Entity Framework Core-persistensie en 'n omvattende toetsstel.",
-          "lens": "Skeiding verdien sy plek wanneer besigheidsreëls onafhanklik van die koppelvlak en persistensielaag getoets kan word."
+          "summary": "'n .NET 9 Blazor-toepassing opgedeel in kontrollers, dienste en reëlhouers, met Entity Framework Core-bewaring en toetse vir die sakereëls.",
+          "lens": "Die opdeling betaal dit uit wanneer sakereëls getoets kan word sonder om 'n databasis of 'n blaaier te begin."
         },
         "payrollobol": {
-          "summary": "GnuCOBOL-salarisverwerking ontmoet 'n SQLite-dubbeleinskrywing-grootboek en 'n Svelte-bedryfs-paneelbord.",
-          "lens": "Finansiële korrektheid begin met voorstelling: heelgetal-sent-rekenkunde en gebalanseerde grootboekinskrywings maak geldbeweging eksplisiet."
+          "summary": "GnuCOBOL-salarisverwerking skryf na 'n SQLite dubbel-invoer-hoofboek, met 'n Svelte-dashboard vir bedrywighede.",
+          "lens": "Geld word as heelgetal-sente stoor en elke boeking is 'n gebalanseerde joernaal-invoer, sodat totale ooreenstem sonder swaai-punt-afronding."
         },
         "interop": {
-          "summary": "'n Oorkruis-taal verwysing oor {languages} programmeertale en {patterns} uitvoeringspatrone, wat ondersoek wat by runtime-grense gebeur.",
-          "lens": "Die moeilike deel is die kontrak tussen runtimes: data-uitruil, prosedure-gedrag en herhalende uitvoering maak meer saak as sintaks."
+          "summary": "'n Taaloverskyddende verwysing wat {languages} programmeertale en {patterns} uitvoerpatrone dek, met uitvoerbare voorbeelden van een runtime wat 'n ander roep.",
+          "lens": "Die kontrak tussen runtimes is die deel wat breek: hoe data die grens oorskry, hoe prosesse begin en eindig, en of dieselfde invoer tweemaal dieselfde uitvoer gee."
         },
         "formatter": {
           "summary": "'n Linter en formateerder vir WebAssembly geskryf in Zig vir JSON, YAML, XML, HTML, TOML, CSV en TSV. Validering en formatering loop plaaslik in die blaaier.",
-          "lens": "Formatering is 'n vertrouenskwessie: ontleed met 'n egte grammatika, bewaar die skrywer se teks en hou die data by die kliënt."
+          "lens": "'n Formatter moet met 'n regte grammatika parse, kommentaar en aanhalingstekens bewaar, en die dokument nooit na enige plek stuur nie."
         },
         "portfolio_website": {
-          "summary": "Die webwerf waarin jy is: 'n React-portefeulje met 100+ tale, toeganklike interaksies en werkende WebAssembly-gereedskap.",
-          "lens": "'n Statiese ontplooiing hoef nie 'n statiese ervaring te beteken nie. Ryk interaksies kan op die kliënt leef sonder 'n toepassingsbediener."
+          "summary": "Die webtuiste wat jy nou lees: React, streekbestande vir 100+ tale gegenereer uit een Engelse bron, en WebAssembly-hulpmiddels wat in die blaaier loop.",
+          "lens": "GitHub Pages dien net statiese lêers. Die kompileerder, skakelmotor en linter loop nog steeds omdat elk een na WebAssembly gekompileer is."
         },
         "biblioteca": {
           "summary": "'n Python-lokalisering-lyn wat 'n enkele gestruktureerde inhoudsbron omskep in 'n portefeulje wat in 100+ tale beskikbaar is.",
-          "lens": "Wêreldwyd bereik is net so 'n data-onderhoudsprobleem as 'n vertalingsprobleem. Een bron van waarheid hou inhoudveranderings hanteerbaar."
+          "lens": "Een en_us.json-lêer dryf elke streek. 'n Engelse tekenreeks verander moet nie beteken dat 100 lêers met die hand gewysig word nie."
         }
       }
     },
     "featured": {
       "kicker": "Uitgesoekte Projekte",
       "title": "Geselekteerde Werk",
-      "description": "Projekte wat die beste wys hoe ek ambisieuse idees in netjiese, werkende sagteware omskep.",
-      "view_project": "Bekyk Projek",
-      "open_project": "Maak Lewendige Projek Oop",
-      "view_all": "Verken die volle portefeulje",
+      "description": "'n Paar projekte waarna ek eerst sal verwys. Elke een skakel na 'n lopende weergawe of die bron.",
+      "view_project": "Bekyk projek",
+      "open_project": "Oop lewendige webtuiste",
+      "view_all": "Sien alle projekte",
       "badges": {
         "saas": "SaaS",
         "full_website": "Volle Webwerf",
-        "available_here": "Beskikbaar Hier",
+        "available_here": "Loop hier",
         "minecraft_mod": "Minecraft-mod"
       }
     }
@@ -183,7 +183,7 @@
     "title": "Oor My",
     "personal_summary": {
       "title": "Persoonlike Opsomming",
-      "text": "Ek is 'n senior volstapel-ingenieur gebaseer in Orlando, FL, wat die pad van produkprobleem tot produksie-uitkoms besit. Ek maak tegnologiekeuses in diens van die stelsel: .NET en Entity Framework Core wanneer 'n sterk gestruktureerde domein en toetsbare volharding saak maak; Hoekig of reageer wanneer kompleks werkvloeie benodig 'n onderhoubare koppelvlak; Node.js of Go wanneer 'n API, integrasie of hoëprestasie-nutsding 'n gefokusde looptyd benodig. Oor SaaS-produkte, interne werkvloeie en klantgerigte platforms lei ek met eksplisiete afwykings, veilige en veerkragtige ontwerp, outomatiese toetsing en afleweringspraktyke wat help spanne om waardevolle sagteware te stuur sonder om operasionele skuld agter te laat."
+      "text": "Ek is 'n senior volstak-ingenieur in Orlando, FL. Ek werk vanaf die produkprobleem deur tot die geïmplementeerde stelsel. By .NET-projekte gebruik ek Entity Framework Core, 'n gestruktureerde domeinmodel, en toetse om die sake-regels. As die voor-end Angular of React is, is dit omdat die werksvloei kompleks genoeg is om een te benodig. Node.js of Go kom gewoonlik voor wanneer 'n API of 'n prestasiesensitiewe hulpmiddel sy eie runtime benodig. Ek het aan SaaS-produkte, interne werksvloei-hulpmiddels en klantgerigte platforms gewerk. Ek verkies uitdruklike ruilafwegings en toetse wat voor die uitrol loop."
     },
     "professional_experience": {
       "title": "Professionele ondervinding",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "Ek lei end-tot-end produklewering: vertaal besigheidswerkvloei na stelselgrense, datamodelle, API's en koppelvlakke, en dra dan die werk deur toetsing, ontplooiing, en herhaling. Die doel is sagteware wat 'n span kan ontwikkel en bedryf, nie 'n versameling ontkoppelde skerms nie."
+          "text": "Ek neem 'n werksvloei vanaf vereistes na 'n lopende stelsel: dienstegrense, datamodelle, APIs, en die vlak, dan toetse, uitrol, en die volgende ronde veranderinge. Die uitvoer is een toepassing wat 'n span kan voortdurend wysig, met skerms wat aan die data agter hulle gekoppel is."
         },
         {
           "title": "Produk- en platformargitektuur",
-          "text": "Ek kies platforms en patrone gebaseer op die probleem: gelaagde .NET-dienste vir besigheidsdomeine, komponentgedrewe Angular- of React-toepassings vir komplekse bedrywighede, relasioneel datamodelle vir verantwoordbare werkvloeie, en integrasies wat ontwerp is met mislukkingsmodusse, toegangsbeheer en instandhouding in gedagte."
+          "text": "Platformkeuses kom voort uit die probleem. Gelaagde .NET-dienste wanneer die domein gestruktureerd is; komponent-gedrewe Angular of React wanneer die werksvloei kompleks is; relasionele modelle waar die data moet versoen; integrasies wat rekening hou met falings, toegangbeheer, en wie dit die volgende jaar instandhou."
         },
         {
           "title": "Produksie-gereed aflewering",
-          "text": "Ek bou met die realiteite na bekendstelling in die oog: geheime wat buite bronbeheer gehou word, eksplisiete databasismigrasiepaaie, rolgebaseerde magtiging, validering by stelselgrense, outomatiese toetse, CI/CD-bewustheid en praktiese waarneembaarheid. Dit is die besonderhede wat 'n prototipe in betroubare sagteware verander."
+          "text": "Die werk na die lansering is deel van die bou: geheime buite bronbeheer, 'n migrasiepad vir die databasis, rolgebaseerde magtiging, validasie by stelselgrense, en logboeke en metrieke wat die eerste vraag tydens 'n insident beantwoord. Daardie lys is wat 'n prototype van 'n dienst skei."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteek JSON",
-        "text": "'n Python-gebaseerde lokaliseringspyplyn wat een gestruktureerde inhoudsbron in 'n wêreldwyd toeganklike portefeulje verander. Dit hanteer vertaaldata as 'n onderhoubare stelsel eerder as handmatig gedupliseerde bladsykopie, wat die werf in staat stel om oor 100+ tale te skaal en globale bereik 'n operasionele vermoë in plaas van 'n eenmalige funksie.",
+        "text": "'n Python-pyplyn wat een gestruktureerde Engelse bron lees en die streekbestande vir 100+ tale produseer. Een sleutel wat in Engels bygevoeg word, word 'n sleutel wat elke streek kan invul, sodat die webtuiste skaal sonder om bladskopie te duplicateer.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Koppel vier",
-        "text": "'n Massiewe familie van {implementations} implementasies van die Connect Four-speletjie. Die projek strek oor {languages} programmeertale, insluitend Java, C++, Python en JavaScript, tesame met {frameworks} verskillende raamwerke, biblioteke, runtimes en databasisse, van React, Angular en Blazor tot Django, Spring Boot, Phoenix, PostgreSQL en verder.",
+        "text": "{implementations} Connect Four-implementasies oor {languages} programmeertale en {frameworks} raamwerke, runtimes, en databasisse. Die stel sluit Java, C++, Python, en JavaScript-bouinsels in, met voor-einde van React, Angular, en Blazor en agter-einde van Django, Spring Boot, en Phoenix. Elke een implementeer dieselfde reëls sodat die stapels vergelyk kan word.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Kruideniersware App",
-        "text": "'n Volstapel .NET 9 Blazor Server-toepassing wat doelbewuste backend-argitektuur vir 'n besigheidswerkvloei demonstreer. Die beheerder/diens/bewaarplekverdeling hou toepassingreëls, datatoegang en aanbieding onafhanklik toetsbaar; Entiteitsraamwerkkern bied duursame volharding; en die omvattende toetsreeks beskerm gedrag soos die produk ontwikkel.",
+        "text": "'n .NET 9 Blazor Server-toepassing vir 'n boordbestelling-werksvloei, opgedeel in kontroleerders, dienste, en reëlhouers. Sake-regels lewe in die dienstelaag, Entity Framework Core hanteer volharding, en toetse dek die reëls direk.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Interoperatiewe projek",
-        "text": "'n Kruistaal-interoperabiliteitsverwysing wat oor {languages} programmeertale en {patterns} uitvoeringspatrone strek. Die projek ondersoek die grens waar stelsels dikwels broos word: proseskontrakte, data-uitruiling, looptydgedrag en herhaalbare integrasiepaaie. Dit weerspieël die stelseldenke wat nodig is wanneer 'n produk groter is as 'n enkele stapel.",
+        "text": "'n Taaloverskyddende verwysing wat {languages} programmeertale en {patterns} uitvoerpatrone dek. Elke voorbeeld wys een taal wat 'n ander roep: prosesekontrakte, data-uitruil, en wat die runtime met elk doen. Daardie grense is waar die meeste integrasieprobleme voorkom, sodat elke patroon 'n uitvoerbare geval het.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Inventarisregister",
-        "text": "'n Volstapel-POS- en voorraadwerkvloei gebou met Angular 17+ en Node.js. Dit modelleer die operasionele bekommernisse van 'n B2B-stelsel: geverifieerde gebruikers, rolgebaseerde toegangsbeheer, voorraadakkuraatheid en 'n skynbetalingsvloei. Die projek is ontwerp rondom die werklike werk wat 'n registerspan verrig, nie net 'n katalogus van raamwerkkenmerke nie.",
+        "text": "'n Angular 17+ en Node.js verkoop-terplekke-en-voorraad-app. Dit dek aanmelding, rolgebaseerde toegangbeheer, voorraad-aanpassings, en 'n nagemaakte betalingsvloei. Die skerms volg 'n kassaskif: teken in, 'n bestelling opneem, betaling aanvaar, voorraad opdateer.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "'n Plaaslike salarisverwerkingsstelsel gebou met GnuCOBOL, 'n SQLite-dubbeleinskrywing-grootboek en 'n Svelte-bedryfs-paneelbord. Dit gebruik heelgetal-sent-wiskunde, bondel salarisverwerking en 'n terugkoppelings-paneelbord om finansiële werksvloei eksplisiet, toetsbaar en operasioneel aanspreeklik te maak.",
+        "text": "'n Plaaslike salarisstelsel gebou met GnuCOBOL, 'n SQLite dubbel-invoer grootboek, en 'n Svelte bedryfsdashboard. Salarisstappe gebruik integer-gesentreerde wiskunde en boek gebalanseerde joernaalinsiorings, en die dashboard lees van 'n loopback-netse server.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter is 'n blaaier-gebaseerde linter en formatterer vir JSON, YAML, XML, HTML, TOML, CSV en TSV. Die Zig-enjin word saamgestel na WebAssembly en loop geheel en al in die blaaier: dit bekragtig met regte ontleders, herinkeep dokumente sonder om hul inhoud te herskryf, en behou opmerkings, ankers, CDATA, aanhalings en numeriese akkuraatheid. Die projek strek oor drie implementerings - Go, Rust en Zig - met die vroeëre weergawes wat vir vergelyking geargiveer is.",
+        "text": "Auto-Linter lint en formateer JSON, YAML, XML, HTML, TOML, CSV, en TSV in die blaaier. Die Zig enjin kompileer na WebAssembly, parse met 'n regte grammatika, her-indenteer dokumente, en hou kommenta, ankers, CDATA, aanhalingstekens, en numeriese presiesie intact. Die huidige enjin is die derde implementasie; die vroeëre Go en Rust weergawes is in argief gestel vir vergelyking.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Opstyg-enjin",
-        "text": "'n Konstruksie wat SaaS skat, gebou rondom 'n duur, foutgevoelige kontrakteur-werkvloei. Die React + Express-produk neem CSV- en Excel-data in, karteer inkonsekwente kolomme in 'n bruikbare domeinmodel, bereken slootuitgrawings en grondwerkvolumes, spoor arbeid en markup, en produseer kliënt-gereed PDF- en Word-voorstelle. Dit is volledige produklewensiklusingenieurswese: data-ontleding, berekeningsreëls, 'n gepoleerde operateur-werkvloei, en aflewerbares wat 'n besigheid help om van rou insette na 'n bod te beweeg.",
+        "text": "'n Konstruksie-kostraming SaaS vir uitgraving en grondwerk biedings. Die React en Express app invoer CSV en Excel takeoffs, map onoreënstemmige kolomme in een interne model, bereken uitgraving volumes, spoor arbeid en opslag, en eksporteer die bieding as 'n PDF of Word voorstel. 'n Kontrakteur kan van 'n ruwe takeoff spreadsheet na 'n biedingsdokument in een sessie gaan.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON Generator",
-        "text": "Liggewig JSON-generator wat in Python ingebou is vir Minecraft-hulpbron- en datapakkette. Hierdie projek word gebruik om JSON-lêers vir Minecraft-mods te genereer, insluitend pasgemaakte items, blokke en entiteite. Baie nuttig om nie net pasgemaakte datapakkette te skep nie, maar ook vir modusse via die mod-naamwisselfunksie.",
+        "text": "'n Python skript wat die JSON lêers skryf vir Minecraft hulpbron en data pakke: aangepaste items, blokke, en entiteite. 'n Mod-naam skakelaar skakel die output tussen 'n datapack naamruimte en 'n mod naamruimte.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "My opvoedkundige ervaring",
-        "text": "Benewens my persoonlike projekte het ek ook talle vaardighede uit opvoedkundige ervaring opgedoen. Klik hier om my LinkedIn-profiel te sien vir meer inligting.",
+        "text": "Kursuswerk en studente programme agter sommige van die projekte op hierdie webtuiste. My LinkedIn profiel het die skole, programme, en datums.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "My professionele ervaring",
-        "text": "Ses-plus jaar se professionele ingenieurservaring oor produkspanne, besigheidsplatforms en kliëntgerigte sagteware. My werk het ingesluit die bou van onderhoubare toepassingslae, samewerking oor afleweringsdissiplines heen, en die neem van tegniese besluite met die produklewensiklus, operasioneel risiko, en langtermyn eienaarskap in die oog.",
+        "text": "Ses-plus jaar as 'n professionele sagtewering ingenieur, meestal op produkspanne en interne sake platforms. Die werk strek van toepassing kode na argitektuur en leweringsbesluite; LinkedIn het die volledige werkgeskiedenis.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Patrick Goodwin Portefeulje webwerf",
-        "text": "'n Produksiegerigte React-portefeulje wat toeganklikheid en globale reikwydte as ingenieursvereistes hanteer. Dit bevat 'n onderhoubare vertaalpyplyn vir 100+ tale, interaktiewe nutsgoed gerugsteun deur WebAssembly, responsiewe en toeganklike UI-patrone, en 'n projekargitektuur ontwerp om te groei soos nuwe werk verskeep word.",
+        "text": "Die bron vir hierdie webtuiste. React op Vite, uitgerol na GitHub Pages, met streek lêers vir 100+ tale gegenereer van een Engelse bron. Die gereedskap blaaie loop WebAssembly modules gekompileer uit Zig en Rust: 'n linter, 'n skakspel enjin, 'n Tiger taal interpreter, en ander.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Skrip-biblioteek",
-        "text": "'n Gekonsolideerde biblioteek van outomatiseringsskrifte, met een bladsy per taal: VBA vir Excel-sigblaaie, Lua vir liggewiggereedskap, PowerShell vir Windows-administrasie, Python vir alledaagse datawerk, en Ruby vir script-eksperimente. Elke skrif is geskryf om hergebruik te word, so die versameling word in stand gehou as een projek in plaas van vyf verspreide bewaarplekke.",
+        "text": "Een blad van outomasie skrifte per taal: VBA vir Excel, Lua vir liggewig gereedskap, PowerShell vir Windows administrasie, Python vir data werk, en Ruby vir skrifwerk. Die skrifte bly in een repo met konsekwente struktuur sodra 'n taak deur taal opgesoek kan word.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick se Neovim Config",
-        "text": "My persoonlike Neovim-konfigurasie. Hierdie projek word gebruik om Neovim na my smaak op te stel, insluitend pasgemaakte sleutelbindings, temas en inproppe. Hierdie projek word gebruik om Neovim meer gebruikersvriendelik en doeltreffend te maak vir my persoonlike gebruik.",
+        "text": "My Neovim opstelling: sleutelbindinge, kleurskemas, en die plugins wat ek dagliks gebruik.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patrick's Map Generator",
-        "text": "'n Python-georuimtelike verslagdoeningsinstrument gebou met GeoPandas en Matplotlib om Amerikaanse land- en staatkaarte te genereer. Dit verander geografiese data in leesbare analise-artefakte, wat 'n datapyplyn-ingesteldheid demonstreer: kies die regte domeinbiblioteke, normaliseer insette en produseer uitsette wat ondersteun duidelike besluite.",
+        "text": "'n Python gereedskap gebou op GeoPandas en Matplotlib wat Amerikaanse graafskap en staat kaarte uit tabeliese data render. Dit normaliseer die invoer kolomme eerste, dan plotte dit, sodra 'n nuwe data stel slegs sy kolomme een keer gemap hoef te word.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF-vaardighedebouer",
-        "text": "'n Dokumentgenerasie-werkvloei gebou met Python, Pdfkit, Jinja2, HTML en gestruktureerde JSON-data. Dit skei herbruikbare data van aanbiedingsjablone om pasgemaakte PDF-hervat konsekwent te genereer, 'n praktiese patroon om handwerk te verminder en besigheidsdokumente te maak herhaalbaar.",
+        "text": "Python, Pdfkit, Jinja2, en 'n JSON data lêer produseer 'n PDF lewensbeskrywing. Die data en die HTML sjabloon is geskei, sodra die verander van woordkeuse of leuning nie beteken die inhoud weer tik nie.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Rijndael-enkripsieprojek",
-        "text": "'n Vergelykende stel {implementations} Rijndael-implementerings oor 128-, 192- en 256-bis variante. Die herimplementering van 'n sekuriteitsensitiewe algoritme oor tale heen is 'n gedissiplineerde oefening in presiese spesifikasies, toetsbare gedrag en die grense van taalvlakoordraagbaarheid, alles nuttige instinkte vir stelsels wat sensitiewe data hanteer.",
+        "text": "{implementations} implementasies van Rijndael oor die 128-, 192-, en 256-bit sleutel grootte. Elke een word getoets teen die gepubliseerde toets vektore, wat wys waar 'n taal se integers of byte hantering in die pad van die spesifikasie kom.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "'n Minecraft-mod wat pasgemaakte gereedskap, wapenrusting, monsters, blokke, dimensies en baie meer funksies by die spel voeg. Hoofsaaklik gebou met Java en Kotlin, met ondersteuning vir Minecraft-weergawes 1.16 tot 26.2.",
+        "text": "'n Minecraft mod wat gereedskap, pants, mobs, blokke, en dimensies voeg. Geskryf hoofsaaklik in Java en Kotlin, met bouings vir Minecraft 1.16 deur 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Slangspeletjie",
-        "text": "'n Gepoleerde Slang-enjin gebou met Rust en Macroquad, gekompileer na WebAssembly en vertoon deur HTML5 Canvas. Dit kombineer deterministiese 0.12-sekonde-speel-tikke met gladde geïnterpoleerde beweging, eksplisiete speelfases, responsiewe kontroles, botsing- en wenstaat-hantering, en 'n gefokusde toetsstel wat die kern-speelreëls dek.",
+        "text": "'n Snake spel gebou in Rust met macroquad, gekompileer na WebAssembly, en geteken op 'n HTML5 kanvas. Spel tikke is vasgestel op 0.12 sekondes met geïnterpoleerde beweging tussen hulle; fases, botsings, en wen toestande is eksplisiet, en toetse dek die kern reëls.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "'n Minecraft-styl voxel-speletjie wat in Rust met wgpu gebou is en saamgestel is na WebAssembly, so dit speel reguit in die blaaier. Dit is die arcade se sandbox-bou: blokagtige terrein en 'n voxel-wêreld getrek deur 'n moderne grafiese pyplyn, geskryf van nuuts af op die Rust-gereedskapketting eerder as bo-op 'n speletjie-enjin.",
+        "text": "'n Minecraft-styl voxel spel gebou in Rust met wgpu en gekompileer na WebAssembly, sodra dit in die blaaier speel. Dit is die arkade se sandbak bou: blokkerige terrein en 'n voxel wêreld geteken deur 'n moderne grafiese pyplyn, geskryf direk op die Rust gereedskap ketting sonder 'n spel enjin daaronder.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Tiger-programmeertaal",
-        "text": "'n Pasgemaakte programmeertaal en tolk wat in Rust gebou is om taallooptydontwerp, uitvoeringsgedrag en prestasie-afwykings te verken. Die oorspronklike Go-tolk bly beskikbaar as 'n nalatenskapimplementering. Deur dit saam te stel na WebAssembly en dit in die portefeulje te integreer, skep 'n werklike, inspekteerbare produkoppervlak vir ingenieurswese op stelselvlak eerder as om die werk as 'n bewaarplek-net eksperiment te verlaat.",
+        "text": "'n Aangepaste programmeertaal en interpreter geskryf in Rust, wat taal runtime ontwerp, uitvoerings gedrag, en prestasie afweegings ondersoek. Die oorspronklike Go interpreter is nog beskikbaar as 'n erfenis implementasie. Die kompileer van die interpreter na WebAssembly het dit in die portefeuille geplaas as 'n lewende blad waar programme uitgevoer kan word.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Tiger Tailgating Pros webwerf",
-        "text": "'n React-webwerf afgelewer vir 'n agterplaasonderneming in Clemson, SC. Die werk vertaal 'n klein onderneming se aanbieding in 'n duidelike klantreis en betroubare webteenwoordigheid, wat produkdenke toepas om 'n regte organisasie te help om belangstelling te omskep in navrae en inkomste.",
+        "text": "'n React webtuiste gebou vir 'n tailgating sake in Clemson, SC. Dit lê die spyskaart en dienste uit en gee besoekers 'n manier om 'n prysopgawe aan te vra.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Turing-masjienprojek",
-        "text": "'n Familie van {implementations} implementerings van die Turing-masjien. Gebruik om Turing-volledigheid van verskillende programmeertale vir navorsing te demonstreer, veral vir die Tiger-programmeertaal.",
+        "text": "{implementations} Turing Masjien implementasies oor 'n reeks tale. Hulle toets Turing volledigheid vir elke taal en is verwysings programme vir die Tiger Programmeertaal.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 is 'n herwinningsprojek: wat begin het as 'n halfvoltooide CPSC 4160-speletjie in die universiteit - gryp die laaste rolle toiletpapier en bereik die betaalpunt voor die kieme jou afslyt - is van nuuts af herbou as 'n moderne C++20-enjin op SDL2 en saamgestel na WebAssembly. Dit stuur tien eskalerende gange met patrollering en jag van kiem-KI, bakkies, deeltjies en raakkontroles, nie een van die kortpaaie van die oorspronklike prototipe nie."
+        "text": "Reclaim 4160 is 'n terugvorderingsprojek: wat begin het as 'n onvoltooide CPSC 4160 spel in kollege (grab die laaste rolle toiletpapier en bereik die kassa voor die kieme jou uitput) is heropgebou as 'n C++20 enjin op SDL2 en gekompileer na WebAssembly. Dit lewer tien opklimmende gangpade met patrollerende en agtervolgende kiem AI, oppikbare items, deeltjies, en aanraak beheers."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "'n Deterministiese, herspeelbare limiet-order-boek bypassende enjin. Die enjin self is pure Ruby met geen Rails daarin nie, bedien deur Rails 8 oor 'n enkele SQLite-lêer. Elke opdrag word by 'n voorskryf-logboek aangeheg voordat die enjin dit sien, so enige vorige toestand van die boek is een vou weg, en 'n herhaling word getrou bewys deur vingerafdrukke te vergelyk wat aangeteken is terwyl die mark lewendig was. Prys-tyd prioriteit, GTC/IOC/FOK, wysig wat touposisie behou of verloor, en selfhandelvoorkoming word deur veertien onveranderlikes na elke opdrag in 'n gesaaide fuzz-suite beweer. Die blaaier kry 'n tien-hertz-leer oor Action Cable, terwyl opdragte oor HTTP opgaan.",
+        "text": "'n Deterministiese, herhaalbare limiet-order-boek passtroom enjin. Die enjin is suiwer Ruby sonder Rails daarin; Rails 8 dien dit oor 'n enkele SQLite lêer. Elke bevel word bygevoeg aan 'n write-ahead logboek voor die enjin dit sien, sodra enige verlede toestand van die boek een vou weg is, en 'n herhaling word getoets teen vingerafdrukke opgeneem terwyl die mark lewe was. Veertien onveranderlikes loop na elke bevel in 'n gezaaide fuzz stel, dekkende prys-tyd prioriteit, GTC/IOC/FOK, wysigings wat ry posisie hou of verloor, en self-handel voorkoming. Die blaaier kry 'n 10 Hz ladders oor Action Cable; bevels gaan op oor HTTP.",
         "title": "PIT-koördineringsenjin"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Kontak My",
     "header": "Kontakinligting",
     "email": "pattygsocials@gmail.com",
-    "description": "Ek reageer op navrae van e-pos en LinkedIn-boodskappe. Ek sal ook terugbel as my nommer via CV of andersins verskaf word, alhoewel ek verkies om my foonnommer privaat te hou."
+    "description": "Ek beantwoord e-pos- en LinkedIn-boodskappe. As jy my nommer het, sal ek terugbel; ek verkies om dit nie hier te plaas nie."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter is 'n blaaier-gebaseerde data-kwaliteit hulpmiddel wat JSON, YAML, XML, HTML, TOML, CSV en TSV valideer en formateer met 'n Zig-enjin wat saamgestel is na WebAssembly. Ontleding bly naby aan die gebruiker vir vinnige, private terugvoer terwyl regte sintaksisreëls by die datagrens afdwing. Dit bewaar die skrywer se teks, verwerp misvormde invoer, en wys hoe een klein WebAssembly-module 'n betroubare ontwikkelaarwerkvloei kan aandryf.",
+    "description": "Auto-Linter valideer en formateer JSON, YAML, XML, HTML, TOML, CSV, en TSV met 'n Zig-motor gekompileer na WebAssembly. Parsing vind plaas in die tab, dus niks word gelaai nie en ongeldige invoer word teen die werklike grammatika verwerp. Formattering herindenteer die dokument en laat kommentaar, aanhalingstekens en nommerwaardes soos dit geskryf is.",
     "more_info1": "Vir meer inligting, verwys na die README in die",
     "more_info2": "Auto-Linter-bewaarplek.",
     "format_as": "Formateer as:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Tiger Taal",
-    "description": "Tiger is 'n produksie-graad pasgemaakte programmeertaal en 'n Rust-tolk gebou vir prestasie. Sy saamgestelde greepkode-enjin en boomloop-verwysingstolk bly in slot oor 'n 44-program maatstafkorpus, en die gepaarde in-proses protokol hou die looptyd by of voor CPython op elke beweerde afdeling, met werkverrigting wat direk meeding met Python en Ruby vir daaglikse scripting. Die oorspronklike Go-tolk bly beskikbaar as 'n nalatenskapimplementering. Die samestelling van die tolk na WebAssembly verander daardie stelsels se werk in 'n interaktiewe, blaaier-gebaseerde produk: gebruikers kan programme direk uitvoer terwyl die looptyd draagbaar en geïsoleer van die gasheertoepassing bly.",
+    "description": "Tiger is 'n aangepaste programmeertaal met 'n Rust-tolk. 'n Bytecode-motor en 'n boom-wandelende verwysingstolk word teen mekaar getoets op 'n 44-program-benchmarkkorpus, en die in-proses protokol hou die uitvoeringsomgewing op of voor CPython op elke getoetste afdeling. Die oorspronklike Go-tolk is nog steeds beskikbaar as 'n erfenisimplementasie. Die tolk is gekompileer na WebAssembly, so programme loop op hierdie bladsy.",
     "more_info1": "Vir meer inligting, verwys na die README in die",
     "more_info2": "Tiger-programmeertaal GitHub-bewaarplek.",
     "select_engine": "Kies enjin:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior volstapel-ingenieur met 6+ jaar ondervinding in die ontwerp van SaaS-produkte, produksiestelsels en inkomstegenererende sagteware."
+    "description": "Seniore full-stack-ingenieur met 6+ jaar ervaring in die ontwikkeling van SaaS-produkte en produksie-webstelsels."
   },
   "copy": {
     "text": "Kopieer",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Portefeuljevertaler",
-    "description": "Ontdek hoe my portefeulje toeganklik is vir besoekers van regoor die wêreld met ondersteuning vir meer as 100 tale.",
+    "description": "Hoe die webwerf vertaal is, en watter tale en lande dit dek.",
     "global_accessibility": {
-      "title": "Wêreldwye toeganklikheid",
-      "description": "My portefeulje is beskikbaar in meer as {count} tale, wat dit toeganklik maak vir besoekers van regoor die wêreld. Hierdie meertalige benadering demonstreer my toewyding tot inklusiwiteit en globale reikwydte in sagteware-ontwikkeling.",
+      "title": "Taaldekking",
+      "description": "Hierdie portefeuille is beskikbaar in {count}+ tale. Elke taalstreek het haar eie JSON-lêer wat gegenereer is van 'n enkele Engelse bron, en die taalkeuse hou jou keuse in die URL.",
       "stats": {
         "languages_supported": "Tale ondersteun",
         "countries_represented": "Lande verteenwoordig",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Intydse vertaling:",
-          "description": "Wissel tale onmiddellik met die taalkieser"
+          "description": "Die taalkeuse wissel die tekste sonder 'n bladsyherlaai."
         },
         {
           "title": "URL-gebaseerde taal:",
-          "description": "Taalvoorkeure word in die URL bewaar"
+          "description": "Jou keuse word in die URL gehou, so 'n skakel opendoen in dieselfde taal."
         },
         {
           "title": "Inheemse skrifondersteuning:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kulturele sensitiwiteit:",
-          "description": "Vertalings neem kulturele konteks in ag, nie net letterlike betekenisse nie"
+          "description": "Vertalings is geskryf vir die taalstreek, nie woord vir woord uit Engels nie."
         },
         {
           "title": "SEO geoptimaliseer:",
-          "description": "Elke taalvariant is geoptimaliseer vir soekenjins"
+          "description": "Elke taalvariant het eie metagegevens vir soekmasjiene."
         }
       ]
     },

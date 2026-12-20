@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulació de laboratori de química / WASM",
     "rustcraft_description": "joc de vòxels estil Minecraft / Rust i wgpu",
-    "suprememc_description": "mostra de mod Minecraft / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "framework_trees": "Arbres de marcs",
     "reclaim_4160": "Reclaim 4160",
     "rijndael_encryption": "Xifratge Rijndael",
@@ -43,34 +43,34 @@
     "title": "Enginyer sènior Full-Stack | Producte i Sistemes",
     "animated": {
       "first": "Enginyer sènior Full-Stack",
-      "second": "Constructor de sistemes i arquitectura",
+      "second": "Enginyer de backend i sistemes",
       "third": "Enginyer de producte SaaS",
-      "fourth": "Programari fiable, resultats empresarials"
+      "fourth": "Enginyer de programari en producció"
     },
-    "footer": "Lloc web ara traduït i disponible en més de 100 idiomes!",
-    "descriptionA": "Enginyer sènior full-stack amb més de 6 anys d'experiència prenent productes des de requisits ambigus fins a sistemes de producció fiables. Dissenyo l'arquitectura darrere de les aplicacions React, Angular, .NET, Node.js, Java, C#, Go i SQL: límits de servei clars, models de dades duradors, patrons d'accés segurs i Els equips de vies de lliurament poden operar amb confiança.",
-    "descriptionB": "El meu treball connecta les decisions d'enginyeria amb els resultats empresarials. Des d'un SaaS d'estimació de construcció que converteix les dades del full de càlcul en propostes preparades per al client fins a plataformes web que generen ingressos, creo programari al voltant del flux de treball, el risc i valor mesurable que importa a les persones que l'utilitzen.",
+    "footer": "Aquest lloc web està disponible en 100+ idiomes.",
+    "descriptionA": "Enginyer full-stack sénior amb 6+ anys d'experiència construint aplicacions web en producció i els sistemes que les suporten. La major part del meu treball és en React, Angular, .NET, Node.js, Java, C#, Go i SQL: límits de servei, models de dades, autenticació i control d'accés, i desplegaments i proves que els mantenen en funcionament.",
+    "descriptionB": "Un exemple és un SaaS de pressupostos de construcció que converteix dades de fulls de càlcul en propostes preparades per al client. Les parts difícils són mapejar columnes incoherents, mantenir les regles de càlcul correctes i produir un PDF que un contractista pugui enviar a un client. Construo al voltant del flux de treball que es substitueix i del què passa quan les xifres són incorrectes.",
     "portfolio_button": "La meva cartera",
     "contact_button": "Contacta amb mi",
     "about_button": "Sobre mi",
     "featured": {
       "kicker": "Projectes destacats",
       "title": "Treball seleccionat",
-      "description": "Projectes que mostren millor com converteixo idees ambiciosos en programari polit i funcional.",
+      "description": "Alguns projectes als quals apuntaria primer. Cada un enllaça a una compilació en execució o al codi font.",
       "view_project": "Veure projecte",
-      "open_project": "Obrir projecte en directe",
-      "view_all": "Explora el portafoli complet",
+      "open_project": "Obrir lloc en viu",
+      "view_all": "Veure tots els projectes",
       "badges": {
         "saas": "SaaS",
         "full_website": "Lloc web complet",
-        "available_here": "Disponible aquí",
+        "available_here": "S'executa aquí",
         "minecraft_mod": "Mod Minecraft"
       }
     },
     "atlas": {
-      "invitation_kicker": "Una perspectiva diferent sobre el treball",
-      "invitation": "Explora l'atles d'enginyeria",
-      "kicker": "Portafoli complet / pensament connectat",
+      "invitation_kicker": "Com es connecta el treball",
+      "invitation": "Obre l'atlas d'enginyeria",
+      "kicker": "Tots els projectes / tecnologies compartides",
       "title": "Atles d'enginyeria",
       "projects": "Projectes",
       "technologies": "Tecnologies",
@@ -116,12 +116,12 @@
       "no_results": "No hi ha projectes coincidents",
       "no_selection": "No hi ha cap projecte seleccionat.",
       "reset": "Esborra els filtres",
-      "engineering_lens": "Perspectiva d'enginyeria",
+      "engineering_lens": "Nota tècnica",
       "connected_work": "Treball connectat",
       "open_live": "Obre el projecte en directe",
       "open_project": "Explora el projecte",
-      "footer": "Dominis diferents. Una pràctica d'enginyeria connectada.",
-      "contact": "Construïm el que ve després",
+      "footer": "Cada projecte, vinculat per les eines que comparteix.",
+      "contact": "Poneu-vos en contacte",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Fulls de càlcul inconsistents entren. Estimacions de construcció i propostes llestes per al client surten. Un producte SaaS construït al voltant del flux de treball real del contractista.",
-          "lens": "Les importacions flexibles requereixen un model intern estricte: acceptar més formats no ha de debilitar les regles de càlcul de les quals depèn una oferta."
+          "summary": "Puja un fitxer CSV o Excel de presa de quantitats i retorna volums d'excavació de trinxera, mà d'obra i marge, i una proposta en PDF o Word preparada per al client.",
+          "lens": "Les importacions accepten diverses disposicions de fulls de càlcul, i les regles de càlcul es mantenen iguals per a totes elles. Una oferta no pot depenhar de quines columnes hagi utilitzat l'estimador."
         },
         "inventory_register": {
-          "summary": "Un flux de treball de punt de venda amb Angular i Node.js que connecta usuaris autenticats, precisió d'inventari i un flux de pagament simulat.",
-          "lens": "Una caixa és més que una pantalla de pagament. Els rols, els canvis d'estoc i els estats de pagament necessiten límits explícits per mantenir el flux de treball responsable."
+          "summary": "Una aplicació de punt de venda en Angular i Node.js amb inici de sessió, accés basat en rols, seguiment de stock i un flux de pagament simulat.",
+          "lens": "La pantalla de cobrament és la part petita. Els rols, els canvis de stock i els estats de pagament necessiten cadascun un límit clar en el model de dades."
         },
         "grocery_app": {
-          "summary": "Una aplicació .NET 9 Blazor amb límits de controlador, servei i repositori, persistència d'Entity Framework Core i una suite de proves completa.",
-          "lens": "La separació guanya el seu lloc quan les regles de negoci es poden provar independentment de la interfície i la capa de persistència."
+          "summary": "Una aplicació .NET 9 Blazor separada en controladors, serveis i repositoris, amb persistència d'Entity Framework Core i proves per a les regles de negoci.",
+          "lens": "La separació resulta útil quan les regles de negoci es poden provar sense iniciar una base de dades o un navegador."
         },
         "payrollobol": {
-          "summary": "El processament de nòmines GnuCOBOL es troba amb un llibre major de doble entrada SQLite i un panell d'operacions Svelte.",
-          "lens": "La correcció financera comença amb la representació: l'aritmètica en cèntims enters i els assentaments equilibrats fan explícit el moviment de diners."
+          "summary": "El processament de nòmines en GnuCOBOL escriu en un registre de doble entrada de SQLite, amb un tauler de Svelte per a operacions.",
+          "lens": "El diners s'emmagatzema com a cèntims enters i cada registre comptable és un assento de diari equilibrat, de manera que els totals es concilien sense arrodoniments de punt flotant."
         },
         "interop": {
-          "summary": "Una referència entre llenguatges que cobreix {languages} llenguatges de programació i {patterns} patrons d'execució, explorant què passa a les fronteres del runtime.",
-          "lens": "La part difícil és el contracte entre els runtimes: l'intercanvi de dades, el comportament dels processos i l'execució repetible importen més que la sintaxi."
+          "summary": "Una referència entre llenguatges que cobreix {languages} llenguatges de programació i {patterns} patrons d'execució, amb exemples executables d'un temps d'execució cridant un altre.",
+          "lens": "El contracte entre temps d'execució és la part que es trenca: com les dades creuen el límit, com els processos s'inicien i acaben, i si la mateixa entrada dóna la mateixa sortida dues vegades."
         },
         "formatter": {
           "summary": "Un linter i formatador WebAssembly escrit en Zig per a JSON, YAML, XML, HTML, TOML, CSV i TSV. La validació i el format s'executen localment al navegador.",
-          "lens": "El format és una qüestió de confiança: analitza amb una gramàtica real, conserva el text de l'autor i mantén les dades al client."
+          "lens": "Un formatador ha d'analitzar amb una gramàtica real, preservar comentaris i cometes, i mai enviar el document a cap lloc."
         },
         "portfolio_website": {
-          "summary": "El lloc on ets: un portafoli React amb més de 100 idiomes, interaccions accessibles i eines WebAssembly funcionals.",
-          "lens": "Un desplegament estàtic no ha de significar una experiència estàtica. Les interaccions riques poden viure al client sense un servidor d'aplicacions."
+          "summary": "El lloc que estàs llegint ara: React, fitxers de localització per a 100+ idiomes generats a partir d'una font en anglès, i eines WebAssembly que s'executen al navegador.",
+          "lens": "GitHub Pages només serveix fitxers estàtics. El compilador, el motor d'escacs i el linter encara s'executen perquè cadascun està compilat a WebAssembly."
         },
         "biblioteca": {
           "summary": "Una canalització de localització Python que converteix una única font estructurada de contingut en un portafoli disponible en més de 100 idiomes.",
-          "lens": "L'abast global és tant un problema de manteniment de dades com un problema de traducció. Una única font de veritat manté els canvis de contingut manejables."
+          "lens": "Un fitxer en_us.json impulsa cada localització. Canviar una cadena en anglès no ha de significar editar 100 fitxers manualment."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Sobre mi",
     "personal_summary": {
       "title": "Resum personal",
-      "text": "Sóc un enginyer sènior full-stack amb seu a Orlando, FL, propietari del camí des del problema del producte fins al resultat de la producció. Prendre decisions tecnològiques al servei del sistema: .NET i Entity Framework Core quan importa un domini fortament estructurat i una persistència provable; Angular o reacciona quan és complex els fluxos de treball necessiten una interfície que es pugui mantenir; Node.js o Go quan una API, integració o eina d'alt rendiment necessita un temps d'execució enfocat. Entre els productes SaaS, els fluxos de treball interns i les plataformes orientades al client, lidero amb compromisos explícits, disseny segur i resistent, proves automatitzades i pràctiques de lliurament que ajuda els equips a enviar programari valuós sense deixar enrere el deute operatiu."
+      "text": "Sóc un enginyer full-stack sénior a Orlando, FL. Trebo des del problema del producte fins al sistema desplegat. En projectes .NET utilitzo Entity Framework Core, un model de domini estructurat i proves al voltant de les regles del negoci. Si el front és Angular o React, és perquè el flux de treball és prou complex per necessitar-ne un. Node.js o Go sol aparèixer quan una API o una eina sensible al rendiment necessita el seu propi temps d'execució. He treballat en productes SaaS, eines de flux de treball internes i plataformes orientades al client. Prefereixo compensacions explícites i proves que s'executin abans del desplegament."
     },
     "professional_experience": {
       "title": "Experiència professional",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Enginyeria Full Stack",
-          "text": "Dirigeixo l'entrega de productes d'extrem a extrem: tradueixo els fluxos de treball empresarials en límits del sistema, models de dades, API i interfícies, i després porto el treball a través de proves, desplegament, i iteració. L'objectiu és un programari que un equip pugui evolucionar i operar, no una col·lecció de pantalles desconnectades."
+          "text": "Pren un flux de treball des dels requisits fins a un sistema en execució: límits de servei, models de dades, APIs i la interfície, després proves, desplegament i la propera ronda de canvis. El resultat és una aplicació que un equip pot seguir canviant, amb les pantalles connectades a les dades que tenen darrere."
         },
         {
           "title": "Arquitectura de producte i plataforma",
-          "text": "Trio plataformes i patrons en funció del problema: serveis .NET en capes per a dominis empresarials, aplicacions Angular o React basades en components per a operacions complexes, relacionals. models de dades per a fluxos de treball responsables i integracions dissenyades tenint en compte els modes d'error, el control d'accés i el manteniment."
+          "text": "Les decisions de plataforma surten del problema. Serveis .NET en capes quan el domini és estructurat; Angular o React impulsats per components quan el flux de treball és complex; models relacionals on les dades han de conciliar-se; integracions que tenen en compte la fallada, el control d'accés i qui les manté l'any que ve."
         },
         {
           "title": "Lliurament llest per a la producció",
-          "text": "Creo tenint en compte les realitats després del llançament: secrets que es mantenen fora del control de fonts, rutes explícites de migració de bases de dades, autorització basada en rols, validació als límits del sistema, proves automatitzades, consciència de CI/CD i observabilitat pràctica. Aquests són els detalls que converteixen un prototip en programari fiable."
+          "text": "El treball després del llançament és part de la construcció: secrets fora del control de versions, un camí de migració per a la base de dades, autorització basada en rols, validació als límits del sistema, i logs i mètriques que responen a la primera pregunta durant un incident. Aquesta llista és el que separa un prototip d'un servei."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteca JSON",
-        "text": "Una canalització de localització basada en Python que converteix una font de contingut estructurat en una cartera accessible a nivell mundial. Gestiona les dades de traducció com un sistema que es pot mantenir en lloc de la còpia de la pàgina duplicada manualment, permetent que el lloc s'escalfi en més de 100 idiomes i fa que l'abast global sigui un capacitat operativa en lloc d'una característica única.",
+        "text": "Una canalització Python que llegeix una font estructurada en anglès i produeix els fitxers de localització per a 100+ idiomes. Una clau afegida en anglès es converteix en una clau que cada localització pot omplir, de manera que el lloc s'escala sense duplicar el contingut de les pàgines.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Connecta Quatre",
-        "text": "Una gran família de més de {implementations} implementacions del joc Connecta 4. El projecte abasta més de {languages} llenguatges de programació, incloent Java, C++, Python i JavaScript, juntament amb més de {frameworks} frameworks, biblioteques, runtimes i bases de dades diferents, des de React, Angular i Blazor fins a Django, Spring Boot, Phoenix, PostgreSQL i més.",
+        "text": "{implementations} implementacions de Connect Four a través de {languages} llenguatges de programació i {frameworks} frameworks, temps d'execució i bases de dades. El conjunt inclou compilacions Java, C++, Python i JavaScript, amb front-ends de React, Angular i Blazor i back-ends de Django, Spring Boot i Phoenix. cadascuna implementa les mateixes regles perquè els conjunts tecnològiques es puguin comparar.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Aplicació de queviures",
-        "text": "Una aplicació de servidor .NET 9 Blazor de pila completa que demostra una arquitectura de fons intencionada per a un flux de treball empresarial. La divisió controlador/servei/repositori manté les regles de l'aplicació, l'accés a les dades i la presentació comprovables de manera independent; Entity Framework Core proporciona una persistència duradora; i el El conjunt de proves integral protegeix el comportament a mesura que el producte evoluciona.",
+        "text": "Una aplicació .NET 9 Blazor Server per a un flux de treball de comanda de mercearia, dividida en controladors, serveis i repositoris. Les regles del negoci viuen a la capa de servei, Entity Framework Core gestiona la persistència, i les proves cobreixen les regles directament.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Projecte d'interoperació",
-        "text": "Una referència d'interoperabilitat entre idiomes que abasta {languages} llenguatges de programació i {patterns} patrons d'execució. El projecte investiga el límit on els sistemes sovint es tornen fràgils: contractes de procés, intercanvi de dades, comportament en temps d'execució i rutes d'integració repetibles. Reflecteix el pensament dels sistemes necessaris quan un producte és més gran que una sola pila.",
+        "text": "Una referència entre llenguatges que cobreix {languages} llenguatges de programació i {patterns} patrons d'execució. Cada exemple mostra un llenguatge cridant un altre: contractes de processos, intercanvi de dades i el que el temps d'execució fa amb cadascun. Aquests límits són on apareixen la majoria de problemes d'integració, per tant cada patró té un cas executable.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Registre d'inventari",
-        "text": "Un flux de treball d'inventari i POS de pila completa creat amb Angular 17+ i Node.js. Modela les preocupacions operatives d'un sistema B2B: usuaris autenticats, control d'accés basat en rols, precisió de l'inventari i un flux de pagament simulat. El projecte està dissenyat al voltant del treball real que realitza un equip de registre, no només d'un catàleg de funcions del marc.",
+        "text": "Una aplicació de punt de venda i inventari Angular 17+ i Node.js. Cobreix inici de sessió, control d'accés basat en rols, ajustaments d'estoc i un flux de pagament simulat. Les pantalles segueixen un torn de caixa: iniciar sessió, cobrar una comanda, cobrar el pagament, actualitzar l'estoc.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Un sistema local de processament de nòmines construït amb GnuCOBOL, un llibre major de doble entrada SQLite i un panell d'operacions Svelte. Usa matemàtiques de cèntims enters, processament de nòmines per lots i un panell de bucle local per fer explícites, comprovables i operativament responsables les fluxos financers.",
+        "text": "Un sistema de nómina local construït amb GnuCOBOL, un llibre de contabilitat d'entrada doble de SQLite i un tauler d'operacions de Svelte. Els lots de nómina utilitzen matemàtica centrada en enters i publicen assents de diari equilibrats, i el tauler llegeix d'un servidor només de bucle invertit.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter és un linter i formatador basat en navegador per a JSON, YAML, XML, HTML, TOML, CSV i TSV. El motor Zig es compila a WebAssembly i s'executa completament al navegador: valida amb analitzadors reals, torna a sagnar documents sense reescriure el seu contingut i conserva comentaris, àncores, CDATA, cites i precisió numèrica. El projecte abasta tres implementacions: Go, Rust i Zig, amb les versions anteriors arxivades per comparar-les.",
+        "text": "Auto-Linter analitza i formata JSON, YAML, XML, HTML, TOML, CSV i TSV al navegador. El motor de Zig compila a WebAssembly, analitza amb una gramàtica real, reindenta documents i manté comentaris, ancors, CDATA, cometes i precisió numèrica intactes. El motor actual és la tercera implementació; les versions anteriors de Go i Rust estan arxivades per a comparació.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Motor d'enlairament",
-        "text": "Un SaaS d'estimació de construcció construït al voltant d'un flux de treball de contractista costós i propens a errors. El producte React + Express ingereix dades CSV i Excel, mapeja columnes inconsistents en un model de domini utilitzable, calcula els volums d'excavació de rases i moviment de terres, fa un seguiment de la mà d'obra i marcat i produeix propostes de PDF i Word preparades per al client. Es tracta d'una enginyeria completa del cicle de vida del producte: anàlisi de dades, regles de càlcul, un flux de treball de l'operador polit i productes que ajuden una empresa a passar d'inputs bruts a una oferta.",
+        "text": "SaaS de estimació de construcció per a ofertes d'excavació de trinxeres i moviment de terres. L'aplicació de React i Express importa takeoffs de CSV i Excel, mapeja columnes inconsistents a un model intern únic, calcula volumens d'excavació, fa el seguiment de la mà d'obra i el marge, i exporta l'oferta com a proposta PDF o Word. Un contractor pot passar d'una fulla de càlcul de takeoff bruta a un document d'oferta en una sola sessió.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Generador JSON de Minecraft",
-        "text": "Generador JSON lleuger integrat en Python per a paquets de dades i recursos de Minecraft. Aquest projecte s'utilitza per generar fitxers JSON per a modificacions de Minecraft, inclosos elements personalitzats, blocs i entitats. Molt útil no només per crear paquets de dades personalitzats, sinó també per a modificacions mitjançant la funció de canvi de nom de mod.",
+        "text": "Un script de Python que escriu els fitxers JSON per a paquets de recursos i dades de Minecraft: objectes, blocs i entitats personalitzats. Un interruptor de nom de mod canvia la sortida entre un espai de noms de datapack i un espai de noms de mod.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "La meva experiència educativa",
-        "text": "Paral·lelament als meus projectes personals, també he adquirit nombroses competències a partir de l'experiència educativa. Feu clic aquí per veure el meu perfil de LinkedIn per obtenir més informació.",
+        "text": "Treballs de curs i programes d'estudiants darrere alguns dels projectes d'aquest lloc web. El meu perfil de LinkedIn té les escoles, programes i dates.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "La meva experiència professional",
-        "text": "Més de sis anys d'experiència professional en enginyeria en equips de productes, plataformes empresarials i programari orientat al client. El meu treball ha inclòs la creació de capes d'aplicacions que es puguin mantenir, la col·laboració entre disciplines de lliurament i la presa de decisions tècniques amb el cicle de vida del producte, operatiu. risc i propietat a llarg termini.",
+        "text": "Més de sis anys com a enginyer de programari professional, principalment en equips de producte i plataformes de negoci internes. El treball va des del codi d'aplicació fins a decisions d'arquitectura i lliurament; LinkedIn té l'historial laboral complet.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Lloc web de la cartera de Patrick Goodwin",
-        "text": "Una cartera de React orientada a la producció que tracta l'accessibilitat i l'abast global com a requisits d'enginyeria. Inclou un pipeline de traducció que es pot mantenir per a més de 100 idiomes, eines interactives recolzades per WebAssembly, patrons d'IU sensibles i accessibles i una arquitectura de projecte. dissenyat per créixer a mesura que s'envien nous treballs.",
+        "text": "El codi font d'aquest lloc web. React amb Vite, desplegat a GitHub Pages, amb fitxers de localització per a 100+ idiomes generats a partir d'una font en anglès. Les pàgines d'eines executen mòduls WebAssembly compilats des de Zig i Rust: un linter, un motor d'escacs, un interpretador del llenguatge Tiger i altres.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Biblioteca de scripts",
-        "text": "Una biblioteca consolidada d'scripts d'automatització, amb una pàgina per idioma: VBA per a fulls de càlcul d'Excel, Lua per a eines lleugeres, PowerShell per a l'administració de Windows, Python per al treball quotidià de dades i Ruby per a experiments de scripting. Cada script està escrit per ser reutilitzat, de manera que la col·lecció es manté com un projecte en lloc de cinc dipòsits dispersos.",
+        "text": "Una pàgina de scripts d'automatització per llenguatge: VBA per a Excel, Lua per a eines lleugeres, PowerShell per a administració de Windows, Python per a treball de dades i Ruby per a scripts. Els scripts viuen en un sol repositori amb una estructura consistent per tal de poder cercar una tasca per llenguatge.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "La meva configuració personal de Neovim. Aquest projecte s'utilitza per configurar Neovim al meu gust, incloses combinacions de tecles personalitzades, temes i connectors. Aquest projecte s'utilitza per fer que Neovim sigui més fàcil d'utilitzar i eficient per al meu ús personal.",
+        "text": "La meva configuració de Neovim: combinacions de tecles, esquemes de color i els plugins que utilitzo dia a dia.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Generador de mapes de Patrick",
-        "text": "Una eina d'informes geoespacials de Python creada amb GeoPandas i Matplotlib per generar mapes de comtats i estats dels Estats Units. Converteix les dades geogràfiques en artefactes d'anàlisi llegibles, demostrant una mentalitat de canalització de dades: seleccioneu les biblioteques de domini adequades, normalitzeu les entrades i produeixi sortides que donar suport a decisions clares.",
+        "text": "Una eina de Python construïda sobre GeoPandas i Matplotlib que renderitza mapes de condats i estats dels EUA a partir de dades tabulares. Primer normalitza les columnes d'entrada, després les representa, de manera que un nou conjunt de dades només necessita que les seves columnes es mapegin una vegada.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Creador d'habilitats",
-        "text": "Un flux de treball de generació de documents creat amb Python, Pdfkit, Jinja2, HTML i dades JSON estructurades. Separa les dades reutilitzables de les plantilles de presentació per generar currículums PDF a mida de manera coherent, un patró pràctic per reduir el treball manual i crear documents empresarials. repetible.",
+        "text": "Python, Pdfkit, Jinja2 i un fitxer de dades JSON generen un currículum en PDF. Les dades i la plantilla HTML estan separades, de manera que canviar el text o el disseny no vol dir tornar a escriure el contingut.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Projecte de xifratge Rijndael",
-        "text": "Un conjunt comparatiu d'implementacions de {implementations} Rijndael en variants de 128, 192 i 256 bits. La reimplementació d'un algorisme sensible a la seguretat entre idiomes és un exercici disciplinat d'especificacions exactes, comportament comprovable i límits de la portabilitat a nivell d'idioma, tots instints útils per als sistemes que gestionen dades sensibles.",
+        "text": "{implementations} implementacions de Rijndael per a les mides de clau de 128, 192 i 256 bits. Cada una es comprova contra els vectors de prova publicats, el que mostra on els enters o el tractament de bytes d'un llenguatge s'interposen a l'especificació.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "Un mod Minecraft que afegeix eines, armadures, mobs, blocs, dimensions i moltes altres funcions personalitzades al joc. Construït principalment amb Java i Kotlin, amb suport per a les versions de Minecraft 1.16 a 26.2.",
+        "text": "Un mod de Minecraft que afegeix eines, armadura, mobs, blocs i dimensions. Escrit principalment en Java i Kotlin, amb compilacions per a Minecraft 1.16 fins a 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Joc de la serp",
-        "text": "Un motor de Serp polit construït amb Rust i Macroquad, compilat a WebAssembly i renderitzat mitjançant Canvas HTML5. Combina ticks de joc deterministes de 0,12 segons amb moviment interpolat suau, fases de joc explícites, control receptiu, gestió de col·lisions i estats de victòria, i una suite de proves enfocada que cobreix les regles centrals del joc.",
+        "text": "Un joc de Snake construït en Rust amb macroquad, compilat a WebAssembly i dibuixat en un canvas HTML5. Els tics del joc estan fixats a 0,12 segons amb moviment interpolat entre ells; les fases, col·lisions i estats de victòria són explícits, i les proves cobreixen les regles bàsiques.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Un joc de voxel d'estil Minecraft construït a Rust amb wgpu i compilat a WebAssembly, de manera que es juga directament al navegador. És la construcció de la caixa de sorra de l'arcade: un terreny en blocs i un món voxel dibuixat a través d'una canalització de gràfics moderns, escrit des de zero a la cadena d'eines Rust en lloc de sobre un motor de joc.",
+        "text": "Un joc de voxels de estil Minecraft construït en Rust amb wgpu i compilat a WebAssembly, per tant es juga al navegador. És la compilació de sandbox de l'arcade: terreny en blocs i un món de voxels dibuixat a través d'una canalització de gràfics moderna, escrit directament sobre la cadena d'eines de Rust, sense cap motor de joc per sota.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Llenguatge de programació Tiger",
-        "text": "Un llenguatge de programació i un intèrpret personalitzats construïts a Rust per explorar el disseny del llenguatge en temps d'execució, el comportament d'execució i les compensacions de rendiment. L'intèrpret original de Go continua disponible com a implementació heretada. Compilar-lo a WebAssembly i integrar-lo a la cartera crea una superfície de producte real i inspeccionable per a l'enginyeria a nivell de sistemes en lloc de deixar el treball com un experiment només de repositori.",
+        "text": "Un llenguatge de programació personalitzat i un interpretador escrit en Rust, explorant el disseny de temps d'execució del llenguatge, el comportament d'execució i els intercanvis de rendiment. L'intèrpret original de Go encara està disponible com a implementació legacy. Compilar l'intèrpret a WebAssembly el va posar al portfoli com una pàgina en viu on es poden executar programes.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Lloc web de Tiger Tailgating Pros",
-        "text": "Un lloc web de React lliurat per a un negoci de tailgating de Clemson, SC. El treball tradueix l'oferta d'una petita empresa en un recorregut clar del client i una presència web fiable, aplicant el pensament del producte per ajudar una organització real a convertir els interessos. en consultes i ingressos.",
+        "text": "Un lloc de React construït per a un negoci de tailgating a Clemson, SC. Mostra el menú i els serveis i dóna als visitants una manera de sol·licitar un pressupost.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Projecte Màquina de Turing",
-        "text": "Una família de {implementations} implementacions de la Màquina de Turing. S'utilitza per demostrar la plenitud de Turing de diferents llenguatges de programació amb finalitats de recerca, especialment per al llenguatge Tiger.",
+        "text": "{implementations} implementacions de màquina de Turing en una gamma de llenguatges. Proven la completitud de Turing per a cada llenguatge i són programes de referència per al llenguatge de programació Tiger.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 és un projecte de recuperació: el que va començar com un joc CPSC 4160 a mig acabar a la universitat: agafa els darrers rotllos de paper higiènic i arriba a la caixa abans que els gèrmens et desgastis, s'ha reconstruït des de zero com un motor C++20 modern a SDL2 i compilat a WebAssembly. Ofereix deu passadissos en escalada amb IA de gèrmens patrullant i perseguint, pastilles, partícules i controls tàctils, cap de les dreceres del prototip original."
+        "text": "Reclaim 4160 és un projecte de recuperació: el que va començar com un joc inacabat de CPSC 4160 a la universitat (agafa els últims rotllans de paper higienic i arriba al caixa abans que els germs et debiliti) s'ha reconstruït com un motor C++20 sobre SDL2 i compilat a WebAssembly. Inclou deu passadissos escalats amb IA de germs que patrullen i persiguen, recollibles, partícules i controls tàctils."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Un motor de concordança de llibre de comandes de límit determinista i reproduïble. El motor en si és Ruby pur sense Rails, servit per Rails 8 en un sol fitxer SQLite. Cada ordre s'adjunta a un registre d'escriptura abans que el motor la vegi, de manera que qualsevol estat anterior del llibre es troba a un sol plec, i una reproducció es demostra fidel comparant les empremtes dactilars registrades mentre el mercat estava en directe. La prioritat preu-temps, GTC/IOC/FOK, les esmenes que mantenen o perden la posició de la cua i la prevenció de l'autocomerç s'afirmen per catorze invariants després de cada comanda en una suite de fuzz sembrada. El navegador obté una escala de deu hertz sobre Action Cable, mentre que les ordres pugen per HTTP.",
+        "text": "Motor de coincidència de llibre d'ordres limitats determinista i reproducible. El motor és Ruby pur, sense Rails; Rails 8 el serveix a través d'un sol fitxer SQLite. Cada ordre s'afegeix a un registre d'escriptura anticipada abans que el motor el vegi, de manera que qualsevol estat passat del llibre està a un fold de distancia, i una reproducció es comprova contra emprenes digitals registrades mentre el mercat estava actiu. Catorze invariants s'executen després de cada ordre en una suite de fuzz amb arrel, cobert prioritat preu-temps, GTC/IOC/FOK, modificacions que mantenen o pierden la posició de cua i prevenció d'autocomerç. El navegador rep una escala de 10 Hz a través d'Action Cable; les comandes s'envien per HTTP.",
         "title": "Motor de coincidències PIT"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Contacta amb mi",
     "header": "Informació de contacte",
     "email": "pattygsocials@gmail.com",
-    "description": "Responc a les consultes del correu electrònic i dels missatges de LinkedIn. També tornaré a trucar si el meu número es proporciona mitjançant un currículum o d'una altra manera, tot i que prefereixo mantenir el meu número de telèfon privat."
+    "description": "Respon als missatges de correu electrònic i LinkedIn. Si tens el meu número, tornaré la trucada; prefereixo no publicar-ho aquí."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter és una eina de qualitat de dades basada en navegador que valida i forma JSON, YAML, XML, HTML, TOML, CSV i TSV amb un motor Zig compilat a WebAssembly. L'anàlisi es manté a prop de l'usuari per obtenir comentaris ràpids i privats alhora que s'apliquen regles de sintaxi reals al límit de les dades. Conserva el text de l'autor, rebutja l'entrada amb format incorrecte i mostra com un mòdul WebAssembly petit pot alimentar un flux de treball de desenvolupador fiable.",
+    "description": "Auto-Linter valida i formata JSON, YAML, XML, HTML, TOML, CSV i TSV amb un motor Zig compilat a WebAssembly. L'anàlisi s'executa a la pestanya, per tant no es puja res i l'entrada malformada es rebutja segons la gramàtica real. El formatat reindenta el document i deixa els comentaris, les cometes i els valors numèrics tal com estan escrits.",
     "more_info1": "Per obtenir més informació, consulteu el README a la pàgina",
     "more_info2": "Repositori d'Auto-Linter.",
     "format_as": "Format com a:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Llengua Tigre",
-    "description": "Tiger és un llenguatge de programació personalitzat de producció i un intèrpret Rust creat per al rendiment. El seu motor de bytecode compilat i l'intèrpret de referència per caminar en arbre es mantenen en un corpus de referència de 44 programes, i el protocol emparellat en procés manté el temps d'execució a CPython o per davant de cada secció afirmada, amb un rendiment que competeix directament amb Python i Ruby per a l'escriptura del dia a dia. L'intèrpret original de Go continua disponible com a implementació heretada. La compilació de l'intèrpret a WebAssembly fa que els sistemes funcionin en un producte interactiu basat en navegador: els usuaris poden executar programes directament mentre el temps d'execució segueix sent portàtil i aïllat de l'aplicació amfitrió.",
+    "description": "Tiger és un llenguatge de programació personalitzat amb un intérpret Rust. Un motor de codi de bytes i un intérpret de referència que recorre l'arbre es comparen mutuament en un corpus de comparativa de 44 programes, i el protocol en procés manté el temps d'execució al nivell o per davant de CPython en cada secció comparada. L'intérpret Go original encara està disponible com a implementació legacy. L'intérpret es compila a WebAssembly perquè els programes s'executin en aquesta pàgina.",
     "more_info1": "Per obtenir més informació, consulteu el README a la pàgina",
     "more_info2": "Repositori GitHub del llenguatge de programació Tiger.",
     "select_engine": "Seleccioneu el motor:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Enginyer sènior full-stack amb més de 6 anys d'experiència dissenyant productes SaaS, sistemes de producció i programari per generar ingressos."
+    "description": "Enginyer full-stack sénior amb 6+ anys d'experiència construint productes SaaS i sistemes web de producció."
   },
   "copy": {
     "text": "Còpia",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Traductor de cartera",
-    "description": "Descobriu com la meva cartera és accessible als visitants d'arreu del món amb suport per a més de 100 idiomes.",
+    "description": "Com es tradueix el lloc i quins idiomes i països cobreix.",
     "global_accessibility": {
-      "title": "Accessibilitat global",
-      "description": "La meva cartera està disponible en més de {count} idiomes, de manera que és accessible per a visitants d'arreu del món. Aquest enfocament multilingüe demostra el meu compromís amb la inclusió i l'abast global en el desenvolupament de programari.",
+      "title": "Cobertura lingüística",
+      "description": "Aquest portfoli està disponible en {count}+ idiomes. Cada configuració regional té el seu propi fitxer JSON generat a partir d'una única font en anglès, i el seleccionador d'idioma manté la teva elecció a l'URL.",
       "stats": {
         "languages_supported": "Idiomes admesos",
         "countries_represented": "Països representats",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Traducció en temps real:",
-          "description": "Canvia d'idioma a l'instant amb el selector d'idiomes"
+          "description": "El seleccionador d'idioma canvia les cadenes sense recarregar la pàgina"
         },
         {
           "title": "Idioma basat en URL:",
-          "description": "Les preferències d'idioma es conserven a l'URL"
+          "description": "La teva elecció es guarda a l'URL perquè un enllaç s'obri en el mateix idioma"
         },
         {
           "title": "Suport d'script natiu:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Sensibilitat cultural:",
-          "description": "Les traduccions tenen en compte el context cultural, no només els significats literals"
+          "description": "Les traduccions s'escriuen per a la configuració regional, no paraula per paraula des de l'anglès"
         },
         {
           "title": "SEO optimitzat:",
-          "description": "Cada variant d'idioma està optimitzada per als motors de cerca"
+          "description": "Cada variant d'idioma té les seves pròpies metadades per als motors de cerca"
         }
       ]
     },

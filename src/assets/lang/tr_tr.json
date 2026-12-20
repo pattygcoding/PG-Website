@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "kimya laboratuvarı simülasyonu / WASM",
     "rustcraft_description": "Minecraft tarzı voxel oyunu / Rust ve wgpu",
-    "suprememc_description": "Minecraft modu vitrini / Java",
+    "suprememc_description": "Minecraft modu / Java",
     "chess_engine": "Satranç motoru",
     "chess_engine_description": "bitboard motoru / WASM ve worker",
     "framework_trees": "Çatı ağaçları",
@@ -43,34 +43,34 @@
     "title": "Kıdemli Tam Yığın Mühendisi | Ürün ve Sistemler",
     "animated": {
       "first": "Kıdemli Tam Yığın Mühendisi",
-      "second": "Sistem ve Mimari Oluşturucu",
+      "second": "Backend ve Sistem Mühendisi",
       "third": "SaaS Ürün Mühendisi",
-      "fourth": "Güvenilir Yazılım, İş Sonuçları"
+      "fourth": "Üretim Yazılımı Mühendisi"
     },
-    "footer": "Web sitesi artık 100'den fazla dile çevrilmiş ve mevcut!",
-    "descriptionA": "Ürünleri belirsiz gereksinimlerden güvenilir üretim sistemlerine taşıma konusunda 6 yıldan fazla deneyime sahip kıdemli tam yığın mühendisi. React, Angular, .NET, Node.js, Java, C#, Go ve SQL uygulamalarının arkasındaki mimariyi tasarlıyorum: net hizmet sınırları, dayanıklı veri modelleri, güvenli erişim kalıpları ve Teslimat yolları ekipleri güvenle çalışabilir.",
-    "descriptionB": "Çalışmalarım mühendislik kararlarını iş sonuçlarına bağlıyor. Elektronik tablo verilerini müşteriye hazır tekliflere dönüştüren inşaat tahminli SaaS'tan gelir getirici web platformlarına kadar, iş akışı, risk ve onu kullanan insanlar için önemli olan ölçülebilir değer.",
+    "footer": "Bu site 100+ dilde kullanılabilir.",
+    "descriptionA": "6+ yıllık deneyime sahip kıdemli full-stack mühendisi; üretim web uygulamaları ve arkalarındaki sistemleri geliştiriyorum. İşimin çoğu React, Angular, .NET, Node.js, Java, C#, Go ve SQL üzerine: servis sınırları, veri modelleri, kimlik doğrulama ve erişim kontrolü, ayrıca bunları ayakta tutan dağıtımlar ve testler.",
+    "descriptionB": "Bir örnek, elektronik tablo verilerini müşteriye hazır tekliflere dönüştüren bir inşaat maliyet tahmini SaaS'ı. Zor kısımlar tutarsız sütunları eşlemek, hesaplama kurallarını doğru tutmak ve bir müteahhidin müşteriye gönderebileceği bir PDF üretmek. Yerine geçtiğim iş akışını ve sayılar yanlış olduğunda ne olacağını merkeze alarak geliştiriyorum.",
     "portfolio_button": "Portföyüm",
     "contact_button": "Bana Ulaşın",
     "about_button": "Hakkımda",
     "featured": {
       "kicker": "Öne çıkan projeler",
       "title": "Seçili işler",
-      "description": "Hırslı fikirleri cilalı, çalışan yazılımlara nasıl dönüştürdüğümü en iyi anlatan projeler.",
+      "description": "Önce göstermek istediğim birkaç proje. Her biri çalışan bir derlemeye veya kaynak koduna bağlantı verir.",
       "view_project": "Projeyi görüntüle",
-      "open_project": "Canlı projeyi aç",
-      "view_all": "Tüm portfolyoyu keşfet",
+      "open_project": "Canlı siteyi aç",
+      "view_all": "Tüm projeleri gör",
       "badges": {
         "saas": "SaaS",
         "full_website": "Tam web sitesi",
-        "available_here": "Burada mevcut",
+        "available_here": "Burada çalışıyor",
         "minecraft_mod": "Minecraft modu"
       }
     },
     "atlas": {
-      "invitation_kicker": "İşe farklı bir bakış açısı",
-      "invitation": "Mühendislik atlasını keşfedin",
-      "kicker": "Eksiksiz portfolyo / bağlantılı düşünme",
+      "invitation_kicker": "İşler nasıl bağlanıyor",
+      "invitation": "Mühendislik atlasını aç",
+      "kicker": "Tüm projeler / ortak teknolojiler",
       "title": "Mühendislik atlası",
       "projects": "Projeler",
       "technologies": "Teknolojiler",
@@ -116,12 +116,12 @@
       "no_results": "Eşleşen proje yok",
       "no_selection": "Proje seçilmedi.",
       "reset": "Filtreleri temizle",
-      "engineering_lens": "Mühendislik bakış açısı",
+      "engineering_lens": "Teknik not",
       "connected_work": "Bağlantılı iş",
       "open_live": "Canlı projeyi aç",
       "open_project": "Projeyi keşfet",
-      "footer": "Farklı alanlar. Tek bağlantılı mühendislik pratiği.",
-      "contact": "Sıradaki şeyi birlikte inşa edelim",
+      "footer": "Her proje, paylaştığı araçlarla birbirine bağlı.",
+      "contact": "İletişime geç",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Tutarsız e-tablolar girer. İnşaat tahminleri ve müşteriye hazır teklifler çıkar. Müteahhidin gerçek iş akışının etrafına kurulmuş bir SaaS ürünü.",
-          "lens": "Esnek içe aktarmalar katı bir iç model gerektirir: daha fazla biçimi kabul etmek, bir teklifin bağlı olduğu hesaplama kurallarını zayıflatmamalıdır."
+          "summary": "Bir CSV veya Excel metraj dosyası yükler ve hendek kazı hacimlerini, işçilik ve kâr marjını, müşteriye hazır bir PDF veya Word teklifini döndürür.",
+          "lens": "İçe aktarma birden fazla elektronik tablo düzenini kabul eder ve hesaplama kuralları hepsi için aynı kalır. Bir teklif, metraj uzmanının dosyasının hangi sütunları kullandığına bağlı olamaz."
         },
         "inventory_register": {
-          "summary": "Kimliği doğrulanmış kullanıcıları, stok doğruluğunu ve simüle edilmiş bir ödeme akışını birbirine bağlayan Angular ve Node.js tabanlı bir satış noktası iş akışı.",
-          "lens": "Bir yazar kasa, bir ödeme ekranından fazlasıdır. Roller, stok değişiklikleri ve ödeme durumları, iş akışını sorumlu tutmak için açık sınırlara ihtiyaç duyar."
+          "summary": "Giriş, role dayalı erişim, stok takibi ve sahte bir ödeme akışı içeren bir Angular ve Node.js satış noktası uygulaması.",
+          "lens": "Ödeme ekranı işin küçük kısmıdır. Roller, stok değişiklikleri ve ödeme durumlarının her biri veri modelinde net bir sınıra ihtiyaç duyar."
         },
         "grocery_app": {
-          "summary": "Denetleyici, hizmet ve depo sınırları, Entity Framework Core kalıcılığı ve kapsamlı bir test paketi içeren bir .NET 9 Blazor uygulaması.",
-          "lens": "İş kuralları, arayüzden ve kalıcılık katmanından bağımsız olarak test edilebildiğinde ayrım hak ettiği yeri kazanır."
+          "summary": "Denetleyiciler, servisler ve depolar olarak bölünmüş, Entity Framework Core kalıcılığı ve iş kuralları için testler içeren bir .NET 9 Blazor uygulaması.",
+          "lens": "Bu bölünme, iş kuralları bir veritabanı veya tarayıcı başlatmadan test edilebildiğinde karşılığını verir."
         },
         "payrollobol": {
-          "summary": "GnuCOBOL bordro işleme, SQLite çift girişli defter ve Svelte operasyon panosuyla buluşuyor.",
-          "lens": "Finansal doğruluk temsil ile başlar: tam sent aritmetiği ve dengeli defter kayıtları para hareketini açık hale getirir."
+          "summary": "GnuCOBOL bordro işleme, bir SQLite çift kayıtlı deftere yazar; operasyonlar için bir Svelte panosu vardır.",
+          "lens": "Para, tam sayı sent olarak saklanır ve her kayıt dengeli bir yevmiye kaydıdır; böylece toplamlar kayan nokta yuvarlaması olmadan mutabık kalır."
         },
         "interop": {
-          "summary": "{languages} programlama dili ve {patterns} yürütme deseni kapsayan diller arası bir başvuru; çalışma zamanı sınırlarında ne olduğunu inceler.",
-          "lens": "Zor kısım çalışma zamanları arasındaki sözleşmedir: veri değişimi, süreç davranışı ve tekrarlanabilir yürütme, sözdiziminden daha önemlidir."
+          "summary": "{languages} programlama dilini ve {patterns} çalıştırma desenini kapsayan, bir çalışma zamanının diğerini çağırdığı çalıştırılabilir örnekler içeren diller arası bir başvuru.",
+          "lens": "Bozulan kısım çalışma zamanları arasındaki sözleşmedir: verinin sınırı nasıl geçtiği, süreçlerin nasıl başlayıp çıktığı ve aynı girdinin iki kez aynı çıktıyı verip vermediği."
         },
         "formatter": {
           "summary": "JSON, YAML, XML, HTML, TOML, CSV ve TSV için Zig ile yazılmış WebAssembly linter ve biçimlendirici. Doğrulama ve biçimlendirme tarayıcıda yerel olarak çalışır.",
-          "lens": "Biçimlendırma bir güven sorunudur: gerçek bir dilbilgisiyle ayrıştır, yazarın metnini koru ve veriyi istemcide tut."
+          "lens": "Bir biçimlendirici gerçek bir dilbilgisiyle ayrıştırmalı, yorumları ve tırnakları korumalı ve belgeyi asla hiçbir yere göndermemelidir."
         },
         "portfolio_website": {
-          "summary": "İçinde olduğunuz site: 100+ dilli, erişilebilir etkileşimli ve çalışan WebAssembly araçlı bir React portfolyosu.",
-          "lens": "Statik bir dağıtım, statik bir deneyim anlamına gelmek zorunda değildir. Zengin etkileşimler, uygulama sunucusu olmadan istemcide yaşayabilir."
+          "summary": "Şu anda okuduğunuz site: React, tek bir İngilizce kaynaktan üretilen 100+ dil için yerel ayar dosyaları ve tarayıcıda çalışan WebAssembly araçları.",
+          "lens": "GitHub Pages yalnızca statik dosyalar sunar. Derleyici, satranç motoru ve linter yine de çalışır çünkü her biri WebAssembly'ye derlenir."
         },
         "biblioteca": {
           "summary": "Tek bir yapılandırılmış içerik kaynağını 100+ dilde erişilebilir bir portfolyoya dönüştüren bir Python yerelleştirme hattı.",
-          "lens": "Küresel erişim, çeviri sorunu kadar bir veri bakım sorunudur. Tek bir gerçek kaynağı, içerik değişikliklerini yönetilebilir tutar."
+          "lens": "Tek bir en_us.json dosyası tüm yerel ayarları yönetir. Bir İngilizce dizeyi değiştirmek 100 dosyayı elle düzenlemek anlamına gelmemeli."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "Hakkımda",
     "personal_summary": {
       "title": "Kişisel Özet",
-      "text": "Orlando, Florida'da yerleşik, ürün probleminden üretim sonucuna giden yolun sahibi, kıdemli bir tam kapsamlı mühendisim. Sistemin hizmetinde teknoloji seçimleri yapıyorum: Güçlü yapılandırılmış bir etki alanı ve test edilebilir kalıcılık önemli olduğunda .NET ve Entity Framework Core; Karmaşık olduğunda Açısal veya Tepki iş akışlarının bakımı kolay bir arayüze ihtiyacı vardır; Bir API, entegrasyon veya yüksek performanslı aracın odaklanmış bir çalışma zamanına ihtiyacı olduğunda Node.js veya Go. SaaS ürünleri, dahili iş akışları ve müşteriye yönelik platformlar genelinde açık ödünleşimler, güvenli ve esnek tasarım, otomatik testler ve teslimat uygulamalarıyla liderlik ediyorum. Ekiplerin operasyonel borcu geride bırakmadan değerli yazılımlar göndermesine yardımcı olun."
+      "text": "Orlando, FL'de kıdemli bir full-stack mühendisiyim. Ürün problemini ele alıp dağıtılmış sisteme kadar götürüyorum. .NET projelerinde Entity Framework Core, yapılandırılmış bir alan modeli ve iş kuralları etrafında testler kullanıyorum. Ön uç Angular veya React ise, iş akışı bunlardan birine ihtiyaç duyacak kadar karmaşık olduğu içindir. Node.js veya Go genellikle bir API'nin ya da performansa duyarlı bir aracın kendi çalışma zamanına ihtiyaç duyduğu durumlarda ortaya çıkar. SaaS ürünleri, dahili iş akışı araçları ve müşteriye dönük platformlar üzerinde çalıştım. Açık ödünleşimleri ve dağıtımdan önce çalışan testleri tercih ederim."
     },
     "professional_experience": {
       "title": "Mesleki Deneyim",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Tam Yığın Mühendisliği",
-          "text": "Uçtan uca ürün teslimatına liderlik ediyorum: iş akışlarını sistem sınırlarına, veri modellerine, API'lere ve arayüzlere dönüştürmek, ardından işi test etme, devreye alma, ve yineleme. Amaç, bağlantısız ekranlardan oluşan bir koleksiyon değil, bir ekibin geliştirip çalıştırabileceği bir yazılımdır."
+          "text": "Bir iş akışını gereksinimlerden çalışan bir sisteme kadar götürüyorum: servis sınırları, veri modelleri, API'ler ve arayüz, ardından testler, dağıtım ve bir sonraki değişiklik turu. Çıktı, bir ekibin değiştirmeye devam edebileceği, ekranların arkasındaki verilere bağlı olduğu tek bir uygulamadır."
         },
         {
           "title": "Ürün ve Platform Mimarisi",
-          "text": "Soruna göre platformları ve kalıpları seçiyorum: iş etki alanları için katmanlı .NET hizmetleri, karmaşık işlemler için bileşen odaklı Angular veya React uygulamaları, ilişkisel Sorumlu iş akışları için veri modelleri ve arıza modları, erişim kontrolü ve sürdürülebilirlik göz önünde bulundurularak tasarlanmış entegrasyonlar."
+          "text": "Platform seçimleri problemden çıkar. Alan yapılandırılmışsa katmanlı .NET servisleri; iş akışı karmaşıksa bileşen odaklı Angular veya React; verinin tutarlı olması gerekiyorsa ilişkisel modeller; hataları, erişim kontrolünü ve gelecek yıl bunları kimin sürdüreceğini hesaba katan entegrasyonlar."
         },
         {
           "title": "Üretime Hazır Teslimat",
-          "text": "Lansmanın ardından gerçekleri göz önünde bulundurarak geliştiriyorum: kaynak kontrolünün dışında tutulan sırlar, açık veritabanı geçiş yolları, rol tabanlı yetkilendirme, sistem sınırlarında doğrulama, otomatik testler, CI/CD farkındalığı ve pratik gözlemlenebilirlik. Bunlar bir prototipi güvenilir bir yazılıma dönüştüren detaylardır."
+          "text": "Yayına alma sonrası işler de yapının parçasıdır: sırların kaynak kontrolünden çıkarılması, veritabanı için bir geçiş yolu, rol tabanlı yetkilendirme, sistem sınırlarında doğrulama ve bir olay sırasında ilk soruyu yanıtlayan günlükler ve metrikler. Bir prototipi bir servisten ayıran şey bu listedir."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Kütüphane JSON",
-        "text": "Yapılandırılmış bir içerik kaynağını küresel olarak erişilebilir bir portföye dönüştüren Python tabanlı bir yerelleştirme hattı. Çeviri verilerini manuel olarak kopyalanan sayfa kopyası yerine bakımı yapılabilir bir sistem olarak ele alır, sitenin 100'den fazla dilde ölçeklendirilmesine ve küresel erişime olanak sağlar. tek seferlik bir özellik yerine operasyonel yetenek.",
+        "text": "Tek bir yapılandırılmış İngilizce kaynağı okuyup 100+ dil için yerel ayar dosyalarını üreten bir Python işlem hattı. İngilizce olarak eklenen bir anahtar, her yerel ayarın doldurabileceği bir anahtar haline gelir; böylece site, sayfa metnini çoğaltmadan ölçeklenir.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Dört'ü Bağla",
-        "text": "Connect Four oyununun {implementations} uygulamasından oluşan devasa bir aile. Proje, Java, C++, Python ve JavaScript dahil {languages} programlama dili ile React, Angular ve Blazor'dan Django, Spring Boot, Phoenix, PostgreSQL'e uzanan {frameworks} farklı çatı, kitaplık, çalışma zamanı ve veritabanı kapsar.",
+        "text": "{languages} programlama dilinde ve {frameworks} çerçeve, çalışma zamanı ve veritabanında {implementations} Connect Four uygulaması. Set; Java, C++, Python ve JavaScript sürümlerini içeriyor; ön yüzler React, Angular ve Blazor'dan, arka uçlar Django, Spring Boot ve Phoenix'ten geliyor. Her biri aynı kuralları uyguladığı için yığınlar karşılaştırılabilir.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Bakkal Uygulaması",
-        "text": "Bir iş akışına yönelik kasıtlı arka uç mimarisini gösteren tam yığınlı bir .NET 9 Blazor Sunucusu uygulaması. Denetleyici/hizmet/depo ayrımı, uygulama kurallarını, veri erişimini ve sunumu bağımsız olarak test edilebilir tutar; Entity Framework Core, dayanıklı bir kalıcılık sağlar; ve Kapsamlı test paketi, ürün geliştikçe davranışı korur.",
+        "text": "Bir market sipariş akışı için .NET 9 Blazor Server uygulaması; denetleyiciler, servisler ve depolar olarak ayrılmış. İş kuralları servis katmanında yaşar, Entity Framework Core kalıcılığı yönetir ve testler kuralları doğrudan kapsar.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Birlikte Çalışma Projesi",
-        "text": "{languages} programlama dili ve {patterns} yürütme desenini kapsayan diller arası birlikte işlerlik başvurusu. Proje, sistemlerin sık sık kırılganlaştığı sınırı araştırır: süreç sözleşmeleri, veri alışverişi, çalışma zamanı davranışı ve yinelenabilir bütünleştirme yolları. Ürün tek bir yığından büyük olduğunda gereken sistem düşüncesini yansıtır.",
+        "text": "{languages} programlama dilini ve {patterns} çalıştırma desenini kapsayan diller arası bir başvuru. Her örnek bir dilin başka bir dili nasıl çağırdığını gösterir: süreç sözleşmeleri, veri alışverişi ve çalışma zamanının her birinde ne yaptığı. Entegrasyon sorunlarının çoğu bu sınırlarda ortaya çıkar, bu yüzden her desenin çalıştırılabilir bir örneği var.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Envanter Kaydı",
-        "text": "Angular 17+ ve Node.js ile oluşturulmuş tam kapsamlı bir POS ve envanter iş akışı. Bir B2B sisteminin operasyonel kaygılarını modeller: kimliği doğrulanmış kullanıcılar, rol tabanlı erişim kontrolü, envanter doğruluğu ve sahte ödeme akışı. Proje, yalnızca çerçeve özelliklerinin bir kataloğu değil, bir kayıt ekibinin gerçekleştirdiği fiili çalışma etrafında tasarlanmıştır.",
+        "text": "Angular 17+ ve Node.js ile yazılmış bir satış noktası ve stok uygulaması. Giriş, role dayalı erişim denetimi, stok düzeltmeleri ve sahte bir ödeme akışını kapsar. Ekranlar bir kasa vardiyasını izler: oturum aç, sipariş gir, ödeme al, stoğu güncelle.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "GnuCOBOL, SQLite çift girişli defter ve Svelte operasyon panosuyla oluşturulmuş yerel bir bordro işleme sistemi. Tam sent matematiği, toplu bordro işleme ve bir geri döngü panosu kullanarak finansal iş akışlarını açık, test edilebilir ve operasyonel olarak sorumlu hale getirir.",
+        "text": "GnuCOBOL, SQLite çift kayıtlı defter ve Svelte işlem panosuyla kurulmuş yerel bir bordro sistemi. Bordro partileri tam sayı sent aritmetiği kullanır ve dengeli yevmiye kayıtları oluşturur; pano yalnızca geri döngü arayüzünden okunan bir sunucudan veri alır.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter, JSON, YAML, XML, HTML, TOML, CSV ve TSV için tarayıcı tabanlı bir linter ve biçimlendiricidir. Zig motoru WebAssembly'e derlenir ve tamamen tarayıcıda çalışır: gerçek ayrıştırıcılarla doğrular, içeriği yeniden yazmadan belgelerin girintisini düzenler ve yorumları, çapaları, CDATA'yı, tırnak işaretlerini ve sayısal hassasiyeti korur. Proje üç uygulama barındırır — Go, Rust ve Zig — önceki sürümler karşılaştırma için arşivlenmiştir.",
+        "text": "Auto-Linter, JSON, YAML, XML, HTML, TOML, CSV ve TSV dosyalarını tarayıcıda denetler ve biçimlendirir. Zig motoru WebAssembly'ye derlenir, gerçek bir dilbilgisiyle ayrıştırır, belgeleri yeniden girintiler ve yorumları, çapaları, CDATA'yı, tırnaklamayı ve sayısal hassasiyeti korur. Mevcut motor üçüncü uygulamadır; önceki Go ve Rust sürümleri karşılaştırma için arşivlenmiştir.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Kalkış Motoru",
-        "text": "Pahalı, hataya açık bir yüklenici iş akışı etrafında oluşturulmuş, SaaS'ı tahmin eden bir yapı. React + Express ürünü CSV ve Excel verilerini alır, tutarsız sütunları kullanılabilir bir alan modeliyle eşleştirir, hendek kazısı ve hafriyat hacimlerini hesaplar, işçiliği ve işaretleme yapar ve müşteriye hazır PDF ve Word teklifleri üretir. Bu, tam ürün yaşam döngüsü mühendisliğidir: veri ayrıştırma, hesaplama kuralları, gösterişli bir operatör iş akışı ve bir işletmenin ham girdilerden teklife geçmesine yardımcı olan teslimatlar.",
+        "text": "Hendek kazısı ve toprak işleri teklifleri için bir inşaat maliyet tahmini SaaS'ı. React ve Express uygulaması CSV ve Excel metrajlarını içe aktarır, tutarsız sütunları tek bir iç modele eşler, kazı hacimlerini hesaplar, işçilik ve kâr payını izler ve teklifi PDF veya Word önerisi olarak dışa aktarır. Bir yüklenici ham bir metraj tablosundan tek oturumda teklif belgesine ulaşabilir.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON Oluşturucu",
-        "text": "Minecraft kaynak ve veri paketleri için Python'da yerleşik hafif JSON oluşturucu. Bu proje, özel öğeler, bloklar ve varlıklar dahil olmak üzere Minecraft modları için JSON dosyaları oluşturmak için kullanılır. Yalnızca özel veri paketleri oluşturmak için değil, aynı zamanda mod adı değiştirme özelliği aracılığıyla modlar için de çok kullanışlıdır.",
+        "text": "Minecraft kaynak ve veri paketleri için JSON dosyalarını yazan bir Python betiği: özel eşyalar, bloklar ve varlıklar. Bir mod adı anahtarı çıktıyı veri paketi ad alanı ile mod ad alanı arasında değiştirir.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Eğitim Deneyimim",
-        "text": "Kişisel projelerimin yanı sıra eğitim deneyimlerim sayesinde de birçok beceri kazandım. Daha fazla bilgi için LinkedIn profilimi görüntülemek üzere buraya tıklayın.",
+        "text": "Bu sitedeki bazı projelerin arkasındaki ders çalışmaları ve öğrenci programları. Okullar, programlar ve tarihler LinkedIn profilimde yer alıyor.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Mesleki Deneyimim",
-        "text": "Ürün ekipleri, iş platformları ve müşteriye yönelik yazılımlarda altı yıldan fazla profesyonel mühendislik deneyimi. Çalışmalarım arasında sürdürülebilir uygulama katmanları oluşturma, teslimat disiplinleri arasında işbirliği yapma ve operasyonel ürün yaşam döngüsüyle ilgili teknik kararlar alma yer alıyor. Risk ve uzun vadeli sahiplik göz önünde bulundurulduğunda.",
+        "text": "Çoğunlukla ürün ekiplerinde ve kurumsal iş platformlarında geçen altı yılı aşkın profesyonel yazılım mühendisliği deneyimi. Çalışma, uygulama kodundan mimari ve teslim kararlarına kadar uzanıyor; tam iş geçmişi LinkedIn'de.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Patrick Goodwin Portföy Web Sitesi",
-        "text": "Erişilebilirliği ve küresel erişimi mühendislik gereksinimleri olarak ele alan, üretim odaklı bir React portföyü. 100'den fazla dil için bakımı yapılabilir bir çeviri hattı, WebAssembly tarafından desteklenen etkileşimli araçlar, duyarlı ve erişilebilir kullanıcı arayüzü modelleri ve bir proje mimarisi içerir. yeni işler gönderildikçe büyüyecek şekilde tasarlanmıştır.",
+        "text": "Bu sitenin kaynağı. Vite üzerinde React, GitHub Pages'e dağıtılıyor; 100+ dil için yerel ayar dosyaları tek bir İngilizce kaynaktan üretiliyor. Araç sayfaları Zig ve Rust'tan derlenmiş WebAssembly modüllerini çalıştırıyor: bir linter, bir satranç motoru, bir Tiger dil yorumlayıcısı ve diğerleri.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Betik kitaplığı",
-        "text": "Dil başına bir sayfayla düzenlenmiş otomasyon betikleri kitaplığı: Excel tabloları için VBA, hafif araçlar için Lua, Windows yönetimi için PowerShell, günlük veri işi için Python ve betikleme deneyleri için Ruby. Her betik yeniden kullanılmak üzere yazıldığından koleksiyon, beş dağınık depo yerine tek bir proje olarak sürdürülür.",
+        "text": "Her dil için bir otomasyon betikleri sayfası: Excel için VBA, hafif araçlar için Lua, Windows yönetimi için PowerShell, veri işleri için Python ve betikleme için Ruby. Betikler tutarlı bir yapıyla tek bir depoda yaşar, böylece bir görev dile göre aranabilir.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick'in Neovim Yapılandırması",
-        "text": "Kişisel Neovim konfigürasyonum. Bu proje, özel tuş atamaları, temalar ve eklentiler de dahil olmak üzere Neovim'i beğenime göre yapılandırmak için kullanılıyor. Bu proje Neovim'i kişisel kullanımım için daha kullanıcı dostu ve verimli hale getirmek için kullanılıyor.",
+        "text": "Neovim kurulumum: tuş atamaları, renk şemaları ve günlük olarak kullandığım eklentiler.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patrick'in Harita Oluşturucusu",
-        "text": "ABD ilçe ve eyalet haritaları oluşturmak için GeoPandas ve Matplotlib ile oluşturulmuş bir Python coğrafi raporlama aracı. Coğrafi verileri okunabilir analiz eserlerine dönüştürerek bir veri hattı zihniyetini ortaya koyar: doğru etki alanı kitaplıklarını seçin, girdileri normalleştirin ve Net kararları destekleyin.",
+        "text": "GeoPandas ve Matplotlib üzerine kurulu, tablo verilerinden ABD ilçe ve eyalet haritaları çizen bir Python aracı. Önce giriş sütunlarını normalleştirir, ardından çizer; böylece yeni bir veri kümesi için sütunların yalnızca bir kez eşlenmesi yeterlidir.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Beceri Oluşturucu",
-        "text": "Python, Pdfkit, Jinja2, HTML ve yapılandırılmış JSON verileriyle oluşturulmuş bir belge oluşturma iş akışı. Tutarlı bir şekilde özel PDF özgeçmişleri oluşturmak için yeniden kullanılabilir verileri sunum şablonlarından ayırır; manuel işleri azaltmak ve iş belgeleri oluşturmak için pratik bir modeldir tekrarlanabilir.",
+        "text": "Python, Pdfkit, Jinja2 ve bir JSON veri dosyası bir PDF özgeçmiş üretir. Veri ve HTML şablonu ayrıdır; bu yüzden ifadeyi veya düzeni değiştirmek içeriği yeniden yazmayı gerektirmez.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Rijndael şifreleme projesi",
-        "text": "128, 192 ve 256 bit varyantlarında Rijndael'in {implementations} uygulamasını karşılaştırmalı olarak sunan dizi. Güvenliğe duyarlı bir algoritmayı farklı dillerde yeniden uygulamak; kesin spesifikasyonlar, test edilebilir davranış ve dil düzeyinde taşınabilirliğin sınırları konusunda disiplinli bir alıştırmadır ve hassas veriler işleyen sistemler için yararlı sezgiler kazandırır.",
+        "text": "128, 192 ve 256 bit anahtar boyutlarında {implementations} Rijndael uygulaması. Her biri yayımlanmış test vektörlerine karşı doğrulanır; bu da bir dilin tamsayılarının veya bayt işlemesinin şartnameyle nerede çatıştığını gösterir.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Modu",
-        "text": "Oyuna özel araçlar, zırhlar, canavarlar, bloklar, boyutlar ve daha birçok özellik ekleyen bir Minecraft modu. Esas olarak Java ve Kotlin ile oluşturulmuş olup Minecraft 1.16 ile 26.2 sürümlerini destekler.",
+        "text": "Aletler, zırhlar, yaratıklar, bloklar ve boyutlar ekleyen bir Minecraft modu. Ağırlıklı olarak Java ve Kotlin ile yazılmıştır; Minecraft 1.16'dan 26.2'ye kadar derlemeleri vardır.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Yılan oyunu",
-        "text": "Rust ve Macroquad ile oluşturulmuş, WebAssembly'ye derlenmiş ve HTML5 Canvas aracılığıyla işlenen cilalı bir Yılan motoru. Belirlenimci 0,12 saniyelik oyun tıklarıyla yumuşak enterpolasyonlu hareketi, açık oyun aşamalarını, duyarlı kontrolleri, çarpışma ve kazanma durumu işlemeyi ve çekirdek oyun kurallarını kapsayan odaklı bir test paketini birleştirir.",
+        "text": "Rust ve macroquad ile yazılmış, WebAssembly'ye derlenmiş ve bir HTML5 canvas üzerine çizilen bir Snake oyunu. Oyun tikleri 0,12 saniyede sabittir ve aralarında enterpolasyonlu hareket vardır; aşamalar, çarpışmalar ve kazanma durumları açıkça tanımlanmıştır ve testler temel kuralları kapsar.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Rust ve wgpu ile yazılıp WebAssembly'e derlenmiş Minecraft tarzı bir voksel oyun; bu yüzden doğrudan tarayıcıda oynanır. Arcade'in sandbox sürümüdür: modern bir grafik işlem hattıyla çizilen kübik arazi ve voksel dünya, oyun motoru üzerinde değil Rust araç zinciri üzerinde sıfırdan yazılmıştır.",
+        "text": "Rust ve wgpu ile yazılmış, WebAssembly'ye derlenmiş bir Minecraft tarzı voksel oyunu; bu sayede tarayıcıda oynanır. Arcade'in sandbox derlemesidir: bloklu arazi ve modern bir grafik işlem hattından çizilen bir voksel dünyası, altında oyun motoru olmadan doğrudan Rust araç zinciriyle yazılmıştır.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Tiger Programlama Dili",
-        "text": "Dil çalışma zamanı tasarımını, yürütme davranışını ve performans ödünleşimlerini keşfetmek için Rust ile yazılmış özel bir programlama dili ve yorumlayıcı. Orijinal Go yorumlayıcısı eski uygulama olarak kullanılabilir durumdadır. Bunu WebAssembly'e derleyip portfolyoya eklemek, işi yalnızca bir depo deneyi olarak bırakmak yerine sistem mühendisliği için gerçek, incelenebilir bir ürün yüzeyi oluşturur.",
+        "text": "Rust ile yazılmış özel bir programlama dili ve yorumlayıcı; dil çalışma zamanı tasarımını, yürütme davranışını ve performans ödünleşimlerini inceler. Özgün Go yorumlayıcısı hâlâ eski bir uygulama olarak mevcuttur. Yorumlayıcıyı WebAssembly'ye derlemek, onu programların çalıştırılabildiği canlı bir sayfa olarak portföye ekledi.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Tiger Tailgating Artıları Web Sitesi",
-        "text": "Bir Clemson, SC bagaj kapağı işletmesi için teslim edilen bir React web sitesi. Çalışma, küçük bir işletmenin tekliflerini net bir müşteri yolculuğuna ve güvenilir bir web varlığına dönüştürüyor ve gerçek bir kuruluşun ilgiyi dönüştürmesine yardımcı olmak için ürün düşüncesini uyguluyor Sorular ve gelirlerle ilgili.",
+        "text": "Clemson, SC'deki bir tailgating işletmesi için yapılmış bir React sitesi. Menüyü ve hizmetleri düzenler ve ziyaretçilere teklif isteme imkânı verir.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Turing Makinesi Projesi",
-        "text": "Turing makinesinin {implementations} uygulamasından oluşan aile. Araştırma amacıyla farklı programlama dillerinin, özellikle de Tiger programlama dilinin Turing eksiksizliğini göstermek için kullanılır.",
+        "text": "Çeşitli dillerde {implementations} Turing Makinesi uygulaması. Her dil için Turing tamlığını test ederler ve Tiger Programming Language için referans programlardır.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 bir geri kazanım projesidir: üniversitede yarım kalmış bir CPSC 4160 oyunu olarak başlayan — son tuvalet kâğıdı rulolarını kap ve mikroplar seni tüketmeden kasaya ulaş — şey, SDL2 üzerinde modern bir C++20 motoru olarak sıfırdan yeniden kurulup WebAssembly'e derlendi. Devriye gezen ve kovalayan mikrop yapay zekâsı, on artan koridor, toplama nesneleri, parçacıklar ve dokunma denetimleri içerir; özgün prototipteki hiçbir kestirme yoktur."
+        "text": "Reclaim 4160 bir yeniden yapım projesidir: üniversitede yarım kalmış bir CPSC 4160 oyunu olarak başlayan şey (son tuvalet kağıdı rulolarını kap ve mikroplar seni yormadan kasaya ulaş) SDL2 üzerinde C++20 motoru olarak yeniden inşa edildi ve WebAssembly'ye derlendi. Devriye gezen ve kovalayan mikrop yapay zekası, toplanabilir öğeler, parçacıklar ve dokunmatik kontrollerle birlikte zorluk derecesi artan on reyon içerir."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Kesin ve yeniden oynatılabilir bir limit emir defteri eşleştirme motoru. Motorun kendisi Rails içermeyen saf Ruby'dir ve Rails 8 tarafından tek bir SQLite dosyası üzerinden sunulur. Her komut, motor görmeden önce yazma öncesi günlüğe eklenir; böylece defterin geçmiş herhangi bir durumu bir adım ötededir ve yeniden oynatmanın sadakati, pazar canlıyken kaydedilen parmak izleri karşılaştırılarak kanıtlanır. Fiyat-zaman önceliği, GTC/IOC/FOK, kuyruk sırasını koruyan veya kaybeden değişiklikler ve kendi kendine işlem önleme, tohumlanmış bir fuzz paketinde her komuttan sonra on dört değişmezle doğrulanır. Tarayıcı Action Cable üzerinden on hertzlik bir merdiven alırken komutlar HTTP ile yukarı çıkar.",
+        "text": "Deterministik ve yeniden oynatılabilir bir limit emir defteri eşleştirme motoru. Motor saf Ruby ile yazılmıştır ve içinde Rails yoktur; Rails 8 onu tek bir SQLite dosyası üzerinden sunar. Her komut, motor onu görmeden önce bir yazma öncesi günlüğe eklenir; böylece defterin herhangi bir geçmiş durumu tek bir katlamayla elde edilir ve yeniden oynatma, piyasa canlıyken kaydedilen parmak izlerine karşı doğrulanır. Tohumlanmış bir fuzz test paketinde her komuttan sonra on dört değişmez çalışır; fiyat-zaman önceliği, GTC/IOC/FOK, kuyruk konumunu koruyan veya kaybeden değişiklikler ve kendi kendine işlem önleme bunlara dahildir. Tarayıcı Action Cable üzerinden 10 Hz'lik bir merdiven alır; komutlar HTTP üzerinden yukarı gider.",
         "title": "PIT eşleştirme motoru"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Bana Ulaşın",
     "header": "İletişim Bilgileri",
     "email": "pattygsocials@gmail.com",
-    "description": "E-posta ve LinkedIn mesajlarından gelen sorulara yanıt veriyorum. Telefon numaramı gizli tutmayı tercih etsem de, numaram özgeçmiş yoluyla veya başka bir şekilde sağlanırsa da geri arayacağım."
+    "description": "E-postaya ve LinkedIn mesajlarına yanıt veriyorum. Numaram sizde varsa geri ararım; burada paylaşmamayı tercih ediyorum."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter, JSON, YAML, XML, HTML, TOML, CSV ve TSV dosyalarını WebAssembly'e derlenmiş bir Zig motoruyla doğrulayan ve biçimlendiren tarayıcı tabanlı bir veri kalitesi aracıdır. Ayrıştırma, hızlı ve özel geri bildirim için kullanıcıya yakın kalırken veri sınırında gerçek söz dizimi kuralları uygulanır. Yazarın metnini korur, hatalı girdileri reddeder ve küçük bir WebAssembly modülünün güvenilir bir geliştirici iş akışını nasıl destekleyebileceğini gösterir.",
+    "description": "Auto-Linter, WebAssembly'ye derlenmiş bir Zig motoruyla JSON, YAML, XML, HTML, TOML, CSV ve TSV dosyalarını doğrular ve biçimlendirir. Ayrıştırma sekmede çalışır, bu yüzden hiçbir şey yüklenmez ve hatalı girdi gerçek dilbilgisine göre reddedilir. Biçimlendirme belgeyi yeniden girintiler; yorumları, tırnak işaretlerini ve sayı değerlerini yazıldığı gibi bırakır.",
     "more_info1": "Daha fazla bilgi için README dosyasına bakın.",
     "more_info2": "Auto-Linter deposu.",
     "format_as": "Şu Şekilde Biçimlendir:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Kaplan Dili",
-    "description": "Tiger, üretim düzeyinde özel bir programlama dili ve performans için Rust ile yazılmış bir yorumlayıcıdır. Derlenmiş bayt kodu motoru ve ağaç yürüyüşlü referans yorumlayıcısı 44 programlık bir kıyaslama derleminde eş adımlı kalır; eşlik eden işlem içi protokol, çalışma zamanını doğrulanan her bölümde CPython ile aynı ya da ondan önde tutar ve günlük betiklemede Python ve Ruby ile doğrudan rekabet eden performans sunar. Orijinal Go yorumlayıcısı eski uygulama olarak kullanılabilir durumdadır. Yorumlayıcıyı WebAssembly'e derlemek bu sistem işini etkileşimli, tarayıcı tabanlı bir ürüne dönüştürür: kullanıcılar programları doğrudan çalıştırabilirken çalışma zamanı taşınabilir ve ana uygulamadan yalıtılmış kalır.",
+    "description": "Tiger, Rust yorumlayıcısına sahip özel bir programlama dilidir. Bir bayt kodu motoru ve ağaç yürüyen referans yorumlayıcı, 44 programlık bir kıyaslama derlemi üzerinde birbirine karşı denetlenir ve süreç içi protokol, kıyaslanan her bölümde çalışma zamanını CPython seviyesinde veya önünde tutar. Özgün Go yorumlayıcısı hâlâ eski bir uygulama olarak kullanılabilir. Yorumlayıcı WebAssembly'ye derlenmiştir, böylece programlar bu sayfada çalışır.",
     "more_info1": "Daha fazla bilgi için README dosyasına bakın.",
     "more_info2": "Tiger Programlama Dili GitHub Deposu.",
     "select_engine": "Motoru Seçin:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "SaaS ürünleri, üretim sistemleri ve gelir getirici yazılımlar tasarlama konusunda 6 yıldan fazla deneyime sahip kıdemli tam yığın mühendisi."
+    "description": "SaaS ürünleri ve üretim web sistemleri geliştirmede 6+ yıl deneyimli kıdemli tam yığın mühendisi."
   },
   "copy": {
     "text": "Kopyala",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Portföy Çevirmeni",
-    "description": "100'den fazla dil desteğiyle portföyümün dünyanın her yerinden gelen ziyaretçiler için nasıl erişilebilir olduğunu keşfedin.",
+    "description": "Sitenin nasıl çevrildiği ve hangi dilleri ve ülkeleri kapsadığı.",
     "global_accessibility": {
-      "title": "Küresel Erişilebilirlik",
-      "description": "Portföyüm {count}'dan fazla dilde mevcuttur ve bu da onu dünyanın her yerinden gelen ziyaretçilerin erişebilmesini sağlar. Bu çok dilli yaklaşım, yazılım geliştirmede kapsayıcılık ve küresel erişime olan bağlılığımı gösteriyor.",
+      "title": "Dil kapsamı",
+      "description": "Bu portföy {count}+ dilde kullanılabilir. Her yerel ayar, tek bir İngilizce kaynaktan üretilen kendi JSON dosyasında bulunur ve dil seçici seçiminizi URL'de korur.",
       "stats": {
         "languages_supported": "Desteklenen Diller",
         "countries_represented": "Temsil Edilen Ülkeler",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Gerçek Zamanlı Çeviri:",
-          "description": "Dil seçiciyle dilleri anında değiştirin"
+          "description": "Dil seçici, metinleri sayfa yeniden yüklenmeden değiştirir"
         },
         {
           "title": "URL Tabanlı Dil:",
-          "description": "Dil tercihleri ​​URL'de korunur"
+          "description": "Seçiminiz URL'de korunur, böylece bir bağlantı aynı dilde açılır"
         },
         {
           "title": "Yerel Komut Dosyası Desteği:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kültürel Duyarlılık:",
-          "description": "Çevirilerde sadece gerçek anlamlar değil, kültürel bağlam da dikkate alınır"
+          "description": "Çeviriler İngilizceden kelime kelime değil, yerel ayar için yazılır"
         },
         {
           "title": "SEO Optimize Edilmiş:",
-          "description": "Her dil çeşidi arama motorları için optimize edilmiştir"
+          "description": "Her dil varyantının arama motorları için kendi üst verisi vardır"
         }
       ]
     },

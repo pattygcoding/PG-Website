@@ -27,7 +27,7 @@
     "connect_four": "Connect Four",
     "alkalab_description": "simulácia chemického laboratória / WASM",
     "rustcraft_description": "voxelová hra v štýle Minecraft / Rust a wgpu",
-    "suprememc_description": "prezentácia módu Minecraft / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "chess_engine": "Šachový engine",
     "chess_engine_description": "bitboard engine / WASM a worker",
     "framework_trees": "Stromy frameworkov",
@@ -43,34 +43,34 @@
     "title": "Senior Full-Stack Engineer | Produkt a systémy",
     "animated": {
       "first": "Senior Full-Stack Engineer",
-      "second": "Systems & Architecture Builder",
+      "second": "Backend & Systems Engineer",
       "third": "Produktový inžinier SaaS",
-      "fourth": "Spoľahlivý softvér, obchodné výsledky"
+      "fourth": "Production Software Engineer"
     },
-    "footer": "Webová stránka je teraz preložená a dostupná vo viac ako 100 jazykoch!",
-    "descriptionA": "Senior full-stack inžinier s viac ako 6-ročnými skúsenosťami s prechodom produktov od nejednoznačných požiadaviek až po spoľahlivé výrobné systémy. Navrhujem architektúru aplikácií React, Angular, .NET, Node.js, Java, C#, Go a SQL: jasné hranice služieb, odolné dátové modely, vzory zabezpečeného prístupu a doručovacie cesty môžu tímy fungovať s istotou.",
-    "descriptionB": "Moja práca spája inžinierske rozhodnutia s obchodnými výsledkami. Od SaaS na odhadovanie konštrukcie, ktorý premieňa tabuľkové údaje na návrhy pripravené pre klienta až po webové platformy generujúce výnosy, vytváram softvér okolo pracovného toku, rizika a merateľná hodnota, na ktorej záleží ľuďom, ktorí ju používajú.",
+    "footer": "Táto stránka je k dispozícii v 100+ jazykoch.",
+    "descriptionA": "Senior full-stack inžinier s viac ako 6 rokmi skúseností s tvorbou produkčných webových aplikácií a systémov za nimi. Väčšina mojej práce je v React, Angular, .NET, Node.js, Java, C#, Go a SQL: hranice služieb, dátové modely, overovanie a prístupové práva a nasadenia a testy, ktoré ich udržujú v chode.",
+    "descriptionB": "Jedným príkladem je SaaS na odhadovanie stavebných nákladov, ktorý mení dáta z tabuliek na návrhy pripravené pre klientov. Ťažké časti sú mapovanie nekonzistentných stĺpcov, udržiavanie správnych pravidiel výpočtov a vytváranie PDF, ktoré môže dodávateľ poslať klientovi. Stavím okolo pracovného postupu, ktorý sa nahrádza, a toho, čo sa stane, keď sú čísla nesprávne.",
     "portfolio_button": "Moje portfólio",
     "contact_button": "Kontaktujte ma",
     "about_button": "O mne",
     "featured": {
       "kicker": "Vybrané projekty",
       "title": "Vybrané práce",
-      "description": "Projekty, ktoré najlepšie ukazujú, ako mením ambiciózne nápady na vyhladený, funkčný softvér.",
+      "description": "Niekoľko projektov, ktoré by som uviedol ako prvé. Každý z nich odkazuje na bežnú verziu alebo zdrojový kód.",
       "view_project": "Zobraziť projekt",
-      "open_project": "Otvoriť živý projekt",
-      "view_all": "Preskúmať celé portfólio",
+      "open_project": "Otvoriť živo stránku",
+      "view_all": "Zobraziť všetky projekty",
       "badges": {
         "saas": "SaaS",
         "full_website": "Plná webová stránka",
-        "available_here": "Dostupné tu",
+        "available_here": "Beží tu",
         "minecraft_mod": "Mod Minecraft"
       }
     },
     "atlas": {
-      "invitation_kicker": "Iný pohľad na prácu",
-      "invitation": "Preskúmajte inžiniersky atlas",
-      "kicker": "Kompletné portfólio / prepojené myslenie",
+      "invitation_kicker": "Ako súvisí práca",
+      "invitation": "Otvorte inžiniersky atlas",
+      "kicker": "Všetky projekty / zdieľané technológie",
       "title": "Inžiniersky atlas",
       "projects": "Projekty",
       "technologies": "Technológie",
@@ -116,12 +116,12 @@
       "no_results": "Žiadne zodpovedajúce projekty",
       "no_selection": "Nie je vybratý žiadny projekt.",
       "reset": "Vymazať filtre",
-      "engineering_lens": "Inžiniersky pohľad",
+      "engineering_lens": "Technická poznámka",
       "connected_work": "Prepojená práca",
       "open_live": "Otvoriť živý projekt",
       "open_project": "Preskúmať projekt",
-      "footer": "Rôzne domény. Jedna prepojená inžinierska prax.",
-      "contact": "Postavme to, čo príde ďalej",
+      "footer": "Každý projekt, prepojený nástrojmi, ktoré zdieľa.",
+      "contact": "Ozvite sa mi",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -145,36 +145,36 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Nejednotné tabuľky dovnútra. Stavebné odhady a ponuky pripravené pre klienta von. Produkt SaaS postavený okolo skutočného pracovného postupu dodávateľa.",
-          "lens": "Flexibilné importy vyžadujú prísny interný model: prijatie viacerých formátov nesmie oslabiť pravidlá výpočtov, od ktorých ponuka závisí."
+          "summary": "Nahraje CSV alebo Excel takeoff a vráti objemy výkopov jarky, pracovné náklady a maržu, a klientsky pripravený PDF alebo Word návrh.",
+          "lens": "Importy prijímajú niekoľko rozložení tabuliek, a výpočtové pravidlá zostávajú rovnaké pre všetky z nich. Ponuka nemôže závisieť na tom, ktoré stĺpce súbor odhadovateľa náhodou používa."
         },
         "inventory_register": {
-          "summary": "Pracovný postup predajného miesta s Angular a Node.js, ktorý spája overených používateľov, presnosť zásob a simulovaný platobný tok.",
-          "lens": "Pokladňa je viac ako platobná obrazovka. Roly, zmeny zásob a platobné stavy vyžadujú jasné hranice, aby pracovný postup zostal zodpovedný."
+          "summary": "Aplikácia Angular a Node.js pre point-of-sale s prihlásením, prístupom založeným na rolách, sledovaním zásob a simulovaným platebným procesom.",
+          "lens": "Obrazovka pokladnice je malá časť. Roly, zmeny zásob a stave platby potrebujú každá jasnú hranicu v dátovom modeli."
         },
         "grocery_app": {
-          "summary": "Aplikácia .NET 9 Blazor s hranicami kontroléra, služby a úložiska, perzistenciou Entity Framework Core a obsiahlym testovacím balíkom.",
-          "lens": "Oddelenie si zaslúži svoje miesto, keď možno obchodné pravidlá testovať nezávisle od rozhrania a perzistenčnej vrstvy."
+          "summary": "Aplikácia .NET 9 Blazor rozdelená do ovládačov, služieb a repositárov, s perzistenciou Entity Framework Core a testmi pre obchodné pravidlá.",
+          "lens": "Rozdelenie sa oplatí, keď sa obchodné pravidlá dajú testovať bez spúšťania databázy alebo prehliadača."
         },
         "payrollobol": {
-          "summary": "Spracovanie miezd GnuCOBOL sa stretáva s účtovnou knihou dvojitého účtovníctva SQLite a prevádzkovým panelom Svelte.",
-          "lens": "Finančná správnosť začína reprezentáciou: aritmetika v celých centoch a vyvážené účtovné zápisy robia pohyb peňazí explicitným."
+          "summary": "Spracovanie mzdy GnuCOBOL zapisuje do dvojitým zápisom SQLite knihy, s ovládacím panelom Svelte pre operácie.",
+          "lens": "Peniaze sa ukladajú ako celé centy a každý záznam je vyvážený denníkový záznam, takže súčty sa usmernia bez zaokruglovania s plávajúcou čiarkou."
         },
         "interop": {
-          "summary": "Medzijazykový prehľad cez {languages} programovacích jazykov a {patterns} vzorov vykonávania, ktorý skúma, čo sa deje na hraniciach behu.",
-          "lens": "Ťažká časť je kontrakt medzi behovými prostrediami: výmena dát, správanie procesov a opakovateľné vykonávanie záleží viac ako syntax."
+          "summary": "Prejazykový prehľad pokrývajúci {languages} programovacích jazykov a {patterns} vzorov spúšťania, s spustiteľnými príkladmi jedného behového prostredia volajúceho druhé.",
+          "lens": "Zmluva medzi behovými prostrediami je časť, ktorá sa pokazí: ako dáta prechádzajú hranicou, ako procesy začínajú a končia, a či rovnaký vstup dá rovnaký výstup dvakrát."
         },
         "formatter": {
           "summary": "Linter a formátovač pre WebAssembly napísaný v Zig pre JSON, YAML, XML, HTML, TOML, CSV a TSV. Validácia a formátovanie bežia lokálne v prehliadači.",
-          "lens": "Formátovanie je otázka dôvery: parsovať skutočnou gramatikou, zachovať autorský text a držať dáta na klientovi."
+          "lens": "Formátovač musí parsovať s pravou gramatikou, zachovať komentáre a uvodzovky, a nikdy neposielať dokument nikam."
         },
         "portfolio_website": {
-          "summary": "Stránka, na ktorej ste: React portfólio s viac ako 100 jazykmi, prístupnými interakciami a funkčnými nástrojmi WebAssembly.",
-          "lens": "Statické nasadenie nemusí znamenať statický zážitok. Bohaté interakcie môžu žiť na klientovi bez aplikačného servera."
+          "summary": "Stránka, ktorú teraz čítate: React, súbory lokalizácií pre 100+ jazykov generované z jedného anglického zdroja, a nástroje WebAssembly, ktoré bežia v prehliadači.",
+          "lens": "GitHub Pages slúži iba na statické súbory. Kompilátor, šachový engine a linter stále bežia, pretože každý z nich je skompilovaný do WebAssembly."
         },
         "biblioteca": {
           "summary": "Python lokalizačný pipeline, ktorý mení jeden štruktúrovaný zdroj obsahu na portfólio dostupné vo viac ako 100 jazykoch.",
-          "lens": "Globálny dosah je rovnako problémom údržby dát ako problémom prekladu. Jeden zdroj pravdy udržiava zmeny obsahu zvládnuteľné."
+          "lens": "Jeden súbor en_us.json riadiť všetky verzie jazyka. Zmena anglického reťazca by nemala znamenat ručnú úpravu 100 súborov."
         }
       }
     }
@@ -183,7 +183,7 @@
     "title": "O mne",
     "personal_summary": {
       "title": "Osobné zhrnutie",
-      "text": "Som senior full-stack inžinier so sídlom v Orlande, FL, ktorý vlastní cestu od problému s produktom k výsledku výroby. Pri obsluhe systému robím technologické rozhodnutia: .NET a Entity Framework Core, keď záleží na silne štruktúrovanej doméne a testovateľnej perzistencii; Angular alebo React, keď sú zložité pracovné toky potrebujú udržiavateľné rozhranie; Node.js alebo Go, keď API, integrácia alebo vysokovýkonný nástroj potrebuje cielený runtime. Naprieč produktmi SaaS, internými pracovnými postupmi a platformami orientovanými na zákazníkov vediem s jasnými kompromismi, bezpečným a odolným dizajnom, automatizovaným testovaním a postupmi poskytovania, ktoré pomáha tímom dodávať cenný softvér bez toho, aby za sebou zanechali prevádzkový dlh."
+      "text": "Som senior full-stack inžinier v Orlande, FL. Pracujem od produktu po nasadený systém. V .NET projektoch používam Entity Framework Core, štruktúrovaný doménový model a testy okolo business pravidiel. Ak je front-end Angular alebo React, je to preto, že pracovný postup je dostatočne zložitý na to, aby potreboval jeden z nich. Node.js alebo Go sa obvykle objaví, keď API alebo nástroj citlivý na výkon potrebuje vlastné prostredie. Pracoval som na SaaS produktoch, interných pracovných nástrojoch a platformách pre zákazníkov. Preferujem explicitné kompromisy a testy, ktoré bežia pred nasadením."
     },
     "professional_experience": {
       "title": "Profesionálne skúsenosti",
@@ -249,15 +249,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "Vediem komplexné poskytovanie produktov: preklad obchodných pracovných tokov do systémových hraníc, dátových modelov, API a rozhraní, potom vykonanie práce cez testovanie, nasadenie, a iteráciu. Cieľom je softvér, ktorý môže tím vyvíjať a prevádzkovať, nie súbor odpojených obrazoviek."
+          "text": "Prevezmem pracovný postup od požiadaviek po bežný systém: hranice služieb, dátové modely, API a rozhranie, potom testy, nasadenie a ďalšie kolo zmien. Výstupom je jedna aplikácia, ktorú tím môže neustále meniť, s obrazovkami pripojenými k dátam za nimi."
         },
         {
           "title": "Produktová a platformová architektúra",
-          "text": "Vyberám platformy a vzory na základe problému: vrstvené služby .NET pre obchodné domény, aplikácie Angular alebo React riadené komponentmi pre zložité operácie, relačné dátové modely pre zodpovedné pracovné toky a integrácie navrhnuté s ohľadom na režimy zlyhania, riadenie prístupu a udržiavateľnosť."
+          "text": "Voľba platformy vychádza z problému. Vrstvené .NET služby, keď je doména štruktúrovaná; komponentovo riadený Angular alebo React, keď je pracovný postup zložitý; relačné modely, keď musia dáta súhlasiť; integrácie, ktoré počítajú s zlyhaním, prístupovou kontrolou a kto ich bude udržiavať nasledujúci rok."
         },
         {
           "title": "Dodávka pripravená na výrobu",
-          "text": "Staviam na realite po spustení: tajomstvá, ktoré sú mimo kontroly zdroja, explicitné cesty migrácie databáz, autorizácia na základe rolí, validácia na hraniciach systému, automatizované testy, informovanosť o CI/CD a praktická pozorovateľnosť. Toto sú detaily, ktoré menia prototyp na spoľahlivý softvér."
+          "text": "Práca po spustení je súčasťou zostavenia: tajné kódy mimo správy zdrojov, migračná cesta pre databázu, autorizáciu založenú na rolách, overenie na hraniciach systému a logy a metriky, ktoré odpovedajú na prvú otázku počas incidentu. Tento zoznam oddeľuje prototyp od služby."
         }
       ]
     },
@@ -275,92 +275,92 @@
     "entries": {
       "biblioteca": {
         "title": "Knižnica JSON",
-        "text": "Lokalizačný kanál založený na Pythone, ktorý premieňa jeden štruktúrovaný zdroj obsahu na globálne dostupné portfólio. Narába s prekladovými dátami ako s udržiavateľným systémom a nie s ručne duplikovaným kopírovaním stránky, čo umožňuje, aby sa stránka škálovala vo viac ako 100 jazykoch a celosvetový dosah operačná schopnosť namiesto jednorazovej funkcie.",
+        "text": "Pythonový kanál, ktorý číta jeden štruktúrovaný anglický zdroj a vytvára verzie jazyka pre 100+ jazykov. Jedný kľúč pridaný v angličtine sa stane kľúčom, ktorý môže každá verzia jazyka vyplniť, takže stránka sa škáluje bez duplikovania obsahu stránok.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Pripojte štyri",
-        "text": "Obrovská rodina viac ako {implementations} implementácií hry Štyri v rade. Projekt pokrýva viac ako {languages} programovacích jazykov, vrátane Java, C++, Python a JavaScript, spolu s viac ako {frameworks} rôznymi frameworkmi, knižnicami, behovými prostrediami a databázami – od React, Angular a Blazor po Django, Spring Boot, Phoenix, PostgreSQL a ďalšie.",
+        "text": "{implementations} implementácie hry Connect Four v {languages} programovacích jazykoch a {frameworks} frameworkoch, runtime-och a databázach. Sada zahŕňa verzie v Jave, C++, Pythone a JavaScripte, s front-endmi z Reactu, Angularu a Blazoru a back-endmi z Django, Spring Boot a Phoenixu. Každá implementuje rovnaké pravidlá, aby sa stacky dalo porovnať.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Aplikácia pre potraviny",
-        "text": "Kompletná aplikácia .NET 9 Blazor Server, ktorá demonštruje zámernú backendovú architektúru pre obchodný pracovný tok. Rozdelenie kontrolór/služba/úložisko udržuje pravidlá aplikácie, prístup k údajom a prezentáciu nezávisle testovateľné; Entity Framework Core poskytuje trvalú stálosť; a komplexný testovací balík chráni správanie pri vývoji produktu.",
+        "text": "Aplikácia .NET 9 Blazor Server pre pracovný postup objednávok potravín, rozdelená do ovládačov, služieb a repositárov. Pravidlá podnikania sú v vrstve služieb, Entity Framework Core zabezpečuje trvanlivosť a testy pokrývajú pravidlá priamo.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Projekt Interop",
-        "text": "Referencia interoperability medzi jazykmi zahŕňajúca {languages} programovacích jazykov a {patterns} vzorov vykonávania. Projekt skúma hranice, kde sa systémy často stávajú krehkými: procesné zmluvy, výmena údajov, správanie pri behu a opakovateľné integračné cesty. Odráža systémové myslenie potrebné, keď je produkt väčší ako jeden balík.",
+        "text": "Medzejazykový prehľad {languages} programovacích jazykov a {patterns} vzorov spracovania. Každý príklad ukazuje, ako jeden jazyk volá druhý: zmluvy procesov, výmenu dát a to, čo runtime robí s každým. Na týchto hraniciach sa objavujú väčšinou problémy s integráciou, takže každý vzor má spustiteľný prípad.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Register zásob",
-        "text": "Kompletný pracovný postup POS a inventára vytvorený pomocou Angular 17+ a Node.js. Modeluje prevádzkové problémy systému B2B: overení používatelia, riadenie prístupu na základe rolí, presnosť inventára a falošný tok platieb. Projekt je navrhnutý na základe skutočnej práce, ktorú vykonáva tím registrov, nie len na základe katalógu rámcových funkcií.",
+        "text": "Aplikácia Angular 17+ a Node.js pre pokladnicu a správu zásob. Pokrýva prihlásenie, prístupovú kontrolu založenú na rolách, úpravy zásob a simulovaný tok platby. Obrazovky kopírujú smenu na pokladnici: prihlásiť sa, zaznamenať objednávku, prijať platbu, aktualizovať zásoby.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "Miestny systém spracovania miezd postavený s GnuCOBOL, účtovnou knihou dvojitého účtovníctva SQLite a prevádzkovým panelom Svelte. Používa aritmetiku v celých centoch, dávkové spracovanie miezd a panel so spätnou väzbou, aby finančné pracovné postupy boli explicitné, testovateľné a prevádzkovo zodpovedné.",
+        "text": "Lokálny mzdový systém postavený na GnuCOBOL, dvojitom účtovnom denníku SQLite a ovládacom paneli operácií v Svelte. Mzdové dávky používajú celočíselnú matematiku a účtujú vyvážené denníkové záznamy, ovládací panel číta z lokálneho servera.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter je linter a formátovač založený na prehliadači pre JSON, YAML, XML, HTML, TOML, CSV a TSV. Zig engine sa kompiluje do WebAssembly a beží úplne v prehliadači: overuje sa skutočnými analyzátormi, presúva dokumenty bez prepisovania ich obsahu a zachováva komentáre, kotvy, CDATA, citácie a číselnú presnosť. Projekt zahŕňa tri implementácie – Go, Rust a Zig – pričom staršie verzie sú archivované na porovnanie.",
+        "text": "Auto-Linter kontroluje a formátuje JSON, YAML, XML, HTML, TOML, CSV a TSV v prehliadači. Zig engine sa kompiluje do WebAssembly, parsuje podľa skutočnej gramatiky, znova odsadzuje dokumenty a zachováva komentáre, kotvy, CDATA, úvodzovky a numerickú presnosť. Aktuálny engine je tretia implementácia; staršie verzie v Go a Ruste sú archivované na porovnanie.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Vzletový motor",
-        "text": "Konštrukcia odhadujúca SaaS postavená na nákladnom pracovnom postupe dodávateľa náchylného na chyby. Produkt React + Express prijíma údaje CSV a Excel, mapuje nekonzistentné stĺpce do použiteľného modelu domény, vypočítava objemy výkopových a zemných prác, sleduje prácu a značkovanie a vytvára návrhy PDF a Word pripravené pre klienta. Ide o úplné inžinierstvo životného cyklu produktu: analýzu údajov, pravidlá výpočtu, prepracovaný pracovný postup operátora a výstupy, ktoré pomáhajú podniku prejsť od nespracovaných vstupov k cenovej ponuke.",
+        "text": "SaaS pre stavebné odhady pre výkopy a zemné práce. Aplikácia React a Express importuje CSV a Excel takeoffy, mapuje nekonzistentné stĺpce do jedného interného modelu, vypočíta objemy výkopov, sleduje prácu a maržu a exportuje ponuku ako PDF alebo Word dokument. Kontraktor môže prejsť od surového tabuľkového takeoffu k dokumentu ponuky v jednej relácii.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON generátor",
-        "text": "Ľahký generátor JSON zabudovaný v Pythone pre zdroje a dátové balíky Minecraft. Tento projekt sa používa na generovanie súborov JSON pre módy Minecraft vrátane vlastných položiek, blokov a entít. Veľmi užitočné nielen pre vytváranie vlastných dátových balíkov, ale aj pre mody prostredníctvom funkcie prepínania názvu modu.",
+        "text": "Python skript, ktorý zapisuje JSON súbory pre Minecraft resource a data packy: vlastné predmety, bloky a entity. Prepínač názvu modu prepne výstup medzi menným priestorom datapacku a menným priestorom modu.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "Moja vzdelávacia skúsenosť",
-        "text": "Popri mojich osobných projektoch som tiež nadobudol množstvo zručností zo vzdelávacích skúseností. Kliknutím sem zobrazíte môj profil LinkedIn pre viac informácií.",
+        "text": "Školské práce a študentské programy za niektorými projektmi na tejto stránke. Môj profil na LinkedIn má školy, programy a dátumy.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "Moje profesionálne skúsenosti",
-        "text": "Viac ako šesť rokov profesionálnych inžinierskych skúseností naprieč produktovými tímami, obchodnými platformami a softvérom pre zákazníkov. Moja práca zahŕňala vytváranie udržiavateľných aplikačných vrstiev, spoluprácu naprieč dodávateľskými disciplínami a prijímanie technických rozhodnutí v súvislosti so životným cyklom produktu, prevádzkovým riziko a dlhodobé vlastníctvo.",
+        "text": "Šesť a viac rokov ako profesionálny softvérový inžinier, väčšinou na produktových tímoch a interných obchodných platformách. Práca sa pohybuje od aplikačného kódu po architektúru a rozhodnutia o dodávke; LinkedIn má úplnú históriu zamestnania.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Portfólio Patrick Goodwin",
-        "text": "Portfólio React zamerané na výrobu, ktoré považuje dostupnosť a globálny dosah za technické požiadavky. Zahŕňa udržiavateľný prekladový kanál pre viac ako 100 jazykov, interaktívne nástroje podporované WebAssembly, responzívne a prístupné vzory používateľského rozhrania a architektúru projektu. navrhnuté tak, aby rástli s expedíciou nového diela.",
+        "text": "Zdroj tejto stránky. React na Vite, nasadené na GitHub Pages, s lokálnymi súbormi pre 100+ jazykov generovanými z jedného anglického zdroja. Stránky nástrojov spúšťajú WebAssembly moduly skompilované z Zigu a Rusta: linter, šachový engine, interpret jazyka Tiger a ďalšie.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Knižnica skriptov",
-        "text": "Konsolidovaná knižnica automatizačných skriptov s jednou stránkou na jazyk: VBA pre tabuľky Excel, Lua pre ľahké nástroje, PowerShell pre správu Windows, Python pre každodennú prácu s dátami a Ruby pre experimenty so skriptovaním. Každý skript je napísaný na opätovné použitie, takže zbierka je udržiavaná ako jeden projekt namiesto piatich rozptýlených úložísk.",
+        "text": "Jedna stránka skriptov na automatizáciu na jazyk: VBA pre Excel, Lua pre ľahké nástroje, PowerShell pre správu Windows, Python pre prácu s dátami a Ruby na skriptovanie. Skripty sú v jednom repozitári s konzistentnou štruktúrou, takže úlohu sa dá nájsť podľa jazyka.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "Moja osobná konfigurácia Neovim. Tento projekt sa používa na konfiguráciu Neovimu podľa mojich predstáv, vrátane vlastných klávesových skratiek, tém a doplnkov. Tento projekt sa používa na to, aby bol Neovim užívateľsky príjemnejší a efektívnejší pre moje osobné použitie.",
+        "text": "Mo nastavenie Neovimu: klávesové skratky, farbové schémy a pluginy, ktoré používam denne.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patrikov generátor máp",
-        "text": "Geopriestorový reportovací nástroj Python vytvorený pomocou GeoPandas a Matplotlib na generovanie máp okresov a štátov USA. Premieňa geografické údaje na čitateľné analytické artefakty, ktoré demonštrujú spôsob myslenia dátového potrubia: vyberte správne knižnice domén, normalizujte vstupy a vytvorte výstupy, ktoré podporovať jasné rozhodnutia.",
+        "text": "Pythonový nástroj postavený na GeoPandas a Matplotlib, ktorý vykresľuje mapy okresov a štátov USA z tabuľkových dát. Najprv normalizuje vstupné stĺpce a potom ich vykreslí, takže nový dataset potrebuje iba jednorazové mapovanie stĺpcov.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Skills Builder",
-        "text": "Pracovný postup generovania dokumentov vytvorený pomocou Python, Pdfkit, Jinja2, HTML a štruktúrovaných údajov JSON. Oddeľuje opakovane použiteľné údaje od prezentačných šablón, aby sa konzistentne generovali prispôsobené životopisy PDF, čo je praktický vzor na zníženie ručnej práce a vytváranie obchodných dokumentov. opakovateľné.",
+        "text": "Python, Pdfkit, Jinja2 a súbor dát JSON vytvárajú PDF životopis. Dáta a HTML šablóna sú oddelené, takže zmena textu alebo rozloženia neznamená znova písať obsah.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "rijndael_encryption": {
         "title": "Projekt šifrovania Rijndael",
-        "text": "Porovnávacia množina implementácií {implementations} Rijndael v 128-, 192- a 256-bitových variantoch. Reimplementácia algoritmu citlivého na bezpečnosť medzi jazykmi je disciplinovaným cvičením presných špecifikácií, testovateľného správania a limitov prenosnosti na jazykovej úrovni, čo sú všetko užitočné inštinkty pre systémy, ktoré spracúvajú citlivé údaje.",
+        "text": "{implementations} implementácií Rijndael across 128-, 192- a 256-bitových kľúčových veľkostí. Každá je skontrolovaná proti publikovaným testovacím vektorom, čo ukazuje, kde celočíselné typy alebo spracovanie bytov jazyka prekážajú špecifikácii.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "Mod Minecraft, ktorý do hry pridáva vlastné nástroje, brnenia, mobov, bloky, dimenzie a mnoho ďalších funkcií. Postavený predovšetkým s Java a Kotlin, s podporou verzií Minecraft 1.16 až 26.2.",
+        "text": "Mod do Minecraftu pridávajúci nástroje, brnenie, moby, bloky a dimenzie. Napísaný hlavne v Jave a Kotline, s buildmi pre Minecraft 1.16 až 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "rubix_cube_solver": {
@@ -370,27 +370,27 @@
       },
       "snake": {
         "title": "Hra had",
-        "text": "Vyleštený motor hry Had postavený s Rust a Macroquad, skompilovaný do WebAssembly a vykresľovaný cez HTML5 Canvas. Kombinuje deterministické herné ticky po 0,12 sekundy s plynulým interpolovaným pohybom, explicitné herné fázy, responzívne ovládanie, spracovanie kolízií a stavov výhry a cielenú testovaciu sadu pokrývajúcu základné pravidlá hry.",
+        "text": "Hra Snake postavená v Ruste s macroquad, skompilovaná do WebAssembly a vykreslená na HTML5 plátne. Tiky hry sú fixné na 0,12 sekúnd s interpolovaným pohybom medzi nimi; fázy, kolízie a stavy víťazstva sú explicitné, a testy pokrývajú základné pravidlá.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "Voxel hra v štýle Minecraft postavená v Ruste s wgpu a skompilovaná do WebAssembly, takže sa hrá priamo v prehliadači. Je to sandboxová zostava arkády: hranatý terén a voxelový svet nakreslený prostredníctvom moderného grafického potrubia, napísaného od začiatku na Rust toolchain, a nie na vrchole herného enginu.",
+        "text": "Hra vo štýle Minecraftu s voxelmi postavená v Ruste s wgpu a skompilovaná do WebAssembly, takže sa hrá v prehliadači. Je to sandbox build arkády: blokový terén a voxelový svet vykreslený cez moderný grafický potrubie, napísaný priamo na Rust toolchaine bez herného enginu pod ním.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Programovací jazyk Tiger",
-        "text": "Vlastný programovací jazyk a tlmočník zabudovaný v Ruste na preskúmanie návrhu modulu runtime, správania pri vykonávaní a kompromisov vo výkone. Pôvodný interpret Go zostáva dostupný ako staršia implementácia. Kompiláciou do WebAssembly a integráciou do portfólia sa vytvorí skutočný, kontrolovateľný povrch produktu pre inžinierstvo na systémovej úrovni, a nie ponechanie práce ako experiment len ​​s úložiskom.",
+        "text": "Vlastný programovací jazyk a interpret napísaný v Ruste, ktorý skúma dizajn runtime jazyka, správanie pri vykonávaní a kompromisy vo výkone. Pôvodný Go interpret je stále dostupný ako legacy implementácia. Kompilácia interpretu do WebAssembly ho umiestnila do portfolia ako živú stránku, kde môžu byť programy spustené.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Webová stránka profesionálov Tiger Tailgating",
-        "text": "Webová stránka React dodaná pre podnik Clemson, SC. Táto práca premieňa ponuku malého podniku na jasnú cestu zákazníka a spoľahlivú webovú prezentáciu, pričom uplatňuje produktové myslenie, aby pomohla skutočnej organizácii premeniť záujem do dopytov a príjmov.",
+        "text": "React stránka postavená pre tailgatingový biznis v Clemson, SC. Usporiada menu a služby a dáva návštevníkom spôsob, ako požiadať o cenovú ponuku.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Projekt Turingovho stroja",
-        "text": "Rodina {implementations} implementácií Turingovho stroja. Používa sa na ukážku turingovskej úplnosti rôznych programovacích jazykov na výskum, najmä pre jazyk Tiger.",
+        "text": "{implementations} implementácií Turingovho stroja v rôznych jazykoch. Testujú Turingovu úplnosť pre každý jazyk a sú referenčné programy pre Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       },
       "alkalab": {
@@ -406,11 +406,11 @@
       "reclaim_4160": {
         "link": "https://arcade.pattygcoding.com/reclaim",
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 je rekultivačný projekt: to, čo začalo ako napoly dokončená hra CPSC 4160 na vysokej škole – vezmite si posledné rolky toaletného papiera a dostaňte sa k pokladni skôr, ako vás otrávia choroboplodné zárodky – bolo od základu prestavané ako moderný C++20 engine na SDL2 a skompilované do WebAssembly. Dodáva desať eskalujúcich uličiek s hliadkovaním a prenasledovaním zárodočnej umelej inteligencie, snímačmi, časticami a dotykovým ovládaním, čo je žiadna zo skratiek pôvodného prototypu."
+        "text": "Reclaim 4160 je projekt reklamácie: čo začalo ako nedokončená hra CPSC 4160 na vysoké škole (chytiť posledné rolky toaletného papiera a dostať sa k pokladni, skôr ťa germy zničia) bol prebuildovaný ako C++20 engine na SDL2 a skompilovaný do WebAssembly. Dodáva sa s desiatimi eskalujúcimi uličkami s AI germov, ktoré patrdujú a honia, pick-upmi, časticami a dotykovými ovládaniami."
       },
       "pit_matching_engine": {
         "link": "https://github.com/pattygcoding/pit-matching-engine",
-        "text": "Deterministický, znovu hrateľný nástroj na porovnávanie limitných objednávok. Samotný engine je čistý Ruby bez Rails, ktorý obsluhuje Rails 8 cez jeden SQLite súbor. Každý príkaz je pripojený k záznamu dopredu, skôr ako ho modul uvidí, takže každý predchádzajúci stav knihy je o jeden záhyb vzdialený a prehratie sa overí ako verné porovnaním odtlačkov prstov zaznamenaných v čase, keď bol trh aktívny. Priorita ceny a času, GTC/IOC/FOK, úpravy, ktoré udržia alebo stratia pozíciu v rade, a prevencia vlastného obchodu sú presadzované štrnástimi invariantami po každom príkaze v nasadenej fuzz sade. Prehliadač dostane desaťhertzový rebrík cez Action Cable, zatiaľ čo príkazy idú hore cez HTTP.",
+        "text": "Deterministický, opakovateľný matching engine limitného objednávkového knihu. Engine je čistý Ruby bez Rails; Rails 8 ho obsluhuje cez jeden súbor SQLite. Každý príkaz sa pridá do write-ahead logu predtým, než ho engine spracuje, takže akýkoľvek minulý stav knihy je jeden fold ďaleko, a opakovanie sa skontroluje proti otlačkom zaznamenaným počas živého trhu. Štrnásť invariantov beží po každom príkazu v seeded fuzz suite, pokrývajúce price-time priority, GTC/IOC/FOK, amendy, ktoré zachovávajú alebo stratia pozíciu vo fronte, a prevenciu vlastného obchodu. Prehliadač dostáva 10 Hz žrebník cez Action Cable; príkazy idú cez HTTP.",
         "title": "PIT párovací engine"
       }
     }
@@ -422,11 +422,11 @@
     "title": "Kontaktujte ma",
     "header": "Kontaktné informácie",
     "email": "pattygsocials@gmail.com",
-    "description": "Odpovedám na otázky z e-mailu a správ na LinkedIn. Tiež zavolám späť, ak bude moje číslo poskytnuté prostredníctvom životopisu alebo inak, aj keď uprednostňujem, aby moje telefónne číslo zostalo súkromné."
+    "description": "Odpovedám na e-maily a správy cez LinkedIn. Ak máte moje číslo, zavolám späť; radšej ho sem neuvádzam."
   },
   "formatter": {
     "title": "Auto-Linter",
-    "description": "Auto-Linter je nástroj na kvalitu údajov založený na prehliadači, ktorý overuje a formátuje JSON, YAML, XML, HTML, TOML, CSV a TSV pomocou nástroja Zig skompilovaného do WebAssembly. Analýza zostáva blízko používateľa pre rýchlu a súkromnú spätnú väzbu pri presadzovaní skutočných pravidiel syntaxe na hranici údajov. Zachováva text autora, odmieta chybný vstup a ukazuje, ako môže jeden malý modul WebAssembly poháňať spoľahlivý pracovný postup vývojárov.",
+    "description": "Auto-Linter overuje a formátuje JSON, YAML, XML, HTML, TOML, CSV a TSV pomocou Zig enginu skompilovaného do WebAssembly. Spracovanie prebieha v karte, takže nič sa neodosiela a chybný vstup sa zamietne podľa skutočnej gramatiky. Formátovanie znova odsadí dokument a ponechá komentáre, úvodzovky a číselné hodnoty tak, ako sú napísané.",
     "more_info1": "Viac informácií nájdete v README v",
     "more_info2": "Repozitár Auto-Linteru.",
     "format_as": "Formátovať ako:",
@@ -451,7 +451,7 @@
   },
   "tiger": {
     "title": "Jazyk tigra",
-    "description": "Tiger je vlastný programovací jazyk produkčnej úrovne a interpret Rust vytvorený pre výkon. Jeho kompilovaný bajtový engine a strom-walking referenčný interpret zostávajú v úzkych krokoch naprieč 44-programovým benchmarkovým korpusom a spárovaný in-process protokol udržiava beh na alebo pred CPython v každej deklarovanej sekcii s výkonom, ktorý priamo konkuruje Pythonom a Ruby pri každodennom skriptovaní. Pôvodný interpret Go zostáva dostupný ako staršia implementácia. Kompilácia tlmočníka do WebAssembly zmení fungovanie systémov na interaktívny produkt založený na prehliadači: používatelia môžu spúšťať programy priamo, zatiaľ čo runtime zostáva prenosné a izolované od hostiteľskej aplikácie.",
+    "description": "Tiger je vlastný programovací jazyk s interpretom v Rust-e. Bajtkódový engine a referenčný interpret prechádzajúci stromom sa navzájom overujú na korpuse 44 programov, a vnútorný protokol udržiava behový čas na úrovni CPythonu alebo lepší v každej otestovanej časti. Pôvodný Go interpret je stále k dispozícii ako implementácia pre staršie verzie. Interpret je skompilovaný do WebAssembly, takže programy bežia na tejto stránke.",
     "more_info1": "Viac informácií nájdete v README v",
     "more_info2": "Úložisko GitHub programovacieho jazyka Tiger.",
     "select_engine": "Vyberte motor:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrik Goodwin",
-    "description": "Senior full-stack inžinier s viac ako 6-ročnými skúsenosťami s navrhovaním produktov SaaS, produkčných systémov a softvéru generujúceho príjmy."
+    "description": "Senior full-stack inžinier s viac ako 6 rokmi skúseností s budovaním SaaS produktov a produkčných webových systémov."
   },
   "copy": {
     "text": "Kopírovať",
@@ -478,10 +478,10 @@
   },
   "languages": {
     "title": "Prekladač portfólia",
-    "description": "Zistite, ako je moje portfólio prístupné návštevníkom z celého sveta s podporou viac ako 100 jazykov.",
+    "description": "Ako je stránka preložená, a aké jazyky a krajiny pokrýva.",
     "global_accessibility": {
-      "title": "Globálna dostupnosť",
-      "description": "Moje portfólio je dostupné vo viac ako {count} jazykoch, vďaka čomu je dostupné návštevníkom z celého sveta. Tento viacjazyčný prístup demonštruje môj záväzok k inkluzívnosti a globálnemu dosahu vo vývoji softvéru.",
+      "title": "Pokrytie jazykov",
+      "description": "Toto portfólio je k dispozícii v {count}+ jazykoch. Každé prostredie má vlastný súbor JSON vygenerovaný z jedného anglického zdroja, a výber jazyka si vašu voľbu zapamätá v URL.",
       "stats": {
         "languages_supported": "Podporované jazyky",
         "countries_represented": "Zastúpené krajiny",
@@ -493,11 +493,11 @@
       "items": [
         {
           "title": "Preklad v reálnom čase:",
-          "description": "Okamžite prepínajte jazyky pomocou voliča jazykov"
+          "description": "Výber jazyka vymení reťazce bez znovunačítania stránky"
         },
         {
           "title": "Jazyk založený na adrese URL:",
-          "description": "Predvoľby jazyka sú v adrese URL zachované"
+          "description": "Vaša voľba sa uloží do URL, takže odkaz sa otvorí v rovnakom jazyku"
         },
         {
           "title": "Podpora natívneho skriptu:",
@@ -505,11 +505,11 @@
         },
         {
           "title": "Kultúrna citlivosť:",
-          "description": "Preklady berú do úvahy kultúrny kontext, nielen doslovné významy"
+          "description": "Preklady sú písané pre konkrétne prostredie, nie doslovne z angličtiny"
         },
         {
           "title": "SEO optimalizované:",
-          "description": "Každý jazykový variant je optimalizovaný pre vyhľadávače"
+          "description": "Každá jazyková verzia má vlastné metadáta pre vyhľadávače"
         }
       ]
     },
