@@ -73,7 +73,7 @@
 	padding: 0 0.85rem;
 	border-left: 1px solid var(--tiger-divider);
 	color: var(--tiger-muted);
-	font: 700 0.75rem "Space Grotesk", sans-serif;
+	font: 700 0.75rem 'IBM Plex Sans', sans-serif;
 	text-transform: uppercase;
 	white-space: nowrap;
 }
@@ -87,7 +87,7 @@
 	border-radius: 2px;
 	background: var(--tiger-panel);
 	color: inherit;
-	font: 14px Consolas, "Courier New", monospace;
+	font: 14px 'IBM Plex Mono', ui-monospace, monospace;
 }
 
 .tiger-sample-picker select:focus-visible {
@@ -105,7 +105,7 @@
 	border: 0;
 	background: var(--tiger-accent);
 	color: #fff;
-	font: 700 0.9rem "Space Grotesk", sans-serif;
+	font: 700 0.9rem 'IBM Plex Sans', sans-serif;
 }
 
 .tiger-run-button:hover:not(:disabled) {
@@ -144,7 +144,7 @@
 	padding: 1rem 0;
 	border-right: 1px solid var(--tiger-divider);
 	color: var(--tiger-muted);
-	font: 14px/1.6 Consolas, "Courier New", monospace;
+	font: 14px/1.6 'IBM Plex Mono', ui-monospace, monospace;
 	text-align: right;
 	user-select: none;
 }
@@ -169,7 +169,7 @@
 	outline: 0;
 	background: transparent;
 	color: transparent;
-	font: 14px/1.6 Consolas, "Courier New", monospace;
+	font: 14px/1.6 'IBM Plex Mono', ui-monospace, monospace;
 	white-space: pre;
 	tab-size: 4;
 	caret-color: var(--tiger-accent);
@@ -191,7 +191,7 @@
 	overflow: hidden;
 	background: var(--tiger-panel);
 	color: inherit;
-	font: 14px/1.6 Consolas, "Courier New", monospace;
+	font: 14px/1.6 'IBM Plex Mono', ui-monospace, monospace;
 	white-space: pre;
 	tab-size: 4;
 	font-variant-ligatures: none;
@@ -238,7 +238,7 @@
 	padding: 0 0.85rem;
 	border-bottom: 1px solid var(--tiger-divider);
 	color: var(--tiger-muted);
-	font: 700 0.75rem "Space Grotesk", sans-serif;
+	font: 700 0.75rem 'IBM Plex Sans', sans-serif;
 	text-transform: uppercase;
 }
 
@@ -250,7 +250,7 @@
 	overflow: auto;
 	background: var(--tiger-panel);
 	color: inherit;
-	font: 14px/1.6 Consolas, "Courier New", monospace;
+	font: 14px/1.6 'IBM Plex Mono', ui-monospace, monospace;
 	white-space: pre;
 }
 
@@ -428,7 +428,7 @@
 	height: auto;
 	overflow: visible;
 	color: var(--page-muted);
-	font: 500 0.72rem/1.45 Consolas, "Courier New", monospace;
+	font: 500 0.72rem/1.45 'IBM Plex Mono', ui-monospace, monospace;
 }
 
 .tiger-perf-chart .tiger-perf-title {
@@ -493,7 +493,7 @@
 	padding-top: 14px;
 	border-top: 1px solid var(--page-line);
 	color: var(--page-muted);
-	font: 500 0.72rem/1.5 Consolas, "Courier New", monospace;
+	font: 500 0.72rem/1.5 'IBM Plex Mono', ui-monospace, monospace;
 }
 
 .tiger-perf-key {
