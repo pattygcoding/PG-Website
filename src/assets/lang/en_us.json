@@ -32,7 +32,7 @@
     "alkalab_description": "chemistry lab simulation / WASM",
     "chess_engine_description": "bitboard engine / WASM & worker",
     "rustcraft_description": "Minecraft-style voxel game / Rust & wgpu",
-    "suprememc_description": "Minecraft mod showcase / Java",
+    "suprememc_description": "Minecraft mod / Java",
     "reclaim_4160_description": "college game, reclaimed / C++ & WASM",
     "portfolio_translator_description": "100+ language matrix & i18n",
     "formatter_description": "multi-format linter & formatter // WASM",
@@ -43,20 +43,20 @@
     "title": "Senior Full-Stack Engineer | Product & Systems",
     "animated": {
       "first": "Senior Full-Stack Engineer",
-      "second": "Systems & Architecture Builder",
+      "second": "Backend & Systems Engineer",
       "third": "SaaS Product Engineer",
-      "fourth": "Reliable Software, Business Outcomes"
+      "fourth": "Production Software Engineer"
     },
-    "footer": "Website now translated & avaliable in 100+ languages!",
-    "descriptionA": "Senior full-stack engineer with 6+ years of experience taking products from ambiguous requirements to reliable production systems. I design the architecture behind React, Angular, .NET, Node.js, Java, C#, Go, and SQL applications: clear service boundaries, durable data models, secure access patterns, and delivery paths teams can operate with confidence.",
-    "descriptionB": "My work connects engineering decisions to business outcomes. From a construction-estimating SaaS that turns spreadsheet data into client-ready proposals to revenue-generating web platforms, I build software around the workflow, risk, and measurable value that matter to the people using it.",
+    "footer": "This site is available in 100+ languages.",
+    "descriptionA": "Senior full-stack engineer with 6+ years of experience building production web applications and the systems behind them. Most of my work is in React, Angular, .NET, Node.js, Java, C#, Go, and SQL: service boundaries, data models, login and access control, and the deploys and tests that keep them running.",
+    "descriptionB": "One example is a construction estimating SaaS that turns spreadsheet data into client-ready proposals. The hard parts are mapping inconsistent columns, keeping the calculation rules correct, and producing a PDF a contractor can send to a client. I build around the workflow being replaced and what happens when the numbers are wrong.",
     "portfolio_button": "My Portfolio",
     "contact_button": "Contact Me",
     "about_button": "About Me",
     "atlas": {
-      "invitation_kicker": "A different perspective on the work",
-      "invitation": "Explore the engineering atlas",
-      "kicker": "Complete portfolio / connected thinking",
+      "invitation_kicker": "How the work connects",
+      "invitation": "Open the engineering atlas",
+      "kicker": "All projects / shared technologies",
       "title": "Engineering Atlas",
       "projects": "Projects",
       "technologies": "Technologies",
@@ -102,12 +102,12 @@
       "no_results": "No matching projects",
       "no_selection": "No project selected.",
       "reset": "Clear filters",
-      "engineering_lens": "Engineering perspective",
+      "engineering_lens": "Technical note",
       "connected_work": "Connected work",
       "open_live": "Open live project",
       "open_project": "Explore project",
-      "footer": "Different domains. One connected engineering practice.",
-      "contact": "Let's build what comes next",
+      "footer": "Every project, linked by the tools it shares.",
+      "contact": "Get in touch",
       "skills": {
         "yaml": "YAML",
         "julia": "Julia",
@@ -131,50 +131,50 @@
       },
       "stories": {
         "takeoff_engine": {
-          "summary": "Inconsistent spreadsheets in. Construction estimates and client-ready proposals out. A SaaS product built around the contractor's actual workflow.",
-          "lens": "Flexible imports need a strict internal model: accepting more formats must not weaken the calculation rules that a bid depends on."
+          "summary": "Uploads a CSV or Excel takeoff and returns trench excavation volumes, labor and markup, and a client-ready PDF or Word proposal.",
+          "lens": "Imports accept several spreadsheet layouts, and the calculation rules stay the same for all of them. A bid cannot depend on which columns the estimator's file happened to use."
         },
         "inventory_register": {
-          "summary": "An Angular and Node.js point-of-sale workflow connecting authenticated users, inventory accuracy, and a mock payment flow.",
-          "lens": "A register is more than a checkout screen. Roles, stock changes, and payment states need explicit boundaries to keep the workflow accountable."
+          "summary": "An Angular and Node.js point-of-sale app with login, role-based access, stock tracking, and a mock payment flow.",
+          "lens": "The checkout screen is the small part. Roles, stock changes, and payment states each need a clear boundary in the data model."
         },
         "grocery_app": {
-          "summary": "A .NET 9 Blazor application with controller, service, and repository boundaries, Entity Framework Core persistence, and a comprehensive test suite.",
-          "lens": "Separation earns its place when business rules can be tested independently of the interface and persistence layer."
+          "summary": "A .NET 9 Blazor app split into controllers, services, and repositories, with Entity Framework Core persistence and tests for the business rules.",
+          "lens": "The split pays off when business rules can be tested without starting a database or a browser."
         },
         "payrollobol": {
-          "summary": "GnuCOBOL payroll processing meets a SQLite double-entry ledger and a Svelte operations dashboard.",
-          "lens": "Financial correctness starts with representation: integer-cent arithmetic and balanced ledger entries make money movement explicit."
+          "summary": "GnuCOBOL payroll processing writes into a SQLite double-entry ledger, with a Svelte dashboard for operations.",
+          "lens": "Money is stored as integer cents and every posting is a balanced journal entry, so totals reconcile without floating-point rounding."
         },
         "interop": {
-          "summary": "A cross-language reference spanning {languages} programming languages and {patterns} execution patterns, exploring what happens at runtime boundaries.",
-          "lens": "The hard part is the contract between runtimes: data exchange, process behavior, and repeatable execution matter more than syntax."
+          "summary": "A cross-language reference covering {languages} programming languages and {patterns} execution patterns, with runnable examples of one runtime calling another.",
+          "lens": "The contract between runtimes is the part that breaks: how data crosses the boundary, how processes start and exit, and whether the same input gives the same output twice."
         },
         "formatter": {
           "summary": "A Zig WebAssembly linter and formatter for JSON, YAML, XML, HTML, TOML, CSV and TSV. Validation and formatting run locally in the browser.",
-          "lens": "Formatting is a trust problem: parse with a real grammar, preserve the author's text, and keep the data on the client."
+          "lens": "A formatter has to parse with a real grammar, preserve comments and quoting, and never send the document anywhere."
         },
         "portfolio_website": {
-          "summary": "The site you're in: a React portfolio with 100+ languages, accessible interactions, and working WebAssembly tools.",
-          "lens": "A static deployment does not have to mean a static experience. Rich interactions can live on the client without an application server."
+          "summary": "The site you are reading now: React, locale files for 100+ languages generated from one English source, and WebAssembly tools that run in the browser.",
+          "lens": "GitHub Pages only serves static files. The compiler, chess engine, and linter still run because each one is compiled to WebAssembly."
         },
         "biblioteca": {
           "summary": "A Python localization pipeline that turns a single structured content source into a portfolio available in 100+ languages.",
-          "lens": "Global reach is a data-maintenance problem as much as a translation problem. One source of truth keeps content changes manageable."
+          "lens": "One en_us.json file drives every locale. Changing an English string should not mean editing 100 files by hand."
         }
       }
     },
     "featured": {
       "kicker": "Featured Projects",
       "title": "Selected Work",
-      "description": "Projects that best represent how I turn ambitious ideas into polished, working software.",
-      "view_project": "View Project",
-      "open_project": "Open Live Project",
-      "view_all": "Explore the full portfolio",
+      "description": "A few projects I would point to first. Each one links to a running build or the source.",
+      "view_project": "View project",
+      "open_project": "Open live site",
+      "view_all": "See all projects",
       "badges": {
         "saas": "SaaS",
         "full_website": "Full Website",
-        "available_here": "Available Here",
+        "available_here": "Runs here",
         "minecraft_mod": "Minecraft Mod"
       }
     }
@@ -183,7 +183,7 @@
     "title": "About Me",
     "personal_summary": {
       "title": "Personal Summary",
-      "text": "I am a senior full-stack engineer based in Orlando, FL who owns the path from product problem to production outcome. I make technology choices in service of the system: .NET and Entity Framework Core when a strongly structured domain and testable persistence matter; Angular or React when complex workflows need a maintainable interface; Node.js or Go when an API, integration, or high-performance tool needs a focused runtime. Across SaaS products, internal workflows, and customer-facing platforms, I lead with explicit tradeoffs, secure and resilient design, automated testing, and delivery practices that help teams ship valuable software without leaving operational debt behind."
+      "text": "I am a senior full-stack engineer in Orlando, FL. I work from the product problem through to the deployed system. On .NET projects that means Entity Framework Core, a structured domain model, and tests around the business rules. On the front end it means Angular or React where the workflow is complex enough to need one. On services it means Node.js or Go when an API or a performance-sensitive tool needs its own runtime. I have worked on SaaS products, internal workflow tools, and customer-facing platforms, and I prefer explicit tradeoffs, automated tests, and deploys that do not need a cleanup pass afterward."
     },
     "professional_experience": {
       "title": "Professional Experience",
@@ -256,15 +256,15 @@
       "entries": [
         {
           "title": "Full Stack Engineering",
-          "text": "I lead end-to-end product delivery: translating business workflows into system boundaries, data models, APIs, and interfaces, then carrying the work through testing, deployment, and iteration. The goal is software that a team can evolve and operate, not a collection of disconnected screens."
+          "text": "I take a workflow from requirements to a running system: service boundaries, data models, APIs, and the interface, then tests, deployment, and the next round of changes. The output is one application a team can keep changing, with the screens connected to the data behind them."
         },
         {
           "title": "Product & Platform Architecture",
-          "text": "I choose platforms and patterns based on the problem: layered .NET services for business domains, component-driven Angular or React applications for complex operations, relational data models for accountable workflows, and integrations designed with failure modes, access control, and maintainability in mind."
+          "text": "Platform choices come out of the problem. Layered .NET services when the domain is structured; component-driven Angular or React when the workflow is complex; relational models where the data has to reconcile; integrations that account for failure, access control, and who maintains them next year."
         },
         {
           "title": "Production-Ready Delivery",
-          "text": "I build with the realities after launch in view: secrets kept out of source control, explicit database migration paths, role-based authorization, validation at system boundaries, automated tests, CI/CD awareness, and practical observability. These are the details that turn a prototype into dependable software."
+          "text": "The work after launch is part of the build: secrets out of source control, a real migration path for the database, role-based authorization, validation at system boundaries, automated tests, CI/CD, and logs and metrics that answer the first question during an incident. That list is what separates a prototype from a service."
         }
       ]
     }
@@ -275,97 +275,97 @@
     "entries": {
       "biblioteca": {
         "title": "Biblioteca JSON",
-        "text": "A Python-based localization pipeline that turns one structured content source into a globally accessible portfolio. It handles translation data as a maintainable system rather than manually duplicated page copy, allowing the site to scale across 100+ languages and making global reach an operational capability instead of a one-time feature.",
+        "text": "A Python pipeline that reads one structured English source and produces the locale files for 100+ languages. One key added in English becomes a key every locale can fill in, so the site scales without duplicating page copy.",
         "link": "https://github.com/pattygcoding/Biblioteca-JSON"
       },
       "connect_four": {
         "title": "Connect Four",
-        "text": "A massive family of {implementations} implementations of the Connect Four game. The project spans {languages} programming languages, including Java, C++, Python, and JavaScript, alongside {frameworks} different frameworks, libraries, runtimes, and databases, from React, Angular, and Blazor to Django, Spring Boot, Phoenix, PostgreSQL, and beyond.",
+        "text": "{implementations} Connect Four implementations across {languages} programming languages and {frameworks} frameworks, runtimes, and databases. The set includes Java, C++, Python, and JavaScript builds, with front ends from React, Angular, and Blazor and back ends from Django, Spring Boot, and Phoenix. Each one implements the same rules so the stacks can be compared.",
         "link": "https://connectfour.pattygcoding.com"
       },
       "grocery_app": {
         "title": "Grocery App",
-        "text": "A full-stack .NET 9 Blazor Server application that demonstrates intentional backend architecture for a business workflow. The controller/service/repository split keeps application rules, data access, and presentation independently testable; Entity Framework Core provides durable persistence; and the comprehensive test suite protects behavior as the product evolves.",
+        "text": "A .NET 9 Blazor Server application for a grocery ordering workflow, split into controllers, services, and repositories. Business rules live in the service layer, Entity Framework Core handles persistence, and tests cover the rules directly.",
         "link": "https://blazor.pattygcoding.com/"
       },
       "interop": {
         "title": "Interop Project",
-        "text": "A cross-language interoperability reference spanning {languages} programming languages and {patterns} execution patterns. The project investigates the boundary where systems often become fragile: process contracts, data exchange, runtime behavior, and repeatable integration paths. It reflects the systems thinking needed when a product is larger than a single stack.",
+        "text": "A cross-language reference covering {languages} programming languages and {patterns} execution patterns. Each example shows one language calling another: process contracts, data exchange, and what the runtime does with each. These boundaries are where most integration problems show up, so each pattern has a runnable case.",
         "link": "https://interop.pattygcoding.com/"
       },
       "inventory_register": {
         "title": "Inventory Register",
-        "text": "A full-stack POS and inventory workflow built with Angular 17+ and Node.js. It models the operational concerns of a B2B system: authenticated users, role-based access control, inventory accuracy, and a mock payment flow. The project is designed around the actual work a register team performs, not just a catalog of framework features.",
+        "text": "An Angular 17+ and Node.js point-of-sale and inventory app. It covers login, role-based access control, stock adjustments, and a mock payment flow. The screens follow a register shift: sign in, ring up an order, take payment, update stock.",
         "link": "https://github.com/pattygcoding/Restaurant-Inventory-Register"
       },
       "payrollobol": {
         "title": "PayrollOBOL",
-        "text": "A local payroll processing system built with GnuCOBOL, a SQLite double-entry ledger, and a Svelte operations dashboard. It uses integer-cent math, batch payroll processing, and a loopback dashboard to make financial workflows explicit, testable, and operationally accountable.",
+        "text": "A local payroll system built with GnuCOBOL, a SQLite double-entry ledger, and a Svelte operations dashboard. Payroll batches use integer-cent math and post balanced journal entries, and the dashboard reads from a loopback-only server.",
         "link": "https://github.com/pattygcoding/PayrollOBOL"
       },
       "formatter": {
         "title": "Auto-Linter",
-        "text": "Auto-Linter is a browser-based linter and formatter for JSON, YAML, XML, HTML, TOML, CSV and TSV. The Zig engine compiles to WebAssembly and runs entirely in the browser: it validates with real parsers, re-indents documents without rewriting their contents, and preserves comments, anchors, CDATA, quoting and numeric precision. The project spans three implementations — Go, Rust and Zig — with the earlier versions archived for comparison.",
+        "text": "Auto-Linter lints and formats JSON, YAML, XML, HTML, TOML, CSV, and TSV in the browser. The Zig engine compiles to WebAssembly, parses with a real grammar, re-indents documents, and keeps comments, anchors, CDATA, quoting, and numeric precision intact. The current engine is the third implementation; the earlier Go and Rust versions are archived for comparison.",
         "link": "/formatter"
       },
       "takeoff_engine": {
         "title": "Takeoff Engine",
-        "text": "A construction estimating SaaS built around a costly, error-prone contractor workflow. The React + Express product ingests CSV and Excel data, maps inconsistent columns into a usable domain model, calculates trench excavation and earthwork volumes, tracks labor and markup, and produces client-ready PDF and Word proposals. This is full product lifecycle engineering: data parsing, calculation rules, a polished operator workflow, and deliverables that help a business move from raw inputs to a bid.",
+        "text": "A construction estimating SaaS for trench excavation and earthwork bids. The React and Express app imports CSV and Excel takeoffs, maps inconsistent columns into one internal model, calculates excavation volumes, tracks labor and markup, and exports the bid as a PDF or Word proposal. A contractor can go from a raw takeoff spreadsheet to a bid document in one session.",
         "link": "https://takeoffengine.com"
       },
       "minecraft_json_generator": {
         "title": "Minecraft JSON Generator",
-        "text": "Lightweight JSON generator built in Python for Minecraft resource & data packs. This project is used to generate JSON files for Minecraft mods, including custom items, blocks, and entities. Very useful for not only creating custom datapacks, but for mods as well via the mod name switching feature.",
+        "text": "A Python script that writes the JSON files for Minecraft resource and data packs: custom items, blocks, and entities. A mod-name toggle switches the output between a datapack namespace and a mod namespace.",
         "link": "https://github.com/pattygcoding/Minecraft-JSON-Generator"
       },
       "educational_experience": {
         "title": "My Educational Experience",
-        "text": "Alongside my personal projects, I also have acquired numerous skills from educational experience. Click here to view my LinkedIn profile for more information.",
+        "text": "Coursework and student programs behind some of the projects on this site. My LinkedIn profile has the schools, programs, and dates.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "professional_experience": {
         "title": "My Professional Experience",
-        "text": "Six-plus years of professional engineering experience across product teams, business platforms, and customer-facing software. My work has included building maintainable application layers, collaborating across delivery disciplines, and making technical decisions with the product lifecycle, operational risk, and long-term ownership in view.",
+        "text": "Six-plus years as a professional software engineer on product teams, internal business platforms, and customer-facing applications. The work ranges from application code to architecture and delivery decisions; LinkedIn has the full job history.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
         "title": "Patrick Goodwin Portfolio Website",
-        "text": "A production-minded React portfolio that treats accessibility and global reach as engineering requirements. It includes a maintainable translation pipeline for 100+ languages, interactive tools backed by WebAssembly, responsive and accessible UI patterns, and a project architecture designed to grow as new work is shipped.",
+        "text": "The source for this site. React on Vite, deployed to GitHub Pages, with locale files for 100+ languages generated from one English source. The tools pages run WebAssembly modules compiled from Zig and Rust: a linter, a chess engine, a Tiger language interpreter, and others.",
         "link": "https://www.pattygcoding.com"
       },
       "scripting_library": {
         "title": "Scripting Library",
-        "text": "A consolidated library of automation scripts, with one page per language: VBA for Excel spreadsheets, Lua for lightweight tooling, PowerShell for Windows administration, Python for everyday data work, and Ruby for scripting experiments. Each script is written to be reused, so the collection is maintained as one project instead of five scattered repositories.",
+        "text": "One page of automation scripts per language: VBA for Excel, Lua for lightweight tooling, PowerShell for Windows administration, Python for data work, and Ruby for scripting. The scripts live in one repo with consistent structure so a task can be looked up by language.",
         "link": "https://scripts.pattygcoding.com/"
       },
       "neovim_config": {
         "title": "Patrick's Neovim Config",
-        "text": "My personal Neovim configuration. This project is used to configure Neovim to my liking, including custom keybindings, themes, and plugins. This project is used to make Neovim more user-friendly and efficient for my personal use.",
+        "text": "My Neovim setup: keybindings, colorschemes, and the plugins I use day to day.",
         "link": "https://github.com/pattygcoding/Neovim-Config"
       },
       "python_maps": {
         "title": "Patrick's Map Generator",
-        "text": "A Python geospatial reporting tool built with GeoPandas and Matplotlib to generate U.S. county and state maps. It turns geographic data into readable analysis artifacts, demonstrating a data pipeline mindset: select the right domain libraries, normalize inputs, and produce outputs that support clear decisions.",
+        "text": "A Python tool built on GeoPandas and Matplotlib that renders U.S. county and state maps from tabular data. It normalizes the input columns first, then plots them, so a new dataset only needs its columns mapped once.",
         "link": "https://pythonmaps.pattygcoding.com"
       },
       "pdf_builder": {
         "title": "PDF Skills Builder",
-        "text": "A document-generation workflow built with Python, Pdfkit, Jinja2, HTML, and structured JSON data. It separates reusable data from presentation templates to generate tailored PDF resumes consistently, a practical pattern for reducing manual work and making business documents repeatable.",
+        "text": "Python, Pdfkit, Jinja2, and a JSON data file produce a PDF resume. The data and the HTML template are separate, so changing wording or layout does not mean re-typing the content.",
         "link": "https://github.com/pattygcoding/PDFBuilderPublic"
       },
       "pit_matching_engine": {
         "title": "PIT Matching Engine",
-        "text": "A deterministic, replayable limit-order-book matching engine. The engine itself is pure Ruby with no Rails in it, served by Rails 8 over a single SQLite file. Every command is appended to a write-ahead log before the engine sees it, so any past state of the book is one fold away, and a replay is proved faithful by comparing fingerprints recorded while the market was live. Price-time priority, GTC/IOC/FOK, amends that keep or lose queue position, and self-trade prevention are asserted by fourteen invariants after every command in a seeded fuzz suite. The browser gets a ten-hertz ladder over Action Cable, while commands go up over HTTP.",
+        "text": "A deterministic, replayable limit-order-book matching engine. The engine is pure Ruby with no Rails in it; Rails 8 serves it over a single SQLite file. Every command is appended to a write-ahead log before the engine sees it, so any past state of the book is one fold away, and a replay is checked against fingerprints recorded while the market was live. Fourteen invariants run after every command in a seeded fuzz suite, covering price-time priority, GTC/IOC/FOK, amends that keep or lose queue position, and self-trade prevention. The browser gets a 10 Hz ladder over Action Cable; commands go up over HTTP.",
         "link": "https://github.com/pattygcoding/pit-matching-engine"
       },
       "rijndael_encryption": {
         "title": "Rijndael Encryption Project",
-        "text": "A comparative set of {implementations} Rijndael implementations across 128-, 192-, and 256-bit variants. Reimplementing a security-sensitive algorithm across languages is a disciplined exercise in exact specifications, testable behavior, and the limits of language-level portability, all useful instincts for systems that handle sensitive data.",
+        "text": "{implementations} implementations of Rijndael across the 128-, 192-, and 256-bit key sizes. Each one is checked against the published test vectors, which shows where a language's integers or byte handling get in the way of the specification.",
         "link": "https://encryption.pattygcoding.com/"
       },
       "suprememc": {
         "title": "SupremeMC Minecraft Mod",
-        "text": "A Minecraft Mod that adds custom tools, armor, mobs, blocks, dimensions, and many more features to the game. Built primarily with Java and Kotlin, with support spanning Minecraft versions 1.16 through 26.2.",
+        "text": "A Minecraft mod adding tools, armor, mobs, blocks, and dimensions. Written mainly in Java and Kotlin, with builds for Minecraft 1.16 through 26.2.",
         "link": "https://arcade.pattygcoding.com/suprememc"
       },
       "alkalab": {
@@ -385,32 +385,32 @@
       },
       "snake": {
         "title": "Snake Game",
-        "text": "A polished Snake engine built with Rust and Macroquad, compiled to WebAssembly, and rendered through HTML5 Canvas. It combines deterministic 0.12-second game ticks with smooth interpolated movement, explicit game phases, responsive controls, collision and win-state handling, and a focused test suite covering the core game rules.",
+        "text": "A Snake game built in Rust with macroquad, compiled to WebAssembly, and drawn on an HTML5 canvas. Game ticks are fixed at 0.12 seconds with interpolated movement between them; phases, collisions, and win states are explicit, and tests cover the core rules.",
         "link": "https://arcade.pattygcoding.com/snake"
       },
       "reclaim_4160": {
         "title": "Reclaim 4160",
-        "text": "Reclaim 4160 is a reclamation project: what began as a half-finished CPSC 4160 game in college - grab the last rolls of toilet paper and reach the checkout before the germs wear you down - has been rebuilt from scratch as a modern C++20 engine on SDL2 and compiled to WebAssembly. It ships ten escalating aisles with patrolling and chasing germ AI, pickups, particles and touch controls, none of the shortcuts of the original prototype.",
+        "text": "Reclaim 4160 is a reclamation project: what began as an unfinished CPSC 4160 game in college (grab the last rolls of toilet paper and reach the checkout before the germs wear you down) has been rebuilt as a C++20 engine on SDL2 and compiled to WebAssembly. It ships ten escalating aisles with patrolling and chasing germ AI, pickups, particles, and touch controls.",
         "link": "https://arcade.pattygcoding.com/reclaim"
       },
       "rustcraft": {
         "title": "Rustcraft",
-        "text": "A Minecraft-style voxel game built in Rust with wgpu and compiled to WebAssembly, so it plays straight in the browser. It is the arcade's sandbox build: blocky terrain and a voxel world drawn through a modern graphics pipeline, written from scratch on the Rust toolchain rather than on top of a game engine.",
+        "text": "A Minecraft-style voxel game built in Rust with wgpu and compiled to WebAssembly, so it plays in the browser. It is the arcade's sandbox build: blocky terrain and a voxel world drawn through a modern graphics pipeline, written directly on the Rust toolchain with no game engine underneath.",
         "link": "https://arcade.pattygcoding.com/rustcraft"
       },
       "tiger_programming_language": {
         "title": "Tiger Programming Language",
-        "text": "A custom programming language and interpreter built in Rust to explore language runtime design, execution behavior, and performance tradeoffs. The original Go interpreter remains available as a legacy implementation. Compiling it to WebAssembly and integrating it into the portfolio creates a real, inspectable product surface for systems-level engineering rather than leaving the work as a repository-only experiment.",
+        "text": "A custom programming language and interpreter written in Rust, exploring language runtime design, execution behavior, and performance tradeoffs. The original Go interpreter is still available as a legacy implementation. Compiling the interpreter to WebAssembly put it in the portfolio as a live page where programs can be run.",
         "link": "https://www.pattygcoding.com/tiger"
       },
       "tiger_tailgating_pros": {
         "title": "Tiger Tailgating Pros Website",
-        "text": "A React website delivered for a Clemson, SC tailgating business. The work translates a small business's offering into a clear customer journey and dependable web presence, applying product thinking to help a real organization convert interest into inquiries and revenue.",
+        "text": "A React site built for a tailgating business in Clemson, SC. It lays out the menu and services and gives visitors a way to request a quote.",
         "link": "https://github.com/pattygcoding/TTProsBeta"
       },
       "turing_machine": {
         "title": "Turing Machine Project",
-        "text": "Family of {implementations} implementations of the Turing Machine. Used to demonstrate turing completeness for different programming languages for research, especially for the Tiger Programming Language.",
+        "text": "{implementations} Turing Machine implementations across a range of languages. They test Turing completeness for each language and are reference programs for the Tiger Programming Language.",
         "link": "https://turing.pattygcoding.com/"
       }
     }
@@ -422,13 +422,13 @@
     "title": "Contact Me",
     "header": "Contact Information",
     "email": "pattygsocials@gmail.com",
-    "description": "I respond to inquires from email and LinkedIn messages. I also will call back if my number is provided via resume or otherwise, though I prefer to keep my phone number private."
+    "description": "I answer email and LinkedIn messages. If you have my number, I will call back; I prefer not to post it here."
   },
   "formatter": {
     "title": "Auto-Linter",
     "legacy_repo": "View legacy Go implementation",
     "legacy_rust": "View legacy Rust implementation",
-    "description": "Auto-Linter is a browser-based data-quality tool that validates and formats JSON, YAML, XML, HTML, TOML, CSV and TSV with a Zig engine compiled to WebAssembly. Parsing stays close to the user for fast, private feedback while enforcing real syntax rules at the data boundary. It preserves the author's text, rejects malformed input, and shows how one small WebAssembly module can power a dependable developer workflow.",
+    "description": "Auto-Linter validates and formats JSON, YAML, XML, HTML, TOML, CSV, and TSV with a Zig engine compiled to WebAssembly. Parsing runs in the tab, so nothing is uploaded and malformed input is rejected against the real grammar. Formatting re-indents the document and leaves comments, quoting, and number values as written.",
     "more_info1": "For more information, refer to the README in the",
     "more_info2": "Auto-Linter Repository.",
     "format_as": "Format As:",
@@ -452,7 +452,7 @@
   "tiger": {
     "title": "Tiger Language",
     "legacy_repo": "View legacy Go implementation",
-    "description": "Tiger is a production-grade custom programming language and a Rust interpreter built for performance. Its compiled bytecode engine and tree-walking reference interpreter stay in lockstep across a 44-program benchmark corpus, and the paired in-process protocol keeps the runtime at or ahead of CPython on every asserted section, with performance that competes directly with Python and Ruby for day-to-day scripting. The original Go interpreter remains available as a legacy implementation. Compiling the interpreter to WebAssembly turns that systems work into an interactive, browser-based product: users can execute programs directly while the runtime remains portable and isolated from the host application.",
+    "description": "Tiger is a custom programming language with a Rust interpreter. A bytecode engine and a tree-walking reference interpreter are checked against each other on a 44-program benchmark corpus, and the in-process protocol keeps the runtime at or ahead of CPython on every benchmarked section. The original Go interpreter is still available as a legacy implementation. The interpreter is compiled to WebAssembly so programs run in this page.",
     "more_info1": "For more information, refer to the README in the",
     "more_info2": "Tiger Programming Language GitHub Repository.",
     "select_engine": "Select Engine:",
@@ -464,7 +464,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack engineer with 6+ years of experience designing SaaS products, production systems, and revenue-generating software."
+    "description": "Senior full-stack engineer with 6+ years of experience building SaaS products and production web systems."
   },
   "copy": {
     "text": "Copy",
@@ -481,10 +481,10 @@
   },
   "languages": {
     "title": "Portfolio Translator",
-    "description": "Discover how my portfolio is accessible to visitors from around the world with support for over 100 languages.",
+    "description": "How the site is translated, and which languages and countries it covers.",
     "global_accessibility": {
       "title": "Global Accessibility",
-      "description": "My portfolio is available in over {count} languages, making it accessible to visitors from around the world. This multilingual approach demonstrates my commitment to inclusivity and global reach in software development.",
+      "description": "This portfolio is available in {count}+ languages. Each locale lives in its own JSON file generated from a single English source, and the language selector keeps your choice in the URL.",
       "stats": {
         "languages_supported": "Languages Supported",
         "countries_represented": "Countries Represented",
@@ -496,11 +496,11 @@
       "items": [
         {
           "title": "Real-time Translation:",
-          "description": "Switch languages instantly with the language selector"
+          "description": "The language selector swaps the strings without a page reload"
         },
         {
           "title": "URL-based Language:",
-          "description": "Language preferences are preserved in the URL"
+          "description": "Your choice is kept in the URL so a link opens in the same language"
         },
         {
           "title": "Native Script Support:",
@@ -508,11 +508,11 @@
         },
         {
           "title": "Cultural Sensitivity:",
-          "description": "Translations consider cultural context, not just literal meanings"
+          "description": "Translations are written for the locale, not word for word from English"
         },
         {
           "title": "SEO Optimized:",
-          "description": "Each language variant is optimized for search engines"
+          "description": "Each language variant has its own metadata for search engines"
         }
       ]
     },
