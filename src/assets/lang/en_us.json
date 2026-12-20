@@ -48,7 +48,7 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "This site is available in 100+ languages.",
-    "descriptionA": "Senior full-stack engineer with 6+ years of experience building production web applications and the systems behind them. Most of my work is in React, Angular, .NET, Node.js, Java, C#, Go, and SQL: service boundaries, data models, login and access control, and the deploys and tests that keep them running.",
+    "descriptionA": "Senior full-stack engineer with 6+ years of experience building production web applications and the systems behind them. Most of my work is in React, Angular, .NET, Node.js, Java, C#, Go, and SQL: service boundaries, data models, authentication and access control, and the deploys and tests that keep them running.",
     "descriptionB": "One example is a construction estimating SaaS that turns spreadsheet data into client-ready proposals. The hard parts are mapping inconsistent columns, keeping the calculation rules correct, and producing a PDF a contractor can send to a client. I build around the workflow being replaced and what happens when the numbers are wrong.",
     "portfolio_button": "My Portfolio",
     "contact_button": "Contact Me",
@@ -183,7 +183,7 @@
     "title": "About Me",
     "personal_summary": {
       "title": "Personal Summary",
-      "text": "I am a senior full-stack engineer in Orlando, FL. I work from the product problem through to the deployed system. On .NET projects that means Entity Framework Core, a structured domain model, and tests around the business rules. On the front end it means Angular or React where the workflow is complex enough to need one. On services it means Node.js or Go when an API or a performance-sensitive tool needs its own runtime. I have worked on SaaS products, internal workflow tools, and customer-facing platforms, and I prefer explicit tradeoffs, automated tests, and deploys that do not need a cleanup pass afterward."
+      "text": "I am a senior full-stack engineer in Orlando, FL. I work from the product problem through to the deployed system. On .NET projects I use Entity Framework Core, a structured domain model, and tests around the business rules. If the front end is Angular or React, it is because the workflow is complex enough to need one. Node.js or Go usually shows up when an API or a performance-sensitive tool needs its own runtime. I have worked on SaaS products, internal workflow tools, and customer-facing platforms. I prefer explicit tradeoffs and tests that run before the deploy."
     },
     "professional_experience": {
       "title": "Professional Experience",
@@ -264,7 +264,7 @@
         },
         {
           "title": "Production-Ready Delivery",
-          "text": "The work after launch is part of the build: secrets out of source control, a real migration path for the database, role-based authorization, validation at system boundaries, automated tests, CI/CD, and logs and metrics that answer the first question during an incident. That list is what separates a prototype from a service."
+          "text": "The work after launch is part of the build: secrets out of source control, a migration path for the database, role-based authorization, validation at system boundaries, and logs and metrics that answer the first question during an incident. That list is what separates a prototype from a service."
         }
       ]
     }
@@ -325,7 +325,7 @@
       },
       "professional_experience": {
         "title": "My Professional Experience",
-        "text": "Six-plus years as a professional software engineer on product teams, internal business platforms, and customer-facing applications. The work ranges from application code to architecture and delivery decisions; LinkedIn has the full job history.",
+        "text": "Six-plus years as a professional software engineer, mostly on product teams and internal business platforms. The work ranges from application code to architecture and delivery decisions; LinkedIn has the full job history.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -483,7 +483,7 @@
     "title": "Portfolio Translator",
     "description": "How the site is translated, and which languages and countries it covers.",
     "global_accessibility": {
-      "title": "Global Accessibility",
+      "title": "Language coverage",
       "description": "This portfolio is available in {count}+ languages. Each locale lives in its own JSON file generated from a single English source, and the language selector keeps your choice in the URL.",
       "stats": {
         "languages_supported": "Languages Supported",
