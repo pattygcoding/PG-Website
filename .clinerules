@@ -1,0 +1,16 @@
+# Cline rules for pattygcoding.com
+
+Copy rules are enforced. Before changing any English text, read docs/copy-rules.md.
+
+- English UI copy lives in src/assets/lang/en_us.json. Edit only that file for
+  copy changes; never edit other locale files unless translating; never rename
+  or delete keys; keep {placeholders} identical.
+- When tab.description or the portfolio blurb changes, update the hardcoded meta
+  descriptions in index.html and scripts/generate-og-pages.ts too.
+- Run `yarn check:copy` and `yarn audit:copy` after copy edits. Both must pass.
+- Run `yarn test`, `yarn typecheck`, `yarn lint`, and `yarn build` before
+  reporting done.
+- No hype words, no em dashes, no "instead of" / "not just" contrasts, no
+  three-item stacks unless the facts are three, no invented metrics. Full list:
+  docs/copy-rules.md.
+- Do not reformat unrelated lines or files.

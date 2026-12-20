@@ -36,7 +36,10 @@
         "translate": "python src/assets/lang/lang.py",
         "translate:skip": "python src/assets/lang/lang.py --skip",
         "translate:retry": "python src/assets/lang/lang.py --retry",
-        "predeploy": "yarn build && copy build\\index.html build\\404.html",
+        "check:copy": "node scripts/check-copy.mjs",
+        "audit:copy": "node scripts/audit-triads.mjs",
+        "prepare": "git config core.hooksPath .githooks || true",
+        "predeploy": "node scripts/check-copy.mjs && yarn build && node -e \"require('fs').copyFileSync('build/index.html','build/404.html')\"",
         "deploy": "gh-pages -d build"
     },
     "browserslist": {
