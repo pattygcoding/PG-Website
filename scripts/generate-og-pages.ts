@@ -9,7 +9,7 @@ const IMG = (name: string): string => `${SITE}/assets/images/${name}`;
 
 const pages = [
 	{ route: "about", title: t.about.title, description: t.tab.description, image: IMG("professional.png") },
-	{ route: "portfolio", title: t.portfolio.title, description: "Projects spanning SaaS products, programming languages, WebAssembly apps, developer tools, and more.", image: IMG("logo.png") },
+	{ route: "portfolio", title: t.portfolio.title, description: "Projects across SaaS products, programming languages, WebAssembly apps, and developer tools.", image: IMG("logo.png") },
 	{ route: "contact", title: t.contact.title, description: t.contact.description, image: IMG("logo.png") },
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },
 	{ route: "formatter", title: t.formatter.title, description: t.formatter.description, image: IMG("formatter.png") },
