@@ -4,6 +4,12 @@
     padding-left: 10px;
     padding-right: 10px;
     z-index: var(--z-header);
+    /* Solid scrim so page text scrolling underneath never shows through the
+       wordmark or the language and theme controls. */
+    background: color-mix(in srgb, var(--bg-color) 86%, transparent);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid color-mix(in srgb, var(--text-color) 10%, transparent);
 }
 
 .header__container {
