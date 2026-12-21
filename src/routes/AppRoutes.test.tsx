@@ -30,6 +30,20 @@ test("keeps initial focus and focuses content after navigation", async () => {
 	}
 });
 
+test("redirects legacy .html aliases to their clean routes", async () => {
+	global.IS_REACT_ACT_ENVIRONMENT = true;
+	const container = document.createElement("div");
+	document.body.appendChild(container);
+	const root = createRoot(container);
+	try {
+		await act(async () => root.render(<LanguageProvider><MemoryRouter initialEntries={["/about.html"]}><AppRoutes /></MemoryRouter></LanguageProvider>));
+		expect(container.querySelector("h1")!.textContent).toBe("About");
+	} finally {
+		act(() => root.unmount());
+		container.remove();
+	}
+});
+
 test("sends retired arcade routes to the arcade subdomain instead of the home page", async () => {
 	global.IS_REACT_ACT_ENVIRONMENT = true;
 	// jsdom refuses cross-origin navigation, so silence its not-implemented error.
