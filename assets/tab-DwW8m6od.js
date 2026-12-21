@@ -1,1 +1,0 @@
-import{t as e}from"./en_us-BsFEB_RK.js";import{a as t,o as n}from"./languageContext-B3_5U4pG.js";n();var r=t(),i=({title:t})=>(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(`title`,{children:`${t} - ${e.tab.title}`}),(0,r.jsx)(`meta`,{name:`description`,content:e.tab.description})]});export{i as t};
