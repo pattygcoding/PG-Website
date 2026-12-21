@@ -72,9 +72,7 @@ const Menu = () => {
 			<div ref={headerRef} className={`fixed-top site__header ${isMenuOpen ? "menu-is-active" : ""}`} role={isMenuOpen ? "dialog" : "banner"} aria-modal={isMenuOpen ? "true" : undefined} aria-label={isMenuOpen ? "Site navigation" : undefined}>
 				<div className="d-flex align-items-center justify-content-between header__container">
 					<Link className="navbar-brand nav_ac tech__brand" to="/" onClick={closeMenu}>
-						<span className="brand__symbol">&gt;</span>
-						<span className="brand__text">{t("logotext")}</span>
-						<span className="brand__blink">_</span>
+						<span className="brand__text">{t("name")}</span>
 					</Link>
 					<div className="d-flex align-items-center header__actions">
 						<Lang />

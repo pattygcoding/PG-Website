@@ -97,7 +97,6 @@ const Home = () => {
 
 				<div className="hero-evidence">
 					<div className="hero-visual">
-						<div className="visual-grid"></div>
 						<div className="visual-index" aria-hidden="true">PG</div>
 						<div className="portrait-frame">
 							<div
@@ -110,17 +109,13 @@ const Home = () => {
 							<div className="portrait-corner portrait-corner-bottom"></div>
 						</div>
 
-						<div className="code-window" aria-hidden="true">
-							<div className="code-window-bar">
-								<span className="code-window-title">engineer.ts</span>
-							</div>
-							<div className="code-content">
-								<div><span className="code-keyword">const</span> engineer = &#123;</div>
-								<div>&nbsp;&nbsp;focus: <span className="code-string">"useful software"</span>,</div>
-								<div>&nbsp;&nbsp;stack: [<span className="code-string">"React"</span>, <span className="code-string">".NET"</span>, <span className="code-string">"SQL"</span>],</div>
-								<div>&nbsp;&nbsp;ships: <span className="code-boolean">true</span>,</div>
-								<div>&#125;;<span className="code-caret"></span></div>
-							</div>
+						<div className="hero-facts">
+							<p className="hero-facts__label">{t("home.now.label")}</p>
+							<p className="hero-facts__role">{t("home.now.role")}</p>
+							<dl className="hero-facts__list">
+								<div><dt>{t("home.now.focus_label")}</dt><dd>{t("home.now.focus")}</dd></div>
+								<div><dt>{t("home.now.based_label")}</dt><dd>{t("home.now.based")}</dd></div>
+							</dl>
 						</div>
 
 						<div className="experience-badge">

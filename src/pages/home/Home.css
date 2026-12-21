@@ -427,16 +427,6 @@ section {
     isolation: isolate;
 }
 
-.visual-grid {
-    position: absolute;
-    inset: 5% -10% -4% 5%;
-    z-index: -2;
-    opacity: 0.42;
-    background-image: linear-gradient(var(--hero-line) 1px, transparent 1px), linear-gradient(90deg, var(--hero-line) 1px, transparent 1px);
-    background-size: 42px 42px;
-    mask-image: linear-gradient(to bottom right, #000 20%, transparent 78%);
-}
-
 .visual-index {
     position: absolute;
     top: 1%;
