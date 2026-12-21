@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useEffect, useRef } from "react";
-import { Route, Routes, useLocation } from "react-router-dom";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { SocialMedia } from "@/components/social-media";
 import links from "@/assets/links/links.json";
 import { useLang } from "@/lang/languageContext";
@@ -23,6 +23,10 @@ const Credits = lazy(() => import("@/pages/credits/Credits"));
 const arcadeRedirects = (Object.keys(links.arcade) as Array<keyof typeof links.arcade>)
 	.filter((key) => key !== "home")
 	.map((key) => ({ path: `/${key}`, to: links.arcade[key] }));
+
+// Legacy `.html` aliases (built as static OG pages) must land on the matching
+// clean route instead of falling through to the wildcard Home fallback.
+const htmlAliases = ["about", "portfolio", "contact", "tiger", "languages", "formatter", "credits"];
 
 function ArcadeRedirect({ to }: { to: string }) {
 	const { t } = useLang();
@@ -59,6 +63,7 @@ function AppRoutes() {
 					<Route path="/formatter" element={<Formatter />} />
 					<Route path="/credits" element={<Credits />} />
 					{arcadeRedirects.map(({ path: routePath, to }) => <Route key={routePath} path={routePath} element={<ArcadeRedirect to={to} />} />)}
+					{htmlAliases.map((page) => <Route key={page} path={`/${page}.html`} element={<Navigate to={`/${page}`} replace />} />)}
 					<Route path="*" element={<Home />} />
 				</Routes>
 			</Suspense>
