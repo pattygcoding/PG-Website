@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { FaMagic } from "react-icons/fa";
+import { TbChecks } from "react-icons/tb";
 import { RepoButton } from "@/components/repo-button";
 import { Tab } from "@/components/tab";
 import { CopyButton } from "@/components/copy-button";
@@ -193,7 +193,6 @@ const Formatter = () => {
 			<main className="formatter-page portfolio-shell">
 				<Tab title={t("formatter.title")} />
 				<header className="page-heading">
-						<div className="page-eyebrow"><span>JSON · YAML · XML · HTML · TOML · CSV · TSV</span></div>
 						<h1>{t("formatter.title")}</h1>
 						<p>{t("formatter.description")}</p>
 						<div className="formatter-repo-actions">
@@ -252,7 +251,7 @@ const Formatter = () => {
 								onClick={handleFormat}
 								disabled={!isReady}
 							>
-								<FaMagic aria-hidden="true" />
+								<TbChecks aria-hidden="true" />
 								<span>{t("formatter.format")}</span>
 							</button>
 						</div>

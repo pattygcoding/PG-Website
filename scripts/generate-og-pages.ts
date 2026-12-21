@@ -29,7 +29,7 @@ const template = fs.readFileSync(path.join(BUILD_DIR, "index.html"), "utf8");
 
 for (const { route, title, description, image } of pages) {
 	const url = `${SITE}/${route}`;
-	const fullTitle = `${title} - ${t.tab.title}`;
+	const fullTitle = `${title} · ${t.tab.title}`;
 	let html = template
 		.replace(/<title>[^<]*<\/title>/, `<title>${escapeAttr(fullTitle)}</title>`)
 		.replace(/(<link\s+rel="canonical"\s+href=")[^"]*(")/, `$1${url}$2`);

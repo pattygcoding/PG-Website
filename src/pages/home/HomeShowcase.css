@@ -46,24 +46,6 @@
     background: linear-gradient(90deg, color-mix(in srgb, var(--showcase-surface) 38%, transparent), transparent 80%);
 }
 
-.hero-coordinate {
-    position: relative;
-    padding-bottom: 18px;
-    margin-bottom: 34px;
-    border-bottom: 1px solid var(--hero-line);
-    color: var(--hero-muted);
-    font: 0.85rem 'IBM Plex Sans', sans-serif;
-}
-
-.hero-coordinate::after {
-    content: "+";
-    position: absolute;
-    right: 0;
-    top: -7px;
-    font-size: 1.5rem;
-    color: var(--hero-accent);
-}
-
 .home--showcase .hero-copy { width: 100%; }
 .home--showcase .intro_sec .intro { max-width: none; padding: 0; }
 .home--showcase .hero-kicker { font-size: 1rem; margin-bottom: 20px; max-width: none; }
@@ -206,7 +188,6 @@
 
 @media (max-width: 800px) {
     .home--showcase .intro_sec { padding-top: 30px; min-height: 0; }
-    .hero-coordinate { margin-bottom: 28px; }
     .home--showcase .hero-name { font-size: 5.5rem; }
     .home--showcase .hero-role { font-size: 1.7rem; min-height: 2.6em; }
     .home--showcase .hero-description { grid-template-columns: 1fr; gap: 20px; }
@@ -233,7 +214,6 @@
 @media (max-width: 575.98px) {
     .home--showcase { --showcase-gutter: 20px; }
     .home--showcase .intro_sec { padding-top: 22px; }
-    .hero-coordinate { font-size: 0.8rem; margin-bottom: 24px; padding-right: 18px; }
     .home--showcase .hero-kicker { font-size: 0.95rem; gap: 10px; margin-bottom: 18px; }
     .home--showcase .hero-name { font-size: 4.1rem; line-height: 1; }
     .home--showcase .hero-role { font-size: 1.5rem; margin-top: 18px; }
