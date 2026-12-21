@@ -112,3 +112,11 @@
         display: none;
     }
 }
+
+/* The rail is fixed in the left gutter. Below the width where that gutter fits
+   the content column, it would sit on top of headings and body copy. */
+@media (max-width: 1360px) {
+    .stick_follow_icon {
+        display: none;
+    }
+}
