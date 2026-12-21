@@ -1,0 +1,1 @@
+import{t as e}from"./en_us-BziAPgqQ.js";import{a as t,o as n}from"./languageContext-ChL-W355.js";n();var r=t(),i=({title:t})=>(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(`title`,{children:`${t} - ${e.tab.title}`}),(0,r.jsx)(`meta`,{name:`description`,content:e.tab.description})]});export{i as t};
