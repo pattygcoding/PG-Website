@@ -1,8 +1,7 @@
 import type { IconType } from "react-icons";
 import { GiChessKnight, GiConsoleController, GiCube } from "react-icons/gi";
 import { VscTerminal, VscGlobe, VscJson, VscFileCode } from "react-icons/vsc";
-import { TbArrowsLeftRight, TbCpu, TbGridDots, TbLock, TbShoppingCart, TbSitemap } from "react-icons/tb";
-import { Blocks, FlaskConical, Gamepad2, Pickaxe } from "./lucide-icons";
+import { TbArrowsLeftRight, TbBox, TbCpu, TbDeviceGamepad2, TbFlask, TbGridDots, TbHammer, TbLock, TbShoppingCart, TbSitemap } from "react-icons/tb";
 import l from "@/assets/links/links.json";
 
 export interface ProjectCatalogEntry {
@@ -22,13 +21,13 @@ export const projects: ProjectCatalogEntry[] = [
 		icon: GiConsoleController,
 		external: true,
 		children: [
-			{ key: "alkalab", path: l.arcade.alkalab, icon: FlaskConical, external: true },
+			{ key: "alkalab", path: l.arcade.alkalab, icon: TbFlask, external: true },
 			{ key: "chess_engine", path: l.arcade.chess, icon: GiChessKnight, external: true },
 			{ key: "reclaim_4160", path: l.arcade.reclaim, icon: TbShoppingCart, external: true },
 			{ key: "rubix_cube_solver", path: l.arcade.rubik, icon: GiCube, external: true },
-			{ key: "rustcraft", path: l.arcade.rustcraft, icon: Pickaxe, external: true },
-			{ key: "snake", path: l.arcade.snake, icon: Gamepad2, external: true },
-			{ key: "suprememc", path: l.arcade.suprememc, icon: Blocks, external: true },
+			{ key: "rustcraft", path: l.arcade.rustcraft, icon: TbHammer, external: true },
+			{ key: "snake", path: l.arcade.snake, icon: TbDeviceGamepad2, external: true },
+			{ key: "suprememc", path: l.arcade.suprememc, icon: TbBox, external: true },
 		],
 	},
 	{
