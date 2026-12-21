@@ -40,7 +40,6 @@ const Home = () => {
 			<main id="home" className="home home--showcase">
 				<Tab title={t("home.title")} />
 				<div className="intro_sec">
-					<div className="hero-coordinate" aria-hidden="true">PG / ENGINEERING &amp; PRODUCT</div>
 					<div className="hero-copy">
 						<div className="intro">
 							<div className="hero-kicker">

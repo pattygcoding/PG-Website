@@ -14,8 +14,8 @@ test("hoists the title and meta description into the document head", async () =>
 		await act(async () => root.render(<Tab title="About" />));
 
 		const title = document.head.querySelector("title");
-		expect(title?.textContent).toBe(`About - ${en.tab.title}`);
-		expect(document.title).toBe(`About - ${en.tab.title}`);
+		expect(title?.textContent).toBe(`About · ${en.tab.title}`);
+		expect(document.title).toBe(`About · ${en.tab.title}`);
 		expect(document.head.querySelector('meta[name="description"]')?.getAttribute("content")).toBe(en.tab.description);
 		// The metadata belongs in <head>, not next to the rendered component.
 		expect(container.querySelector("title, meta")).toBeNull();

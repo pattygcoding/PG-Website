@@ -10,7 +10,7 @@ interface TabProps {
 const Tab = ({ title }: TabProps) => {
 	return (
 		<>
-			<title>{`${title} - ${t.tab.title}`}</title>
+			<title>{`${title} · ${t.tab.title}`}</title>
 			<meta name="description" content={t.tab.description} />
 		</>
 	);

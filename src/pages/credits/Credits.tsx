@@ -33,7 +33,7 @@ const CREDITS: CreditEntry[] = [
 			"CFHT image: Canada-France-Hawaii Telescope/J.-C. Cuillandre/Coelum",
 			"NOAO image: George Jacoby, Bruce Bohannan, Mark Hanna/NOAO/AURA/NSF",
 		],
-		source: { label: "ESA/Hubble — heic0602a", url: "https://esahubble.org/images/heic0602a/" },
+		source: { label: "ESA/Hubble · heic0602a", url: "https://esahubble.org/images/heic0602a/" },
 		license: { label: "ESA/Hubble image usage terms (CC BY 4.0)", url: "https://esahubble.org/copyright/" },
 		adaptations:
 			"Displayed cropped, dimmed, desaturated, tilted, and animated as the dark-mode background and menu scenery. The Hubble observations were superimposed over ground-based images from the Canada-France-Hawaii Telescope.",
@@ -44,7 +44,7 @@ const CREDITS: CreditEntry[] = [
 		title: "Cirrus cloud texture",
 		credit: 'Photo: "Cirrus clouds2.jpg" by Fir0002',
 		acknowledgements: [],
-		source: { label: "Wikimedia Commons — Cirrus clouds2.jpg", url: "https://commons.wikimedia.org/wiki/File:Cirrus_clouds2.jpg" },
+		source: { label: "Wikimedia Commons · Cirrus clouds2.jpg", url: "https://commons.wikimedia.org/wiki/File:Cirrus_clouds2.jpg" },
 		license: { label: "Creative Commons Attribution-ShareAlike 3.0 Unported", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
 		adaptations:
 			"Displayed as cropped, grayscale, contrast-adjusted, softly masked versions of the photograph for the day-mode clouds. These photographic adaptations are also available under CC BY-SA 3.0.",
