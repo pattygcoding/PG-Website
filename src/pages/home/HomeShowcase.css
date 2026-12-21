@@ -104,18 +104,17 @@
 .home--showcase .portrait-frame { position: relative; inset: auto; width: 190px; height: 190px; border-radius: 50%; clip-path: none; overflow: hidden; grid-column: 1; grid-row: 1; border: 1px solid var(--hero-line); }
 .home--showcase .home_img { filter: none; transform: none; }
 .home--showcase .portrait-corner { display: none; }
-.home--showcase .visual-grid { inset: -36px 0; background-size: 32px 32px; opacity: 0.24; mask-image: linear-gradient(90deg, #000, transparent 70%); }
 .home--showcase .visual-index { display: block; top: 0; right: 0; font-size: 0.6rem; writing-mode: initial; }
 .home--showcase .experience-badge { position: static; width: auto; aspect-ratio: auto; align-items: flex-start; border: 0; box-shadow: none; background: none; color: var(--showcase-ink); grid-column: 2; grid-row: 1; }
 .home--showcase .experience-badge strong { font: 500 4.5rem / 1 'IBM Plex Sans', sans-serif; }
 .home--showcase .experience-badge span { font-size: 0.9rem; text-align: left; line-height: 1.6; color: var(--hero-muted); }
-.home--showcase .code-window { position: relative; inset: auto; width: 100%; min-width: 0; grid-column: 3; grid-row: 1; animation: none; background: rgba(8, 10, 12, 0.96); border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 6px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18); }
-.home--showcase .code-window-bar { display: flex; align-items: center; justify-content: center; height: 24px; background: rgba(255, 255, 255, 0.015); border-bottom-color: rgba(148, 163, 184, 0.12); }
-.home--showcase .code-window-title { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: lowercase; }
-.home--showcase .code-content { padding: 18px; font-size: 0.95rem; overflow-x: auto; background: rgba(9, 11, 14, 0.98); }
-.home--showcase .code-keyword, .home--showcase .code-boolean { color: #f3f4f6; }
-.home--showcase .code-type { color: #dfe7ff; }
-.home--showcase .code-string { color: #b4f7c4; }
+.home--showcase .hero-facts { position: relative; grid-column: 3; grid-row: 1; padding: 22px 24px; border: 1px solid var(--hero-line); border-radius: 6px; background: color-mix(in srgb, var(--showcase-surface) 62%, transparent); color: var(--showcase-ink); }
+.hero-facts__label { margin: 0 0 14px; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--hero-accent); }
+.hero-facts__role { margin: 0 0 18px; font-size: 1.05rem; font-weight: 600; line-height: 1.4; }
+.hero-facts__list { display: grid; gap: 12px; margin: 0; }
+.hero-facts__list > div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.hero-facts__list dt { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--hero-muted); }
+.hero-facts__list dd { margin: 0; font-size: 0.95rem; line-height: 1.45; }
 .home--showcase .capability-rail { position: static; display: flex; flex-direction: column; gap: 18px; transform: none; grid-column: 4; grid-row: 1; }
 .home--showcase .capability-rail span { color: var(--hero-muted); font-size: 0.9rem; }
 .home--showcase .capability-rail svg { color: var(--hero-accent); font-size: 1rem; }
@@ -216,9 +215,8 @@
     .home--showcase .portrait-frame { width: 120px; height: 120px; }
     .home--showcase .experience-badge { flex-direction: row; align-items: center; gap: 20px; }
     .home--showcase .experience-badge strong { font-size: 3.8rem; }
-    .home--showcase .code-window { grid-row: 2; grid-column: 1 / -1; }
+    .home--showcase .hero-facts { grid-row: 2; grid-column: 1 / -1; }
     .home--showcase .capability-rail { grid-row: 3; }
-    .home--showcase .code-content { font-size: 0.95rem; padding: 18px; }
     .home--showcase .atlas-header { padding-top: 40px; }
     .home--showcase .atlas-totals { gap: 28px; }
     .home--showcase .atlas-totals > span:first-child { border: 0; padding: 0; }
@@ -253,8 +251,6 @@
     .home--showcase .experience-badge { gap: 12px; }
     .home--showcase .experience-badge strong { font-size: 3.2rem; }
     .home--showcase .experience-badge span { font-size: 0.85rem; }
-    .home--showcase .code-content { font-size: 0.9rem; padding: 14px; }
-    .home--showcase .code-line { margin-right: 10px; }
     .home--showcase .capability-rail { gap: 16px; flex-wrap: wrap; }
     .home--showcase .capability-rail span { font-size: 0.85rem; }
     .home--showcase .atlas-header h2 { font-size: 2.4rem; }
@@ -278,7 +274,6 @@
     .home--showcase .hero-name { font-size: 3.5rem; }
     .home--showcase .hero-visual { grid-template-columns: 100px minmax(0, 1fr); gap: 18px; }
     .home--showcase .portrait-frame { width: 100px; height: 100px; }
-    .home--showcase .code-content { font-size: 0.9rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

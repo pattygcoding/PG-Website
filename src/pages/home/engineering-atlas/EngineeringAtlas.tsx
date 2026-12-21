@@ -61,7 +61,7 @@ export default function EngineeringAtlas() {
                 <header className="atlas-header">
                     <div>
                         <span className="atlas-eyebrow"><FiShare2 aria-hidden="true" />{labels.kicker}</span>
-                        <h2 id="atlas-title">{labels.title}<span aria-hidden="true">.</span></h2>
+                        <h2 id="atlas-title">{labels.title}</h2>
                     </div>
                     <div className="atlas-totals">
                         <span><strong>{ATLAS_PROJECTS.length}</strong>{labels.projects}</span>
