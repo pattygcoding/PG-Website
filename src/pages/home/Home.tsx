@@ -1,5 +1,4 @@
 import React from "react";
-import Typewriter from "typewriter-effect";
 import { Tab } from "@/components/tab";
 import { Link } from "react-router-dom";
 import { FiArrowRight, FiArrowUpRight, FiCode, FiGlobe, FiLayers, FiStar } from "react-icons/fi";
@@ -49,22 +48,7 @@ const Home = () => {
 								{t("home.title")}
 							</div>
 							<h1 className="hero-name">{t("name").split(" ").map((part: string, index: number) => <span key={`${part}-${index}`}>{part}{" "}</span>)}</h1>
-							<span className="visually-hidden">{["first", "second", "third", "fourth"].map((key) => t(`home.animated.${key}`)).join(". ")}</span>
-							<div className="hero-role" aria-hidden="true">
-									<Typewriter
-										options={{
-											strings: [
-												t("home.animated.first"),
-												t("home.animated.second"),
-												t("home.animated.third"),
-												t("home.animated.fourth"),
-											],
-											autoStart: true,
-											loop: true,
-											deleteSpeed: 10,
-										}}
-									/>
-							</div>
+							<p className="hero-role">{t("home.animated.first")}</p>
 
 							<div className="hero-description">
 								<p>{t("home.descriptionA")}</p>
