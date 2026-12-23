@@ -73,32 +73,41 @@ test("the view and sort tags in the URL drive the controls", () => {
 
 test("an unrecognised tag falls back to the default control", () => {
 	renderAt("?view=carousel&sort=z-to-a");
-	expect(view("Grid").getAttribute("aria-pressed")).toBe("true");
-	expect(view("List").getAttribute("aria-pressed")).toBe("false");
+	expect(view("List").getAttribute("aria-pressed")).toBe("true");
+	expect(view("Grid").getAttribute("aria-pressed")).toBe("false");
 	expect(sort().value).toBe("featured");
-	expect(grid()).toContain("portfolio-view-grid");
+	expect(grid()).toContain("portfolio-view-list");
 });
 
 test("changing the view writes the tag, and keeps the filters and language", () => {
 	const url = renderAt("?skills=ruby&sort=alphabetical&lang=de_de");
-	act(() => view("List").click());
-	expect(url()).toBe("?skills=ruby&sort=alphabetical&lang=de_de&view=list");
-	expect(container.querySelector(".portfolio-grid")!.className).toContain("portfolio-view-list");
-	// The default goes back out of the URL, so a plain grid stays a plain URL.
 	act(() => view("Grid").click());
+	expect(url()).toBe("?skills=ruby&sort=alphabetical&lang=de_de&view=grid");
+	expect(container.querySelector(".portfolio-grid")!.className).toContain("portfolio-view-grid");
+	// The default list view stays out of the URL.
+	act(() => view("List").click());
 	expect(url()).toBe("?skills=ruby&sort=alphabetical&lang=de_de");
+	expect(container.querySelector(".portfolio-grid")!.className).toContain("portfolio-view-list");
+});
+
+test("the default view groups projects by family and shows project icons", () => {
+	renderAt("");
+	expect(container.querySelectorAll(".portfolio-index-group").length).toBeGreaterThan(0);
+	expect(container.querySelectorAll(".portfolio-index-row .portfolio-index-icon img").length).toBeGreaterThan(0);
+	expect(container.querySelectorAll(".portfolio-index-row .pf-num").length).toBe(0);
+	expect(container.querySelector(".portfolio-preview h3")?.textContent?.length).toBeGreaterThan(0);
 });
 
 test("changing the sort writes the tag, and the default drops out again", () => {
-	const url = renderAt("?view=list");
+	const url = renderAt("?view=grid");
 	act(() => {
 		sort().value = "alphabetical";
 		sort().dispatchEvent(new Event("change", { bubbles: true }));
 	});
-	expect(url()).toBe("?view=list&sort=alphabetical");
+	expect(url()).toBe("?view=grid&sort=alphabetical");
 	act(() => {
 		sort().value = "featured";
 		sort().dispatchEvent(new Event("change", { bubbles: true }));
 	});
-	expect(url()).toBe("?view=list");
+	expect(url()).toBe("?view=grid");
 });

@@ -42,7 +42,7 @@ interface DisplayOptionSpec {
 export type DisplayOption = "view" | "sort";
 
 export const PORTFOLIO_DISPLAY: Record<DisplayOption, DisplayOptionSpec> = {
-	view: { values: ["grid", "list"], fallback: "grid" },
+	view: { values: ["grid", "list"], fallback: "list" },
 	sort: { values: ["featured", "alphabetical"], fallback: "featured" },
 };
 
