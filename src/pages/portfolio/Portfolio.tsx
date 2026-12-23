@@ -4,7 +4,7 @@ import {
 	Dropdown,
 	FormControl
 } from "react-bootstrap";
-import { FiArrowUpRight, FiCheck, FiFilter, FiGrid, FiList, FiSearch, FiX } from "react-icons/fi";
+import { TbArrowUpRight, TbCheck, TbFilter, TbLayoutGrid, TbList, TbSearch, TbX } from "react-icons/tb";
 import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import { useProjectCounts } from "@/lang/interpolateCounts";
@@ -12,6 +12,7 @@ import links from "@/assets/links/links.json";
 import skills from "@/assets/skills/skills.json";
 import projectsData from "@/assets/projects/projects";
 import { rankedProjectIds } from "@/assets/projects/rankings";
+import { ATLAS_FAMILIES } from "@/pages/home/engineering-atlas/atlasModel";
 import { useLocation, useNavigate } from "react-router-dom";
 import LangAwareLink from "@/components/lang-aware-link/LangAwareLink";
 import { readSkillSelection, writeSkillSelection, readDisplayOption, writeDisplayOption, collectGroupSkills, matchesSkills } from "./portfolioFilters";
@@ -42,6 +43,7 @@ const Portfolio = () => {
 	const navigate = useNavigate();
 	const selectedSkills = readSkillSelection(location.search, location.hash);
 	const [projectQuery, setProjectQuery] = useState("");
+	const [selectedKey, setSelectedKey] = useState("");
 	// The URL is the source of truth for the display options, exactly as it already is
 	// for the skill filters: a shared link, a refresh, and the back button all land on
 	// the view and sort the sender was looking at, and defaults stay out of the URL.
@@ -114,7 +116,7 @@ const Portfolio = () => {
 						aria-pressed={selectedSkills.includes(skill.id)}
 						onClick={() => handleSkillSelect(skill.id)}
 					>
-						<span>{skill.name}</span>{selectedSkills.includes(skill.id) && <FiCheck />}
+						<span>{skill.name}</span>{selectedSkills.includes(skill.id) && <TbCheck />}
 					</Dropdown.Item>
 				))}
 				{filtered.length === 0 && <div className="dropdown-no-results">{t("home.atlas.no_results")}</div>}
@@ -143,6 +145,32 @@ const Portfolio = () => {
 			.slice(0, 6);
 	};
 
+	const familyLabels = t("home.atlas.families") as Record<string, string>;
+	const familyGroups = [
+		...ATLAS_FAMILIES.map(({ id, projects }) => ({
+			key: id,
+			label: familyLabels[id] || id,
+			keys: visibleEntries.filter(([key]) => projects.includes(key)),
+		})),
+		{
+			key: "portfolio",
+			label: familyLabels.portfolio || "Portfolio",
+			keys: visibleEntries.filter(([key]) => key === "portfolio_website"),
+		},
+	].filter((group) => group.keys.length > 0);
+	const placedKeys = new Set(familyGroups.flatMap((group) => group.keys.map(([key]) => key)));
+	const unplacedEntries = visibleEntries.filter(([key]) => !placedKeys.has(key));
+	if (unplacedEntries.length > 0) {
+		familyGroups.push({ key: "other", label: familyLabels.portfolio || "Projects", keys: unplacedEntries });
+	}
+	const activeKey = visibleEntries.some(([key]) => key === selectedKey) ? selectedKey : visibleEntries[0]?.[0] || "";
+	const activeEntry = activeKey ? entries[activeKey] : undefined;
+	const activeGroup = familyGroups.find((group) => group.keys.some(([key]) => key === activeKey));
+	const activeSkills = activeKey ? getProjectSkills(activeKey) : [];
+	const firstSentence = (value: string) => (value.match(/^.*?[.!?](?=\s|$)/) || [value])[0];
+	const projectCount = (count: number) => `${count} ${t(count === 1 ? "portfolio.project_count_one" : "portfolio.project_count_other")}`;
+	const fallbackImage = resolveImage(images.default);
+
 	return (
 		<>
 			<main className="portfolio-page">
@@ -157,7 +185,7 @@ const Portfolio = () => {
 
 				<section className="portfolio-browser" aria-label={t("portfolio.title")}>
 					<div className="portfolio-toolbar">
-						<label className="portfolio-search"><FiSearch /><input type="search" value={projectQuery} onChange={(event) => setProjectQuery(event.target.value)} placeholder={t("home.atlas.search")} aria-label={t("home.atlas.search")} /></label>
+						<label className="portfolio-search"><TbSearch /><input type="search" value={projectQuery} onChange={(event) => setProjectQuery(event.target.value)} placeholder={t("home.atlas.search")} aria-label={t("home.atlas.search")} /></label>
 						<div className="dropdown-wrap-container">
 							{renderDropdown(t("about.technical_skills.header1"), skills.languages, "languages")}
 							{renderDropdown(t("about.technical_skills.header2"), skills.frameworks, "frameworks")}
@@ -169,7 +197,7 @@ const Portfolio = () => {
 						<div className="active-filters">
 							{selectedSkills.map((skillId) => (
 								<button key={skillId} type="button" onClick={() => handleSkillSelect(skillId)}>
-									{skillNames[skillId] || skillId}<FiX />
+									{skillNames[skillId] || skillId}<TbX />
 								</button>
 							))}
 							<button type="button" className="clear-filters" onClick={resetFilters}>{t("home.atlas.reset")}</button>
@@ -181,14 +209,60 @@ const Portfolio = () => {
 						<div className="portfolio-view-tools">
 							<select aria-label={t("portfolio.sort_label")} value={sort} onChange={(event) => updateURL({ sort: event.target.value })}><option value="featured">{t("home.featured.title")}</option><option value="alphabetical">A - Z</option></select>
 							<div className="portfolio-view-switch" role="group" aria-label={t("portfolio.view_group")}>
-								<button type="button" aria-label={t("portfolio.grid_view")} title={t("portfolio.grid_view")} aria-pressed={view === "grid"} onClick={() => updateURL({ view: "grid" })}><FiGrid /></button>
-								<button type="button" aria-label={t("portfolio.list_view")} title={t("portfolio.list_view")} aria-pressed={view === "list"} onClick={() => updateURL({ view: "list" })}><FiList /></button>
+								<button type="button" aria-label={t("portfolio.grid_view")} title={t("portfolio.grid_view")} aria-pressed={view === "grid"} onClick={() => updateURL({ view: "grid" })}><TbLayoutGrid /></button>
+								<button type="button" aria-label={t("portfolio.list_view")} title={t("portfolio.list_view")} aria-pressed={view === "list"} onClick={() => updateURL({ view: "list" })}><TbList /></button>
 							</div>
 						</div>
 					</div>
 
 					<div className={`portfolio-grid portfolio-view-${view}`}>
-					{visibleEntries.map(([key, data], index) => {
+					{view === "list" && visibleEntries.length > 0 ? (
+						<div className="portfolio-index-layout">
+							<div className="portfolio-index">
+								{familyGroups.map((group) => (
+									<section className="portfolio-index-group" key={group.key}>
+										<div className="portfolio-index-head">
+											<h3>{group.label}</h3>
+											<span>{projectCount(group.keys.length)}</span>
+										</div>
+										{group.keys.map(([key, data]) => {
+											const rowSkills = getProjectSkills(key);
+											const rowTags = rowSkills.slice(0, 2).map((skill) => skillNames[skill]).filter(Boolean);
+											const rowExtra = rowSkills.length > 2 ? ` +${rowSkills.length - 2}` : "";
+											return (
+												<LangAwareLink
+													key={key}
+													to={data.link}
+													className={`portfolio-index-row${key === activeKey ? " is-selected" : ""}`}
+													onMouseEnter={() => setSelectedKey(key)}
+													onFocus={() => setSelectedKey(key)}
+												>
+													<span className="portfolio-index-icon"><img src={resolveImage(images[key] || images.default)} alt="" loading="lazy" onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = fallbackImage; }} /></span>
+													<span className="portfolio-index-main"><strong>{data.title}</strong><span className="portfolio-index-desc">{firstSentence(interpolate(data.text, key))}</span></span>
+													<span className="portfolio-index-tags">{rowTags.join(" ")}{rowExtra}</span>
+													<TbArrowUpRight className="portfolio-index-arrow" aria-hidden="true" />
+												</LangAwareLink>
+											);
+										})}
+									</section>
+								))}
+							</div>
+							{activeEntry && (
+								<aside className="portfolio-preview" aria-label={t("home.atlas.inspector")}>
+									<div className="portfolio-preview-plate">
+										<img src={resolveImage(images[activeKey] || images.default)} alt={activeEntry.title} onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = fallbackImage; }} />
+									</div>
+									<div className="portfolio-preview-body">
+										<div className="portfolio-preview-kicker"><span>{activeGroup?.label}</span><span>{activeGroup ? projectCount(activeGroup.keys.length) : ""}</span></div>
+										<h3>{activeEntry.title}</h3>
+										<p>{interpolate(activeEntry.text, activeKey)}</p>
+										{activeSkills.length > 0 && <div className="portfolio-preview-tags">{activeSkills.map((skill) => <span key={skill}>#{skillNames[skill]}</span>)}</div>}
+										<LangAwareLink to={activeEntry.link} className="portfolio-preview-go"><span>{t("home.featured.view_project")}</span><TbArrowUpRight aria-hidden="true" /></LangAwareLink>
+									</div>
+								</aside>
+							)}
+						</div>
+					) : visibleEntries.map(([key, data], index) => {
 						const projectSkills = getProjectSkills(key);
 						return (
 						<article className={`portfolio-project ${index === 0 && sort === "featured" ? "project-featured" : ""}`} key={key} data-project={key}>
@@ -202,9 +276,9 @@ const Portfolio = () => {
 										alt={data.title}
 										className="portfolio-card-img"
 										loading={index < 3 ? "eager" : "lazy"}
-										onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = resolveImage(images.default); }}
+										onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = fallbackImage; }}
 									/>
-									<span className="project-open" aria-hidden="true"><FiArrowUpRight /></span>
+									<span className="project-open" aria-hidden="true"><TbArrowUpRight /></span>
 							</LangAwareLink>
 								<div className="project-body">
 									{index === 0 && sort === "featured" && <div className="project-feature-label">{t("home.featured.title")}</div>}
@@ -218,10 +292,10 @@ const Portfolio = () => {
 					</div>
 
 					{visibleEntries.length === 0 && (
-						<div className="portfolio-empty"><FiFilter /><h2>{t("home.atlas.no_results")}</h2><button type="button" onClick={resetFilters}>{t("home.atlas.reset")}</button></div>
+						<div className="portfolio-empty"><TbFilter /><h2>{t("home.atlas.no_results")}</h2><button type="button" onClick={resetFilters}>{t("home.atlas.reset")}</button></div>
 					)}
 				</section>
-				<footer className="portfolio-closing"><LangAwareLink to="/about">{t("home.about_button")}<FiArrowUpRight /></LangAwareLink><LangAwareLink to="/contact">{t("home.atlas.contact")}<FiArrowUpRight /></LangAwareLink></footer>
+				<footer className="portfolio-closing"><LangAwareLink to="/about">{t("home.about_button")}<TbArrowUpRight /></LangAwareLink><LangAwareLink to="/contact">{t("home.atlas.contact")}<TbArrowUpRight /></LangAwareLink></footer>
 			</main>
 		</>
 	);

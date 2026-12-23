@@ -36,20 +36,20 @@ test("multiple skills use union matching, including skills from later group entr
 });
 
 test("display options default when the URL says nothing about them", () => {
-	expect(readDisplayOption("", "view")).toBe("grid");
+	expect(readDisplayOption("", "view")).toBe("list");
 	expect(readDisplayOption("?lang=de_de", "sort")).toBe("featured");
 });
 
 test("display options fall back on values the controls do not offer", () => {
-	expect(readDisplayOption("?view=carousel&sort=z-to-a", "view")).toBe("grid");
+	expect(readDisplayOption("?view=carousel&sort=z-to-a", "view")).toBe("list");
 	expect(readDisplayOption("?view=carousel&sort=z-to-a", "sort")).toBe("featured");
 });
 
 test("writing a display option keeps the filters and drops the default again", () => {
-	expect(writeDisplayOption("?skills=ruby&lang=de_de", "view", "list")).toBe("?skills=ruby&lang=de_de&view=list");
-	expect(writeDisplayOption("?skills=ruby&view=list", "view", "grid")).toBe("?skills=ruby");
-	expect(writeDisplayOption("?skills=ruby&view=list", "sort", "alphabetical")).toBe("?skills=ruby&view=list&sort=alphabetical");
-	expect(writeDisplayOption("", "view", "grid")).toBe("");
+	expect(writeDisplayOption("?skills=ruby&lang=de_de", "view", "grid")).toBe("?skills=ruby&lang=de_de&view=grid");
+	expect(writeDisplayOption("?skills=ruby&view=grid", "view", "list")).toBe("?skills=ruby");
+	expect(writeDisplayOption("?skills=ruby&view=grid", "sort", "alphabetical")).toBe("?skills=ruby&view=grid&sort=alphabetical");
+	expect(writeDisplayOption("", "view", "list")).toBe("");
 });
 
 test("a written display option reads back as itself", () => {
