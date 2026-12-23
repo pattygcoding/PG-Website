@@ -258,7 +258,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 						) : (
 							<div className="atlas-menu__dest-view">
 								<div className="atlas-menu__preview-card">
-									<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
+									<div className="atlas-menu__preview-top"><span>PG / MENU</span></div>
 									<div className="atlas-menu__preview-body" key={selected.key}>
 										<div className="atlas-menu__preview-copy">
 											<span className="atlas-menu__route">{selected.path || "/projects"}</span>
