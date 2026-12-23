@@ -46,7 +46,14 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	const dismiss = closeMenu || handleToggle;
 	const menuRef = useRef<HTMLDivElement>(null);
 	const pendingDirectoryFocus = useRef(false);
+	const mobilePreviewRef = useRef<string | null>(current.key);
+	const pointerDownRef = useRef(false);
+	const pointerUpTimer = useRef<number | undefined>(undefined);
 	const [isDesktop, setIsDesktop] = useState(() => typeof window !== "undefined" && typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches);
+	const canHoverPreview = isDesktop || typeof window.matchMedia !== "function" || window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+	useEffect(() => {
+		return () => window.clearTimeout(pointerUpTimer.current);
+	}, []);
 	useEffect(() => {
 		if (typeof window.matchMedia !== "function") return;
 		const query = window.matchMedia("(min-width: 761px)");
@@ -110,6 +117,18 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{content}</Link>;
 	};
 	const firstDirectoryLink = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
+	const handleDestinationClick = (event: React.MouseEvent<HTMLAnchorElement>, destination: Destination) => {
+		if (!isDesktop) {
+			if (mobilePreviewRef.current !== destination.key) {
+				event.preventDefault();
+				mobilePreviewRef.current = destination.key;
+				setSelected(destination);
+				return;
+			}
+			mobilePreviewRef.current = null;
+		}
+		dismiss?.();
+	};
 	const handleProjectsClick = () => {
 		setSelected(projectsDestination);
 		if (isDesktop) {
@@ -156,7 +175,15 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	};
 
 	return (
-		<div className="atlas-menu" ref={menuRef}>
+		<div
+			className="atlas-menu"
+			ref={menuRef}
+			onPointerDownCapture={() => { pointerDownRef.current = true; }}
+			onPointerUpCapture={() => {
+				window.clearTimeout(pointerUpTimer.current);
+				pointerUpTimer.current = window.setTimeout(() => { pointerDownRef.current = false; }, 350);
+			}}
+		>
 			<div className="atlas-menu__scenery" aria-hidden="true">
 				<div className="atlas-menu__galaxy" style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.jpg")` }} />
 				<div className="atlas-menu__coast" style={{ "--coast-texture": `url("${import.meta.env.BASE_URL}assets/images/white_background.jpg")` } as CssVariables} />
@@ -179,8 +206,8 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								const keepLocked = projectsLocked && !isProjects;
 								const linkProps = {
 									className: `atlas-menu__destination ${isProjects ? "atlas-menu__destination--projects" : ""} ${selected.key === destination.key ? "is-selected" : ""} ${isCurrent ? "is-current" : ""}`,
-									onMouseEnter: () => { if (!keepLocked) setSelected(destination); },
-									onFocus: () => { if (!keepLocked) setSelected(destination); },
+									onMouseEnter: () => { if (!keepLocked && (isDesktop || (canHoverPreview && !isProjects))) setSelected(destination); },
+									onFocus: () => { if (!keepLocked && !pointerDownRef.current) setSelected(destination); },
 								};
 								return (
 									<li className="atlas-menu__entry" key={destination.key} style={{ "--entry-delay": `${index * 55}ms` } as CssVariables}>
@@ -197,7 +224,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 											>
 												{content}
 											</button>
-										) : <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss} onKeyDown={destination.key === "contact" ? handleContactKeyDown : undefined}>{content}</Link>}
+										) : <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={(event) => handleDestinationClick(event, destination)} onKeyDown={destination.key === "contact" ? handleContactKeyDown : undefined}>{content}</Link>}
 										{isProjects && showProjects && (
 											<ul className="atlas-menu__projects" id="menu-projects">
 												{projects.map(({ key, path, icon: Icon, external, children }) => {
@@ -245,7 +272,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 						</ul>
 					</nav>
 					<aside className="atlas-menu__preview" aria-label={t("menu.destination_preview")}>
-						{selected.key === "projects" ? (
+						{selected.key === "projects" && isDesktop ? (
 							<div className="atlas-menu__directory" onKeyDown={handleDirectoryKeyDown}>
 								<div className="atlas-menu__directory-head"><span>{t("menu.projects")}</span><span>{t("menu.directory_by_group")}</span></div>
 								<div className="atlas-menu__directory-grid">
@@ -258,7 +285,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								</div>
 							</div>
 						) : (
-							<div className="atlas-menu__dest-view">
+							<div className={`atlas-menu__dest-view${selected.key !== "projects" ? " has-diorama" : ""}`}>
 								<div className="atlas-menu__preview-card">
 									<div className="atlas-menu__preview-top"><span>PG / MENU</span></div>
 									<div className="atlas-menu__preview-body" key={selected.key}>
@@ -275,7 +302,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 									</div>
 									<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>
 								</div>
-								{isDesktop && (
+								{selected.key !== "projects" && (
 									<Suspense fallback={<div className="atlas-menu__diorama atlas-menu__diorama--loading" aria-hidden="true" />}>
 										<MenuDiorama page={selected.key} label={t(`menu.${selected.key}`)} />
 									</Suspense>

@@ -221,3 +221,42 @@
 }
 
 .atlas-menu__directory-logo { width: 18px; height: 18px; object-fit: contain; border-radius: 3px; display: block; flex-shrink: 0; }
+
+/* Mobile concept A: preview card with the 3D diorama above a compact destination index. */
+@media (max-width: 760px) {
+	.atlas-menu__content { padding: 76px 20px 18px; }
+	.atlas-menu__masthead { padding-bottom: 10px; }
+	.atlas-menu__eyebrow { font-size: 1.35rem; }
+	.atlas-menu__layout { display: flex; flex-direction: column; gap: 0; padding: 10px 0 12px; margin: 0; }
+	.atlas-menu__preview { display: block; order: 1; position: static; padding: 0; margin: 0 0 10px; min-width: 0; }
+	.atlas-menu__navigation { order: 2; min-width: 0; }
+	.atlas-menu__dest-view { position: relative; display: flex; flex-direction: column; min-height: 0; border: 1px solid var(--menu-line); border-radius: 6px; background: rgb(7 11 14 / 58%); overflow: hidden; }
+	.atlas-menu__dest-view .atlas-menu__diorama { order: 1; display: block; height: 164px; min-height: 164px; width: 100%; }
+	.atlas-menu__dest-view .atlas-menu__diorama canvas { transform: scale(1.32); transform-origin: center 54%; }
+	.atlas-menu__preview-card { order: 2; display: block; padding: 10px 12px 12px; border: 0; border-top: 1px solid var(--menu-line); }
+	.atlas-menu__preview-top { display: none; }
+	.atlas-menu__preview-body { position: static; display: block; padding: 0; min-height: 0; }
+	.atlas-menu__preview-copy { position: static; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto; column-gap: 10px; align-items: center; }
+	.atlas-menu__route { grid-column: 1; grid-row: 1; margin: 0 0 2px; font-size: 8.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+	.atlas-menu__dest-view.has-diorama .atlas-menu__route { position: absolute; z-index: 2; left: 11px; top: 9px; margin: 0; color: var(--menu-accent); text-shadow: 0 1px 5px rgb(0 0 0 / 95%); }
+	.atlas-menu__preview h2 { grid-column: 1; grid-row: 2; margin: 0 0 2px; font-size: 1.05rem; line-height: 1.25; }
+	.atlas-menu__preview p { grid-column: 1; grid-row: 3; margin: 0; max-width: none; min-height: 0; font-size: 0.7rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+	.atlas-menu__preview-link { grid-column: 2; grid-row: 1 / 4; align-self: center; width: auto; min-height: 38px; padding: 0 11px; gap: 8px; font-size: 0.7rem; }
+	.atlas-menu__project-count { grid-column: 2; grid-row: 1 / 4; align-self: center; min-height: 0; font-size: 0.65rem; }
+	.atlas-menu__signature { display: none; }
+	.atlas-menu__destination { min-height: 46px; grid-template-columns: minmax(0, 1fr) 24px; gap: 10px; padding: 9px 0; }
+	.atlas-menu__label { font-size: 1.02rem; line-height: 1.2; }
+	.atlas-menu__link-icon { font-size: 16px; }
+	.atlas-menu__destination.is-selected .atlas-menu__label::before { width: 5px; height: 5px; margin-right: 8px; }
+	.atlas-menu__projects { padding: 4px 0 8px 10px; }
+	.atlas-menu__projects a, .atlas-menu__group-toggle { padding: 9px 6px; gap: 9px; font-size: 12.5px; }
+	.atlas-menu__subprojects { margin-left: 8px; padding-left: 8px; }
+	.atlas-menu__subprojects a { padding: 8px 6px; font-size: 12px; }
+	.atlas-menu__footer { margin-top: 10px; padding-top: 10px; gap: 8px; }
+	.atlas-menu__copyright, .atlas-menu__socials { font-size: 10px; }
+	.atlas-menu__socials { gap: 16px; }
+}
+@media (max-width: 380px) {
+	.atlas-menu__content { padding-right: 16px; padding-left: 16px; }
+	.atlas-menu__label { font-size: 0.95rem; }
+}
