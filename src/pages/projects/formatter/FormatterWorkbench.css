@@ -20,27 +20,27 @@
 }
 .formatter-toolbar { display: flex; align-items: stretch; justify-content: space-between; flex-wrap: wrap; background: var(--formatter-chrome); border-bottom: 1px solid var(--formatter-divider); }
 .formatter-pills { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; padding: 10px 12px; min-height: 56px; }
-.formatter-pill { min-height: 34px; padding: 6px 12px; border: 1px solid transparent; border-radius: 3px; background: transparent; color: inherit; font: 700 0.75rem 'Karla', sans-serif; }
+.formatter-pill { min-height: 34px; padding: 6px 12px; border: 1px solid transparent; border-radius: 3px; background: transparent; color: inherit; font: 700 0.75rem 'Geologica', sans-serif; }
 .formatter-pill:hover { border-color: var(--formatter-divider); }
 .formatter-pill.active { background: var(--formatter-accent); color: var(--on-accent); }
 .formatter-toolbar-actions { display: flex; align-items: stretch; flex-wrap: wrap; min-width: 0; min-height: 56px; }
 .formatter-sample-picker { display: flex; align-items: center; min-width: 0; padding: 8px 12px; color: var(--formatter-muted); }
 .formatter-sample-picker > span { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .formatter-sample-picker select { width: 190px; max-width: 100%; min-width: 0; min-height: 36px; padding: 6px 8px; border: 1px solid var(--formatter-divider); border-radius: 3px; background: var(--formatter-panel); color: inherit; font: 0.78rem monospace; }
-.formatter-run-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 108px; min-height: 48px; padding: 10px 18px; border: 0; background: var(--formatter-accent); color: var(--on-accent); font: 700 0.9rem 'Karla', sans-serif; }
+.formatter-run-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 108px; min-height: 48px; padding: 10px 18px; border: 0; background: var(--formatter-accent); color: var(--on-accent); font: 700 0.9rem 'Geologica', sans-serif; }
 .formatter-run-button:hover:not(:disabled) { background: color-mix(in srgb, var(--formatter-accent) 82%, #000); }
 .formatter-run-button:disabled { cursor: wait !important; opacity: 0.55; }
 .formatter-engine-status { display: flex; align-items: center; margin-right: 12px; color: var(--formatter-muted); font: 0.65rem monospace; }
 .formatter-compiler { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); height: clamp(420px, 58vh, 650px); min-height: 0; }
 .formatter-editor-panel { display: grid; grid-template-columns: 48px minmax(0, 1fr); min-width: 0; min-height: 0; background: var(--formatter-panel); border-right: 1px solid var(--formatter-divider); position: relative; }
-.formatter-line-numbers { overflow: hidden; padding: 1rem 0; border-right: 1px solid var(--formatter-divider); color: var(--formatter-muted); font: 14px/1.6 'Red Hat Mono', ui-monospace, monospace; text-align: right; user-select: none; }
+.formatter-line-numbers { overflow: hidden; padding: 1rem 0; border-right: 1px solid var(--formatter-divider); color: var(--formatter-muted); font: 14px/1.6 'Spline Sans Mono', ui-monospace, monospace; text-align: right; user-select: none; }
 .formatter-line-numbers span { display: block; padding-right: 12px; }
-.formatter-code-editor { position: relative; z-index: 1; width: 100%; height: 100%; min-width: 0; min-height: 0; padding: 1rem; resize: none; overflow: auto; border: 0; border-radius: 0; outline: 0; background: transparent; color: transparent; font: 14px/1.6 'Red Hat Mono', ui-monospace, monospace; white-space: pre; tab-size: 4; caret-color: var(--page-accent); -webkit-text-fill-color: transparent; }
+.formatter-code-editor { position: relative; z-index: 1; width: 100%; height: 100%; min-width: 0; min-height: 0; padding: 1rem; resize: none; overflow: auto; border: 0; border-radius: 0; outline: 0; background: transparent; color: transparent; font: 14px/1.6 'Spline Sans Mono', ui-monospace, monospace; white-space: pre; tab-size: 4; caret-color: var(--page-accent); -webkit-text-fill-color: transparent; }
 .formatter-code-editor:focus { box-shadow: inset 0 0 0 2px var(--formatter-accent); }
-.formatter-code-highlight { position: absolute; inset: 0 0 0 48px; margin: 0; padding: 1rem; overflow: hidden; background: var(--formatter-panel); color: inherit; font: 14px/1.6 'Red Hat Mono', ui-monospace, monospace; white-space: pre; tab-size: 4; font-variant-ligatures: none; pointer-events: none; }
+.formatter-code-highlight { position: absolute; inset: 0 0 0 48px; margin: 0; padding: 1rem; overflow: hidden; background: var(--formatter-panel); color: inherit; font: 14px/1.6 'Spline Sans Mono', ui-monospace, monospace; white-space: pre; tab-size: 4; font-variant-ligatures: none; pointer-events: none; }
 .formatter-output-panel { position: relative; display: grid; grid-template-rows: 42px minmax(0, 1fr); min-width: 0; min-height: 0; background: var(--formatter-panel); }
-.formatter-output-panel h2 { display: flex; align-items: center; margin: 0; padding: 0 48px 0 16px; border-bottom: 1px solid var(--formatter-divider); color: var(--formatter-muted); font: 700 0.75rem 'Karla', sans-serif; text-transform: uppercase; }
-.formatter-output { min-width: 0; min-height: 0; margin: 0; padding: 1rem; overflow: auto; background: var(--formatter-panel); color: inherit; font: 14px/1.6 'Red Hat Mono', ui-monospace, monospace; white-space: pre; }
+.formatter-output-panel h2 { display: flex; align-items: center; margin: 0; padding: 0 48px 0 16px; border-bottom: 1px solid var(--formatter-divider); color: var(--formatter-muted); font: 700 0.75rem 'Geologica', sans-serif; text-transform: uppercase; }
+.formatter-output { min-width: 0; min-height: 0; margin: 0; padding: 1rem; overflow: auto; background: var(--formatter-panel); color: inherit; font: 14px/1.6 'Spline Sans Mono', ui-monospace, monospace; white-space: pre; }
 .formatter-workspace * { scrollbar-color: var(--formatter-muted) var(--formatter-chrome); scrollbar-width: thin; }
 .formatter-workspace .token.property { color: #61afef; }
 .formatter-workspace .token.string { color: #98c379; }
