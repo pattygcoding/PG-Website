@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { FiArrowUpRight, FiArrowRight, FiPlus, FiMinus, FiImage } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
@@ -9,6 +9,8 @@ import { projects } from "../projectCatalog";
 import type { ProjectCatalogEntry } from "../projectCatalog";
 import type { CssVariables } from "@/types/css";
 import "./MenuOptions.css";
+
+const MenuDiorama = lazy(() => import("../menu-diorama/MenuDiorama"));
 
 interface Destination {
 	key: string;
@@ -39,6 +41,23 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	const [selected, setSelected] = useState(current);
 	const [showProjects, setShowProjects] = useState(activeProject);
 	const dismiss = closeMenu || handleToggle;
+	const menuRef = useRef<HTMLDivElement>(null);
+	const pendingDirectoryFocus = useRef(false);
+	const [isDesktop, setIsDesktop] = useState(() => typeof window !== "undefined" && typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches);
+	useEffect(() => {
+		if (typeof window.matchMedia !== "function") return;
+		const query = window.matchMedia("(min-width: 761px)");
+		const update = () => setIsDesktop(query.matches);
+		update();
+		query.addEventListener?.("change", update);
+		return () => query.removeEventListener?.("change", update);
+	}, []);
+	useEffect(() => {
+		if (selected.key !== "projects" || !pendingDirectoryFocus.current) return;
+		pendingDirectoryFocus.current = false;
+		const firstLink = menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
+		firstLink?.focus();
+	}, [selected.key]);
 	// Groups start truncated (collapsed) and expand on demand.
 	const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({});
 	const toggleGroup = (key: string) => setExpandedGroups((groups) => ({ ...groups, [key]: !groups[key] }));
@@ -58,12 +77,42 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			entries: project.children || [],
 		})),
 	];
-	const directoryLink = ({ key, path = "#", external }: ProjectCatalogEntry) => external
-		? <a href={path} target="_blank" rel="noopener noreferrer" onClick={dismiss}>{t(`menu.${key}`)}<FiArrowUpRight aria-hidden="true" /></a>
-		: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{t(`menu.${key}`)}<FiArrowUpRight aria-hidden="true" /></Link>;
+	const directoryLink = ({ key, path = "#", icon: Icon, external }: ProjectCatalogEntry) => {
+		const content = <><span className="atlas-menu__directory-name"><Icon aria-hidden="true" /><span>{t(`menu.${key}`)}</span></span><FiArrowUpRight aria-hidden="true" /></>;
+		return external
+			? <a href={path} target="_blank" rel="noopener noreferrer" onClick={dismiss}>{content}</a>
+			: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{content}</Link>;
+	};
+
+	const handleProjectsKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+		if (event.key !== "Tab" || event.shiftKey) return;
+		const firstLink = menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
+		if (firstLink) {
+			event.preventDefault();
+			firstLink.focus();
+		} else if (selected.key !== "projects") {
+			pendingDirectoryFocus.current = true;
+			event.preventDefault();
+		}
+	};
+
+	const handleDirectoryKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
+		if (event.key !== "Tab") return;
+		const links = Array.from(menuRef.current?.querySelectorAll<HTMLElement>(".atlas-menu__directory a") || []);
+		if (!links.length) return;
+		const firstLink = links[0];
+		const lastLink = links[links.length - 1];
+		if (event.shiftKey && document.activeElement === firstLink) {
+			event.preventDefault();
+			menuRef.current?.querySelector<HTMLElement>('[aria-controls="menu-projects"]')?.focus();
+		} else if (!event.shiftKey && document.activeElement === lastLink) {
+			event.preventDefault();
+			menuRef.current?.querySelector<HTMLElement>('.atlas-menu__destination[href="/contact"]')?.focus();
+		}
+	};
 
 	return (
-		<div className="atlas-menu">
+		<div className="atlas-menu" ref={menuRef}>
 			<div className="atlas-menu__scenery" aria-hidden="true">
 				<div className="atlas-menu__galaxy" style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.jpg")` }} />
 				<div className="atlas-menu__coast" style={{ "--coast-texture": `url("${import.meta.env.BASE_URL}assets/images/white_background.jpg")` } as CssVariables} />
@@ -94,7 +143,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 											setSelected(destination);
 											const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
 											setShowProjects((open) => isDesktop ? true : !open);
-										}}>{content}</button>
+										}} onKeyDown={handleProjectsKeyDown}>{content}</button>
 											: <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss}>{content}</Link>}
 										{isProjects && showProjects && (
 											<ul className="atlas-menu__projects" id="menu-projects">
@@ -144,7 +193,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 					</nav>
 					<aside className="atlas-menu__preview" aria-label={t("menu.destination_preview")}>
 						{selected.key === "projects" ? (
-							<div className="atlas-menu__directory">
+							<div className="atlas-menu__directory" onKeyDown={handleDirectoryKeyDown}>
 								<div className="atlas-menu__directory-head"><span>{t("menu.projects")}</span><span>{t("menu.directory_by_group")}</span></div>
 								<div className="atlas-menu__directory-grid">
 									{directoryGroups.map((group) => (
@@ -156,19 +205,26 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								</div>
 							</div>
 						) : (
-							<>
-								<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
-								<div className="atlas-menu__preview-body" key={selected.key}>
-									<div className="atlas-menu__preview-copy">
-										<span className="atlas-menu__route">{selected.path || "/projects"}</span>
-										<h2>{t(`menu.${selected.key}`)}</h2>
-										<p>{t(`menu.${selected.key}_description`)}</p>
-										{selected.path ? <Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={t(`menu.${selected.key}`)}><FiArrowRight aria-hidden="true" /></Link>
-											: <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
+							<div className="atlas-menu__dest-view">
+								<div className="atlas-menu__preview-card">
+									<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
+									<div className="atlas-menu__preview-body" key={selected.key}>
+										<div className="atlas-menu__preview-copy">
+											<span className="atlas-menu__route">{selected.path || "/projects"}</span>
+											<h2>{t(`menu.${selected.key}`)}</h2>
+											<p>{t(`menu.${selected.key}_description`)}</p>
+											{selected.path ? <Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={t(`menu.${selected.key}`)}><FiArrowRight aria-hidden="true" /></Link>
+												: <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
+										</div>
 									</div>
+									<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>
 								</div>
-								<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>
-							</>
+								{isDesktop && (
+									<Suspense fallback={<div className="atlas-menu__diorama atlas-menu__diorama--loading" aria-hidden="true" />}>
+										<MenuDiorama page={selected.key} label={t(`menu.${selected.key}`)} />
+									</Suspense>
+								)}
+							</div>
 						)}
 					</aside>
 				</div>
