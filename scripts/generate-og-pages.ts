@@ -2,6 +2,7 @@
 import fs from "fs";
 import path from "path";
 import t from "../src/assets/lang/en_us.json";
+const en = t as typeof t & { experience: { title: string; description: string }; services: { title: string; description: string } };
 
 const SITE = "https://www.pattygcoding.com";
 const BUILD_DIR = path.join(__dirname, "..", "build");
@@ -9,6 +10,8 @@ const IMG = (name: string): string => `${SITE}/assets/images/${name}`;
 
 const pages = [
 	{ route: "about", title: t.about.title, description: t.tab.description, image: IMG("professional.png") },
+	{ route: "experience", title: en.experience.title, description: en.experience.description, image: IMG("professional.png") },
+	{ route: "services", title: en.services.title, description: en.services.description, image: IMG("logo.png") },
 	{ route: "portfolio", title: t.portfolio.title, description: "Projects across SaaS products, programming languages, WebAssembly apps, and developer tools.", image: IMG("logo.png") },
 	{ route: "contact", title: t.contact.title, description: t.contact.description, image: IMG("logo.png") },
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },

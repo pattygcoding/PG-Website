@@ -18,6 +18,8 @@ interface Destination {
 const destinations: Destination[] = [
 	{ key: "home", path: l.menu.home },
 	{ key: "about", path: l.menu.about },
+	{ key: "experience", path: l.menu.experience },
+	{ key: "services", path: l.menu.services },
 	{ key: "portfolio", path: l.menu.portfolio },
 	{ key: "projects" },
 	{ key: "contact", path: l.menu.contact },
@@ -32,7 +34,8 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	const { t } = useLang();
 	const { pathname } = useLocation();
 	const activeProject = projects.some(({ path }) => pathname === path || pathname.startsWith(`${path}/`));
-	const current = destinations.find(({ path }) => path === pathname) || destinations[activeProject ? 3 : 0];
+	const projectsIndex = destinations.findIndex(({ key }) => key === "projects");
+	const current = destinations.find(({ path }) => path === pathname) || destinations[activeProject ? projectsIndex : 0];
 	const [selected, setSelected] = useState(current);
 	const [showProjects, setShowProjects] = useState(activeProject);
 	const dismiss = closeMenu || handleToggle;
