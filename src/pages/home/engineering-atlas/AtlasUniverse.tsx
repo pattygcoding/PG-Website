@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import type { BufferGeometry, Group, LineSegments, Mesh, PerspectiveCamera, Scene, Sprite, WebGLRenderer } from "three";
+import links from "@/assets/links/links.json";
 import { ATLAS_CONNECTIONS, ATLAS_FAMILIES, type AtlasProject } from "./atlasModel";
 import "./AtlasUniverse.css";
 
@@ -44,6 +45,9 @@ const projectPosition = (project: AtlasProject): [number, number, number] => {
 		((hashString(project.id) % 997) / 997 - 0.5) * 2.2 + (familyIndex - 4) * 0.14 + jitter * 0.3,
 	];
 };
+
+const portfolioImages = links.portfolio as Record<string, string>;
+const iconFor = (project: AtlasProject) => `/assets/images/${portfolioImages[project.image] || portfolioImages.default}`;
 
 const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = false, onSelect }: AtlasUniverseProps) => {
 	const wrapRef = useRef<HTMLDivElement>(null);
@@ -194,7 +198,9 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 
 			const update = (nextVisibleIds: string[], nextSelectedId?: string | null, nextPaused?: boolean) => {
 				visibleSet = new Set(nextVisibleIds);
+				const selectionChanged = currentSelected !== (nextSelectedId ?? null);
 				currentSelected = nextSelectedId ?? null;
+				if (selectionChanged) labelMetrics.clear();
 				if (nextPaused != null) isPaused = nextPaused;
 				nodeObjects.forEach(({ glow, core }, id) => {
 					const visible = visibleSet.has(id);
@@ -209,12 +215,31 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			engineRef.current = { update };
 			update(propsRef.current.visibleIds, propsRef.current.selectedId, propsRef.current.paused);
 
+			let panWorld = 0;
+			const updateCameraPan = () => {
+				let shiftPx = 0;
+				const inspector = wrap.closest(".atlas-workspace")?.querySelector<HTMLElement>(".atlas-inspector");
+				if (inspector && wrap.clientWidth > 800) {
+					const wrapRect = wrap.getBoundingClientRect();
+					const cardRect = inspector.getBoundingClientRect();
+					if (cardRect.width > 0) {
+						const available = Math.max(240, cardRect.left - wrapRect.left - 16);
+						shiftPx = (wrap.clientWidth - available) / 2;
+					}
+				}
+				const halfHeight = camera.position.z * Math.tan((camera.fov * Math.PI / 180) / 2);
+				const worldWidth = halfHeight * 2 * camera.aspect;
+				panWorld = (shiftPx / Math.max(1, wrap.clientWidth)) * worldWidth;
+				camera.lookAt(panWorld, 0, 0);
+				dirty = true;
+			};
 			const resize = () => {
 				const width = Math.max(1, wrap.clientWidth);
 				const height = Math.max(1, wrap.clientHeight);
 				renderer.setSize(width, height, false);
 				camera.aspect = width / height;
 				camera.updateProjectionMatrix();
+				updateCameraPan();
 				dirty = true;
 			};
 			resize();
@@ -235,12 +260,17 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			};
 			const screenPositions = new Map<string, { x: number; y: number }>();
 			const labelMetrics = new Map<string, { width: number; height: number }>();
-			const labelSize = (id: string, selected: boolean) => {
+			const labelSize = (id: string, selected: boolean, element: HTMLButtonElement) => {
 				const key = `${id}:${selected ? 1 : 0}`;
 				const existing = labelMetrics.get(key);
 				if (existing) return existing;
 				const title = propsRef.current.titles?.[id] ?? id;
-				const metrics = { width: title.length * (selected ? 6 : 5.4) + (selected ? 14 : 10), height: selected ? 19 : 15 };
+				const measuredWidth = element.offsetWidth;
+				const measuredHeight = element.offsetHeight;
+				const metrics = {
+					width: measuredWidth || title.length * (selected ? 6.2 : 5.7) + (selected ? 34 : 28),
+					height: measuredHeight || (selected ? 23 : 20),
+				};
 				labelMetrics.set(key, metrics);
 				return metrics;
 			};
@@ -267,7 +297,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 				const placed: { left: number; top: number; right: number; bottom: number }[] = [];
 				const placements = [[0, 10], [0, -6], [0, 26], [-18, 10], [18, 10], [-18, -6], [18, -6], [0, -22], [0, 42], [-32, 10], [32, 10]];
 				items.forEach(({ id, x, y, label, selected }) => {
-					const size = labelSize(id, selected);
+					const size = labelSize(id, selected, label);
 					let chosenX = x;
 					let chosenTop = y + 10;
 					let fitted = false;
@@ -402,6 +432,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 				event.preventDefault();
 				zoom = Math.max(7.2, Math.min(13, zoom + event.deltaY * 0.0025));
 				camera.position.z = zoom;
+				updateCameraPan();
 				dirty = true;
 			};
 			const onContextLost = (event: Event) => {
@@ -424,6 +455,11 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			visibilityObserver?.observe(wrap);
 
 			render();
+			document.fonts?.ready?.then(() => {
+				if (destroyed) return;
+				labelMetrics.clear();
+				dirty = true;
+			});
 			if (!reducedMotion) animationFrame = requestAnimationFrame(animate);
 
 			cleanup = () => {
@@ -494,7 +530,8 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 						style={{ left: `${project.x}%`, top: `${project.y}%` }}
 						onClick={() => onSelect(project.id)}
 					>
-						{titles[project.id] || project.id}
+						<img className="atlas-star-icon" src={iconFor(project)} alt="" width={15} height={15} loading="lazy" decoding="async" />
+						<span>{titles[project.id] || project.id}</span>
 					</button>
 				))}
 				{!selectedVisible && selectedId && <span className="atlas-universe-selection-note" aria-live="polite" />}

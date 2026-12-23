@@ -148,9 +148,14 @@ export default function EngineeringAtlas() {
 
 					<section ref={inspectorRef} className="atlas-inspector" id="atlas-inspector" aria-label={labels.inspector}>
 						{selected ? <div key={selected.id} className="atlas-inspector-content">
-							<div className="atlas-inspector-top"><span>{labels.families[selected.family]}</span></div>
+							<div className="atlas-inspector-head">
+								<img className="atlas-inspector-icon" src={`/assets/images/${portfolioImages[selected.image] || portfolioImages.default}`} alt="" loading="lazy" width="34" height="34" />
+								<div className="atlas-inspector-heading">
+									<div className="atlas-inspector-top"><span>{labels.families[selected.family]}</span></div>
+									<h3 aria-live="polite">{entries[selected.id].title}</h3>
+								</div>
+							</div>
 							<div className="atlas-project-art"><img src={`/assets/images/${portfolioImages[selected.image] || portfolioImages.default}`} alt="" loading="lazy" width="180" height="120" /></div>
-							<h3 aria-live="polite">{entries[selected.id].title}</h3>
 							<p className="atlas-summary">{interpolate(labels.stories[selected.id]?.summary || entries[selected.id].text, selected.id)}</p>
 							<div className="atlas-stack">{selected.skills.slice(0, 8).map((skill) => <span key={skill}>{labels.skills[skill]}</span>)}</div>
 							{selected.skills.length > 8 && <details className="atlas-all-skills"><summary>{labels.all_technologies} ({selected.skills.length})</summary><div className="atlas-stack">{selected.skills.slice(8).map((skill) => <span key={skill}>{labels.skills[skill]}</span>)}</div></details>}
