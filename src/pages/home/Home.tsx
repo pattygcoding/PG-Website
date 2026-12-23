@@ -1,7 +1,8 @@
 import React from "react";
 import { Tab } from "@/components/tab";
 import { Link } from "react-router-dom";
-import { FiArrowRight, FiArrowUpRight, FiCode, FiGlobe, FiLayers, FiStar } from "react-icons/fi";
+import { FiArrowRight, FiArrowUpRight, FiCode, FiGlobe, FiLayers } from "react-icons/fi";
+import { TbArrowUpRight } from "react-icons/tb";
 import { useLang } from "@/lang/languageContext";
 import { useProjectCounts } from "@/lang/interpolateCounts";
 import type { CssVariables } from "@/types/css";
@@ -25,15 +26,20 @@ const Home = () => {
 		badges: project.badges.map((badge) => t(`home.featured.badges.${badge}`)),
 	}));
 
-	const renderProjectLink = (project: { to?: string; data: { link: string } }, content: React.ReactNode) => project.to ? (
-		<LangAwareLink to={project.to} className="featured-project-link">
+	const renderProjectLink = (project: { to?: string; data: { link: string } }, content: React.ReactNode, className = "featured-project-link") => project.to ? (
+		<LangAwareLink to={project.to} className={className}>
 			{content}
 		</LangAwareLink>
 	) : (
-		<a href={project.data.link} target="_blank" rel="noopener noreferrer" className="featured-project-link">
+		<a href={project.data.link} target="_blank" rel="noopener noreferrer" className={className}>
 			{content}
 		</a>
 	);
+
+	const firstSentence = (value: string) => (value.match(/^.*?[.!?](?=\s|$)/) || [value])[0];
+	const leadProject = featuredProjects[0];
+	const rowProjects = featuredProjects.slice(1);
+	const totalProjects = Object.keys(portfolioEntries).length;
 
 	return (
 		<>
@@ -119,40 +125,48 @@ const Home = () => {
 				<section className="featured-work" id="featured-work" aria-labelledby="featured-work-title">
 					<header className="featured-work-header">
 						<div>
-							<span className="featured-work-kicker"><FiStar aria-hidden="true" /> {t("home.featured.kicker")}</span>
-							<h2 id="featured-work-title">{t("home.featured.title")}</h2>
+							<span className="featured-work-kicker">{t("home.featured.kicker")}</span>
+							<h2 id="featured-work-title">{t("home.featured.title")}<span>.</span></h2>
 						</div>
-						<p>{t("home.featured.description")}</p>
+						<div className="featured-work-intro">
+							<p>{t("home.featured.description")}</p>
+							<span className="featured-work-count">{featuredProjects.length} of {totalProjects} {t("home.atlas.projects").toLowerCase()}</span>
+						</div>
 					</header>
 
-					<div className="featured-project-grid">
-						{featuredProjects.map((project) => (
-							<article className={`featured-project featured-project--${project.key}${project.featured ? " featured-project--lead" : ""}`} key={project.key}>
-								{renderProjectLink(project, <>
-									<div className="featured-project-visual">
-											<img src={`/assets/images/${project.image}`} alt={`${project.data.title} logo`} loading="lazy" decoding="async" />
-										<span className="featured-project-arrow"><FiArrowUpRight aria-hidden="true" /></span>
+					{leadProject && (
+						<div className="selected-work-panel">
+							<article className="selected-work-lead">
+								<div className="selected-work-copy">
+									<div className="selected-work-meta">
+										<span>{leadProject.badges.join(" / ")}</span>
+										<span>{t("home.featured.title")}</span>
 									</div>
-									<div className="featured-project-body">
-										<div className="featured-project-badges">
-											{project.badges.map((badge) => <span key={badge}>{badge}</span>)}
-										</div>
-										<h3>{project.data.title}</h3>
-										<p>{interpolate(project.data.text, project.key)}</p>
-										<span className="featured-project-cta">
-											{project.to ? t("home.featured.open_project") : t("home.featured.view_project")}
-											<FiArrowRight aria-hidden="true" />
-										</span>
+									<h3>{leadProject.data.title}</h3>
+									<p className="selected-work-desc">{interpolate(leadProject.data.text, leadProject.key)}</p>
+									<div className="selected-work-foot">
+										<span className="selected-work-tags">Rust / WebAssembly / Interpreter</span>
+										{renderProjectLink(leadProject, <>{leadProject.to ? t("home.featured.open_project") : t("home.featured.view_project")}<TbArrowUpRight aria-hidden="true" /></>, "selected-work-go")}
 									</div>
-								</>)}
+								</div>
+								{renderProjectLink(leadProject, <img src={`/assets/images/${leadProject.image}`} alt={`${leadProject.data.title} logo`} loading="eager" decoding="async" />, "selected-work-art")}
 							</article>
-						))}
-					</div>
-
-					<LangAwareLink to="/portfolio" className="featured-work-all">
-						<span>{t("home.featured.view_all")}</span>
-						<FiArrowUpRight aria-hidden="true" />
-					</LangAwareLink>
+							<div className="selected-work-rows">
+								{rowProjects.map((project) => (
+									renderProjectLink(project, <>
+										<span className="selected-work-icon"><img src={`/assets/images/${project.image}`} alt="" loading="lazy" decoding="async" /></span>
+										<span className="selected-work-row-main"><strong>{project.data.title}</strong><span>{firstSentence(interpolate(project.data.text, project.key))}</span></span>
+										<span className="selected-work-row-meta">{project.badges.join(" / ")}</span>
+										<TbArrowUpRight className="selected-work-row-arrow" aria-hidden="true" />
+									</>, "selected-work-row")
+								))}
+							</div>
+							<LangAwareLink to="/portfolio" className="selected-work-all">
+								<span>{t("home.featured.view_all")}</span>
+								<TbArrowUpRight aria-hidden="true" />
+							</LangAwareLink>
+						</div>
+					)}
 				</section>
 				<footer className="home-contact">
 					<span className="home-contact-index" aria-hidden="true">PG / NEXT</span>
