@@ -2,6 +2,10 @@
     --scene-ease: cubic-bezier(0.4, 0, 0.2, 1);
     --scene-duration: 1.6s;
     --scroll-depth: 0px;
+    --scene-tilt-x: 0deg;
+    --scene-tilt-y: 0deg;
+    --scene-shift-x: 0px;
+    --scene-shift-y: 0px;
     position: fixed;
     inset: 0;
     z-index: -1;
@@ -38,6 +42,23 @@
     scale: 1;
     transition: opacity var(--scene-duration) var(--scene-ease), scale 1.8s var(--scene-ease);
     will-change: opacity, scale;
+}
+
+.theme-atmosphere__field {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transform: perspective(1200px) rotateX(var(--scene-tilt-x)) rotateY(var(--scene-tilt-y));
+    will-change: transform;
+}
+
+.theme-atmosphere__core {
+    position: absolute;
+    inset: 14%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 50%, rgb(255 244 226 / 11%) 0%, rgb(141 235 196 / 6%) 38%, transparent 68%);
+    opacity: 0.9;
+    pointer-events: none;
 }
 
 .theme-atmosphere__galaxy {
@@ -148,13 +169,36 @@
 
 .theme-atmosphere__stars {
     inset: -12%;
-    animation: atmosphere-orbit 240s linear infinite;
+    animation: atmosphere-orbit 300s linear infinite;
+    translate: calc(var(--scene-shift-x) * var(--depth-factor)) calc(var(--scene-shift-y) * var(--depth-factor) + var(--scroll-depth) * var(--scroll-factor));
+}
+
+.theme-atmosphere__stars--far {
+    inset: -2%;
+    opacity: 0.72;
+    animation-duration: 430s;
+    --depth-factor: 0.35;
+    --scroll-factor: -0.08;
+}
+
+.theme-atmosphere__stars--mid {
+    inset: -12%;
+    opacity: 0.9;
+    animation-duration: 290s;
+    --depth-factor: 0.75;
+    --scroll-factor: -0.2;
 }
 
 .theme-atmosphere__stars--near {
-    inset: -22%;
-    animation-duration: 180s;
+    inset: -24%;
+    opacity: 1;
+    animation-duration: 175s;
+    --depth-factor: 1.25;
+    --scroll-factor: -0.42;
 }
+
+.theme-atmosphere__stars--far .theme-atmosphere__star { scale: 0.82; }
+.theme-atmosphere__stars--near .theme-atmosphere__star { scale: 1.22; }
 
 .theme-atmosphere__star {
     position: absolute;
@@ -261,6 +305,11 @@
     to { opacity: calc(var(--star-opacity) * 0.72); }
 }
 
+@keyframes atmosphere-field-drift {
+    from { transform: perspective(1200px) rotateX(-1.6deg) rotateY(-2.2deg); }
+    to { transform: perspective(1200px) rotateX(1.6deg) rotateY(2.2deg); }
+}
+
 @keyframes atmosphere-orbit {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
@@ -284,8 +333,13 @@
 @media (max-width: 800px), (pointer: coarse) {
     .theme-atmosphere__sun { width: 64px; right: 9%; top: 14%; }
     .theme-atmosphere__orbit { width: min(100vw, 700px); left: 50%; top: 46%; will-change: auto; }
-    .theme-atmosphere__galaxy { opacity: 0.3; }
-    .theme-atmosphere__stars { inset: 0; }
+    .theme-atmosphere__galaxy { opacity: 0.34; }
+    .theme-atmosphere__field {
+        animation: atmosphere-field-drift 26s ease-in-out infinite alternate;
+    }
+    .theme-atmosphere__stars--far { inset: -3%; }
+    .theme-atmosphere__stars--mid { inset: -10%; }
+    .theme-atmosphere__stars--near { inset: -18%; }
     .theme-atmosphere__day { will-change: auto; }
     .theme-atmosphere__sunlight { inset: 0; mask-image: none; }
     .theme-atmosphere__clouds {
@@ -307,6 +361,7 @@
     .theme-atmosphere__cloud { transform: translateX(28vw); }
     .theme-atmosphere__cloud + .theme-atmosphere__cloud { transform: translateX(90vw); }
     .theme-atmosphere__clouds--near .theme-atmosphere__cloud { transform: translateX(62vw); }
+    .theme-atmosphere__field { animation: none !important; transform: none !important; }
     .theme-atmosphere *,
     .theme-atmosphere *::before,
     .theme-atmosphere *::after {

@@ -105,6 +105,79 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
         };
     }, []);
 
+    useEffect(() => {
+        const atmosphere = atmosphereRef.current;
+        if (!atmosphere) return undefined;
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+        if (!finePointer.matches || reducedMotion.matches) return undefined;
+
+        let targetX = 0;
+        let targetY = 0;
+        let currentX = 0;
+        let currentY = 0;
+        let frame: number | null = null;
+        let previousTime: number | null = null;
+
+        const paint = () => {
+            atmosphere.style.setProperty("--scene-tilt-x", `${(-currentY * 2.6).toFixed(2)}deg`);
+            atmosphere.style.setProperty("--scene-tilt-y", `${(currentX * 3.2).toFixed(2)}deg`);
+            atmosphere.style.setProperty("--scene-shift-x", `${(currentX * 24).toFixed(1)}px`);
+            atmosphere.style.setProperty("--scene-shift-y", `${(currentY * 18).toFixed(1)}px`);
+        };
+
+        const animate = (time: number) => {
+            const elapsed = previousTime === null ? 16 : Math.min(time - previousTime, 64);
+            previousTime = time;
+            currentX += (targetX - currentX) * (1 - Math.exp(-elapsed / 140));
+            currentY += (targetY - currentY) * (1 - Math.exp(-elapsed / 140));
+            paint();
+            if (Math.abs(targetX - currentX) < 0.002 && Math.abs(targetY - currentY) < 0.002) {
+                currentX = targetX;
+                currentY = targetY;
+                paint();
+                frame = null;
+                previousTime = null;
+            } else {
+                frame = window.requestAnimationFrame(animate);
+            }
+        };
+
+        const onPointerMove = (event: PointerEvent) => {
+            if (event.pointerType === "touch") return;
+            targetX = (event.clientX / Math.max(1, window.innerWidth) - 0.5) * 2;
+            targetY = (event.clientY / Math.max(1, window.innerHeight) - 0.5) * 2;
+            if (frame === null) frame = window.requestAnimationFrame(animate);
+        };
+        const onPointerLeave = () => {
+            targetX = 0;
+            targetY = 0;
+            if (frame === null) frame = window.requestAnimationFrame(animate);
+        };
+        const onPreferenceChange = () => {
+            if (reducedMotion.matches || !finePointer.matches) {
+                window.cancelAnimationFrame(frame ?? 0);
+                frame = null;
+                previousTime = null;
+                currentX = 0;
+                currentY = 0;
+                paint();
+            }
+        };
+
+        window.addEventListener("pointermove", onPointerMove, { passive: true });
+        document.documentElement.addEventListener("pointerleave", onPointerLeave);
+        reducedMotion.addEventListener("change", onPreferenceChange);
+        finePointer.addEventListener("change", onPreferenceChange);
+        return () => {
+            window.cancelAnimationFrame(frame ?? 0);
+            window.removeEventListener("pointermove", onPointerMove);
+            document.documentElement.removeEventListener("pointerleave", onPointerLeave);
+            reducedMotion.removeEventListener("change", onPreferenceChange);
+            finePointer.removeEventListener("change", onPreferenceChange);
+        };
+    }, []);
+
     return (
         <div className="theme-atmosphere" aria-hidden="true" ref={atmosphereRef}>
             <div className="theme-atmosphere__night" />
@@ -128,19 +201,22 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
                 <div className="theme-atmosphere__horizon" />
             </div>
             <div className="theme-atmosphere__orbit">
-                <div
-                    className="theme-atmosphere__galaxy"
-                    style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.jpg")` }}
-                />
-                {["distant", "near"].map((depth, layer) => (
-                    <div className={`theme-atmosphere__stars theme-atmosphere__stars--${depth}`} key={depth}>
-                        {stars.map((style, index) => index % 2 === layer && (!compact || index % 10 < 2) && (
-                            <span className="theme-atmosphere__star" style={style} key={index}>
-                                <span className={index % 17 === 0 ? "is-bright" : undefined} />
-                            </span>
-                        ))}
-                    </div>
-                ))}
+                <div className="theme-atmosphere__field">
+                    <div className="theme-atmosphere__core" />
+                    <div
+                        className="theme-atmosphere__galaxy"
+                        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.jpg")` }}
+                    />
+                    {["far", "mid", "near"].map((depth, layer) => (
+                        <div className={`theme-atmosphere__stars theme-atmosphere__stars--${depth}`} key={depth}>
+                            {stars.map((style, index) => index % 3 === layer && (!compact || index % 10 < 4) && (
+                                <span className="theme-atmosphere__star" style={style} key={index}>
+                                    <span className={index % 17 === 0 ? "is-bright" : undefined} />
+                                </span>
+                            ))}
+                        </div>
+                    ))}
+                </div>
             </div>
             <div className="theme-atmosphere__meteors">
                 <span />
