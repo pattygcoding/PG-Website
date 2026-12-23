@@ -1,6 +1,7 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { FiArrowUpRight, FiArrowRight, FiPlus, FiMinus, FiImage } from "react-icons/fi";
+import { TbLock, TbLockOpen } from "react-icons/tb";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import l from "@/assets/links/links.json";
 import { LangAwareLink } from "@/components/lang-aware-link";
@@ -40,6 +41,8 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	const current = destinations.find(({ path }) => path === pathname) || destinations[activeProject ? projectsIndex : 0];
 	const [selected, setSelected] = useState(current);
 	const [showProjects, setShowProjects] = useState(activeProject);
+	const [projectsLocked, setProjectsLocked] = useState(false);
+	const projectsDestination = destinations[projectsIndex];
 	const dismiss = closeMenu || handleToggle;
 	const menuRef = useRef<HTMLDivElement>(null);
 	const pendingDirectoryFocus = useRef(false);
@@ -69,6 +72,24 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			<Icon aria-hidden="true" /><span>{t(`menu.${key}`)}</span><FiArrowUpRight aria-hidden="true" />
 		</Link>;
 
+	const portfolioImages = l.portfolio as Record<string, string>;
+	const projectLogoKeys: Record<string, string> = {
+		formatter: "formatter",
+		portfolio_translator: "portfolio_website",
+		scripting_library: "scripting_library",
+		tiger: "tiger_programming_language",
+		alkalab: "alkalab",
+		chess_engine: "chess_engine",
+		reclaim_4160: "reclaim_4160",
+		rubix_cube_solver: "rubix_cube_solver",
+		rustcraft: "rustcraft",
+		snake: "snake",
+		suprememc: "suprememc",
+		connect_four: "connect_four",
+		interops: "interop",
+		rijndael_encryption: "rijndael_encryption",
+		turing_machines: "turing_machine",
+	};
 	const directoryGroups = [
 		{ key: "featured", label: t("menu.featured_group"), entries: projects.filter((project) => !project.children) },
 		...projects.filter((project) => project.children).map((project) => ({
@@ -78,15 +99,51 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 		})),
 	];
 	const directoryLink = ({ key, path = "#", icon: Icon, external }: ProjectCatalogEntry) => {
-		const content = <><span className="atlas-menu__directory-name"><Icon aria-hidden="true" /><span>{t(`menu.${key}`)}</span></span><FiArrowUpRight aria-hidden="true" /></>;
+		const imageKey = projectLogoKeys[key];
+		const logoSrc = imageKey ? portfolioImages[imageKey] : undefined;
+		const content = <><span className="atlas-menu__directory-name">
+			{logoSrc ? <img className="atlas-menu__directory-logo" src={`/assets/images/${logoSrc}`} alt="" loading="lazy" decoding="async" /> : <Icon aria-hidden="true" />}
+			<span>{t(`menu.${key}`)}</span>
+		</span><FiArrowUpRight aria-hidden="true" /></>;
 		return external
 			? <a href={path} target="_blank" rel="noopener noreferrer" onClick={dismiss}>{content}</a>
 			: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{content}</Link>;
 	};
+	const firstDirectoryLink = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
+	const lockButton = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__lock-button");
+	const toggleProjectsLock = () => {
+		setProjectsLocked((locked) => {
+			const next = !locked;
+			if (next) setSelected(projectsDestination);
+			return next;
+		});
+	};
+	const handleLockKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+		if (event.key !== "Tab" || event.shiftKey) return;
+		const firstLink = firstDirectoryLink();
+		if (firstLink) {
+			event.preventDefault();
+			firstLink.focus();
+		}
+	};
+	const handleContactKeyDown = (event: React.KeyboardEvent<HTMLAnchorElement>) => {
+		if (!projectsLocked || event.key !== "Tab" || event.shiftKey) return;
+		const footerLink = menuRef.current?.querySelector<HTMLElement>(".atlas-menu__socials a, .atlas-menu__footer a");
+		if (footerLink) {
+			event.preventDefault();
+			footerLink.focus();
+		}
+	};
 
 	const handleProjectsKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
 		if (event.key !== "Tab" || event.shiftKey) return;
-		const firstLink = menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
+		const lock = lockButton();
+		if (lock) {
+			event.preventDefault();
+			lock.focus();
+			return;
+		}
+		const firstLink = firstDirectoryLink();
 		if (firstLink) {
 			event.preventDefault();
 			firstLink.focus();
@@ -104,7 +161,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 		const lastLink = links[links.length - 1];
 		if (event.shiftKey && document.activeElement === firstLink) {
 			event.preventDefault();
-			menuRef.current?.querySelector<HTMLElement>('[aria-controls="menu-projects"]')?.focus();
+			(lockButton() || menuRef.current?.querySelector<HTMLElement>('[aria-controls="menu-projects"]'))?.focus();
 		} else if (!event.shiftKey && document.activeElement === lastLink) {
 			event.preventDefault();
 			menuRef.current?.querySelector<HTMLElement>('.atlas-menu__destination[href="/contact"]')?.focus();
@@ -130,21 +187,37 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								const isCurrent = current.key === destination.key;
 								const content = <>
 									<span className="atlas-menu__label">{t(`menu.${destination.key}`)}</span>
-									<span className="atlas-menu__link-icon" aria-hidden="true">{isProjects ? (showProjects ? <FiMinus /> : <FiPlus />) : <FiArrowUpRight />}</span>
+									{!isProjects && <span className="atlas-menu__link-icon" aria-hidden="true"><FiArrowUpRight /></span>}
 								</>;
+								const keepLocked = projectsLocked && !isProjects;
 								const linkProps = {
-									className: `atlas-menu__destination ${selected.key === destination.key ? "is-selected" : ""} ${isCurrent ? "is-current" : ""}`,
-									onMouseEnter: () => setSelected(destination),
-									onFocus: () => setSelected(destination),
+									className: `atlas-menu__destination ${isProjects ? "atlas-menu__destination--projects" : ""} ${selected.key === destination.key ? "is-selected" : ""} ${isCurrent ? "is-current" : ""}`,
+									onMouseEnter: () => { if (!keepLocked) setSelected(destination); },
+									onFocus: () => { if (!keepLocked) setSelected(destination); },
 								};
 								return (
 									<li className="atlas-menu__entry" key={destination.key} style={{ "--entry-delay": `${index * 55}ms` } as CssVariables}>
-										{isProjects ? <button {...linkProps} type="button" aria-expanded={showProjects} aria-controls="menu-projects" onClick={() => {
-											setSelected(destination);
-											const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
-											setShowProjects((open) => isDesktop ? true : !open);
-										}} onKeyDown={handleProjectsKeyDown}>{content}</button>
-											: <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss}>{content}</Link>}
+										{isProjects ? (
+											<div className={`atlas-menu__projects-trigger${selected.key === "projects" || projectsLocked ? " is-selected" : ""}`}>
+												<button {...linkProps} type="button" aria-expanded={showProjects} aria-controls="menu-projects" onClick={() => {
+													setSelected(destination);
+													const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
+													setShowProjects((open) => isDesktop ? true : !open);
+												}} onKeyDown={handleProjectsKeyDown}>{content}</button>
+												<button
+													type="button"
+													className="atlas-menu__lock-button"
+													aria-label={t(projectsLocked ? "menu.unlock_projects" : "menu.lock_projects")}
+													title={t(projectsLocked ? "menu.unlock_projects" : "menu.lock_projects")}
+													aria-pressed={projectsLocked}
+													onClick={toggleProjectsLock}
+													onFocus={() => setSelected(projectsDestination)}
+													onKeyDown={handleLockKeyDown}
+												>
+													{projectsLocked ? <TbLock aria-hidden="true" /> : <TbLockOpen aria-hidden="true" />}
+												</button>
+											</div>
+										) : <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss} onKeyDown={destination.key === "contact" ? handleContactKeyDown : undefined}>{content}</Link>}
 										{isProjects && showProjects && (
 											<ul className="atlas-menu__projects" id="menu-projects">
 												{projects.map(({ key, path, icon: Icon, external, children }) => {
@@ -213,8 +286,11 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 											<span className="atlas-menu__route">{selected.path || "/projects"}</span>
 											<h2>{t(`menu.${selected.key}`)}</h2>
 											<p>{t(`menu.${selected.key}_description`)}</p>
-											{selected.path ? <Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={t(`menu.${selected.key}`)}><FiArrowRight aria-hidden="true" /></Link>
-												: <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
+											{selected.path ? (
+												<Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={`${t("menu.open_page")}: ${t(`menu.${selected.key}`)}`}>
+													<span>{t("menu.open_page")}</span><FiArrowRight aria-hidden="true" />
+												</Link>
+											) : <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
 										</div>
 									</div>
 									<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>

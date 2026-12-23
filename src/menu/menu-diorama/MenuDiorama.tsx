@@ -532,12 +532,7 @@ const MenuDiorama = ({ page, label }: MenuDioramaProps) => {
 		};
 	}, [page]);
 
-	return (
-		<div className="atlas-menu__diorama" ref={stageRef} role="img" aria-label={`${label} animated 3D scene`}>
-			<span className="atlas-menu__diorama-label" aria-hidden="true">3D / {label}</span>
-			<span className="atlas-menu__diorama-hint" aria-hidden="true">Slow turn · <span>pointer tilts view</span></span>
-		</div>
-	);
+	return <div className="atlas-menu__diorama" ref={stageRef} role="img" aria-label={`${label} animated 3D scene`} />;
 };
 
 export default MenuDiorama;
