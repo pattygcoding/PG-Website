@@ -50,6 +50,18 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			<Icon aria-hidden="true" /><span>{t(`menu.${key}`)}</span><FiArrowUpRight aria-hidden="true" />
 		</Link>;
 
+	const directoryGroups = [
+		{ key: "featured", label: t("menu.featured_group"), entries: projects.filter((project) => !project.children) },
+		...projects.filter((project) => project.children).map((project) => ({
+			key: project.key,
+			label: t(`menu.${project.key}`),
+			entries: project.children || [],
+		})),
+	];
+	const directoryLink = ({ key, path = "#", external }: ProjectCatalogEntry) => external
+		? <a href={path} target="_blank" rel="noopener noreferrer" onClick={dismiss}>{t(`menu.${key}`)}<FiArrowUpRight aria-hidden="true" /></a>
+		: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{t(`menu.${key}`)}<FiArrowUpRight aria-hidden="true" /></Link>;
+
 	return (
 		<div className="atlas-menu">
 			<div className="atlas-menu__scenery" aria-hidden="true">
@@ -58,7 +70,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			</div>
 			<div className="atlas-menu__content">
 				<div className="atlas-menu__masthead">
-					<div><span className="atlas-menu__eyebrow">Patrick Goodwin</span><span className="atlas-menu__profession">{t("menu.profession")}</span></div>
+					<div><span className="atlas-menu__eyebrow">{t("menu.index_label")}</span><span className="atlas-menu__profession">{t("menu.profession")}</span></div>
 					<span className="atlas-menu__location">Orlando, FL <span aria-hidden="true">/</span> Remote</span>
 				</div>
 				<div className="atlas-menu__layout">
@@ -78,7 +90,11 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								};
 								return (
 									<li className="atlas-menu__entry" key={destination.key} style={{ "--entry-delay": `${index * 55}ms` } as CssVariables}>
-										{isProjects ? <button {...linkProps} type="button" aria-expanded={showProjects} aria-controls="menu-projects" onClick={() => setShowProjects((open) => !open)}>{content}</button>
+										{isProjects ? <button {...linkProps} type="button" aria-expanded={showProjects} aria-controls="menu-projects" onClick={() => {
+											setSelected(destination);
+											const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
+											setShowProjects((open) => isDesktop ? true : !open);
+										}}>{content}</button>
 											: <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss}>{content}</Link>}
 										{isProjects && showProjects && (
 											<ul className="atlas-menu__projects" id="menu-projects">
@@ -127,17 +143,33 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 						</ul>
 					</nav>
 					<aside className="atlas-menu__preview" aria-label={t("menu.destination_preview")}>
-						<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
-						<div className="atlas-menu__preview-body" key={selected.key}>
-							<div className="atlas-menu__preview-copy">
-								<span className="atlas-menu__route">{selected.path || "/projects"}</span>
-								<h2>{t(`menu.${selected.key}`)}</h2>
-								<p>{t(`menu.${selected.key}_description`)}</p>
-								{selected.path ? <Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={t(`menu.${selected.key}`)}><FiArrowRight aria-hidden="true" /></Link>
-									: <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
+						{selected.key === "projects" ? (
+							<div className="atlas-menu__directory">
+								<div className="atlas-menu__directory-head"><span>{t("menu.projects")}</span><span>{t("menu.directory_by_group")}</span></div>
+								<div className="atlas-menu__directory-grid">
+									{directoryGroups.map((group) => (
+										<section className="atlas-menu__directory-group" key={group.key}>
+											<h3>{group.label}</h3>
+											<ul>{group.entries.map((entry) => <li key={entry.key}>{directoryLink(entry)}</li>)}</ul>
+										</section>
+									))}
+								</div>
 							</div>
-						</div>
-						<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>
+						) : (
+							<>
+								<div className="atlas-menu__preview-top"><span>PG / INDEX</span></div>
+								<div className="atlas-menu__preview-body" key={selected.key}>
+									<div className="atlas-menu__preview-copy">
+										<span className="atlas-menu__route">{selected.path || "/projects"}</span>
+										<h2>{t(`menu.${selected.key}`)}</h2>
+										<p>{t(`menu.${selected.key}_description`)}</p>
+										{selected.path ? <Link to={selected.path} className="atlas-menu__preview-link" onClick={dismiss} aria-label={t(`menu.${selected.key}`)}><FiArrowRight aria-hidden="true" /></Link>
+											: <div className="atlas-menu__project-count">React / WebAssembly / Python</div>}
+									</div>
+								</div>
+								<div className="atlas-menu__signature"><span>React / TypeScript / .NET</span><span>Java / Python / Node.js</span></div>
+							</>
+						)}
 					</aside>
 				</div>
 				<footer className="atlas-menu__footer">
