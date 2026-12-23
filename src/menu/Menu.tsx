@@ -24,6 +24,11 @@ const Menu = () => {
 		const header = headerRef.current;
 		const toggle = toggleRef.current;
 		if (!header || !toggle) return undefined;
+		const scrollbarWidth = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+		if (scrollbarWidth > 0) {
+			const basePadding = parseFloat(window.getComputedStyle(header).paddingRight) || 0;
+			header.style.paddingRight = `${basePadding + scrollbarWidth}px`;
+		}
 		const alreadyLocked = document.body.classList.contains("ovhidden");
 		const siblings = (Array.from(header.parentElement?.children ?? []) as Element[]).filter((element) => element !== header && !element.hasAttribute("inert"));
 		siblings.forEach((element) => element.setAttribute("inert", ""));
@@ -55,6 +60,7 @@ const Menu = () => {
 			window.removeEventListener("keydown", handleKeyDown);
 			siblings.forEach((element) => element.removeAttribute("inert"));
 			if (!alreadyLocked) document.body.classList.remove("ovhidden");
+			header.style.paddingRight = "";
 			toggle.focus();
 		};
 	}, [isMenuOpen]);

@@ -206,3 +206,33 @@
     from { opacity: 0; transform: translateY(6px); }
     to { opacity: 1; transform: translateY(0); }
 }
+
+/* 3D constellation atlas. */
+.engineering-atlas {
+    background: linear-gradient(180deg, rgb(6 9 14 / 76%) 0%, rgb(6 9 14 / 58%) 100%);
+}
+[data-theme="light"] .engineering-atlas {
+    background: linear-gradient(180deg, rgb(246 243 236 / 78%) 0%, rgb(246 243 236 / 66%) 100%);
+}
+.engineering-atlas .atlas-header h2 span { color: var(--atlas-signal); }
+.atlas-workspace--map { position: relative; display: block; }
+.atlas-workspace--map .atlas-map-region { display: block; }
+.atlas-workspace--map .atlas-board--map { height: 576px; flex: 0 0 576px; border: 0; overflow: hidden; }
+.atlas-board--universe { position: relative; }
+.atlas-workspace--map .atlas-inspector { position: absolute; top: 70px; right: 22px; z-index: 6; width: 330px; max-height: calc(100% - 136px); padding: 20px 22px 22px; border: 1px solid var(--atlas-grid); border-radius: 6px; background: rgb(7 11 14 / 96%); overflow-y: auto; }
+[data-theme="light"] .atlas-workspace--map .atlas-inspector { background: rgb(246 243 236 / 96%); }
+.atlas-workspace--map .atlas-project-art { display: none; }
+.atlas-workspace--map .atlas-inspector-top { font-family: var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; }
+.atlas-workspace--map .atlas-inspector h3 { margin: 16px 0 12px; font-size: 1.6rem; }
+.atlas-workspace--map .atlas-open { margin-top: 18px; border-radius: 6px; }
+.atlas-workspace--map .atlas-related { margin-top: 20px; }
+.atlas-mobile-select { display: none; }
+@media (max-width: 800px) {
+    .atlas-workspace--map .atlas-board--map { height: 430px; flex-basis: 430px; }
+    .atlas-workspace--map .atlas-inspector { position: static; width: auto; max-height: none; margin-top: 14px; padding: 20px 18px; overflow: visible; }
+    .atlas-workspace--map .atlas-project-art { display: flex; height: 140px; margin: 16px 0; }
+    .atlas-workspace--map .atlas-inspector h3 { font-size: 1.4rem; }
+    .atlas-mobile-select { display: flex; flex-direction: column; gap: 7px; margin: 4px 0 12px; }
+    .atlas-mobile-select > span { color: var(--atlas-muted); font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; }
+    .atlas-mobile-select select { width: 100%; min-height: 44px; padding: 0 10px; border: 1px solid var(--atlas-grid); border-radius: 4px; background: var(--atlas-surface); color: var(--atlas-ink); font: 500 0.82rem var(--font-sans); }
+}

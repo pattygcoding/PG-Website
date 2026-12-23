@@ -111,11 +111,13 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	};
 	const firstDirectoryLink = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
 	const handleProjectsClick = () => {
-		const nextLocked = !projectsLocked;
-		setProjectsLocked(nextLocked);
 		setSelected(projectsDestination);
-		const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
-		setShowProjects((open) => nextLocked ? true : (isDesktop ? true : !open));
+		if (isDesktop) {
+			setProjectsLocked((locked) => !locked);
+			setShowProjects(true);
+			return;
+		}
+		setShowProjects((open) => !open);
 	};
 	const handleContactKeyDown = (event: React.KeyboardEvent<HTMLAnchorElement>) => {
 		if (!projectsLocked || event.key !== "Tab" || event.shiftKey) return;
@@ -127,7 +129,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 	};
 
 	const handleProjectsKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
-		if (event.key !== "Tab" || event.shiftKey) return;
+		if (!isDesktop || event.key !== "Tab" || event.shiftKey) return;
 		const firstLink = firstDirectoryLink();
 		if (firstLink) {
 			event.preventDefault();
@@ -172,7 +174,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								const isCurrent = current.key === destination.key;
 								const content = <>
 									<span className="atlas-menu__label">{t(`menu.${destination.key}`)}</span>
-									<span className="atlas-menu__link-icon" aria-hidden="true">{isProjects ? (projectsLocked ? <TbLock /> : <TbLockOpen />) : <FiArrowUpRight />}</span>
+									<span className="atlas-menu__link-icon" aria-hidden="true">{isProjects ? (isDesktop ? (projectsLocked ? <TbLock /> : <TbLockOpen />) : (showProjects ? <FiMinus /> : <FiPlus />)) : <FiArrowUpRight />}</span>
 								</>;
 								const keepLocked = projectsLocked && !isProjects;
 								const linkProps = {
@@ -188,8 +190,8 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 												type="button"
 												aria-expanded={showProjects}
 												aria-controls="menu-projects"
-												aria-pressed={projectsLocked}
-												title={projectsLocked ? t("menu.unlock_projects") : t("menu.lock_projects")}
+												aria-pressed={isDesktop ? projectsLocked : undefined}
+												title={isDesktop ? (projectsLocked ? t("menu.unlock_projects") : t("menu.lock_projects")) : undefined}
 												onClick={handleProjectsClick}
 												onKeyDown={handleProjectsKeyDown}
 											>
