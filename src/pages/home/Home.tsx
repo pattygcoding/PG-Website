@@ -39,7 +39,6 @@ const Home = () => {
 	const firstSentence = (value: string) => (value.match(/^.*?[.!?](?=\s|$)/) || [value])[0];
 	const leadProject = featuredProjects[0];
 	const rowProjects = featuredProjects.slice(1);
-	const totalProjects = Object.keys(portfolioEntries).length;
 
 	return (
 		<>
@@ -130,7 +129,6 @@ const Home = () => {
 						</div>
 						<div className="featured-work-intro">
 							<p>{t("home.featured.description")}</p>
-							<span className="featured-work-count">{featuredProjects.length} of {totalProjects} {t("home.atlas.projects").toLowerCase()}</span>
 						</div>
 					</header>
 
