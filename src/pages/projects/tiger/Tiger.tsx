@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { FaPlay, FaStop } from "react-icons/fa";
-import { RepoButton } from "@/components/repo-button";
+import { FiArrowUpRight } from "react-icons/fi";
 import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import l from '@/assets/links/links.json';
@@ -36,11 +36,39 @@ const statusLabels: Record<string, string> = {
 	unavailable: "ENGINE OFFLINE",
 };
 
+function splitCodeLines(tokens: ReturnType<typeof tokenize>): Array<Array<{ text: string; kind: string }>> {
+	const lines: Array<Array<{ text: string; kind: string }>> = [[]];
+	tokens.forEach((token) => {
+		const parts = token.text.split("\n");
+		parts.forEach((part, index) => {
+			if (index > 0) lines.push([]);
+			if (part) lines[lines.length - 1].push({ text: part, kind: token.kind });
+		});
+	});
+	return lines;
+}
+
+function clipPreviewLine(line: Array<{ text: string; kind: string }>, maxChars = 72): Array<{ text: string; kind: string }> {
+	const out: Array<{ text: string; kind: string }> = [];
+	let remaining = maxChars;
+	for (const token of line) {
+		if (remaining <= 0) break;
+		if (token.text.length <= remaining) {
+			out.push(token);
+			remaining -= token.text.length;
+		} else {
+			out.push({ text: token.text.slice(0, remaining) + "…", kind: token.kind });
+			remaining = 0;
+		}
+	}
+	return out;
+}
+
 const Tiger = () => {
 	const { t } = useLang();
 
 	const [code, setCode] = useState("");
-	const [selectedSample, setSelectedSample] = useState("hello_world.tg");
+	const [selectedSample, setSelectedSample] = useState("game_of_life.tg");
 	const [output, setOutput] = useState("Loading engine...");
 	const [error, setError] = useState("");
 	const [status, setStatus] = useState("loading");
@@ -70,7 +98,7 @@ const Tiger = () => {
 	};
 
 	useEffect(() => {
-		loadSample("hello_world.tg");
+		loadSample("game_of_life.tg");
 	}, []);
 
 	const startWorker = () => {
@@ -237,128 +265,184 @@ const Tiger = () => {
 	};
 
 	const highlightedCode = tokenize(code);
+	const previewLines = splitCodeLines(highlightedCode).slice(0, 18).map((line) => clipPreviewLine(line));
+	const previewNote = t("tiger.preview_note").replace("{{sample}}", selectedSample).replace("{{count}}", String(tigerSamples.length - 1));
 
 	return (
 		<>
 			<main className="tiger-lab portfolio-shell">
 				<Tab title={t("tiger.title")} />
-				<header className="page-heading">
-						<div className="page-eyebrow"><span>Tiger</span></div>
-						<h1>{t("tiger.title")}</h1>
-						<div className="tiger-hero">
-							<p>{t("tiger.description")}</p>
-							<PerformanceChart className="tiger-hero-chart" />
+				<header className="tiger-hero">
+					<div className="tiger-hero-copy">
+						<div className="micro tiger-eyebrow">{t("tiger.eyebrow")}</div>
+						<h1>{t("tiger.title")}<span className="tiger-title-dot">.</span></h1>
+						<p className="tiger-lede">{t("tiger.tagline")}</p>
+						<div className="micro tiger-proof">
+							<span>{t("tiger.proof_interpreter")}</span>
+							<i aria-hidden="true"></i>
+							<span>{t("tiger.proof_engines")}</span>
+							<i aria-hidden="true"></i>
+							<span>{t("tiger.proof_corpus")}</span>
 						</div>
-						<div className="tiger-repo-actions">
-							<RepoButton href={l.tiger} />
-							<RepoButton href={l.tiger_legacy_go} label={t("tiger.legacy_repo")} variant="secondary" />
+						<div className="tiger-actions">
+							<a href="#tiger-playground" className="tiger-primary">
+								<FaPlay aria-hidden="true" />
+								<span>{t("tiger.run_tiger")}</span>
+							</a>
+							<a className="tiger-source-link" href={l.tiger} target="_blank" rel="noopener noreferrer">
+								{t("tiger.source_link")}
+								<FiArrowUpRight aria-hidden="true" />
+							</a>
+							<a className="tiger-legacy-link" href={l.tiger_legacy_go} target="_blank" rel="noopener noreferrer">
+								{t("tiger.legacy_repo")}
+								<FiArrowUpRight aria-hidden="true" />
+							</a>
 						</div>
-				</header>
-				<div className="tiger-runtime-summary"><span>Rust / WebAssembly</span><span>Interpreted</span><span>{tigerSamples.length} .tg</span></div>
-
-				<section className="tiger-workspace" aria-label={t("tiger.title")}>
-					<header className="tiger-toolbar">
-						<div className="tiger-file-tab" title={t("tiger.tiger_code")}>
-							<span className="tiger-file-mark" aria-hidden="true">T</span>
-							<span>{selectedSample}</span>
-							<span className={`tiger-engine-status is-${status}`}>
-								{statusLabels[status]}
-							</span>
-						</div>
-						<div className="tiger-toolbar-actions">
-							<label className="tiger-sample-picker">
-								<span>{t("tiger.example_files")}</span>
-								<select
-									value={selectedSample}
-									onChange={(event) => loadSample(event.target.value)}
-									aria-label={t("tiger.example_files")}
-								>
-									{tigerSamples.map((sampleName) => (
-										<option key={sampleName} value={sampleName}>{sampleName}</option>
-									))}
-								</select>
-							</label>
-							{isRunning ? (
-								<button
-									type="button"
-									className="tiger-run-button tiger-stop-button"
-									onClick={stopTiger}
-								>
-									<FaStop aria-hidden="true" />
-									<span>{t("tiger.stop")}</span>
-								</button>
-							) : (
-								<button
-									type="button"
-									className="tiger-run-button"
-									onClick={runTiger}
-									disabled={!isReady}
-								>
-									<FaPlay aria-hidden="true" />
-									<span>{t("tiger.run_tiger")}</span>
-								</button>
-							)}
-						</div>
-					</header>
-
-					<div className="tiger-compiler">
-						<div className="tiger-editor-panel">
-							<div className="tiger-line-numbers" aria-hidden="true">
-								{lineNumbers.map((lineNumber) => (
-									<span key={lineNumber}>{lineNumber}</span>
-								))}
-							</div>
-							<pre className="tiger-code-highlight" aria-hidden="true">
-								<code>
-									{highlightedCode.map(({ text, kind }, index) => (
-										kind === "plain"
-											? <span key={index}>{text}</span>
-											: <span key={index} className={`token-${kind}`}>{text}</span>
-									))}
-								</code>
-							</pre>
-							<textarea
-								id="tiger-code"
-								className="tiger-code-editor"
-								ref={codeEditorRef}
-								value={code}
-								onChange={(event) => setCode(event.target.value)}
-								onScroll={syncEditorScroll}
-								onKeyDown={handleEditorKeyDown}
-								aria-label={t("tiger.tiger_code")}
-								spellCheck="false"
-								wrap="off"
-							/>
-						</div>
-
-						<section className="tiger-output-panel" aria-labelledby="tiger-output-title">
-							<h2 id="tiger-output-title">{t("tiger.output")}</h2>
-							<pre
-								ref={outputRef}
-								className="tiger-output"
-								role="log"
-								aria-live="polite"
-								aria-labelledby="tiger-output-title"
-								tabIndex={0}
-								onClick={() => inputRef.current?.focus()}
-							>
-								{output}
-								{status === "input" && (
-									<input
-										ref={inputRef}
-										className="tiger-stdin"
-										value={inputValue}
-										onChange={(event) => setInputValue(event.target.value)}
-										onKeyDown={handleInputKeyDown}
-										aria-label={t("tiger.program_input")}
-										autoComplete="off"
-										spellCheck="false"
-									/>
-								)}
-								{error && <span className="tiger-output-error">{output && !output.endsWith("\n") ? "\n" : ""}{error}</span>}
-							</pre>
-						</section>
 					</div>
+					<figure className="tiger-preview" aria-label={t("tiger.tiger_code")}>
+						<figcaption className="micro tiger-preview-head">
+							<span>{selectedSample}</span>
+							<span>{tigerSamples.length} {t("tiger.samples_included")}</span>
+						</figcaption>
+						<pre className="tiger-preview-code" aria-hidden="true">
+							<code>
+								{previewLines.map((line, lineIndex) => (
+									<span className="tiger-preview-line" key={lineIndex}>
+										<span className="tiger-preview-ln">{lineIndex + 1}</span>
+										<span className="tiger-preview-text">
+											{line.length ? line.map(({ text, kind }, index) => (
+												kind === "plain"
+													? <span key={index}>{text}</span>
+													: <span key={index} className={`token-${kind}`}>{text}</span>
+											)) : "\u00a0"}
+										</span>
+									</span>
+								))}
+							</code>
+						</pre>
+						<div className="micro tiger-preview-foot">{previewNote}</div>
+					</figure>
+				</header>
+
+				<section className="tiger-playground" id="tiger-playground" aria-labelledby="tiger-playground-title">
+					<div className="tiger-section-head">
+						<span className="micro tiger-section-label">{t("tiger.playground_label")}</span>
+						<h2 id="tiger-playground-title">{t("tiger.playground_title")}</h2>
+					</div>
+					<section className="tiger-workspace" aria-label={t("tiger.title")}>
+						<header className="tiger-toolbar">
+							<div className="tiger-file-tab" title={t("tiger.tiger_code")}>
+								<span className="tiger-file-mark" aria-hidden="true">T</span>
+								<span>{selectedSample}</span>
+								<span className={`tiger-engine-status is-${status}`}>
+									{statusLabels[status]}
+								</span>
+							</div>
+							<div className="tiger-toolbar-actions">
+								<label className="tiger-sample-picker">
+									<span>{t("tiger.example_files")}</span>
+									<select
+										value={selectedSample}
+										onChange={(event) => loadSample(event.target.value)}
+										aria-label={t("tiger.example_files")}
+									>
+										{tigerSamples.map((sampleName) => (
+											<option key={sampleName} value={sampleName}>{sampleName}</option>
+										))}
+									</select>
+								</label>
+								{isRunning ? (
+									<button
+										type="button"
+										className="tiger-run-button tiger-stop-button"
+										onClick={stopTiger}
+									>
+										<FaStop aria-hidden="true" />
+										<span>{t("tiger.stop")}</span>
+									</button>
+								) : (
+									<button
+										type="button"
+										className="tiger-run-button"
+										onClick={runTiger}
+										disabled={!isReady}
+									>
+										<FaPlay aria-hidden="true" />
+										<span>{t("tiger.run_tiger")}</span>
+									</button>
+								)}
+							</div>
+						</header>
+
+						<div className="tiger-compiler">
+							<div className="tiger-editor-panel">
+								<div className="tiger-line-numbers" aria-hidden="true">
+									{lineNumbers.map((lineNumber) => (
+										<span key={lineNumber}>{lineNumber}</span>
+									))}
+								</div>
+								<pre className="tiger-code-highlight" aria-hidden="true">
+									<code>
+										{highlightedCode.map(({ text, kind }, index) => (
+											kind === "plain"
+												? <span key={index}>{text}</span>
+												: <span key={index} className={`token-${kind}`}>{text}</span>
+										))}
+									</code>
+								</pre>
+								<textarea
+									id="tiger-code"
+									className="tiger-code-editor"
+									ref={codeEditorRef}
+									value={code}
+									onChange={(event) => setCode(event.target.value)}
+									onScroll={syncEditorScroll}
+									onKeyDown={handleEditorKeyDown}
+									aria-label={t("tiger.tiger_code")}
+									spellCheck="false"
+									wrap="off"
+								/>
+							</div>
+
+							<section className="tiger-output-panel" aria-labelledby="tiger-output-title">
+								<h2 id="tiger-output-title">{t("tiger.output")}</h2>
+								<pre
+									ref={outputRef}
+									className="tiger-output"
+									role="log"
+									aria-live="polite"
+									aria-labelledby="tiger-output-title"
+									tabIndex={0}
+									onClick={() => inputRef.current?.focus()}
+								>
+									{output}
+									{status === "input" && (
+										<input
+											ref={inputRef}
+											className="tiger-stdin"
+											value={inputValue}
+											onChange={(event) => setInputValue(event.target.value)}
+											onKeyDown={handleInputKeyDown}
+											aria-label={t("tiger.program_input")}
+											autoComplete="off"
+											spellCheck="false"
+										/>
+									)}
+									{error && <span className="tiger-output-error">{output && !output.endsWith("\n") ? "\n" : ""}{error}</span>}
+								</pre>
+							</section>
+						</div>
+						<div className="tiger-runtime-summary"><span>Rust / WebAssembly</span><span>Interpreted</span><span>{tigerSamples.length} .tg</span></div>
+					</section>
+				</section>
+
+				<section className="tiger-benchmarks" aria-labelledby="tiger-benchmarks-title">
+					<div className="tiger-benchmarks-copy">
+						<span className="micro tiger-section-label">{t("tiger.benchmark_label")}</span>
+						<h2 id="tiger-benchmarks-title">{t("tiger.benchmark_title")}</h2>
+						<p>{t("tiger.benchmark_copy")}</p>
+					</div>
+					<PerformanceChart className="tiger-benchmark-chart" />
 				</section>
 			</main>
 		</>
