@@ -48,7 +48,7 @@ function splitCodeLines(tokens: ReturnType<typeof tokenize>): Array<Array<{ text
 	return lines;
 }
 
-function clipPreviewLine(line: Array<{ text: string; kind: string }>, maxChars = 72): Array<{ text: string; kind: string }> {
+function clipPreviewLine(line: Array<{ text: string; kind: string }>, maxChars = 60): Array<{ text: string; kind: string }> {
 	const out: Array<{ text: string; kind: string }> = [];
 	let remaining = maxChars;
 	for (const token of line) {
