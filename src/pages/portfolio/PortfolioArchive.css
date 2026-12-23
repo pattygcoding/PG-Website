@@ -38,7 +38,7 @@
 .portfolio-page .active-filters { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 16px; }
 .portfolio-page .active-filters button { display: flex; align-items: center; gap: 12px; min-height: 36px; padding: 6px 12px; color: var(--portfolio-accent); background: var(--portfolio-surface); border: 1px solid var(--portfolio-line); border-radius: 4px; font-size: 0.78rem; }
 .portfolio-page .active-filters .clear-filters { border-color: transparent; color: var(--portfolio-muted); }
-.portfolio-results-line { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 78px; padding: 16px 0; font-size: 0.78rem; color: var(--portfolio-muted); }
+.portfolio-results-line { display: flex; align-items: center; justify-content: flex-end; gap: 20px; min-height: 78px; padding: 16px 0; font-size: 0.78rem; color: var(--portfolio-muted); }
 .portfolio-results-line strong { color: var(--text-color); font-weight: 600; }
 .portfolio-view-tools { display: flex; align-items: center; gap: 20px; }
 .portfolio-view-tools select { max-width: 200px; background: var(--bg-color); color: var(--text-color); border: 0; padding: 8px; font-size: 0.78rem; }

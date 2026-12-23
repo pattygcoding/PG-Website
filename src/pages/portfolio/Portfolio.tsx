@@ -205,7 +205,6 @@ const Portfolio = () => {
 					)}
 
 					<div className="portfolio-results-line">
-						<span aria-live="polite" aria-atomic="true"><strong>{visibleEntries.length}</strong> / {Object.keys(entries).length} {t("home.atlas.projects")}</span>
 						<div className="portfolio-view-tools">
 							<select aria-label={t("portfolio.sort_label")} value={sort} onChange={(event) => updateURL({ sort: event.target.value })}><option value="featured">{t("home.featured.title")}</option><option value="alphabetical">A - Z</option></select>
 							<div className="portfolio-view-switch" role="group" aria-label={t("portfolio.view_group")}>

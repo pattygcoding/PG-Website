@@ -5,7 +5,7 @@ import { useProjectCounts } from "@/lang/interpolateCounts";
 import { LangAwareLink } from "@/components/lang-aware-link";
 import links from "@/assets/links/links.json";
 import english from "@/assets/lang/en_us.json";
-import { ATLAS_PROJECTS, ATLAS_CONNECTIONS, ATLAS_HUB, ATLAS_SKILL_LABELS, filterAtlasProjects, getConnectedProjects } from "./atlasModel";
+import { ATLAS_PROJECTS, ATLAS_HUB, ATLAS_SKILL_LABELS, filterAtlasProjects, getConnectedProjects } from "./atlasModel";
 import AtlasUniverse from "./AtlasUniverse";
 import "./EngineeringAtlas.css";
 
