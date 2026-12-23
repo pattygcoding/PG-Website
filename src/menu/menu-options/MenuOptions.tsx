@@ -110,21 +110,12 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 			: <Link to={path} onClick={dismiss} aria-current={pathname === path ? "page" : undefined}>{content}</Link>;
 	};
 	const firstDirectoryLink = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__directory a");
-	const lockButton = () => menuRef.current?.querySelector<HTMLElement>(".atlas-menu__lock-button");
-	const toggleProjectsLock = () => {
-		setProjectsLocked((locked) => {
-			const next = !locked;
-			if (next) setSelected(projectsDestination);
-			return next;
-		});
-	};
-	const handleLockKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
-		if (event.key !== "Tab" || event.shiftKey) return;
-		const firstLink = firstDirectoryLink();
-		if (firstLink) {
-			event.preventDefault();
-			firstLink.focus();
-		}
+	const handleProjectsClick = () => {
+		const nextLocked = !projectsLocked;
+		setProjectsLocked(nextLocked);
+		setSelected(projectsDestination);
+		const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
+		setShowProjects((open) => nextLocked ? true : (isDesktop ? true : !open));
 	};
 	const handleContactKeyDown = (event: React.KeyboardEvent<HTMLAnchorElement>) => {
 		if (!projectsLocked || event.key !== "Tab" || event.shiftKey) return;
@@ -137,17 +128,11 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 
 	const handleProjectsKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
 		if (event.key !== "Tab" || event.shiftKey) return;
-		const lock = lockButton();
-		if (lock) {
-			event.preventDefault();
-			lock.focus();
-			return;
-		}
 		const firstLink = firstDirectoryLink();
 		if (firstLink) {
 			event.preventDefault();
 			firstLink.focus();
-		} else if (selected.key !== "projects") {
+		} else {
 			pendingDirectoryFocus.current = true;
 			event.preventDefault();
 		}
@@ -161,7 +146,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 		const lastLink = links[links.length - 1];
 		if (event.shiftKey && document.activeElement === firstLink) {
 			event.preventDefault();
-			(lockButton() || menuRef.current?.querySelector<HTMLElement>('[aria-controls="menu-projects"]'))?.focus();
+			menuRef.current?.querySelector<HTMLElement>('[aria-controls="menu-projects"]')?.focus();
 		} else if (!event.shiftKey && document.activeElement === lastLink) {
 			event.preventDefault();
 			menuRef.current?.querySelector<HTMLElement>('.atlas-menu__destination[href="/contact"]')?.focus();
@@ -187,7 +172,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								const isCurrent = current.key === destination.key;
 								const content = <>
 									<span className="atlas-menu__label">{t(`menu.${destination.key}`)}</span>
-									{!isProjects && <span className="atlas-menu__link-icon" aria-hidden="true"><FiArrowUpRight /></span>}
+									<span className="atlas-menu__link-icon" aria-hidden="true">{isProjects ? (projectsLocked ? <TbLock /> : <TbLockOpen />) : <FiArrowUpRight />}</span>
 								</>;
 								const keepLocked = projectsLocked && !isProjects;
 								const linkProps = {
@@ -198,25 +183,18 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 								return (
 									<li className="atlas-menu__entry" key={destination.key} style={{ "--entry-delay": `${index * 55}ms` } as CssVariables}>
 										{isProjects ? (
-											<div className={`atlas-menu__projects-trigger${selected.key === "projects" || projectsLocked ? " is-selected" : ""}`}>
-												<button {...linkProps} type="button" aria-expanded={showProjects} aria-controls="menu-projects" onClick={() => {
-													setSelected(destination);
-													const isDesktop = typeof window.matchMedia === "function" && window.matchMedia("(min-width: 761px)").matches;
-													setShowProjects((open) => isDesktop ? true : !open);
-												}} onKeyDown={handleProjectsKeyDown}>{content}</button>
-												<button
-													type="button"
-													className="atlas-menu__lock-button"
-													aria-label={t(projectsLocked ? "menu.unlock_projects" : "menu.lock_projects")}
-													title={t(projectsLocked ? "menu.unlock_projects" : "menu.lock_projects")}
-													aria-pressed={projectsLocked}
-													onClick={toggleProjectsLock}
-													onFocus={() => setSelected(projectsDestination)}
-													onKeyDown={handleLockKeyDown}
-												>
-													{projectsLocked ? <TbLock aria-hidden="true" /> : <TbLockOpen aria-hidden="true" />}
-												</button>
-											</div>
+											<button
+												{...linkProps}
+												type="button"
+												aria-expanded={showProjects}
+												aria-controls="menu-projects"
+												aria-pressed={projectsLocked}
+												title={projectsLocked ? t("menu.unlock_projects") : t("menu.lock_projects")}
+												onClick={handleProjectsClick}
+												onKeyDown={handleProjectsKeyDown}
+											>
+												{content}
+											</button>
 										) : <Link {...linkProps} to={destination.path ?? "/"} aria-current={isCurrent ? "page" : undefined} onClick={dismiss} onKeyDown={destination.key === "contact" ? handleContactKeyDown : undefined}>{content}</Link>}
 										{isProjects && showProjects && (
 											<ul className="atlas-menu__projects" id="menu-projects">
