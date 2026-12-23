@@ -1,0 +1,17 @@
+.services-page .about-section {
+    grid-template-columns: minmax(0, 0.22fr) minmax(0, 1fr);
+}
+
+.services-page .about-section-heading h2 {
+    font-size: 1.6rem;
+}
+
+.services-page .service__title {
+    font-size: 1.1rem;
+}
+
+@media (max-width: 767px) {
+    .services-page .about-section {
+        grid-template-columns: 1fr;
+    }
+}

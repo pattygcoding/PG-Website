@@ -8,6 +8,8 @@ import { useLang } from "@/lang/languageContext";
 // large JSON data) are split into separate chunks.
 const Home = lazy(() => import("@/pages/home/Home"));
 const About = lazy(() => import("@/pages/about/About"));
+const Experience = lazy(() => import("@/pages/experience/Experience"));
+const Services = lazy(() => import("@/pages/services/Services"));
 const Portfolio = lazy(() => import("@/pages/portfolio/Portfolio"));
 const Contact = lazy(() => import("@/pages/contact/Contact"));
 const ErrorPage = lazy(() => import("@/pages/error/Error"));
@@ -26,7 +28,7 @@ const arcadeRedirects = (Object.keys(links.arcade) as Array<keyof typeof links.a
 
 // Legacy `.html` aliases (built as static OG pages) must land on the matching
 // clean route instead of falling through to the wildcard Home fallback.
-const htmlAliases = ["about", "portfolio", "contact", "tiger", "languages", "formatter", "credits"];
+const htmlAliases = ["about", "experience", "services", "portfolio", "contact", "tiger", "languages", "formatter", "credits"];
 
 function ArcadeRedirect({ to }: { to: string }) {
 	const { t } = useLang();
@@ -55,6 +57,8 @@ function AppRoutes() {
 				<Routes>
 					<Route path="/" element={<Home />} />
 					<Route path="/about" element={<About />} />
+					<Route path="/experience" element={<Experience />} />
+					<Route path="/services" element={<Services />} />
 					<Route path="/portfolio" element={<Portfolio />} />
 					<Route path="/contact" element={<Contact />} />
 					<Route path="/error" element={<ErrorPage />} />

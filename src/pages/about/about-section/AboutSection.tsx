@@ -12,7 +12,7 @@ const AboutSection = ({ id, label, title, children }: AboutSectionProps) => (
 	<section id={id} className="about-section sec_sp">
 		<header className="about-section-heading">
 			<div>
-				<div className="section-label">// {label}</div>
+				{label ? <div className="section-label">// {label}</div> : null}
 				<h2>{title}</h2>
 			</div>
 		</header>

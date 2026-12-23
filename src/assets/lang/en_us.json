@@ -40,7 +40,11 @@
     "contact_description": "open transmission // get in touch",
     "main_navigation": "Main navigation",
     "destination_preview": "Destination preview",
-    "profession": "Senior Software Engineer"
+    "profession": "Senior Software Engineer",
+    "experience": "Experience",
+    "services": "Services",
+    "experience_description": "roles, timeline, certifications",
+    "services_description": "what I can build and fix for you"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Product & Systems",
@@ -596,5 +600,95 @@
   "error": {
     "title": "Something went wrong",
     "message": "The page could not be loaded. Try again, or use the navigation menu to open another page."
+  },
+  "experience": {
+    "title": "Experience",
+    "description": "Professional experience and certifications for Patrick Goodwin, senior full-stack engineer.",
+    "statement": "Six years of full-stack engineering across SaaS products, insurance platforms, education tools, and online communities. The timeline and credentials below cover the roles and certifications behind the work."
+  },
+  "services": {
+    "title": "Services",
+    "description": "Application development, accessibility, SEO, security, performance, and maintenance services from Patrick Goodwin.",
+    "statement": "I build web applications and help teams fix the ones they already run. That includes accessibility, SEO, security, performance, and the unglamorous work that keeps a product dependable.",
+    "closing": "Have a project, an audit, or a stubborn bug? Tell me what you are working on.",
+    "groups": [
+      {
+        "key": "build",
+        "title": "Build",
+        "entries": [
+          {
+            "key": "app_development",
+            "title": "Full-stack application development",
+            "text": "New web apps, internal tools, and SaaS products from the first data model to the deployed interface. React, Angular, TypeScript, .NET, Node.js, Go, and Python, picked to fit the work."
+          },
+          {
+            "key": "frontend",
+            "title": "Frontend engineering",
+            "text": "Complex workflows, dashboards, forms, and reporting screens in React or Angular. I design the empty, loading, and error states along with the happy path."
+          },
+          {
+            "key": "backend",
+            "title": "Backend services and APIs",
+            "text": "REST and streaming APIs, background jobs, integrations, and authentication. I define the contracts, write the tests, and keep the boundaries clear."
+          },
+          {
+            "key": "data",
+            "title": "Databases and data modeling",
+            "text": "Schemas, queries, migrations, and reporting data on SQL Server, PostgreSQL, MySQL, and SQLite. I work through constraints and indexes before the data becomes a problem."
+          },
+          {
+            "key": "cloud",
+            "title": "Deployment and automation",
+            "text": "Build and release pipelines, containerized services, CI checks, and hosting on Azure, AWS, Docker, and GitHub Pages. If it runs every week, I automate it."
+          },
+          {
+            "key": "ai",
+            "title": "AI and workflow automation",
+            "text": "Internal assistants, document workflows, and batch jobs that connect language models to your own data. Prompts, costs, rate limits, and fallback paths stay visible and capped."
+          }
+        ]
+      },
+      {
+        "key": "improve",
+        "title": "Improve",
+        "entries": [
+          {
+            "key": "accessibility",
+            "title": "Accessibility and WCAG compliance",
+            "text": "Audits and code fixes against WCAG 2.2 AA. Keyboard paths, focus order, screen reader names, contrast, target sizes, reduced motion, and the page structure behind them. You get plain-language findings with the changes that resolve each one."
+          },
+          {
+            "key": "seo",
+            "title": "Technical SEO",
+            "text": "Crawlability, metadata, canonical URLs, structured data, sitemaps, internal links, and page titles. I also check the hosting and rewrite rules that decide what search engines can reach."
+          },
+          {
+            "key": "security",
+            "title": "Security review and strengthening",
+            "text": "A review of authentication, authorization, input handling, dependency risk, secret storage, and unsafe defaults. I rank the findings by what can be exploited first and include a fix path for each."
+          },
+          {
+            "key": "performance",
+            "title": "Performance and Core Web Vitals",
+            "text": "Bundle size, render-blocking work, image and font loading, cache headers, and slow queries. I measure before and after so you can see the change in real timings."
+          },
+          {
+            "key": "modernization",
+            "title": "Legacy modernization",
+            "text": "Migrations off older frameworks and runtimes, framework upgrades, and replacing brittle scripts with tools your team can maintain."
+          },
+          {
+            "key": "testing",
+            "title": "Testing and QA automation",
+            "text": "Test strategy, code review, unit and end-to-end coverage with Vitest, Playwright, xUnit, and the tooling your stack already uses. The goal is a test suite that catches regressions before release."
+          },
+          {
+            "key": "consulting",
+            "title": "Technical planning and code review",
+            "text": "A second read on architecture, data flow, vendor choices, estimates, or a crowded backlog. I ask questions, lay out the tradeoffs, and write a plan your team can follow."
+          }
+        ]
+      }
+    ]
   }
 }
