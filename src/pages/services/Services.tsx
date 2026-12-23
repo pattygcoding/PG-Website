@@ -6,8 +6,8 @@ import { AboutSection } from "@/pages/about/about-section";
 import ServicesSection from "@/pages/about/services-section/ServicesSection";
 import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
-import "@/pages/about/AboutProfile.css";
 import "@/pages/about/services-section/ServicesSection.css";
+import "@/pages/about/AboutProfile.css";
 import "./Services.css";
 
 interface ServiceGroup {
