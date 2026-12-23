@@ -48,7 +48,6 @@ export default function EngineeringAtlas() {
 		if (inspectorRef.current) inspectorRef.current.scrollTop = 0;
 	}, [currentId]);
 	const connected = selected ? getConnectedProjects(selected.id) : [];
-	const activeConnections = ATLAS_CONNECTIONS.filter(({ source, target }) => visibleIds.includes(source) && visibleIds.includes(target));
 	const selectProject = (id: string) => setSelectedId(id);
 	const resetFilters = () => { setDomain("all"); setQuery(""); };
 	const selectRelated = (id: string) => { resetFilters(); selectProject(id); };
@@ -61,11 +60,6 @@ export default function EngineeringAtlas() {
 					<div>
 						<span className="atlas-eyebrow"><FiShare2 aria-hidden="true" />{labels.kicker}</span>
 						<h2 id="atlas-title">{labels.title}<span>.</span></h2>
-					</div>
-					<div className="atlas-totals">
-						<span><strong>{ATLAS_PROJECTS.length}</strong>{labels.projects}</span>
-						<span><strong>{new Set(ATLAS_PROJECTS.flatMap(({ skills }) => skills)).size}</strong>{labels.technologies}</span>
-						<span><strong>{ATLAS_CONNECTIONS.length}</strong>{labels.connections}</span>
 					</div>
 				</header>
 
@@ -94,10 +88,6 @@ export default function EngineeringAtlas() {
 
 				<div className={`atlas-workspace atlas-workspace--${view}`}>
 					<div className="atlas-map-region">
-						<div className="atlas-map-status" aria-live="polite">
-							<span>{visible.length} / {ATLAS_PROJECTS.length} {labels.projects}</span>
-							<span>{activeConnections.length} {labels.connections}</span>
-						</div>
 						{visible.length ? (
 							view === "map" ? (
 								<div className="atlas-board atlas-board--map atlas-board--universe" role="group" aria-label={labels.project_selector}>
