@@ -106,7 +106,7 @@ test("labels the largest countries in the overview and leaves the smallest unlab
 
 		// The subdivision layer only mounts once the map is zoomed in, so a visitor who
 		// never zooms never downloads the outlines (nor sees the state shapes).
-		expect(requested.some((url) => url.includes("countries-50m.json"))).toBe(true);
+		expect(requested.some((url) => url.includes("countries-110m.json"))).toBe(true);
 		expect(requested.some((url) => url.includes("subdivisions-50m.json"))).toBe(false);
 		expect(requested.some((url) => url.includes("subdivision-borders-50m.json"))).toBe(false);
 		expect(container.querySelector("[data-map-subdivision]")).toBeNull();

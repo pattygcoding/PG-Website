@@ -493,6 +493,7 @@ const Languages = () => {
     const dragMovedRef = useRef(false);
     const rotationFrameRef = useRef<number | null>(null);
     const pendingRotationRef = useRef<[number, number] | null>(null);
+    const lastRotationPaintRef = useRef(0);
     const [globeCenter, setGlobeCenter] = useState<[number, number]>(GLOBE_INITIAL_CENTER);
     const [tooltip, setTooltip] = useState<{ visible: boolean; x: number; y: number; content: string; country: string | null; region?: string | null }>({
         visible: false,
@@ -526,13 +527,18 @@ const Languages = () => {
     const scheduleGlobeRotation = (next: [number, number]) => {
         pendingRotationRef.current = next;
         if (rotationFrameRef.current !== null) return;
-        rotationFrameRef.current = window.requestAnimationFrame(() => {
+        const paint = (time: number) => {
             rotationFrameRef.current = null;
-            if (pendingRotationRef.current) {
-                setGlobeCenter(pendingRotationRef.current);
-                pendingRotationRef.current = null;
+            if (!pendingRotationRef.current) return;
+            if (time - lastRotationPaintRef.current < 32) {
+                rotationFrameRef.current = window.requestAnimationFrame(paint);
+                return;
             }
-        });
+            lastRotationPaintRef.current = time;
+            setGlobeCenter(pendingRotationRef.current);
+            pendingRotationRef.current = null;
+        };
+        rotationFrameRef.current = window.requestAnimationFrame(paint);
     };
 
     const handleGlobePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
@@ -556,10 +562,9 @@ const Languages = () => {
             setTooltip((previous) => ({ ...previous, visible: false }));
         }
         const zoomFactor = Math.max(1, mapScale);
-        let lon = drag.lon - (dx * 0.22) / zoomFactor;
-        let lat = Math.max(-75, Math.min(75, drag.lat + (dy * 0.18) / zoomFactor));
+        let lon = drag.lon - (dx * 0.28) / zoomFactor;
         lon = ((lon + 180) % 360 + 360) % 360 - 180;
-        scheduleGlobeRotation([lon, lat]);
+        scheduleGlobeRotation([lon, drag.lat]);
     };
 
     const handleGlobePointerEnd = (event: React.PointerEvent<HTMLDivElement>) => {
@@ -936,7 +941,7 @@ const Languages = () => {
                                                     <Sphere className="map-globe-sphere" fill="var(--page-surface)" stroke="var(--page-line)" strokeWidth={0.8} />
                                                     <Graticule className="map-globe-graticule" fill="none" stroke="var(--page-line)" strokeWidth={0.45} />
                                                     <Geographies
-                                                        geography={`${import.meta.env.BASE_URL || ""}assets/maps/countries-50m.json`}
+                                                        geography={`${import.meta.env.BASE_URL || ""}assets/maps/countries-110m.json`}
                                                         stroke="#FFFFFF"
                                                         strokeWidth={0.5}
                                                     >
