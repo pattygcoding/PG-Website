@@ -42,7 +42,7 @@
 	padding: 0 1rem;
 	border-right: 1px solid var(--tiger-divider);
 	border-top: 2px solid var(--tiger-accent);
-	font-family: var(--font-mono);
+	font-family: var(--font-sans);
 	font-size: 0.875rem;
 }
 
@@ -588,9 +588,8 @@
 	gap: 8px 12px;
 	margin-bottom: 24px;
 	color: var(--page-muted);
-	font-family: var(--font-mono);
+	font-family: var(--font-sans);
 	font-size: 0.58rem;
-	letter-spacing: 0.09em;
 }
 .tiger-proof span { white-space: nowrap; }
 .tiger-proof i { width: 1px; height: 11px; background: var(--page-line); }
@@ -636,10 +635,8 @@
 	align-items: center;
 	gap: 6px;
 	color: var(--page-muted);
-	font-family: var(--font-mono);
+	font-family: var(--font-sans);
 	font-size: 0.58rem;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
 	text-decoration: none;
 }
 .tiger-legacy-link svg { width: 11px; height: 11px; }

@@ -62,12 +62,10 @@
     position: relative;
     margin: 0;
     color: var(--text-color);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 11px;
     font-weight: 700;
     line-height: 1;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     white-space: nowrap;
     transform: rotate(-90deg) translateX(-24px);
     transform-origin: center;
@@ -104,7 +102,6 @@
     .stick_follow_icon p {
         transform: none;
         font-size: 9px;
-        letter-spacing: 0.12em;
         margin: 0;
     }
 

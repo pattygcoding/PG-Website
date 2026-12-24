@@ -431,9 +431,8 @@ section {
     top: 1%;
     right: 0;
     color: var(--hero-muted);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.7rem;
-    letter-spacing: 0.15em;
     writing-mode: vertical-rl;
 }
 
@@ -510,9 +509,8 @@ section {
     border-bottom: 1px solid rgba(148, 163, 184, 0.12);
     background: rgba(255, 255, 255, 0.015);
     color: #8a919d;
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.58rem;
-    letter-spacing: 0.2em;
     text-transform: lowercase;
 }
 
@@ -527,7 +525,7 @@ section {
 
 .code-content {
     padding: 18px 18px 20px;
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: clamp(0.72rem, 1vw, 0.82rem);
     line-height: 1.9;
     white-space: nowrap;
@@ -582,10 +580,9 @@ section {
 
 .experience-badge span {
     margin-top: 5px;
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.57rem;
     line-height: 1.25;
-    letter-spacing: 0.12em;
     text-align: center;
 }
 
@@ -604,9 +601,8 @@ section {
     align-items: center;
     gap: 6px;
     color: rgba(255, 255, 255, 0.72);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.58rem;
-    letter-spacing: 0.1em;
     white-space: nowrap;
 }
 
@@ -630,10 +626,8 @@ section {
     align-items: center;
     gap: 9px;
     color: var(--hero-accent);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.68rem;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
 }
 
 .featured-work-header h2 {
@@ -763,11 +757,9 @@ section {
     padding: 5px 9px;
     border: 1px solid var(--hero-accent);
     color: var(--hero-accent);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.68rem;
     font-weight: 700;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
 }
 
 .featured-project-body h3 {
@@ -799,10 +791,8 @@ section {
     justify-content: space-between;
     border-top: 1px solid var(--hero-line);
     color: var(--text-color);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.63rem;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
 }
 
 .featured-project-cta svg {

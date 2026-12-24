@@ -16,10 +16,10 @@
     --hover-bg: rgba(255, 255, 255, 0.05);
     --collapse-bg: #333;
     --card-bg: #1a1a1a;
-    /* Font tokens: one UI sans, one display cut, one mono stack. */
+    /* Font tokens: Geologica for all UI text (including labels and metadata); mono only for real code. */
     --font-sans: 'Geologica', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --font-display: 'Geologica', var(--font-sans);
-    --font-mono: 'Spline Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     /* Z-index scale. Only semantic layers, never raw integers in components. */
     --z-base: 0;
     --z-raised: 1;
