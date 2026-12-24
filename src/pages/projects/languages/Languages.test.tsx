@@ -266,6 +266,68 @@ test("the tooltip shows a subdivision's own flag where the flag set has one", as
 	}
 });
 
+test("dragging spins the globe around its vertical axis without translating it", async () => {
+	stubMapEnvironment(serveMapData);
+	const root = await renderMap(container);
+	try {
+		const mapContainer = container.querySelector<HTMLDivElement>(".world-map-container")!;
+		const content = container.querySelector<HTMLElement>(".react-transform-component")!;
+		const labelTransforms = () => Array.from(container.querySelectorAll(".map-country-label"))
+			.map((node) => node.getAttribute("transform") ?? "");
+		const transformState = () => {
+			const translate = /translate\(([-\d.]+)px,\s*([-\d.]+)px\)/.exec(content.style.transform);
+			const scale = /scale\(([\d.]+)\)/.exec(content.style.transform);
+			return {
+				x: Number(translate?.[1] ?? 0),
+				y: Number(translate?.[2] ?? 0),
+				scale: Number(scale?.[1] ?? 1),
+			};
+		};
+		// jsdom has no PointerEvent of its own, so the fields React reads are added to
+		// a MouseEvent. The browser fires pointerdown before mousedown; both are sent
+		// here because the pan library listens for mousedown on the window.
+		const pointer = (type: string, clientX: number, clientY: number) => {
+			const event = new MouseEvent(type, { bubbles: true, cancelable: true, clientX, clientY, button: 0 });
+			Object.defineProperty(event, "pointerId", { value: 1 });
+			Object.defineProperty(event, "pointerType", { value: "mouse" });
+			Object.defineProperty(event, "isPrimary", { value: true });
+			return event;
+		};
+		const drag = async (dx: number, dy: number) => {
+			await act(async () => {
+				mapContainer.dispatchEvent(pointer("pointerdown", 200, 200));
+				// The browser's compatibility mouse event must not start panning either.
+				mapContainer.dispatchEvent(new MouseEvent("mousedown", { bubbles: true, cancelable: true, clientX: 200, clientY: 200, button: 0 }));
+				for (let step = 1; step <= 5; step += 1) {
+					const x = 200 + (dx * step) / 5;
+					const y = 200 + (dy * step) / 5;
+					mapContainer.dispatchEvent(pointer("pointermove", x, y));
+					window.dispatchEvent(new MouseEvent("mousemove", { bubbles: true, cancelable: true, clientX: x, clientY: y }));
+				}
+				mapContainer.dispatchEvent(pointer("pointerup", 200 + dx, 200 + dy));
+				window.dispatchEvent(new MouseEvent("mouseup", { bubbles: true, cancelable: true, clientX: 200 + dx, clientY: 200 + dy }));
+				await new Promise((resolve) => setTimeout(resolve, 80));
+			});
+		};
+
+		const initialLabels = labelTransforms();
+		expect(transformState()).toEqual({ x: 0, y: 0, scale: 1 });
+
+		// A purely vertical drag does not tilt the globe: latitude stays fixed.
+		await drag(0, 60);
+		expect(labelTransforms()).toEqual(initialLabels);
+		expect(transformState()).toEqual({ x: 0, y: 0, scale: 1 });
+
+		// A horizontal drag rotates the sphere (labels move) but the map element itself
+		// stays at the origin — no panning translate and no scale change.
+		await drag(80, 0);
+		expect(labelTransforms()).not.toEqual(initialLabels);
+		expect(transformState()).toEqual({ x: 0, y: 0, scale: 1 });
+	} finally {
+		act(() => root.unmount());
+	}
+});
+
 test("the country-name toggle reflects and flips its state", async () => {
 	stubMapEnvironment(() => Promise.reject(new Error("offline")));
 	const root = await renderMap(container);

@@ -103,6 +103,9 @@ const SUBDIVISION_BORDERS_URL = `${import.meta.env.BASE_URL || ""}assets/maps/su
  */
 const INITIAL_SCALE = 1;
 const GLOBE_INITIAL_CENTER: [number, number] = [-25, 10];
+// Orthographic radius in map units. The canvas is 562 units tall, so 272 leaves a
+// ~1.6% margin above and below the sphere: it fills the panel without clipping.
+const GLOBE_RADIUS = 272;
 
 // Subdivision borders are dotted, in sizes meant to be read in CSS pixels: they are
 // divided by the on-screen scale for the current zoom (see Subdivisions), because the
@@ -898,9 +901,10 @@ const Languages = () => {
                                 wheel={{ smoothStep: WHEEL_FALLBACK_SMOOTH_STEP }}
                                 doubleClick={{ disabled: false, step: 1.5 }}
                                 pinch={{ step: 5 }}
-                                panning={{ excluded: ["button", "input", "textarea", "select"], velocityDisabled: true }}
-                                onPanningStart={() => setMapTransforming(true)}
-                                onPanningStop={() => setMapTransforming(false)}
+                                // The globe is spun by dragging (see handleGlobePointerMove);
+                                // panning would translate it off-centre on top of the rotation.
+                                // Wheel, button and pinch zoom stay enabled.
+                                panning={{ disabled: true }}
                                 onZoomStart={() => setMapTransforming(true)}
                                 onZoomStop={(ref) => {
                                     setMapTransforming(false);
@@ -928,8 +932,12 @@ const Languages = () => {
                                                     className="map-globe-svg"
                                                     width={MAP_WIDTH}
                                                     height={MAP_HEIGHT}
+                                                    // The square mobile frame crops the empty
+                                                    // left/right margins instead of letterboxing
+                                                    // the globe down to half its height.
+                                                    preserveAspectRatio="xMidYMid slice"
                                                     projectionConfig={{
-                                                        scale: 260,
+                                                        scale: GLOBE_RADIUS,
                                                         rotate: [-globeCenter[0], -globeCenter[1], 0],
                                                     }}
                                                     style={{
