@@ -52,14 +52,15 @@ export const ATLAS_SKILL_LABELS: Record<string, string> = Object.fromEntries(Obj
 const domains: Record<string, string> = {
     connect_four: "experiences", alkalab: "experiences", snake: "experiences", suprememc: "experiences", rustcraft: "experiences",
     chess_engine: "experiences",
-    tiger_tailgating_pros: "products", educational_experience: "experiences", professional_experience: "experiences", rubix_cube_solver: "experiences",
+    shelly_pearl_studio: "products", tiger_tailgating_pros: "products", educational_experience: "experiences", professional_experience: "experiences", rubix_cube_solver: "experiences",
 };
 // Projects without an on-site route fall back to their portfolio entry link.
 const routes: Record<string, string> = { tiger_programming_language: "/tiger" };
 const projectIds: string[] = [...featuredProjects.map(({ id }) => id), ...Object.keys(english.portfolio.entries).filter((id) => !featuredProjects.some((project) => project.id === id))];
 export const ATLAS_HUB = "portfolio_website";
 export const ATLAS_FAMILIES: AtlasFamily[] = [
-    { id: "business", projects: ["takeoff_engine", "inventory_register", "grocery_app", "payrollobol", "tiger_tailgating_pros"] },
+    { id: "official_websites", projects: ["takeoff_engine", "shelly_pearl_studio", "tiger_tailgating_pros"] },
+    { id: "business", projects: ["inventory_register", "grocery_app", "payrollobol"] },
     { id: "markets", projects: ["pit_matching_engine"] },
     { id: "minecraft", projects: ["suprememc", "minecraft_json_generator", "rustcraft"] },
     { id: "wasm", projects: ["formatter", "alkalab", "chess_engine", "snake", "rubix_cube_solver", "reclaim_4160", "tiger_programming_language"] },
@@ -69,7 +70,7 @@ export const ATLAS_FAMILIES: AtlasFamily[] = [
     { id: "experience", projects: ["professional_experience", "educational_experience"] },
 ].map((family, index, families) => {
     const angle = -Math.PI / 2 + index * Math.PI * 2 / families.length;
-    return { ...family, x: 50 + Math.cos(angle) * 34, y: 50 + Math.sin(angle) * 33 };
+    return { ...family, x: 50 + Math.cos(angle) * 32, y: 50 + Math.sin(angle) * 35 };
 });
 export const ATLAS_SIZE: { width: number; height: number } = { width: 2600, height: 2000 };
 
@@ -91,7 +92,7 @@ export const ATLAS_PROJECTS: AtlasProject[] = projectIds.map((id) => {
         to: featured?.to || routes[id],
         family: family?.id || "portfolio",
         x: family ? family.x + Math.cos(angle) * 230 * radiusScale / ATLAS_SIZE.width * 100 : 50,
-        y: family ? family.y + Math.sin(angle) * 155 * radiusScale / ATLAS_SIZE.height * 100 : 50,
+        y: family ? family.y + Math.sin(angle) * 130 * radiusScale / ATLAS_SIZE.height * 100 : 50,
     };
 });
 

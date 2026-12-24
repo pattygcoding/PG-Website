@@ -28,8 +28,9 @@ test("filters intersect domain and case-insensitive technology search", () => {
 });
 
 test("connections are bidirectional and stay within intentional project families", () => {
-    expect(getConnectedProjects("takeoff_engine")).toContain("inventory_register");
-    expect(getConnectedProjects("inventory_register")).toContain("takeoff_engine");
+    expect(getConnectedProjects("takeoff_engine").sort()).toEqual([ATLAS_HUB, "shelly_pearl_studio", "tiger_tailgating_pros"].sort());
+    expect(getConnectedProjects("shelly_pearl_studio").sort()).toEqual([ATLAS_HUB, "takeoff_engine", "tiger_tailgating_pros"].sort());
+    expect(getConnectedProjects("inventory_register").sort()).toEqual([ATLAS_HUB, "grocery_app", "payrollobol"].sort());
     expect(getConnectedProjects("takeoff_engine")).not.toContain("takeoff_engine");
     expect(getConnectedProjects("unknown")).toEqual([]);
     expect(getConnectedProjects("suprememc").sort()).toEqual([ATLAS_HUB, "minecraft_json_generator", "rustcraft"].sort());
