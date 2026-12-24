@@ -885,7 +885,7 @@ const Languages = () => {
                             onPointerUp={handleGlobePointerEnd}
                             onPointerCancel={handleGlobePointerEnd}
                         >
-                            <div className="map-topbar"><span><FiGlobe aria-hidden="true" />{t("languages.world_map.title")}</span><strong>203</strong></div>
+                            <div className="map-topbar"><span><FiGlobe aria-hidden="true" />{t("languages.world_map.title")}</span></div>
                             <TransformWrapper
                                 initialScale={INITIAL_SCALE}
                                 minScale={INITIAL_SCALE}
