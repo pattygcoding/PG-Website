@@ -26,6 +26,7 @@ interface PortfolioEntry {
 // the default "Available Here".
 const extras: Record<string, Partial<ShowcaseProject>> = {
 	takeoff_engine: { badges: ["saas", "full_website"] },
+	shelly_pearl_studio: { badges: ["client_website"] },
 	tiger_programming_language: { to: "/tiger" },
 	suprememc: { badges: ["minecraft_mod"] },
 	portfolio_website: { badges: ["full_website"] },
