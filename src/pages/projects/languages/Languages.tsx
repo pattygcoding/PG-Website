@@ -4,9 +4,9 @@ import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import type { CssVariables } from "@/types/css";
 import ReactCountryFlag from "react-country-flag";
-import { ComposableMap, Geographies, Geography, Marker } from "react-simple-maps";
+import { ComposableMap, Geographies, Geography, Graticule, Marker, Sphere } from "react-simple-maps";
 import { TransformWrapper, TransformComponent, useTransformContext, useTransformEffect } from "react-zoom-pan-pinch";
-import type { GeoProjection } from "d3-geo";
+import { geoCentroid, type GeoProjection } from "d3-geo";
 import langMapData from "@/assets/maps/lang_map.json";
 import islandMarkers from "@/assets/maps/island_markers.json";
 import {
@@ -71,6 +71,15 @@ const countryLanguages = Object.keys(COUNTRIES).reduce<Record<string, CountryLan
 // would be labelled at the far edge of the map as well as on its marker.
 const ISLAND_MARKER_CODES = new Set(islandMarkers.map((marker) => marker.code));
 
+const isFacingGlobe = (coordinates: [number, number], center?: [number, number]): boolean => {
+    if (!center) return true;
+    const [lon, lat] = coordinates;
+    const [centerLon, centerLat] = center;
+    const rad = Math.PI / 180;
+    return Math.cos(lat * rad) * Math.cos(centerLat * rad) * Math.cos((lon - centerLon) * rad)
+        + Math.sin(lat * rad) * Math.sin(centerLat * rad) > 0.06;
+};
+
 // Outlines of the US states, Canadian provinces and UK constituent countries, drawn
 // once the map is zoomed in. Built from Natural Earth 50m data (public domain) so it
 // shares the generalisation of the country layer.
@@ -93,6 +102,7 @@ const SUBDIVISION_BORDERS_URL = `${import.meta.env.BASE_URL || ""}assets/maps/su
  * "padding" would otherwise overshoot below the floor and spring back.
  */
 const INITIAL_SCALE = 1;
+const GLOBE_INITIAL_CENTER: [number, number] = [-25, 10];
 
 // Subdivision borders are dotted, in sizes meant to be read in CSS pixels: they are
 // divided by the on-screen scale for the current zoom (see Subdivisions), because the
@@ -233,7 +243,7 @@ const shapeAreaFor = (geo: GeoFeature, geoPath: GeoPathExtras, areaCache: WeakMa
  * the labels — re-rendering 241 country shapes on every step is what made the map drag.
  * `resolve` supplies the naming rule for whichever layer this is.
  */
-const MapLabels = React.memo(function MapLabels({ geographies, path, projection, visible, pixelsPerMapUnit, resolve, islands = false, hideSplitCountries = false }: {
+const MapLabels = React.memo(function MapLabels({ geographies, path, projection, visible, pixelsPerMapUnit, resolve, islands = false, hideSplitCountries = false, globeCenter }: {
     geographies: readonly GeoFeature[];
     path: unknown;
     projection: GeoProjection;
@@ -244,6 +254,8 @@ const MapLabels = React.memo(function MapLabels({ geographies, path, projection,
     islands?: boolean;
     /** Give up a split country's name to the subdivisions that replace it. */
     hideSplitCountries?: boolean;
+    /** Hide labels on the far side of the orthographic globe. */
+    globeCenter?: [number, number];
 }) {
     const [zoomStep, setZoomStep] = useState(1);
     // Points and areas depend on the geometry and the projection, never on the zoom, and
@@ -277,6 +289,10 @@ const MapLabels = React.memo(function MapLabels({ geographies, path, projection,
         // first name wins; a split country hands its name over to its subdivisions.
         if (!subject || labelled.has(subject.key)) continue;
         if (splitCountriesHidden && isSubdividedCountry(subject.key)) continue;
+        if (globeCenter && geo.geometry) {
+            const [lon, lat] = geoCentroid(geo.geometry as never);
+            if (!isFacingGlobe([lon, lat], globeCenter)) continue;
+        }
         // Measuring areas is cheap and cached; points are only worked out for the
         // shapes that actually earn a label at this zoom.
         if (!isLabelVisible(shapeAreaFor(geo, geoPath, areaCache), screenScale)) continue;
@@ -295,6 +311,7 @@ const MapLabels = React.memo(function MapLabels({ geographies, path, projection,
     if (islands && zoomStep >= LABEL_ISLAND_MIN_SCALE) {
         const offset = -(LABEL_FONT_PX + 4) / screenScale;
         for (const marker of islandMarkers) {
+            if (!isFacingGlobe(marker.coordinates as [number, number], globeCenter)) continue;
             const point = projection(marker.coordinates as [number, number]);
             if (!point) continue;
             nodes.push(
@@ -355,10 +372,11 @@ const SubdivisionBorders = ({ strokeWidth, strokeDasharray }: {
  * subdivision already speaks languages its country's own shape reports, and that shape
  * is the one keyboard and screen-reader users reach, hence the mouse-only tooltips.
  */
-const Subdivisions = ({ showLabels, selectedId, pixelsPerMapUnit, onHover, onLeave, onMove, onSelect }: {
+const Subdivisions = ({ showLabels, selectedId, pixelsPerMapUnit, onHover, onLeave, onMove, onSelect, globeCenter }: {
     showLabels: boolean;
     selectedId: string | null;
     pixelsPerMapUnit: number;
+    globeCenter?: [number, number];
     onHover: (id: string, name: string, event: React.MouseEvent) => void;
     onLeave: () => void;
     onMove: (event: React.MouseEvent) => void;
@@ -416,6 +434,7 @@ const Subdivisions = ({ showLabels, selectedId, pixelsPerMapUnit, onHover, onLea
                         visible={showLabels}
                         pixelsPerMapUnit={pixelsPerMapUnit}
                         resolve={subdivisionLabelSubject}
+                        globeCenter={globeCenter}
                     />
                     {/* The outlines above carry no stroke of their own: the borders are
                         dotted here, and only where a country does not meet another. */}
@@ -470,6 +489,11 @@ const Languages = () => {
     const tooltipRef = useRef<HTMLDivElement>(null);
     const touchStartPos = useRef({ x: 0, y: 0 });
     const lastTapTime = useRef(0);
+    const globeDragRef = useRef<{ id: number; x: number; y: number; lon: number; lat: number } | null>(null);
+    const dragMovedRef = useRef(false);
+    const rotationFrameRef = useRef<number | null>(null);
+    const pendingRotationRef = useRef<[number, number] | null>(null);
+    const [globeCenter, setGlobeCenter] = useState<[number, number]>(GLOBE_INITIAL_CENTER);
     const [tooltip, setTooltip] = useState<{ visible: boolean; x: number; y: number; content: string; country: string | null; region?: string | null }>({
         visible: false,
         x: 0,
@@ -494,6 +518,59 @@ const Languages = () => {
         window.addEventListener("resize", handleResize);
         return () => window.removeEventListener("resize", handleResize);
     }, []);
+
+    useEffect(() => () => {
+        if (rotationFrameRef.current !== null) window.cancelAnimationFrame(rotationFrameRef.current);
+    }, []);
+
+    const scheduleGlobeRotation = (next: [number, number]) => {
+        pendingRotationRef.current = next;
+        if (rotationFrameRef.current !== null) return;
+        rotationFrameRef.current = window.requestAnimationFrame(() => {
+            rotationFrameRef.current = null;
+            if (pendingRotationRef.current) {
+                setGlobeCenter(pendingRotationRef.current);
+                pendingRotationRef.current = null;
+            }
+        });
+    };
+
+    const handleGlobePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+        if (!event.isPrimary) return;
+        if ((event.target as Element | null)?.closest("button, input, textarea, select")) return;
+        if (event.pointerType === "mouse" && event.button !== 0) return;
+        globeDragRef.current = { id: event.pointerId, x: event.clientX, y: event.clientY, lon: globeCenter[0], lat: globeCenter[1] };
+        dragMovedRef.current = false;
+        event.stopPropagation();
+    };
+
+    const handleGlobePointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
+        const drag = globeDragRef.current;
+        if (!drag || drag.id !== event.pointerId) return;
+        const dx = event.clientX - drag.x;
+        const dy = event.clientY - drag.y;
+        if (!dragMovedRef.current) {
+            if (Math.hypot(dx, dy) < 4) return;
+            dragMovedRef.current = true;
+            mapContainerRef.current?.classList.add("is-transforming");
+            setTooltip((previous) => ({ ...previous, visible: false }));
+        }
+        const zoomFactor = Math.max(1, mapScale);
+        let lon = drag.lon - (dx * 0.22) / zoomFactor;
+        let lat = Math.max(-75, Math.min(75, drag.lat + (dy * 0.18) / zoomFactor));
+        lon = ((lon + 180) % 360 + 360) % 360 - 180;
+        scheduleGlobeRotation([lon, lat]);
+    };
+
+    const handleGlobePointerEnd = (event: React.PointerEvent<HTMLDivElement>) => {
+        const drag = globeDragRef.current;
+        if (!drag || (event && drag.id !== event.pointerId)) return;
+        globeDragRef.current = null;
+        if (dragMovedRef.current) {
+            mapContainerRef.current?.classList.remove("is-transforming");
+            window.setTimeout(() => { dragMovedRef.current = false; }, 0);
+        }
+    };
 
     // Dismiss tooltip when clicking/tapping outside geography paths or markers
     useEffect(() => {
@@ -579,6 +656,7 @@ const Languages = () => {
     };
 
     const handleSubdivisionSelect = (id: string, name: string, event: React.MouseEvent) => {
+        if (dragMovedRef.current) return;
         const data = getSubdivisionTooltipData(id, name);
         if (!data) return;
         setTooltip({ visible: true, x: event.clientX + 12, y: event.clientY - 12, content: data.content, country: data.country, region: id });
@@ -707,6 +785,7 @@ const Languages = () => {
     };
 
     const handleMapCountryClick = (geo: GeoFeature, event: React.MouseEvent) => {
+        if (dragMovedRef.current) return;
         if (Date.now() - lastTapTime.current < 500) return;
         const clientX = event.clientX || 0;
         const clientY = event.clientY || 0;
@@ -714,6 +793,7 @@ const Languages = () => {
     };
 
     const handleMarkerClick = (marker: IslandMarker, event: React.MouseEvent) => {
+        if (dragMovedRef.current) return;
         if (Date.now() - lastTapTime.current < 500) return;
         const clientX = event.clientX || 0;
         const clientY = event.clientY || 0;
@@ -789,7 +869,14 @@ const Languages = () => {
                             </div>
                         </div>
 
-                        <div className="world-map-container" ref={mapContainerRef}>
+                        <div
+                            className="world-map-container"
+                            ref={mapContainerRef}
+                            onPointerDownCapture={handleGlobePointerDown}
+                            onPointerMove={handleGlobePointerMove}
+                            onPointerUp={handleGlobePointerEnd}
+                            onPointerCancel={handleGlobePointerEnd}
+                        >
                             <div className="map-topbar"><span><FiGlobe aria-hidden="true" />{t("languages.world_map.title")}</span><strong>203</strong></div>
                             <TransformWrapper
                                 initialScale={INITIAL_SCALE}
@@ -823,7 +910,7 @@ const Languages = () => {
                                         <div className="zoom-controls">
                                             <button type="button" onClick={() => zoomIn()} aria-label={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"} title={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"}><FiPlus /></button>
                                             <button type="button" onClick={() => zoomOut()} aria-label={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"} title={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"}><FiMinus /></button>
-                                            <button type="button" onClick={() => resetTransform()} aria-label={t("languages.world_map.zoom_controls.reset") || "Reset"} title={t("languages.world_map.zoom_controls.reset") || "Reset"}><FiRefreshCw /></button>
+                                            <button type="button" onClick={() => { resetTransform(); setGlobeCenter(GLOBE_INITIAL_CENTER); setMapScale(1); }} aria-label={t("languages.world_map.zoom_controls.reset") || "Reset"} title={t("languages.world_map.zoom_controls.reset") || "Reset"}><FiRefreshCw /></button>
                                             <button type="button" className={`map-labels-toggle${showLabels ? " is-active" : ""}`} onClick={() => setShowLabels((previous) => !previous)} aria-pressed={showLabels} aria-label={labelsToggleLabel} title={labelsToggleLabel}><FiType /></button>
                                         </div>
                                         <TransformComponent>
@@ -832,11 +919,13 @@ const Languages = () => {
                                                     role="group"
                                                     aria-label={t("languages.world_map.title")}
                                                     aria-describedby="map-keyboard-help"
-                                                    projection="geoMercator"
+                                                    projection="geoOrthographic"
+                                                    className="map-globe-svg"
                                                     width={MAP_WIDTH}
                                                     height={MAP_HEIGHT}
                                                     projectionConfig={{
-                                                        scale: 140,
+                                                        scale: 260,
+                                                        rotate: [-globeCenter[0], -globeCenter[1], 0],
                                                     }}
                                                     style={{
                                                         width: "100%",
@@ -844,6 +933,8 @@ const Languages = () => {
                                                         shapeRendering: "geometricPrecision"
                                                     }}
                                                 >
+                                                    <Sphere className="map-globe-sphere" fill="var(--page-surface)" stroke="var(--page-line)" strokeWidth={0.8} />
+                                                    <Graticule className="map-globe-graticule" fill="none" stroke="var(--page-line)" strokeWidth={0.45} />
                                                     <Geographies
                                                         geography={`${import.meta.env.BASE_URL || ""}assets/maps/countries-50m.json`}
                                                         stroke="#FFFFFF"
@@ -913,6 +1004,7 @@ const Languages = () => {
                                                                         resolve={countryLabelSubject}
                                                                         islands
                                                                         hideSplitCountries
+                                                                        globeCenter={globeCenter}
                                                                     />
                                                                 </>
                                                             );
@@ -922,12 +1014,13 @@ const Languages = () => {
                                                         showLabels={showLabels}
                                                         selectedId={tooltip.region ?? null}
                                                         pixelsPerMapUnit={pxPerMapUnit}
+                                                        globeCenter={globeCenter}
                                                         onHover={handleSubdivisionHover}
                                                         onLeave={handleMapCountryLeave}
                                                         onMove={moveTooltip}
                                                         onSelect={handleSubdivisionSelect}
                                                     />
-                                                    {islandMarkers.map((marker) => {
+                                                    {islandMarkers.filter((marker) => isFacingGlobe(marker.coordinates as [number, number], globeCenter)).map((marker) => {
                                                         const hasLanguages = Boolean(countryLanguages[marker.code]);
                                                         const isMarkerSelected = Boolean(tooltip.visible && tooltip.country && tooltip.country === marker.code);
                                                         const currentScale = mapScale || 1;
