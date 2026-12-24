@@ -73,3 +73,19 @@
     .languages-page .map-topbar { font-size: 0.65rem; }
     .languages-page .zoom-controls { gap: 4px; right: 10px; }
 }
+
+/* Orthographic globe view. */
+.languages-page .world-map-container { cursor: grab; }
+.languages-page .world-map-container.is-transforming { cursor: grabbing; }
+.languages-page .map-globe-svg { overflow: visible; }
+.languages-page .map-globe-sphere {
+    fill: color-mix(in srgb, var(--page-surface) 76%, var(--bg-color));
+    stroke: var(--page-line);
+}
+.languages-page .map-globe-graticule {
+    opacity: 0.45;
+    pointer-events: none;
+}
+@media (max-width: 767px) {
+    .languages-page .react-transform-wrapper { aspect-ratio: 1 / 1; }
+}
