@@ -1,1 +1,0 @@
-import{n as e,t}from"./jsx-runtime-CXCudH8Z.js";import{tt as n}from"./index-Yhi8m1eA.js";e();var r=t(),i=({title:e,description:t})=>(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(`title`,{children:`${e} · ${n.tab.title}`}),(0,r.jsx)(`meta`,{name:`description`,content:t??n.tab.description})]});export{i as t};
