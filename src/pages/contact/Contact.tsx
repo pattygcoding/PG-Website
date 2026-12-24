@@ -3,6 +3,7 @@ import { TbArrowUpRight, TbBrandGithub, TbBrandLinkedin, TbCheck, TbCopy } from 
 import { Tab } from "@/components/tab";
 import SiteFooter from "@/components/site-footer";
 import { useLang } from "@/lang/languageContext";
+import InquiryForm from "./InquiryForm";
 import links from "@/assets/links/links.json";
 import "@/components/page-shell/PageShell.css";
 import "./ContactChannels.css";
@@ -81,6 +82,7 @@ const Contact = () => {
 						</a>
 					</nav>
 				</section>
+				<InquiryForm />
 				<SiteFooter />
 			</main>
 		</>
