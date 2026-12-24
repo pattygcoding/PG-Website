@@ -47,10 +47,6 @@ const Home = () => {
 				<div className="intro_sec">
 					<div className="hero-copy">
 						<div className="intro">
-							<div className="hero-kicker">
-								<span className="hero-kicker-mark" aria-hidden="true"></span>
-								{t("home.title")}
-							</div>
 							<h1 className="hero-name">{t("name").split(" ").map((part: string, index: number) => <span key={`${part}-${index}`}>{part}{" "}</span>)}</h1>
 							<p className="hero-role">{t("home.animated.first")}</p>
 

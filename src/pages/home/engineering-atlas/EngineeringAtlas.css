@@ -36,22 +36,11 @@
     --atlas-mint: #80c8ac;
     --atlas-gold: #e0bd74;
     color: var(--atlas-ink);
-    background: var(--atlas-surface);
+    background: rgb(9 12 13 / 82%);
     border-block: 1px solid var(--hero-line);
     margin: 24px 0 64px;
     scroll-margin-top: 80px;
     letter-spacing: 0;
-}
-
-[data-theme="light"] .engineering-atlas {
-    --atlas-ink: #1d2525;
-    --atlas-muted: #586362;
-    --atlas-surface: #f4f6f5;
-    --atlas-node: #ffffff;
-    --atlas-grid: #dce2df;
-    --atlas-signal: var(--accent-color);
-    --atlas-mint: #28745b;
-    --atlas-gold: #856017;
 }
 
 .atlas-inner { width: min(1360px, calc(100% - 96px)); margin: auto; }
