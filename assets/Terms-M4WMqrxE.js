@@ -1,1 +1,0 @@
-import{n as e,t}from"./jsx-runtime-CXCudH8Z.js";import{t as n}from"./LegalPage-CS_hwww8.js";e();var r=t(),i=()=>(0,r.jsx)(n,{docKey:`terms`});export{i as default};
