@@ -6,7 +6,11 @@
 .site-footer nav a { color: var(--page-muted); font-size: 0.82rem; line-height: 1.6; text-decoration: none; }
 .site-footer nav a:hover { color: var(--text-color); }
 .site-footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 14px; border-top: 1px solid var(--page-line); color: var(--page-muted); font-family: var(--font-sans); font-size: 0.68rem; }
+.site-footer-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
 .site-footer-bottom a { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+.site-footer-legal { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.site-footer-legal a { color: var(--page-muted); }
+.site-footer-legal a:hover { color: var(--text-color); }
 .site-footer-bottom a:hover { color: var(--page-accent); }
 .site-footer-socials { display: flex; align-items: center; gap: 18px; }
 .site-footer-socials svg { font-size: 0.85rem; }
