@@ -31,7 +31,13 @@ const SiteFooter = () => {
 				</nav>
 			</div>
 			<div className="site-footer-bottom">
-				<a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
+				<div className="site-footer-meta">
+					<a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
+					<nav className="site-footer-legal" aria-label={t("legal.nav_label")}>
+						<LangAwareLink to="/privacy">{t("legal.privacy.link")}</LangAwareLink>
+						<LangAwareLink to="/terms">{t("legal.terms.link")}</LangAwareLink>
+					</nav>
+				</div>
 				<div className="site-footer-socials">
 					<a href={links.social_media.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn<TbArrowUpRight aria-hidden="true" /></a>
 					<a href={links.social_media.github} target="_blank" rel="noopener noreferrer">GitHub<TbArrowUpRight aria-hidden="true" /></a>
