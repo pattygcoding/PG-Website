@@ -20,6 +20,7 @@ const Formatter = lazy(() => import("@/pages/projects/formatter/Formatter"));
 const Credits = lazy(() => import("@/pages/credits/Credits"));
 const Privacy = lazy(() => import("@/pages/legal/Privacy"));
 const Terms = lazy(() => import("@/pages/legal/Terms"));
+const Accessibility = lazy(() => import("@/pages/legal/Accessibility"));
 
 // The arcade projects now live on their own subdomain, so their old on-site
 // routes redirect there. window.location.replace is used instead of <Navigate>
@@ -31,7 +32,7 @@ const arcadeRedirects = (Object.keys(links.arcade) as Array<keyof typeof links.a
 
 // Legacy `.html` aliases (built as static OG pages) must land on the matching
 // clean route instead of falling through to the wildcard Home fallback.
-const htmlAliases = ["about", "experience", "services", "portfolio", "contact", "tiger", "languages", "formatter", "credits", "privacy", "terms"];
+const htmlAliases = ["about", "experience", "services", "portfolio", "contact", "tiger", "languages", "formatter", "credits", "privacy", "terms", "accessibility"];
 
 function ArcadeRedirect({ to }: { to: string }) {
 	const { t } = useLang();
@@ -71,6 +72,7 @@ function AppRoutes() {
 					<Route path="/credits" element={<Credits />} />
 					<Route path="/privacy" element={<Privacy />} />
 					<Route path="/terms" element={<Terms />} />
+					<Route path="/accessibility" element={<Accessibility />} />
 					{arcadeRedirects.map(({ path: routePath, to }) => <Route key={routePath} path={routePath} element={<ArcadeRedirect to={to} />} />)}
 					{htmlAliases.map((page) => <Route key={page} path={`/${page}.html`} element={<Navigate to={`/${page}`} replace />} />)}
 					<Route path="*" element={<Home />} />

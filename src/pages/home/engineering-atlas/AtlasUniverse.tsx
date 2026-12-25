@@ -306,7 +306,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 						const top = y + dy;
 						const rect = { left: left - size.width / 2, top, right: left + size.width / 2, bottom: top + size.height };
 						const hitsInspector = avoid && rect.right > avoid.left && rect.left < avoid.right && rect.bottom > avoid.top && rect.top < avoid.bottom;
-						const hitsLabel = placed.some((other) => rect.right > other.left - 3 && rect.left < other.right + 3 && rect.bottom > other.top - 2 && rect.top < other.bottom + 2);
+						const hitsLabel = placed.some((other) => rect.right > other.left - 8 && rect.left < other.right + 8 && rect.bottom > other.top - 6 && rect.top < other.bottom + 6);
 						if (!hitsInspector && !hitsLabel) {
 							placed.push(rect);
 							chosenX = left;

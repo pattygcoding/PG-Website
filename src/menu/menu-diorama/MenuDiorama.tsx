@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import * as THREE from "three";
+import { isMotionPaused } from "@/utils/motion";
 import "./MenuDiorama.css";
 
 interface MenuDioramaProps {
@@ -732,7 +733,7 @@ const MenuDiorama = ({ page, label }: MenuDioramaProps) => {
 		let pointerX = 0;
 		let pointerY = 0;
 		const onPointerMove = (event: PointerEvent) => {
-			if (reducedMotion) return;
+			if (reducedMotion || isMotionPaused()) return;
 			const rect = stage.getBoundingClientRect();
 			targetY = ((event.clientX - rect.left) / rect.width - 0.5) * 0.84;
 			targetX = ((event.clientY - rect.top) / rect.height - 0.5) * 0.24;
@@ -776,7 +777,7 @@ const MenuDiorama = ({ page, label }: MenuDioramaProps) => {
 		const animate = (now: number) => {
 			if (disposed) return;
 			animationFrame = requestAnimationFrame(animate);
-			if (document.hidden) return;
+			if (document.hidden || isMotionPaused()) return;
 			if (now - lastPaint < frameInterval) return;
 			const dt = lastTime ? Math.min(0.1, (now - lastTime) / 1000) : 0;
 			lastTime = now;
@@ -784,9 +785,8 @@ const MenuDiorama = ({ page, label }: MenuDioramaProps) => {
 			renderFrame(now, dt);
 		};
 
-		if (reducedMotion) {
-			renderer.render(scene, camera);
-		} else {
+		renderer.render(scene, camera);
+		if (!reducedMotion) {
 			animationFrame = requestAnimationFrame(animate);
 		}
 

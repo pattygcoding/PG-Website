@@ -219,6 +219,7 @@
 [data-theme="light"] .tiger-code-highlight .token-string { color: #50a14f; }
 [data-theme="light"] .tiger-code-highlight .token-escape { color: #c18401; }
 [data-theme="light"] .tiger-code-highlight .token-comment { color: #77818c; }
+[data-theme="light"] .tiger-preview .token-comment { color: #5b6570; }
 [data-theme="light"] .tiger-code-highlight .token-number { color: #986801; }
 [data-theme="light"] .tiger-code-highlight .token-operator { color: #0184bb; }
 [data-theme="light"] .tiger-code-highlight .token-punctuation { color: #383a42; }
@@ -680,7 +681,7 @@
 	width: 18px;
 	flex-shrink: 0;
 	text-align: right;
-	color: color-mix(in srgb, var(--page-muted) 62%, transparent);
+	color: color-mix(in srgb, var(--page-muted) 88%, transparent);
 	user-select: none;
 }
 .tiger-preview-text { white-space: pre; }
@@ -794,6 +795,7 @@
 [data-theme="light"] .tiger-code-highlight .token-escape { color: #8a5a16; }
 [data-theme="light"] .tiger-preview .token-comment,
 [data-theme="light"] .tiger-code-highlight .token-comment { color: #77818c; }
+[data-theme="light"] .tiger-preview .token-comment { color: #5b6570; }
 [data-theme="light"] .tiger-preview .token-operator,
 [data-theme="light"] .tiger-code-highlight .token-operator { color: #405f58; }
 [data-theme="light"] .tiger-preview .token-punctuation,

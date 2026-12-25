@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import type { CssVariables } from "@/types/css";
+import { isMotionPaused } from "@/utils/motion";
 import "./ThemeBackground.css";
 
 const stars: CssVariables[] = Array.from({ length: 360 }, (_, index) => {
@@ -85,12 +86,19 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
                 }
                 return;
             }
+            if (isMotionPaused()) {
+                window.cancelAnimationFrame(frame ?? 0);
+                frame = null;
+                previousTime = null;
+                return;
+            }
             target = Math.min(240, Math.log1p(Math.max(0, window.scrollY) / Math.max(1, window.innerHeight)) * 90);
             if (frame === null) frame = window.requestAnimationFrame(animate);
         };
 
         window.addEventListener("scroll", update, { passive: true });
         window.addEventListener("resize", update);
+        window.addEventListener("motionchange", update);
         document.addEventListener("visibilitychange", update);
         reducedMotion.addEventListener("change", update);
         update();
@@ -100,6 +108,7 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
             window.cancelAnimationFrame(frame ?? 0);
             window.removeEventListener("scroll", update);
             window.removeEventListener("resize", update);
+            window.removeEventListener("motionchange", update);
             document.removeEventListener("visibilitychange", update);
             reducedMotion.removeEventListener("change", update);
         };
@@ -144,7 +153,7 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
         };
 
         const onPointerMove = (event: PointerEvent) => {
-            if (event.pointerType === "touch") return;
+            if (event.pointerType === "touch" || isMotionPaused()) return;
             targetX = (event.clientX / Math.max(1, window.innerWidth) - 0.5) * 2;
             targetY = (event.clientY / Math.max(1, window.innerHeight) - 0.5) * 2;
             if (frame === null) frame = window.requestAnimationFrame(animate);
@@ -155,7 +164,7 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
             if (frame === null) frame = window.requestAnimationFrame(animate);
         };
         const onPreferenceChange = () => {
-            if (reducedMotion.matches || !finePointer.matches) {
+            if (reducedMotion.matches || !finePointer.matches || isMotionPaused()) {
                 window.cancelAnimationFrame(frame ?? 0);
                 frame = null;
                 previousTime = null;
@@ -169,12 +178,14 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
         document.documentElement.addEventListener("pointerleave", onPointerLeave);
         reducedMotion.addEventListener("change", onPreferenceChange);
         finePointer.addEventListener("change", onPreferenceChange);
+        window.addEventListener("motionchange", onPreferenceChange);
         return () => {
             window.cancelAnimationFrame(frame ?? 0);
             window.removeEventListener("pointermove", onPointerMove);
             document.documentElement.removeEventListener("pointerleave", onPointerLeave);
             reducedMotion.removeEventListener("change", onPreferenceChange);
             finePointer.removeEventListener("change", onPreferenceChange);
+            window.removeEventListener("motionchange", onPreferenceChange);
         };
     }, []);
 

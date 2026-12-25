@@ -491,7 +491,8 @@
       "error_message": "Add a short message.",
       "error_captcha": "Complete the verification check.",
       "error_generic": "The inquiry could not be sent. Try again, or email me directly.",
-      "error_timeout": "The request timed out. Check your connection and try again."
+      "error_timeout": "The request timed out. Check your connection and try again.",
+      "captcha_fallback": "If the verification check will not load, email"
     },
     "footer_aria": "Site pages",
     "footer_tagline": "Senior Full-Stack Engineer · Orlando, FL"
@@ -622,7 +623,9 @@
       "zoom_controls": {
         "zoom_in": "Zoom In",
         "zoom_out": "Zoom Out",
-        "reset": "Reset View"
+        "reset": "Reset View",
+        "rotate_left": "Rotate globe left",
+        "rotate_right": "Rotate globe right"
       }
     },
     "supported_languages": {
@@ -793,6 +796,61 @@
           ]
         }
       ]
+    },
+    "accessibility": {
+      "link": "Accessibility",
+      "title": "Accessibility Statement",
+      "description": "How pattygcoding.com works toward WCAG 2.2 AA and how to report an accessibility barrier.",
+      "updated": "December 24, 2026",
+      "version": "1.0",
+      "intro": "I want this site to be usable by as many people as possible, including keyboard, screen reader, magnification, and reduced-motion users. My target is WCAG 2.2 Level AA. This statement describes what is in place, known limits, and how to report a problem.",
+      "sections": [
+        {
+          "heading": "Conformance status",
+          "paragraphs": [
+            "I am reviewing the site against WCAG 2.2 Level AA and fixing issues as I find them. A full independent audit has not been completed, so I do not claim full conformance yet."
+          ]
+        },
+        {
+          "heading": "What is in place",
+          "paragraphs": [],
+          "items": [
+            "Semantic headings, landmarks, and labelled controls on every page.",
+            "A skip link, visible keyboard focus, keyboard-operable menus, maps, and the Engineering Atlas.",
+            "A theme toggle, a pause motion control, and reduced-motion support for animated backgrounds and 3D scenes.",
+            "Text alternatives and list views for the interactive atlas and language map.",
+            "Form labels, inline errors, keyboard focus handling, and a direct email alternative to the verification check.",
+            "Responsive layouts that work with browser zoom and mobile screen sizes."
+          ]
+        },
+        {
+          "heading": "Known limitations",
+          "paragraphs": [
+            "The Engineering Atlas and Language Globe are interactive visual features. They provide list views or text alternatives and keyboard controls, but some 3D and map interactions may still be difficult for some users.",
+            "Some older project demos and experiments may not meet every criterion. I fix reported issues as quickly as I can.",
+            "The inquiry form uses hCaptcha, a third-party verification service. If the check will not load or you cannot complete it, email contact@pattygcoding.com to reach me another way.",
+            "This policy and the other legal pages are available in English. If you need this statement in another language or format, email me."
+          ]
+        },
+        {
+          "heading": "Testing",
+          "paragraphs": [
+            "I check the site with automated axe scans across pages and themes, plus manual keyboard, reduced-motion, zoom, mobile, and screen-reader checks. The results guide fixes, but automated checks do not catch every barrier."
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "paragraphs": [
+            "Email contact@pattygcoding.com with the page, what you were trying to do, and the assistive technology or browser you used. I aim to reply within five business days and will offer an accessible alternative for any task the site blocks."
+          ]
+        },
+        {
+          "heading": "Changes to this statement",
+          "paragraphs": [
+            "I update this statement when I change the site or complete a new review. The updated date and version at the top show when it changed."
+          ]
+        }
+      ]
     }
   },
   "credits": {
@@ -905,5 +963,9 @@
         ]
       }
     ]
+  },
+  "motion": {
+    "pause": "Pause background motion",
+    "play": "Resume background motion"
   }
 }

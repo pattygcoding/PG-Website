@@ -165,3 +165,9 @@ form select.form-select:focus {
 	border-color: var(--editor-border) !important;
 	box-shadow: none !important;
 }
+
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}

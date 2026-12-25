@@ -3,6 +3,7 @@ import LangAwareLink from "@/components/lang-aware-link/LangAwareLink";
 import { useLang } from "@/lang/languageContext";
 import links from "@/assets/links/links.json";
 import { TbArrowUpRight } from "react-icons/tb";
+import MotionToggle from "@/components/motion-toggle/MotionToggle";
 import "./SiteFooter.css";
 
 const pages = [
@@ -36,7 +37,9 @@ const SiteFooter = () => {
 					<nav className="site-footer-legal" aria-label={t("legal.nav_label")}>
 						<LangAwareLink to="/privacy">{t("legal.privacy.link")}</LangAwareLink>
 						<LangAwareLink to="/terms">{t("legal.terms.link")}</LangAwareLink>
+						<LangAwareLink to="/accessibility">{t("legal.accessibility.link")}</LangAwareLink>
 					</nav>
+					<MotionToggle />
 				</div>
 				<div className="site-footer-socials">
 					<a href={links.social_media.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn<TbArrowUpRight aria-hidden="true" /></a>
