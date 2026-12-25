@@ -1,6 +1,5 @@
 import React from "react";
 import { Tab } from "@/components/tab";
-import SiteFooter from "@/components/site-footer";
 import { useLang } from "@/lang/languageContext";
 import "@/components/page-shell/PageShell.css";
 import "./LegalPage.css";
@@ -76,7 +75,6 @@ const LegalPage = ({ docKey }: { docKey: "privacy" | "terms" }) => {
 					{t("legal.questions")} <a href={`mailto:${email}`}>{email}</a>.
 				</p>
 			</article>
-			<SiteFooter />
 		</main>
 	);
 };

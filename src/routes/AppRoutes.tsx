@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, useEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { SocialMedia } from "@/components/social-media";
+import SiteFooter from "@/components/site-footer";
 import links from "@/assets/links/links.json";
 import { useLang } from "@/lang/languageContext";
 
@@ -75,6 +76,7 @@ function AppRoutes() {
 					<Route path="*" element={<Home />} />
 				</Routes>
 			</Suspense>
+			<SiteFooter />
 			<SocialMedia />
 		</div>
 	);
