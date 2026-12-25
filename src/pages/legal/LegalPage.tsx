@@ -33,8 +33,8 @@ const renderText = (text: string): React.ReactNode[] =>
 		);
 	});
 
-const LegalPage = ({ docKey }: { docKey: "privacy" | "terms" }) => {
-	const { t } = useLang();
+const LegalPage = ({ docKey }: { docKey: "privacy" | "terms" | "accessibility" }) => {
+	const { t, lang } = useLang();
 	const doc = t(`legal.${docKey}`) as LegalDocument;
 	const email = t("contact.email");
 
@@ -49,7 +49,7 @@ const LegalPage = ({ docKey }: { docKey: "privacy" | "terms" }) => {
 				<h1>{doc.title}</h1>
 				<p>{doc.description}</p>
 			</header>
-			<article className="legal-document">
+			<article className="legal-document" lang={lang !== "en_us" ? "en" : undefined}>
 				<p className="legal-meta">
 					{t("legal.updated_label")}: {doc.updated}
 					<span aria-hidden="true"> · </span>

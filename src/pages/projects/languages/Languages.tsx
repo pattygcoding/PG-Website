@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { FiGlobe, FiMinus, FiPlus, FiRefreshCw, FiType, FiZap } from "react-icons/fi";
+import { FiGlobe, FiMinus, FiPlus, FiRefreshCw, FiRotateCcw, FiRotateCw, FiType, FiZap } from "react-icons/fi";
 import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import type { CssVariables } from "@/types/css";
@@ -544,6 +544,19 @@ const Languages = () => {
         rotationFrameRef.current = window.requestAnimationFrame(paint);
     };
 
+    const rotateGlobe = (degrees: number) => {
+        const nextLon = ((globeCenter[0] + degrees + 180) % 360 + 360) % 360 - 180;
+        scheduleGlobeRotation([nextLon, globeCenter[1]]);
+    };
+
+    const handleGlobeKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
+        if (!event.shiftKey) return;
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        event.stopPropagation();
+        rotateGlobe(event.key === "ArrowLeft" ? -15 : 15);
+    };
+
     const handleGlobePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
         if (!event.isPrimary) return;
         if ((event.target as Element | null)?.closest("button, input, textarea, select")) return;
@@ -822,6 +835,7 @@ const Languages = () => {
     };
 
     const handleCountryKeyDown = (event: React.KeyboardEvent<Element>) => {
+        if (event.shiftKey) return;
         const controls = Array.from(mapContainerRef.current?.querySelectorAll<HTMLElement | SVGElement>('[data-map-country]') ?? []);
         const currentIndex = controls.indexOf(event.currentTarget as HTMLElement | SVGElement);
         const offsets: Record<string, number> = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
@@ -917,13 +931,15 @@ const Languages = () => {
                                     <>
                                         <RelativeWheelZoom target={mapContainerRef} />
                                         <div className="zoom-controls">
-                                            <button type="button" onClick={() => zoomIn()} aria-label={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"} title={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"}><FiPlus /></button>
-                                            <button type="button" onClick={() => zoomOut()} aria-label={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"} title={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"}><FiMinus /></button>
-                                            <button type="button" onClick={() => { resetTransform(); setGlobeCenter(GLOBE_INITIAL_CENTER); setMapScale(1); }} aria-label={t("languages.world_map.zoom_controls.reset") || "Reset"} title={t("languages.world_map.zoom_controls.reset") || "Reset"}><FiRefreshCw /></button>
-                                            <button type="button" className={`map-labels-toggle${showLabels ? " is-active" : ""}`} onClick={() => setShowLabels((previous) => !previous)} aria-pressed={showLabels} aria-label={labelsToggleLabel} title={labelsToggleLabel}><FiType /></button>
+                                            <button type="button" onClick={() => zoomIn()} aria-label={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"} title={t("languages.world_map.zoom_controls.zoom_in") || "Zoom In"}><FiPlus aria-hidden="true" /></button>
+                                            <button type="button" onClick={() => zoomOut()} aria-label={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"} title={t("languages.world_map.zoom_controls.zoom_out") || "Zoom Out"}><FiMinus aria-hidden="true" /></button>
+                                            <button type="button" onClick={() => rotateGlobe(-15)} aria-label={t("languages.world_map.zoom_controls.rotate_left") || "Rotate globe left"} title={t("languages.world_map.zoom_controls.rotate_left") || "Rotate globe left"}><FiRotateCcw aria-hidden="true" /></button>
+                                            <button type="button" onClick={() => rotateGlobe(15)} aria-label={t("languages.world_map.zoom_controls.rotate_right") || "Rotate globe right"} title={t("languages.world_map.zoom_controls.rotate_right") || "Rotate globe right"}><FiRotateCw aria-hidden="true" /></button>
+                                            <button type="button" onClick={() => { resetTransform(); setGlobeCenter(GLOBE_INITIAL_CENTER); setMapScale(1); }} aria-label={t("languages.world_map.zoom_controls.reset") || "Reset"} title={t("languages.world_map.zoom_controls.reset") || "Reset"}><FiRefreshCw aria-hidden="true" /></button>
+                                            <button type="button" className={`map-labels-toggle${showLabels ? " is-active" : ""}`} onClick={() => setShowLabels((previous) => !previous)} aria-pressed={showLabels} aria-label={labelsToggleLabel} title={labelsToggleLabel}><FiType aria-hidden="true" /></button>
                                         </div>
                                         <TransformComponent>
-                                            <div className="map-wrapper">
+                                            <div className="map-wrapper" onKeyDown={handleGlobeKeyDown}>
                                                 <ComposableMap
                                                     role="group"
                                                     aria-label={t("languages.world_map.title")}
@@ -1097,7 +1113,7 @@ const Languages = () => {
                                 <span>{t("languages.world_map.legend.not_supported") || "No Language Support"}</span>
                             </div>
                         </div>
-                        <p id="map-keyboard-help" className="visually-hidden" lang="en">Use arrow keys to explore countries, Home or End to jump to the first or last country, and Escape to dismiss country details. Tab leaves the map.</p>
+                        <p id="map-keyboard-help" className="visually-hidden" lang="en">Use arrow keys to explore countries, Home or End to jump to the first or last country, Shift plus left or right arrow to rotate the globe, and Escape to dismiss country details. Tab leaves the map.</p>
                     </section>
 
 

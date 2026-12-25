@@ -272,9 +272,13 @@
 
 [data-theme="light"] .theme-atmosphere__night,
 [data-theme="light"] .theme-atmosphere__orbit,
-[data-theme="light"] .theme-atmosphere__veil,
 [data-theme="light"] .theme-atmosphere__meteors {
     opacity: 0;
+}
+
+[data-theme="light"] .theme-atmosphere__veil {
+    background: linear-gradient(90deg, rgb(237 241 237 / 74%), rgb(237 241 237 / 42%) 48%, rgb(237 241 237 / 12%) 78%), linear-gradient(0deg, rgb(237 241 237 / 28%), transparent 32%);
+    opacity: 1;
 }
 
 [data-theme="light"] .theme-atmosphere__day {
@@ -355,6 +359,12 @@
     .theme-atmosphere__clouds--near { top: 12%; --cloud-duration: 68s; }
     .theme-atmosphere[data-resting-theme="light"] :is(.theme-atmosphere__night, .theme-atmosphere__orbit, .theme-atmosphere__veil, .theme-atmosphere__meteors),
     .theme-atmosphere[data-resting-theme="dark"] .theme-atmosphere__day { display: none; }
+}
+
+html[data-motion="paused"] .theme-atmosphere *,
+html[data-motion="paused"] .theme-atmosphere *::before,
+html[data-motion="paused"] .theme-atmosphere *::after {
+    animation-play-state: paused !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

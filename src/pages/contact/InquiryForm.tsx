@@ -239,7 +239,7 @@ const InquiryForm = () => {
 									className="inquiry-captcha-widget"
 									role="group"
 									aria-labelledby={`${id}-captcha-label`}
-									aria-describedby={errors.captcha ? errorId("captcha") : undefined}
+									aria-describedby={`${id}-captcha-help${errors.captcha ? ` ${errorId("captcha")}` : ""}`}
 								>
 									<HCaptcha
 										ref={captchaRef}
@@ -258,6 +258,9 @@ const InquiryForm = () => {
 									/>
 								</div>
 								{errors.captcha && <p id={errorId("captcha")} className="inquiry-error" role="alert">{errors.captcha}</p>}
+								<p id={`${id}-captcha-help`} className="inquiry-hint">
+									{t("contact.form.captcha_fallback")} <a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>.
+								</p>
 							</div>
 							<input type="checkbox" name="botcheck" className="inquiry-botcheck" tabIndex={-1} aria-hidden="true" autoComplete="off" />
 						</div>

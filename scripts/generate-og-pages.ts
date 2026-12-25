@@ -2,7 +2,7 @@
 import fs from "fs";
 import path from "path";
 import t from "../src/assets/lang/en_us.json";
-const en = t as typeof t & { experience: { title: string; description: string }; services: { title: string; description: string }; legal: { privacy: { title: string; description: string }; terms: { title: string; description: string } } };
+const en = t as typeof t & { experience: { title: string; description: string }; services: { title: string; description: string }; legal: { privacy: { title: string; description: string }; terms: { title: string; description: string }; accessibility: { title: string; description: string } } };
 
 const SITE = "https://www.pattygcoding.com";
 const BUILD_DIR = path.join(__dirname, "..", "build");
@@ -20,6 +20,7 @@ const pages = [
 	{ route: "credits", title: t.credits.title, description: t.credits.description, image: IMG("logo.png") },
 	{ route: "privacy", title: en.legal.privacy.title, description: en.legal.privacy.description, image: IMG("logo.png") },
 	{ route: "terms", title: en.legal.terms.title, description: en.legal.terms.description, image: IMG("logo.png") },
+	{ route: "accessibility", title: en.legal.accessibility.title, description: en.legal.accessibility.description, image: IMG("logo.png") },
 ];
 
 const escapeAttr = (s: unknown): string => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

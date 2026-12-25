@@ -1,7 +1,7 @@
 .site-footer {
 	--page-accent: var(--accent-color);
 	--page-line: color-mix(in srgb, var(--text-color) 18%, transparent);
-	--page-muted: color-mix(in srgb, var(--text-color) 72%, var(--bg-color));
+	--page-muted: color-mix(in srgb, var(--text-color) 80%, var(--bg-color));
 	width: min(1280px, calc(100% - 112px));
 	margin: 46px auto 0;
 	border-top: 1px solid var(--page-line);
@@ -32,4 +32,14 @@
 	.site-footer { width: calc(100% - 36px); margin-top: 34px; }
 	.site-footer-top { flex-direction: column; gap: 16px; }
 	.site-footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+
+.site-footer-meta .motion-toggle {
+	font-size: inherit;
+}
+
+@media (max-width: 767px) {
+	.site-footer-meta { align-items: flex-start; }
+	.site-footer-legal { gap: 10px 14px; }
 }
