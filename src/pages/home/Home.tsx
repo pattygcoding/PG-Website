@@ -165,7 +165,13 @@ const Home = () => {
 				<footer className="home-contact">
 					<span className="home-contact-index" aria-hidden="true">PG / NEXT</span>
 					<LangAwareLink to="/contact"><span>{t("home.contact_button")}</span><FiArrowUpRight aria-hidden="true" /></LangAwareLink>
-					<div><span>{t("name")}</span><span>React / TypeScript / .NET / SQL</span></div>
+					<div>
+						<span>{t("name")}</span>
+						<a className="home-business-link" href="https://www.pattygtechnologies.com" target="_blank" rel="noopener noreferrer">
+							{t("home.business_link")}<TbArrowUpRight aria-hidden="true" />
+						</a>
+						<span>React / TypeScript / .NET / SQL</span>
+					</div>
 				</footer>
 			</main>
 		</>
