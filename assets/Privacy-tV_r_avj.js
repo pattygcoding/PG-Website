@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-CXCudH8Z.js";import{t as n}from"./LegalPage-CO1O31i4.js";e();var r=t(),i=()=>(0,r.jsx)(n,{docKey:`privacy`});export{i as default};
