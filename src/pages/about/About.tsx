@@ -52,7 +52,7 @@ const About = () => {
 					{["personal_summary", "technical_skills"].map((section, index) => (
 						<a key={section} href={`${location.search}#about-${["overview", "toolkit"][index]}`}>{t(`about.${section}.title`)}</a>
 					))}
-					<LangAwareLink to="/services">{t("services.title")}</LangAwareLink>
+					<a href="https://www.pattygtechnologies.com/services" target="_blank" rel="noopener noreferrer">{t("services.title")}</a>
 				</nav>
 
 				<div className="about-content">

@@ -10,9 +10,13 @@ const BUILD_DIR = path.join(__dirname, "..", "build");
 // On-site routes retired once the arcade projects moved to
 // arcade.pattygcoding.com: every arcade destination except its root. Kept in
 // sync with the SPA routes in src/routes/AppRoutes.tsx.
-const redirects = Object.entries(links.arcade as Record<string, string>)
-	.filter(([key]) => key !== "home")
-	.map(([route, to]) => ({ route, to }));
+const redirects = [
+	...Object.entries(links.arcade as Record<string, string>)
+		.filter(([key]) => key !== "home")
+		.map(([route, to]) => ({ route, to })),
+	{ route: "services", to: "https://www.pattygtechnologies.com/services" },
+	{ route: "services/accessibility", to: "https://www.pattygtechnologies.com/services/accessibility" },
+];
 
 const renderRedirect = ({ route, to }: { route: string; to: string }) => `<!DOCTYPE html>
 <html lang="en">
@@ -34,7 +38,9 @@ const renderRedirect = ({ route, to }: { route: string; to: string }) => `<!DOCT
 `;
 
 for (const redirect of redirects) {
-	fs.writeFileSync(path.join(BUILD_DIR, `${redirect.route}.html`), renderRedirect(redirect));
+	const target = path.join(BUILD_DIR, `${redirect.route}.html`);
+	fs.mkdirSync(path.dirname(target), { recursive: true });
+	fs.writeFileSync(target, renderRedirect(redirect));
 }
 
 console.log(`Generated redirects for: ${redirects.map(({ route }) => `/${route}`).join(", ")}`);

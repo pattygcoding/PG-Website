@@ -11,8 +11,6 @@ const IMG = (name: string): string => `${SITE}/assets/images/${name}`;
 const pages = [
 	{ route: "about", title: t.about.title, description: t.tab.description, image: IMG("professional.png") },
 	{ route: "experience", title: en.experience.title, description: en.experience.description, image: IMG("professional.png") },
-	{ route: "services", title: en.services.title, description: en.services.description, image: IMG("logo.png") },
-	{ route: "services/accessibility", title: en.services.accessibility.title, description: en.services.accessibility.description, image: IMG("logo.png") },
 	{ route: "portfolio", title: t.portfolio.title, description: "Projects across SaaS products, programming languages, WebAssembly apps, and developer tools.", image: IMG("logo.png") },
 	{ route: "contact", title: t.contact.title, description: t.contact.description, image: IMG("logo.png") },
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },
