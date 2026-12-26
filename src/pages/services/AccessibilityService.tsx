@@ -45,6 +45,7 @@ const AccessibilityService = () => {
 					<span>{t("services.title")}</span>
 					<span>{t("name")}</span>
 				</div>
+				<img className="accessibility-service-mark" src="/assets/images/pattyg-coding-circle.png" alt="Patty G Coding" width={88} height={88} decoding="async" />
 				<h1>{copy.title}</h1>
 				<p>{copy.description}</p>
 			</header>
