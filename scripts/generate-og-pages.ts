@@ -2,7 +2,7 @@
 import fs from "fs";
 import path from "path";
 import t from "../src/assets/lang/en_us.json";
-const en = t as typeof t & { experience: { title: string; description: string }; services: { title: string; description: string }; legal: { privacy: { title: string; description: string }; terms: { title: string; description: string }; accessibility: { title: string; description: string } } };
+const en = t as typeof t & { experience: { title: string; description: string }; services: { title: string; description: string; accessibility: { title: string; description: string } }; legal: { privacy: { title: string; description: string }; terms: { title: string; description: string }; accessibility: { title: string; description: string } } };
 
 const SITE = "https://www.pattygcoding.com";
 const BUILD_DIR = path.join(__dirname, "..", "build");
@@ -12,6 +12,7 @@ const pages = [
 	{ route: "about", title: t.about.title, description: t.tab.description, image: IMG("professional.png") },
 	{ route: "experience", title: en.experience.title, description: en.experience.description, image: IMG("professional.png") },
 	{ route: "services", title: en.services.title, description: en.services.description, image: IMG("logo.png") },
+	{ route: "services/accessibility", title: en.services.accessibility.title, description: en.services.accessibility.description, image: IMG("logo.png") },
 	{ route: "portfolio", title: t.portfolio.title, description: "Projects across SaaS products, programming languages, WebAssembly apps, and developer tools.", image: IMG("logo.png") },
 	{ route: "contact", title: t.contact.title, description: t.contact.description, image: IMG("logo.png") },
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },
@@ -49,7 +50,18 @@ for (const { route, title, description, image } of pages) {
 	html = setMeta(html, "name", "twitter:description", description);
 	html = setMeta(html, "name", "twitter:image", image);
 	// GitHub Pages serves /about from about.html without a trailing-slash redirect.
-	fs.writeFileSync(path.join(BUILD_DIR, `${route}.html`), html);
+	const target = path.join(BUILD_DIR, `${route}.html`);
+	fs.mkdirSync(path.dirname(target), { recursive: true });
+	fs.writeFileSync(target, html);
 }
 
 console.log(`Generated OG pages for: ${pages.map((p) => p.route).join(", ")}`);
+
+// A parent route that also has nested pages (e.g. /services/accessibility) creates
+// a directory next to its .html file. Give that directory the same page as its
+// index so /services still renders the services page.
+for (const parent of pages.filter((p) => pages.some((other) => other.route.startsWith(`${p.route}/`)))) {
+	const dir = path.join(BUILD_DIR, parent.route);
+	fs.mkdirSync(dir, { recursive: true });
+	fs.copyFileSync(path.join(BUILD_DIR, `${parent.route}.html`), path.join(dir, "index.html"));
+}

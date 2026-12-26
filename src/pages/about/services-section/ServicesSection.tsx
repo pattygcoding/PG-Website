@@ -1,11 +1,13 @@
 import React from "react";
-import { TbAppWindow, TbBrowser, TbApi, TbDatabase, TbCloudUpload, TbRobot, TbAccessible, TbSearch, TbShieldCheck, TbGauge, TbRefresh, TbTestPipe, TbClipboardText, TbCode } from "react-icons/tb";
+import { TbAppWindow, TbBrowser, TbApi, TbDatabase, TbCloudUpload, TbRobot, TbAccessible, TbSearch, TbShieldCheck, TbGauge, TbRefresh, TbTestPipe, TbClipboardText, TbCode, TbArrowUpRight } from "react-icons/tb";
+import LangAwareLink from "@/components/lang-aware-link/LangAwareLink";
 import "./ServicesSection.css";
 
 interface ServiceEntry {
 	key?: string;
 	title: string;
 	text: string;
+	link?: string;
 }
 
 interface ServicesSectionProps {
@@ -38,7 +40,14 @@ const ServicesSection = ({ entries }: ServicesSectionProps) => {
 						<div className="service-topline">
 							<Icon aria-hidden="true" />
 						</div>
-						<h3 className="service__title">{entry.title}</h3>
+						<h3 className="service__title">
+							{entry.link ? (
+								<LangAwareLink className="service__link" to={entry.link}>
+									{entry.title}
+									<TbArrowUpRight aria-hidden="true" />
+								</LangAwareLink>
+							) : entry.title}
+						</h3>
 						<p className="service_desc">{entry.text}</p>
 					</article>
 				);

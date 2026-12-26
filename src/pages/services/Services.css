@@ -44,6 +44,24 @@
     line-height: 1.75;
 }
 
+.services-page .service__link {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.services-page .service__link svg {
+    flex: none;
+    color: var(--page-accent);
+}
+
+.services-page .service__link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
 .services-page .service-box::before,
 .services-page .service-arrow {
     display: none;
