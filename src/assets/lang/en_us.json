@@ -928,7 +928,8 @@
           {
             "key": "accessibility",
             "title": "Accessibility and WCAG compliance",
-            "text": "Audits and code fixes against WCAG 2.2 AA. Keyboard paths, focus order, screen reader names, contrast, target sizes, reduced motion, and the page structure behind them. You get plain-language findings with the changes that resolve each one."
+            "text": "Audits and code fixes against WCAG 2.2 AA. Keyboard paths, focus order, screen reader names, contrast, target sizes, reduced motion, and the page structure behind them. You get plain-language findings with the changes that resolve each one.",
+            "link": "/services/accessibility"
           },
           {
             "key": "seo",
@@ -962,7 +963,88 @@
           }
         ]
       }
-    ]
+    ],
+    "accessibility": {
+      "link": "Accessibility services",
+      "title": "Accessibility remediation",
+      "description": "WCAG 2.2 AA audits and code-level accessibility fixes for business websites, from Patrick Goodwin.",
+      "intro": "I review websites against WCAG 2.2 AA and fix the problems in the code. That covers keyboard access, screen reader names, focus order, contrast, target sizes, forms, and the page structure behind them. This is technical work on your site, not legal advice.",
+      "engagements_heading": "Engagements",
+      "engagements_note": "Every engagement is quoted in writing after a short review. Typical ranges:",
+      "engagements": [
+        {
+          "name": "Quick accessibility audit and fixes",
+          "price": "$450 to $850",
+          "summary": "Automated and manual review of your core templates, with the most visible blockers fixed.",
+          "includes": [
+            "Automated scan plus manual keyboard review",
+            "Fixes for contrast, alt text, form labels, and keyboard traps",
+            "A short draft accessibility statement for the pages in scope"
+          ]
+        },
+        {
+          "name": "Full site remediation",
+          "price": "$1,200 to $2,500",
+          "summary": "Template-level fixes for a site of 5 to 20 pages on WordPress, Shopify, or a custom React or HTML stack.",
+          "includes": [
+            "Code fixes across the pages in scope",
+            "Keyboard and screen reader flow tests for key tasks such as checkout or booking",
+            "A dated remediation log of changes made"
+          ]
+        },
+        {
+          "name": "Monthly monitoring",
+          "price": "$99 to $250 per month",
+          "summary": "Regression scans after plugin, theme, or content updates, with minor fixes and a running log.",
+          "includes": [
+            "Recurring automated scan",
+            "Small fixes within the agreed scope",
+            "A monthly summary of new issues and changes"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What I do",
+          "paragraphs": [
+            "I work from a scan and a manual review, then fix the issues in the templates and components behind them."
+          ],
+          "items": [
+            "Keyboard paths, focus visibility, and focus order",
+            "Names, roles, and states for screen readers",
+            "Color contrast in both light and dark themes",
+            "Form labels, error messages, and target sizes",
+            "Page headings, landmarks, and language attributes",
+            "Motion, zoom, and responsive layout checks"
+          ]
+        },
+        {
+          "heading": "What I do not do",
+          "paragraphs": [
+            "I do not sell accessibility overlay widgets or automated compliance scripts. Overlays sit on top of a page and do not repair the underlying markup, so assistive technology still runs into the same problems."
+          ]
+        },
+        {
+          "heading": "How it works",
+          "steps": [
+            "A short review of a few pages to confirm scope and the main issues.",
+            "A written quote with the pages and fixes included.",
+            "The fixes, a dated remediation log, and a summary in plain language.",
+            "Optional monthly scans after the first round is done."
+          ]
+        },
+        {
+          "heading": "Scope and legal notice",
+          "paragraphs": [
+            "I provide technical accessibility auditing and code remediation. I am not a lawyer and do not provide legal advice, legal representation, or an opinion about your obligations under the ADA, Section 508, the European Accessibility Act, or any other law.",
+            "I do not guarantee that a site will meet every WCAG 2.2 success criterion, pass a particular scanning tool, or avoid an accessibility complaint or legal claim. Automated tools and manual testing each catch different issues, and no review covers content or third-party code outside the agreed scope.",
+            "Fixes apply to the pages, templates, and components listed in the written quote. Third-party plugins, embedded widgets, payment providers, and content added later may need separate work. I will point out anything I find outside scope.",
+            "Engagements are governed by a separate written services agreement. Use of this website is covered by the Terms of Service and Privacy Policy."
+          ]
+        }
+      ],
+      "closing": "If you want a second opinion on a site, tell me the URL and what you are worried about."
+    }
   },
   "motion": {
     "pause": "Pause background motion",
