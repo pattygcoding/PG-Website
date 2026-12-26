@@ -28,6 +28,7 @@ const Services = () => {
 				<header className="about-hero">
 					<div className="about-eyebrow"><span>{t("services.title")}</span><span><FiMapPin /> Orlando, FL / Remote</span></div>
 					<div className="about-hero-copy">
+						<img className="services-brand-mark" src="/assets/images/pattyg-coding-circle.png" alt="Patty G Coding" width={88} height={88} decoding="async" />
 						<h1>{t("services.title")}</h1>
 						<p className="about-hero-statement">{t("services.statement")}</p>
 						<div className="about-hero-actions">
