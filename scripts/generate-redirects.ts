@@ -23,7 +23,7 @@ const renderRedirect = ({ route, to }: { route: string; to: string }) => `<!DOCT
 
 <head>
     <meta charset="utf-8" />
-    <title>Moved to the arcade | Patrick Goodwin</title>
+    <title>Moved | Patrick Goodwin</title>
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="${to}" />
     <meta http-equiv="refresh" content="0; url=${to}" />
@@ -31,7 +31,7 @@ const renderRedirect = ({ route, to }: { route: string; to: string }) => `<!DOCT
 </head>
 
 <body>
-    <p>The ${route} project now lives at <a href="${to}">${to}</a>.</p>
+    <p>This page now lives at <a href="${to}">${to}</a>.</p>
 </body>
 
 </html>
