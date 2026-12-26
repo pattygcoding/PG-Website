@@ -10,7 +10,6 @@ const pages = [
 	{ to: "/", key: "menu.home" },
 	{ to: "/experience", key: "menu.experience" },
 	{ to: "/about", key: "menu.about" },
-	{ to: "/services", key: "menu.services" },
 	{ to: "/portfolio", key: "menu.portfolio" },
 	{ to: "/contact", key: "contact.eyebrow" },
 ];

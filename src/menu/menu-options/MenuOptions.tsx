@@ -21,7 +21,6 @@ interface Destination {
 const destinations: Destination[] = [
 	{ key: "home", path: l.menu.home },
 	{ key: "portfolio", path: l.menu.portfolio },
-	{ key: "services", path: l.menu.services },
 	{ key: "about", path: l.menu.about },
 	{ key: "experience", path: l.menu.experience },
 	{ key: "projects" },

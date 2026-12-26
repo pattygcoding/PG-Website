@@ -41,7 +41,7 @@ const Experience = () => {
 						<CertificationsSection entries={c.certifications} labels={t("about.certifications")} />
 					</AboutSection>
 				</div>
-				<footer className="about-closing"><span>{t("home.atlas.footer")}</span><LangAwareLink to="/services">{t("services.title")}<FiArrowUpRight /></LangAwareLink></footer>
+				<footer className="about-closing"><span>{t("home.atlas.footer")}</span><a href="https://www.pattygtechnologies.com/services" target="_blank" rel="noopener noreferrer">{t("services.title")}<FiArrowUpRight /></a></footer>
 			</main>
 		</>
 	);
