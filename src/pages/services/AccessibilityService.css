@@ -1,3 +1,20 @@
+.accessibility-service .accessibility-service-mark {
+	display: block;
+	width: 88px;
+	height: 88px;
+	margin-top: 30px;
+	margin-bottom: 18px;
+}
+
+@media (max-width: 767px) {
+	.accessibility-service .accessibility-service-mark {
+		width: 72px;
+		height: 72px;
+		margin-top: 24px;
+		margin-bottom: 14px;
+	}
+}
+
 .accessibility-service .legal-document {
 	max-width: 900px;
 }

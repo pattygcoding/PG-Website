@@ -46,9 +46,6 @@ const LegalPage = ({ docKey }: { docKey: "privacy" | "terms" | "accessibility" }
 					<span>{t("legal.eyebrow")}</span>
 					<span>{t("name")}</span>
 				</div>
-				{docKey === "accessibility" && (
-					<img className="legal-brand-mark" src="/assets/images/pattyg-coding-circle.png" alt="Patty G Coding" width={88} height={88} decoding="async" />
-				)}
 				<h1>{doc.title}</h1>
 				<p>{doc.description}</p>
 			</header>
