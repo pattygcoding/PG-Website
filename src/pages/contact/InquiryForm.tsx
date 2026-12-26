@@ -6,7 +6,7 @@ import "./InquiryForm.css";
 
 // Public Web3Forms access key. It is designed to be used client-side in the
 // form markup; spam protection comes from hCaptcha, the honeypot, and Web3Forms.
-const WEB3FORMS_ACCESS_KEY = "0eadd909-6e52-4a43-9a74-ea4f110753b2";
+const WEB3FORMS_ACCESS_KEY = "e741c1ff-32e0-47ae-bb5a-1350d8fea2b5";
 const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 const HCAPTCHA_SITE_KEY = "50b2fe65-b00b-4b9e-ad62-3ba471098be2";
 const REQUEST_TIMEOUT_MS = 15000;
