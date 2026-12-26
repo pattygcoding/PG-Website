@@ -37,7 +37,20 @@
     "scripting_library_description": "ama-script okuzenzakhela // ulimi 6",
     "reclaim_4160_description": "umdlalo wekolishi, okubuyisiwe / C++ ne-WASM",
     "turing_machines": "Imashini zikaTuring",
-    "scripting_library": "Umtapo wolwazi we-script"
+    "scripting_library": "Umtapo wolwazi we-script",
+    "main_navigation": "Ukuzulazula okuyinhloko",
+    "destination_preview": "Ukubuka kwendawo okuya kuyo",
+    "profession": "Usonjiniyela Wezinhlelo Zekhompyutha Ophakeme",
+    "experience": "Isipiliyoni",
+    "services": "Izinsizakalo",
+    "experience_description": "izindima, umugqa wesikhathi, izitifiketi",
+    "services_description": "engikwazi ukukwakha nokukulungisa kuwe",
+    "index_label": "Imenyu",
+    "featured_group": "Okugqanyisiwe",
+    "directory_by_group": "Ngeqembu",
+    "lock_projects": "Khiya ukubuka kwephrojekthi",
+    "unlock_projects": "Khipha ukukhiya kokubuka kwephrojekthi",
+    "open_page": "Vula ikhasi"
   },
   "home": {
     "title": "Unjiniyela Omkhulu Ogcwele Isitaki | Umkhiqizo Nezinhlelo",
@@ -48,8 +61,8 @@
       "fourth": "Unye injiniyela yesofthiwe yokukhiqiza"
     },
     "footer": "Le sayithi itholakala ngezilimi ezingaphezu kwe-100.",
-    "descriptionA": "Unye injiniyela omkhulu we-full-stack oneminyaka engaphezu kwe-6 yokuhlangenwe nakho kokwakha izinhlelo zokusebenza zewebhu ezikhiqizayo kanye nezinhlelo ezizisekelayo. Umsebenzi wami omningi usekweni React, Angular, .NET, Node.js, Java, C#, Go, kanye ne-SQL: imingcele yezinsizakalo, amamodeli wedatha, ukuqinisekiswa kanye nokulawulwa kokufinyelela, kanye nokuthunyelwa nokuhlolwa okuzigcina zisebenza.",
-    "descriptionB": "Isibonelo esisodwa i-SaaS yokulinganisa ukwakha ephendula idatha yespredishithi ibe yiziphakamiso ezilungele iklayenti. Izingxenye ezinzima ukuhlela amakholomu angafani, ukugcina imithetho yezibalo iqondile, nokukhiqiza i-PDF usonkontileka angayithumela kuklayenti. Ngakha ngokuzungeza umgudu womsebenzi oshintshwayo nokwenzekayo lapho izinombolo zingalungile.",
+    "descriptionA": "Unjiniyela omkhulu we-full-stack oneminyaka engu-6+ yesipiliyoni sokwakha izinhlelo zewebhu ezisetshenziswayo kanye nezinhlelo ezizisekelayo. Ngiphinde ngihlinzeke ngezinsizakalo zobunjiniyela kumakhasimende: izinhlelo ezintsha, amathuluzi angaphakathi, ukubuyekezwa kwekhodi, kanye nokuthuthukiswa kwezinto ezihlanganisa ukufinyeleleka, i-SEO, ukuphepha, ukusebenza kahle, nokuthunyelwa.",
+    "descriptionB": "Umsebenzi wamakhasimende uhlanganisa imikhiqizo emisha, amathuluzi angaphakathi, nezinhlelo ezikhona ezidinga ukubuyekezwa okugxilile. Ngingathatha ukwakhiwa kusukela kumodeli yedatha yokuqala kuze kufike ekuthunyelweni, noma ngibhekane nengxenye eyodwa efana ne-API, ukubuyekezwa kokufinyeleleka, inkinga yokusebenza kahle, noma ukubuyekezwa kokuqinisa ukuphepha.",
     "portfolio_button": "Iphothifoliyo Yami",
     "contact_button": "Thinta mina",
     "about_button": "Mayelana nami",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Iwebhusayithi ephelele",
         "available_here": "Isebenza lapha",
-        "minecraft_mod": "I-mod ye-Minecraft"
+        "minecraft_mod": "I-mod ye-Minecraft",
+        "client_website": "Iwebhusayithi yeklayenti"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Ukuhlolwa kwezilimi",
         "automation": "Amathuluzi okuzenzakalela nedatha",
         "experience": "Okuhlangenwe nakho kobuchwepheshe nemfundo",
-        "markets": "Imakethe nezinhlelo zokuhwebana"
+        "markets": "Imakethe nezinhlelo zokuhwebana",
+        "official_websites": "Amawebhusayithi asemthethweni akhiwe"
       },
       "browser_native": "Okungokwebrawuza / ngaphandle kweseva",
       "no_results": "Azikho amaphrojekthi ahambisanayo",
@@ -177,7 +192,16 @@
           "lens": "Ifayela elilodwa le-en_us.json lihambisa zonke izilimi. Ukushintsha umugqa wesiNgisi akufanele kusho ukuhlela amafayela angu-100 ngesandla."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Njengamanje",
+      "role": "Usonjiniyela Wezinhlelo Zekhompyutha Ophakeme kwa-Design Interactive",
+      "focus": "Izinhlelo zewebhu ze-full-stack namathuluzi angaphakathi",
+      "based": "Orlando, FL",
+      "focus_label": "Ukugxila",
+      "based_label": "Isekelwe e"
+    },
+    "business_link": "Udinga iwebhusayithi noma ukulungiswa kokufinyeleleka? Patty G Technologies"
   },
   "about": {
     "title": "Mayelana nami",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Injini yokufanisa incwadi yama-oda anomkhawulo enqumayo, edlalekayo futhi. Injini yi-Ruby emsulwa engenawo i-Rails kuyo; i-Rails 8 iyisebenza phezu kwefayela elilodwa le-SQLite. Yonke imiyalo ifakwa ku-write-ahead log ngaphambi kokuba injini iyibone, ngakho noma yisiphi isimo sangaphambilini sencwadi sitholakala ngokugoqa okukodwa, futhi ukudlala kabusha kuqinisekiswa ngokumelene nezimpawu zeminwe eziqoshwe ngenkathi imakethe isebenza. Izimiso eziyishumi nane zisebenza ngemva komyalo ngamunye kusethi ye-fuzz enembewu, ehlanganisa ukubaluleka kwentengo nesikhathi, i-GTC/IOC/FOK, izichibiyelo ezigcina noma ezilahla indawo yomugqa, kanye nokuvimbela ukuhweba ngokwakho. Isiphequluli sithola i-ladder ye-10 Hz nge-Action Cable; imiyalo inyuka nge-HTTP.",
         "title": "Injini yokufanisa i-PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Iwebhusayithi esemthethweni ye-Shelly Pearl Studio, isitolo sezipho nezimpawu ezenziwe ngezandla e-Simpsonville, South Carolina. Yakhiwe nge-Vue 3, TypeScript, ne-Vite; yethula ikhathalogi yesitolo, ixhumanisa amadizayini ne-Etsy, iqoqa izicelo zama-oda enziwe ngokwezifiso ngefomu lewebhu, futhi ithumela amakhasi aqoshiwe kusengaphambili anemininingwane ehlanzekile yosesho nokwabelana."
       }
-    }
+    },
+    "sort_label": "Hlunga amaphrojekthi",
+    "view_group": "Ukubuka kwephrojekthi",
+    "grid_view": "Ukubuka kwegridi",
+    "list_view": "Ukubuka kohlu",
+    "project_count_one": "iphrojekthi",
+    "project_count_other": "amaphrojekthi"
   },
   "tiger_programming_language": {
     "title": "I-Tiger Programming Language"
@@ -422,7 +456,46 @@
     "title": "Thinta mina",
     "header": "Ulwazi lokuxhumana",
     "email": "contact@pattygcoding.com",
-    "description": "Ngiphendula i-imeyili nemilayezo ye-LinkedIn. Uma unenombolo yami, ngizokushayela; ngincamela ukungayifaki lapha."
+    "description": "Ngiphendula i-imeyili nemilayezo ye-LinkedIn. Uma unenombolo yami, ngizokushayela; ngincamela ukungayifaki lapha.",
+    "social_aria": "Izixhumanisi zokuxhumana zomphakathi",
+    "eyebrow": "Ukuxhumana",
+    "statement": "Unephrojekthi, ukubuyekezwa, noma ibhagi enzima? Thumela inothi elichaza lokho okusebenzayo futhi ngizokuphendula.",
+    "email_label": "I-imeyili",
+    "copy_email": "Kopisha i-imeyili",
+    "copy_hint": "Kuvula iklayenti lakho le-imeyili nekheli seligcwalisiwe.",
+    "based_in_label": "Isekelwe e",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Indlela yokusebenza",
+    "working_style_value": "Kude noma endaweni",
+    "reply_channel_label": "Indlela yokuphendula",
+    "reply_channel_value": "I-imeyili noma i-LinkedIn",
+    "form": {
+      "title": "Thumela umbuzo",
+      "text": "Ngitshele ukuthi wakha ini, yini edinga ukulungiswa, noma yini ofuna ukuthi ihlolwe. Ngizophendula nge-imeyili.",
+      "name_label": "Igama",
+      "email_label": "I-imeyili",
+      "message_label": "Usebenza ini?",
+      "message_hint": "Faka iphrojekthi, inkinga, kanye nanoma yisiphi isikhathi sokugcina esibalulekile.",
+      "required": "Kudingekile",
+      "captcha_label": "Ukuqinisekisa",
+      "submit": "Thumela umbuzo",
+      "submitting": "Kuthunyelwa umbuzo...",
+      "success_title": "Umbuzo uthunyelwe",
+      "success_text": "Inothi lakho likhona ebhokisini lami le-imeyili. Ngizophendula nge-imeyili.",
+      "send_another": "Thumela omunye umbuzo",
+      "privacy_note": "Inothi lakho lithunyelwa nge-Web3Forms ngokuqinisekiswa kwe-hCaptcha ku-imeyili yami futhi lisetshenziselwa kuphela ukuphendula umbuzo wakho.",
+      "privacy_link": "Inqubomgomo yobumfihlo",
+      "error_name": "Faka igama lakho.",
+      "error_email_required": "Faka ikheli lakho le-imeyili.",
+      "error_email_invalid": "Faka ikheli le-imeyili elivumelekile.",
+      "error_message": "Engeza umlayezo omfushane.",
+      "error_captcha": "Qedela ukuhlolwa kokuqinisekisa.",
+      "error_generic": "Umbuzo awukwazanga ukuthunyelwa. Zama futhi, noma ungithumele i-imeyili ngqo.",
+      "error_timeout": "Isicelo siphelelwe yisikhathi. Hlola uxhumano lwakho bese uzama futhi.",
+      "captcha_fallback": "Uma ukuhlolwa kokuqinisekisa kungavuleki, thumela i-imeyili"
+    },
+    "footer_aria": "Amakhasi esizinda",
+    "footer_tagline": "Unjiniyela Omkhulu We-Full-Stack · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "I-YAML engavumelekile",
     "empty_input": "Faka i-JSON, YAML, XML, HTML, TOML, CSV noma i-TSV ukuhlola.",
     "too_large": "Okokufaka kukhulu kakhulu (ubukhulu obungu-1MB buvunyelwe).",
-    "fixed_yaml_spacing": "I-YAML ibinesikhala/i-indent engavumelekile kodwa ilungiswe ngokuzenzakalela futhi yafomethwa.",
+    "fixed_yaml_spacing": "I-YAML yayinesikhala/ukuhlehliswa okungavumelekile kodwa ilungiswe ngokuzenzakalela futhi yahlelwa.",
     "loading": "Kulayishwa i-Auto-Linter...",
     "waiting_for_input": "Ilinde okokufaka...",
     "load_failed": "Ayikwazanga ukulayisha i-Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Okukhiphayo:",
     "stop": "Misa",
     "program_input": "Okokufaka kohlelo",
-    "legacy_repo": "Bona ukusetshenziswa okuqala kwe-Go"
+    "legacy_repo": "Bona ukusetshenziswa okuqala kwe-Go",
+    "example_files": "Amafayela ezibonelo",
+    "chart_aria": "I-Tiger uma iqhathaniswa ne-CPython: yonke ingxenye yephrothokholi eqinisekisiwe isezingeni le-CPython noma ingaphezulu layo",
+    "eyebrow": "PG / Izilimi / Tiger",
+    "tagline": "Ulimi olwenziwe ngokwezifiso olunesihumushi se-Rust, oluhunyushelwe ku-WebAssembly ukuze izinhlelo zisebenze khona lapha kusiphequluli.",
+    "proof_interpreter": "Isihumushi se-Rust",
+    "proof_engines": "I-Bytecode + ukuhamba kwesihlahla",
+    "proof_corpus": "Iqoqo lezinhlelo ezingu-44",
+    "source_link": "Buka umthombo ku-GitHub",
+    "samples_included": "amasampuli afakiwe",
+    "preview_note": "Zama {{sample}} nezinye ezingu-{{count}} endaweni yokulinga",
+    "playground_label": "Indawo yokulinga",
+    "playground_title": "Yisebenzise kusiphequluli",
+    "benchmark_label": "Izilinganiso",
+    "benchmark_title": "Kuyalingana noma kuyaphambili kwe-CPython.",
+    "benchmark_copy": "Izigaba eziyisishiyagalombili eziqinisekisiwe zomsebenzi owodwa ogxilile wangaphakathi kwenqubo. Isikhathi sokusebenza se-CPython phezu kwesikhathi sokusebenza sodwa se-Tiger, ngokususwa kokuhlanganiswa kohlelo ngalunye kuzinhlangothi zombili."
   },
   "tab": {
     "title": "UPatrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopisha",
-    "copied": "Kukopishiwe!"
+    "copied": "Kukopishiwe!",
+    "label": "Kopisha kubhodi lokunamathisela",
+    "copied_status": "Kukopishwe kubhodi lokunamathisela.",
+    "error_status": "Akukwazi ukukopisha. Khetha umbhalo bese uwukopisha mathupha."
   },
   "social_media": {
     "github": "I-GitHub",
     "linkedin": "I-LinkedIn",
     "youtube": "I-YouTube",
-    "text_strip": "Ngilandele"
+    "text_strip": "Ngilandele",
+    "aria_label": "Izixhumanisi zezinkundla zokuxhumana"
   },
   "languages": {
     "title": "Umhumushi wephothifoliyo",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Sondeza",
         "zoom_out": "Hlehlisa",
-        "reset": "Setha kabusha Ukubuka"
+        "reset": "Setha kabusha Ukubuka",
+        "rotate_left": "Phendula iglobhu kwesokunxele",
+        "rotate_right": "Phendula iglobhu kwesokudla"
       },
       "country_names": {
         "show": "Bonisa amagama amazwe",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Akukho ukwesekwa kolimi"
-    }
+    },
+    "search_placeholder": "Sesha izilimi...",
+    "options_label": "Izilimi",
+    "choose": "Khetha ulimi",
+    "search_label": "Sesha izilimi",
+    "available_count": "Kutholakala {count}"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Buka ikhodi yomthombo ku-GitHub"
+  },
+  "legal": {
+    "eyebrow": "Ezomthetho",
+    "updated_label": "Kugcine ukubuyekezwa",
+    "version_label": "Inguqulo",
+    "nav_label": "Ezomthetho",
+    "questions": "Unemibuzo? Thumela i-imeyili",
+    "privacy": {
+      "link": "Inqubomgomo yobumfihlo",
+      "title": "Inqubomgomo yobumfihlo",
+      "description": "Indlela i-pattygcoding.com ephethe ngayo ulwazi lapho uphequlula iwebhusayithi noma uthumela umbuzo.",
+      "updated": "Disemba 24, 2026",
+      "intro": "Le nqubomgomo isebenza ku-pattygcoding.com kanye namakhasi engiwasebenzisayo ngaphansi kwayo. Ichaza engikutholayo, ukuthi kungani ngikuthola, kanye nezinketho onazo. Ayibandakanyi amasayithi ezinye izinhlangano engixhuma kuwo.",
+      "sections": [
+        {
+          "heading": "Ulwazi engilutholayo",
+          "paragraphs": [
+            "Lapho uthumela ifomu lokuxhumana, ngithola igama, ikheli le-imeyili, nomlayezo owunikezayo, kanye nanoma yimiphi imininingwane oyifakayo. Ifomu lithunyelwa nge-Web3Forms futhi liqinisekiswa nge-hCaptcha.",
+            "Umhlinzeki wokusingatha kanye nezinsizakalo zamafomu bacubungula idatha yezobuchwepheshe efana nekheli le-IP, uhlobo lwesiphequluli, nezikhathi zokufika ukuze bathumele isayithi, bavimbe ukusetshenziswa kabi, futhi bavikele ifomu. Angisebenzisi izilandeleli zokukhangisa futhi angithengisi ulwazi lomuntu siqu.",
+            "Isayithi ligcina izintandokazi zakho zetimu nolimi kusiphequluli sakho. Lezi zilungiselelo zihlala kudivayisi yakho."
+          ]
+        },
+        {
+          "heading": "Indlela engisebenzisa ngayo ulwazi",
+          "items": [
+            "Ukuphendula umbuzo wakho nokuxoxa ngephrojekthi engase ibe khona.",
+            "Ukulungisa ama-quote, izivumelwano, nama-invoyisi lapho sisebenza ndawonye.",
+            "Ukugcina amarekhodi adingekayo kwezokubalwa kwezimali, intela, nezibopho zomthetho.",
+            "Ukuvikela isayithi namafomu ku-spam, ukusetshenziswa kabi, nezigameko zokuphepha."
+          ]
+        },
+        {
+          "heading": "Abahlinzeki bezinsizakalo",
+          "paragraphs": [
+            "I-Web3Forms icubungula izinto ezithunyelwe kufomu lokuxhumana futhi izidlulisele ku-imeyili yami. Inqubomgomo yayo yobumfihlo itholakala ku-https://web3forms.com/privacy.",
+            "I-hCaptcha inikeza ukuhlolwa kokuqinisekisa kufomu lokuxhumana. Inqubomgomo yayo yobumfihlo itholakala ku-https://www.hcaptcha.com/privacy.",
+            "I-GitHub Pages isingatha isayithi futhi ingagcina amarekhodi ajwayelekile eseva. Isitatimende sobumfihlo se-GitHub sitholakala ku-https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Labo bahlinzeki bangacubungula idatha e-United States noma kwamanye amazwe lapho besebenza khona."
+          ]
+        },
+        {
+          "heading": "Ukugcinwa",
+          "paragraphs": [
+            "Ngigcina imilayezo yemibuzo namarekhodi ephrojekthi isikhathi esidingekayo ukuze ngiphendule, ngiqedele umsebenzi, futhi ngihlangabezane nezimfuneko zomthetho noma zokubalwa kwezimali. I-Web3Forms ne-hCaptcha zigcina idatha ngaphansi kwezinqubomgomo zazo."
+          ]
+        },
+        {
+          "heading": "Izinketho zakho namalungelo akho",
+          "paragraphs": [
+            "Ungangicela ukuba ngifinyelele, ngilungise, noma ngisule ulwazi lomuntu siqu oluthumele ngale fomu yokuxhumana. Kuye ngokuthi uhlala kuphi, ungaba namanye amalungelo ngaphansi komthetho wokuvikela ubumfihlo osebenzayo. Thumela i-imeyili kimi futhi ngizophendula ngokudingwa umthetho. Uma use-European Economic Area noma e-United Kingdom, futhi unelungelo lokukhalaza kugunyaziwe wendawo wokuvikela idatha."
+          ]
+        },
+        {
+          "heading": "Ukuphepha",
+          "paragraphs": [
+            "Ngisebenzisa izinyathelo ezifanele zobuchwepheshe nezokuphatha ukuvikela ulwazi, kodwa ayikho indlela yokudlulisa noma yokugcina ephephile ngokuphelele. Ungathumeli amaphasiwedi, izinombolo zikahulumeni zokuhlonza, noma izinombolo ze-akhawunti yezezimali ngale fomu yokuxhumana."
+          ]
+        },
+        {
+          "heading": "Izingane",
+          "paragraphs": [
+            "Le sayithi yenzelwe abantu abadala futhi ayiqondiswe ezinganeni ezineminyaka engaphansi kwe-13. Angiqoqi ngamabomu ulwazi lomuntu siqu ezinganeni."
+          ]
+        },
+        {
+          "heading": "Izinguquko kule nqubomgomo",
+          "paragraphs": [
+            "Ngingabuyekeza le nqubomgomo lapho kushintsha isayithi, izinsizakalo zefomu, noma izimfuno zomthetho. Usuku olubuyekeziwe nenguqulo ephezulu kukhombisa ukuthi yashintsha nini."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Imigomo Yesevisi",
+      "title": "Imigomo Yesevisi",
+      "description": "Imithetho yokusebenzisa pattygcoding.com kanye nesisekelo somsebenzi wephrojekthi.",
+      "updated": "Disemba 24, 2026",
+      "intro": "Le migomo isebenza kusayithi pattygcoding.com. Ngokusebenzisa le sayithi, uyavuma kule migomo. Uma ungavumi, ungayisebenzisi le sayithi.",
+      "sections": [
+        {
+          "heading": "Okuqukethwe kwesayithi",
+          "paragraphs": [
+            "Le sayithi yethula umsebenzi wami, izinsizakalo, kanye nemibhalo yezobuchwepheshe ukwenzela ulwazi olujwayelekile. Izincazelo zamaphrojekthi, izifundo zamacala, kanye nezibonelo akusona isithembiso esibophezelayo, isilinganiso senani, noma isethembiso somphumela othile. Amagama ezinhlangano zangaphandle, amalogo, kanye namasayithi axhunyiwe angabanikazi bawo."
+          ]
+        },
+        {
+          "heading": "Ukusebenzisana kwamaphrojekthi",
+          "paragraphs": [
+            "Umsebenzi weklayenti ulawulwa isiphakamiso esibhaliwe noma isivumelwano esichaza ububanzi, okuzothunyelwa, uhlelo lwesikhathi, izindleko, imigomo yokukhokha, izibuyekezo, kanye nobunikazi. Uma isiphakamiso siphikisana nale migomo, isiphakamiso yisona esilawulayo kuleyo phrojekthi. Umsebenzi awuqali kuze kube yilapho ububanzi kanye nediphozithi noma inkokhelo yokuqala kuqinisekisiwe."
+          ]
+        },
+        {
+          "heading": "Izibopho zeklayenti",
+          "paragraphs": [
+            "Uyavuma ukuhlinzeka ngolwazi olunembile, impendulo ngesikhathi, ukufinyelela kuma-akhawunti noma okuqukethwe okudingekayo emsebenzini, kanye nomuntu wokuxhumana ongagunyaza izinqumo. Ukubambezeleka kwempendulo noma kokufinyelela kungashintsha uhlelo lwesikhathi."
+          ]
+        },
+        {
+          "heading": "Izindleko nezinguquko",
+          "paragraphs": [
+            "Izindleko, izigaba zokukhokha, kanye nazo zonke izindleko eziphindayo zishiwo esiphakamisweni. Umsebenzi ongaphandle kobubanzi obuvunyelwe udinga i-oda loshintsho elibhaliwe noma isilinganiso esisha ngaphambi kokuqala. Izindleko zezinkampani zangaphandle ezifana ne-hosting, amagama wesizindalwazi, amalayisense, noma izinsizakalo ezikhokhelwayo zikhokhiswa ngokwehlukile ngaphandle uma isiphakamiso sisho okunye."
+          ]
+        },
+        {
+          "heading": "Impahla yobuhlakani",
+          "paragraphs": [
+            "Ngemva kokukhokha okuphelele, uthola amalungelo emikhiqizo yokugcina eshiwo esiphakamisweni. Ngigcina ubunikazi bamathuluzi ami ayekhona ngaphambili, imitapo yekhodi, nezindlela, futhi ngingasebenzisa kabusha ulwazi olujwayelekile namasu angewona ayimfihlo. Ngaphandle uma sivumelana okunye ngokubhaliwe, ngingakhombisa umsebenzi oqediwe kuphothifoliyo yami futhi ngixhume kusayithi lomphakathi. Izingxenye ze-open-source nezinkampani zangaphandle zihlala ngaphansi kwamalayisense azo."
+          ]
+        },
+        {
+          "heading": "Ukugcinwa kwemfihlo",
+          "paragraphs": [
+            "Ngiphatha ulwazi lwebhizinisi olungesilo olomphakathi osabelana ngalo njengoluyimfihlo futhi ngilusebenzisa kuphela kule phrojekthi. Lokhu akubandakanyi ulwazi olusemphakathini, oluthuthukiswe ngokuzimela, noma okudingeka ukuthi ludalulwe ngumthetho."
+          ]
+        },
+        {
+          "heading": "Ukutholakala kwesayithi nokusetshenziswa okwamukelekayo",
+          "paragraphs": [
+            "Ngihlose ukugcina isayithi litholakala futhi linembile, kodwa angiqinisekisi ukufinyelela okungaphazamiseki noma ukuthi wonke amakhasi awanazo iziphambeko. Ungazami ukuphula, ukulayisha ngokweqile, ukukhipha idatha ngobuningi, noma ukusebenzisa kabi isayithi noma amafomu alo."
+          ]
+        },
+        {
+          "heading": "Isitatimende sokuzikhulula",
+          "paragraphs": [
+            "Isayithi linikezwa njengoba linjalo futhi njengoba litholakala, ngaphandle kweziqinisekiso zanoma yiluphi uhlobo ngokugcwele okuvunyelwe umthetho. Amanye amaphrojekthi ayizivivinyo noma ama-prototype; awazona izinsizakalo zokukhiqiza."
+          ]
+        },
+        {
+          "heading": "Umkhawulo womthwalo wemfanelo",
+          "paragraphs": [
+            "Ngokugcwele okuvunyelwe umthetho, angibophezelekile ngomonakalo ongaqondile, wengozi, okhethekile, olandelayo, noma wokujezisa, noma ngenzuzo elahlekile, idatha, noma amathuba ebhizinisi avela ekusetshenzisweni kwesayithi. Emsebenzini wephrojekthi okhokhelwayo, imikhawulo esiphakamisweni esisayiniwe iyasebenza. Akukho okukule migomo okukhawulela umthwalo wemfanelo ongakwazi ukukhawulwa ngaphansi komthetho osebenzayo."
+          ]
+        },
+        {
+          "heading": "Umthetho obusayo",
+          "paragraphs": [
+            "Le migomo ilawulwa yimithetho yeSifundazwe saseFlorida, e-United States, ngaphandle kokubheka imithetho yokungqubuzana komthetho. Noma yikuphi ukungaboni ngaso linye kuzosingathwa ezinkantolo zesifundazwe noma zikahulumeni ezitholakala e-Orange County, Florida, ngaphandle uma umthetho osebenzayo udinga okunye."
+          ]
+        },
+        {
+          "heading": "Izinguquko kule migomo",
+          "paragraphs": [
+            "Ngingashintsha le migomo lapho izinsizakalo zami noma isayithi lishintsha. Usuku olubuyekeziwe kanye nenguqulo ephezulu kukhombisa ukuthi kushintshe nini. Ukuqhubeka nokusebenzisa isayithi ngemva kokubuyekezwa kusho ukuthi wamukela imigomo ebuyekeziwe."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Ukufinyeleleka",
+      "title": "Isitatimende Sokufinyeleleka",
+      "description": "Indlela i-pattygcoding.com esebenzela i-WCAG 2.2 AA nendlela yokubika isithiyo sokufinyeleleka.",
+      "updated": "Disemba 24, 2026",
+      "intro": "Ngifuna le sayithi isetshenziswe abantu abaningi ngangokunokwenzeka, kuhlanganise nabasebenzisa ikhibhodi, abafundi besikrini, abakhulisa isikrini, nabasebenzisa ukunyakaza okuncishisiwe. Umkhombandlela wami yi-WCAG 2.2 Level AA. Lesi sitatimende sichaza lokho okukhona, imikhawulo eyaziwayo, nendlela yokubika inkinga.",
+      "sections": [
+        {
+          "heading": "Isimo sokuhambisana",
+          "paragraphs": [
+            "Ngibuyekeza isayithi ngokuqhathanisa ne-WCAG 2.2 Level AA futhi ngilungisa izinkinga njengoba ngizithola. Ukuhlolwa okuphelele okuzimele akukakenziwa, ngakho-ke angikamemezeli ukuhambisana okuphelele okwamanje."
+          ]
+        },
+        {
+          "heading": "Lokho okukhona",
+          "items": [
+            "Izihloko ezinesemantiki, izimpawu zendawo, nezilawuli ezinelebula kuwo wonke amakhasi.",
+            "Isixhumanisi sokweqa, ukugxila kwekhibhodi okubonakalayo, amamenyu asebenza ngekhibhodi, amamephu, ne-Engineering Atlas.",
+            "Isishintshi setimu, isilawuli sokumisa ukunyakaza, nokusekelwa kokunyakaza okuncishisiwe kwezizinda ezinyakazayo nezigcawu ze-3D.",
+            "Izindlela zokubhala ezihlukile kanye nokubuka kuhlu kwe-atlas esebenzisanayo nemephu yolimi.",
+            "Amalebula amafomu, amaphutha angaphakathi kwifomu, ukuphathwa kokugxila kwekhibhodi, nendlela eqondile ye-imeyili esikhundleni sokuhlola ukuqinisekisa.",
+            "Izakhwo ezisabelayo ezisebenza ngokukhulisa isiphequluli nezilinganiso zesikrini seselula."
+          ]
+        },
+        {
+          "heading": "Imikhawulo eyaziwayo",
+          "paragraphs": [
+            "I-Engineering Atlas ne-Language Globe yizici ezibonakalayo ezisebenzisanayo. Zinikeza ukubuka kuhlu noma izindlela zokubhala ezihlukile kanye nezilawuli zekhibhodi, kodwa okunye ukusebenzisana kwe-3D nemephu kusengaba nzima kwabanye abasebenzisi.",
+            "Amanye amademo amaphrojekthi amadala nezivivinyo kungenzeka angahlangabezani nazo zonke izindinganiso. Ngilungisa izinkinga ezibikiwe ngokushesha ngangokunokwenzeka.",
+            "Ifomu lemibuzo lisebenzisa i-hCaptcha, insizakalo yokuqinisekisa yomuntu wesithathu. Uma ukuhlola kungakwazi ukulayisha noma ungakwazi ukukuqedela, thumela i-imeyili ku-contact@pattygcoding.com ukuze ungithole ngolunye uhlobo.",
+            "Le nqubomgomo namanye amakhasi ezomthetho ayatholakala ngesiNgisi. Uma udinga lesi sitatimende ngolunye ulimi noma ngefomethi ethile, thumela i-imeyili kimi."
+          ]
+        },
+        {
+          "heading": "Ukuhlola",
+          "paragraphs": [
+            "Ngihlola isayithi ngokuskena okuzenzakalelayo kwe-axe emakhasini nasezindikimbeni, kanye nokuhlola okwenziwa ngesandla kwekhibhodi, ukunyakaza okuncishisiwe, i-zoom, iselula, nesifundi sesikrini. Imiphumela iqondisa izilungiso, kodwa ukuhlola okuzenzakalelayo akubambi zonke izithiyo."
+          ]
+        },
+        {
+          "heading": "Ukuphawula",
+          "paragraphs": [
+            "Thumela i-imeyili ku-contact@pattygcoding.com ubandakanye ikhasi, lokho obuzama ukukwenza, nobuchwepheshe bosizo noma isiphequluli osisebenzisile. Ngihlose ukuphendula phakathi nezinsuku ezinhlanu zokusebenza futhi ngizonikeza enye indlela efinyelelekayo kunoma yimuphi umsebenzi isayithi esivimbelayo."
+          ]
+        },
+        {
+          "heading": "Izinguquko kulesi sitatimende",
+          "paragraphs": [
+            "Ngibuyekeza lesi sitatimende lapho ngishintsha isayithi noma ngiphothula ukubuyekezwa okusha. Usuku olubuyekeziwe nenguqulo engenhla kukhombisa ukuthi sashintsha nini."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Yeqa uye kokuqukethwe okuyinhloko",
+    "loading_page": "Ikhasi liyalayisha...",
+    "redirecting": "Kuqondiswa kabusha ku"
+  },
+  "error": {
+    "title": "Kukhona okungahambanga kahle",
+    "message": "Ikhasi alikwazanga ukulayishwa. Zama futhi, noma usebenzise imenyu yokuzulazula ukuvula elinye ikhasi."
+  },
+  "experience": {
+    "title": "Isipiliyoni",
+    "description": "Isipiliyoni sokusebenza nezitifiketi zika-Patrick Goodwin, unjiniyela omkhulu we-full-stack.",
+    "statement": "Iminyaka eyisithupha yobunjiniyela be-full-stack kumikhiqizo ye-SaaS, izinkundla zomshuwalense, amathuluzi emfundo, nemiphakathi eku-inthanethi. Umugqa wesikhathi neziqu ezingezansi kuhlanganisa izindima nezitifiketi ezisemva kwalo msebenzi."
+  },
+  "services": {
+    "title": "Izinsizakalo",
+    "description": "Izinsizakalo zokuthuthukisa izinhlelo zokusebenza, ukufinyeleleka, i-SEO, ukuvikeleka, ukusebenza kahle, nokunakekela ezivela ku-Patrick Goodwin.",
+    "statement": "Ngakha izinhlelo zokusebenza zewebhu futhi ngisiza amaqembu ukulungisa lawo asevele ewasebenzisa. Lokho kuhlanganisa ukufinyeleleka, i-SEO, ukuvikeleka, ukusebenza kahle, nomsebenzi ongakhangi kodwa ogcina umkhiqizo uthembekile.",
+    "closing": "Unephrojekthi, ukuhlolwa, noma ibhagi enzima? Ngitshele ukuthi usebenza kuni.",
+    "groups": [
+      {
+        "title": "Yakha",
+        "entries": [
+          {
+            "title": "Ukuthuthukiswa kwezinhlelo zokusebenza ze-full-stack",
+            "text": "Ama-web app amasha, amathuluzi angaphakathi, nemikhiqizo ye-SaaS kusukela kumodeli yedatha yokuqala kuya kusixhumi esisetshenzisiwe. React, Angular, TypeScript, .NET, Node.js, Go, ne-Python, zikhethwe ukuze zifanele umsebenzi."
+          },
+          {
+            "title": "Ubunjiniyela be-frontend",
+            "text": "Imisebenzi eyinkimbinkimbi, ama-dashboard, amafomu, nezikrini zokubika ku-React noma ku-Angular. Ngidizayina izimo ezingenalutho, zokulayisha, nezephutha kanye nendlela eyimpumelelo."
+          },
+          {
+            "title": "Amasevisi e-backend nama-API",
+            "text": "Ama-API e-REST nawokusakaza, imisebenzi yasemuva, ukuhlanganiswa, nokufakazela ubuqiniso. Ngichaza izivumelwano, ngibhala izivivinyo, futhi ngigcina imingcele icacile."
+          },
+          {
+            "title": "Izizindalwazi nokumodela idatha",
+            "text": "Ama-schema, ama-query, ukufuduka, nedatha yokubika ku-SQL Server, PostgreSQL, MySQL, naku-SQLite. Ngisebenza ngemikhawulo nezinkomba ngaphambi kokuba idatha ibe yinkinga."
+          },
+          {
+            "title": "Ukuthunyelwa nokuzenzakalela",
+            "text": "Amapayipi okwakha nokukhulula, amasevisi e-container, izivivinyo ze-CI, nokusingathwa ku-Azure, AWS, Docker, naku-GitHub Pages. Uma kusebenza masonto onke, ngiyakwenza kuzenzakalele."
+          },
+          {
+            "title": "I-AI nokuzenzakalela kwemisebenzi",
+            "text": "Abasizi bangaphakathi, imisebenzi yamadokhumenti, nemisebenzi ye-batch exhuma amamodeli olimi nedatha yakho. Ama-prompt, izindleko, imikhawulo yesilinganiso, nezindlela zokubuyela emuva zihlala zibonakala futhi zilinganiselwe."
+          }
+        ]
+      },
+      {
+        "title": "Thuthukisa",
+        "entries": [
+          {
+            "title": "Ukufinyeleleka nokuthobela i-WCAG",
+            "text": "Ukuhlola nokulungisa ikhodi ngokumelene ne-WCAG 2.2 AA. Izindlela zekhibhodi, ukulandelana kokugxila, amagama esifundi sesikrini, ukugqama, osayizi bethagethi, ukunyakaza okuncishisiwe, nesakhiwo sekhasi esingemuva kwazo. Uthola okutholakele ngolimi olulula kanye nezinguquko ezixazulula ngakunye."
+          },
+          {
+            "title": "I-SEO yezobuchwepheshe",
+            "text": "Ukukwazi ukukhangwa, imethadatha, ama-URL e-canonical, idatha ehlelekile, ama-sitemap, izixhumanisi zangaphakathi, nezihloko zamakhasi. Ngiphinde ngihlole ukusingathwa nemithetho yokubhala kabusha enquma lokho izinjini zokusesha ezingakufinyelela."
+          },
+          {
+            "title": "Ukubuyekezwa kwezokuphepha nokuqinisa",
+            "text": "Ukubuyekezwa kokufakazela ubuqiniso, ukugunyaza, ukuphathwa kokufakwayo, ubungozi bokuncika, ukugcinwa kwezimfihlo, nama-default angaphephile. Ngihlela okutholakele ngokuthi yini engasetshenziswa kabi kuqala futhi ngifake indlela yokulungisa ngakunye."
+          },
+          {
+            "title": "Ukusebenza kahle ne-Core Web Vitals",
+            "text": "Usayizi we-bundle, umsebenzi ovimbela ukubonisa, ukulayishwa kwezithombe namafonti, amaheda e-cache, nama-query ahamba kancane. Ngikala ngaphambi nangemuva ukuze ubone ushintsho ngezikhathi zangempela."
+          },
+          {
+            "title": "Ukuthuthukiswa kwesimanje kwezinto zakudala",
+            "text": "Ukufuduka kusuka kumaframework namaruntime amadala, ukuthuthukiswa kwamaframework, nokushintsha amascript akhubazekile ngamathuluzi iqembu lakho elingawagcina."
+          },
+          {
+            "title": "Ukuhlola nokuzenzakalela kwe-QA",
+            "text": "Isu lokuhlola, ukubuyekezwa kwekhodi, ukumboza kwe-unit ne-end-to-end nge-Vitest, Playwright, xUnit, namathuluzi asetshenziswa yisiteki sakho kakade. Inhloso iwukuba kube nesethi yokuhlola ebamba ukubuyela emuva ngaphambi kokukhishwa."
+          },
+          {
+            "title": "Ukuhlela kwezobuchwepheshe nokubuyekezwa kwekhodi",
+            "text": "Ukufundwa kwesibili kwesakhiwo, ukugeleza kwedatha, izinqumo zomhlinzeki, izilinganiso, noma uhlu lwemisebenzi olugcwele. Ngibuza imibuzo, ngichaza izindleko nezinzuzo, bese ngibhala uhlelo iqembu lakho elingalandela."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Izinsizakalo zokufinyeleleka",
+      "title": "Ukulungisa ukufinyeleleka",
+      "description": "Ukuhlolwa kwe-WCAG 2.2 AA kanye nokulungiswa kokufinyeleleka ezingeni lekhodi kumawebhusayithi ebhizinisi, okuvela ku-Patrick Goodwin.",
+      "intro": "Ngibuyekuza amawebhusayithi ngokumelene ne-WCAG 2.2 AA futhi ngilungise izinkinga ekhodini. Lokho kuhlanganisa ukufinyeleleka kwekhibhodi, amagama ezifundi zesikrini, ukulandelana kokugxila, ukugqama, osayizi bamaphuzu okugxila, amafomu, nesakhiwo sekhasi esingemuva kwalezi zinto. Lona umsebenzi wobuchwepheshe kusayithi sakho, akuseluleki sezomthetho.",
+      "engagements_heading": "Izinkontileka zomsebenzi",
+      "engagements_note": "Yonke inkontileka inikezwa intengo ngokubhaliwe ngemuva kokubuyekezwa okufushane. Izilinganiso ezijwayelekile:",
+      "engagements": [
+        {
+          "name": "Ukuhlolwa okusheshayo kokufinyeleleka nokulungiswa",
+          "price": "Kusuka ku-$450 kuya ku-$850",
+          "summary": "Ukubuyekezwa okuzenzakalelayo nokwenziwa ngesandla kwamathempulethi akho ayisisekelo, kanye nokulungiswa kwezithiyo ezibonakala kakhulu.",
+          "includes": [
+            "Ukuskena okuzenzakalelayo kanye nokubuyekezwa kwekhibhodi ngesandla",
+            "Ukulungiswa kokugqama, umbhalo we-alt, amalebula amafomu, nezicupho zekhibhodi",
+            "Isitatimende esifushane esingumbhalo wokuqala sokufinyeleleka kumakhasi asemkhakheni"
+          ]
+        },
+        {
+          "name": "Ukulungiswa okuphelele kwesayithi",
+          "price": "Kusuka ku-$1,200 kuya ku-$2,500",
+          "summary": "Izilungiso ezisezingeni lesifanekiso sesayithi esinamakhasi angu-5 kuya ku-20 ku-WordPress, Shopify, noma ku-React noma i-HTML stack yangokwezifiso.",
+          "includes": [
+            "Izilungiso zekhodi kuwo wonke amakhasi afakiwe",
+            "Ukuhlolwa kokuhamba kwekhibhodi nesifundi sesikrini emisebenzini ebalulekile njengokukhokha noma ukubhuka",
+            "Ilogi yezilungiso enosuku lwezinguquko ezenziwe"
+          ]
+        },
+        {
+          "name": "Ukuqapha kwanyanga zonke",
+          "price": "Kusuka ku-$99 kuya ku-$250 ngenyanga",
+          "summary": "Ukuskena kwe-regression ngemuva kwezibuyekezo ze-plugin, itimu, noma okuqukethwe, kanye nezilungiso ezincane nelogi eqhubekayo.",
+          "includes": [
+            "Ukuskena okuzenzakalelayo okuphindaphindayo",
+            "Izilungiso ezincane ezisemkhakheni okuvunyelwene ngawo",
+            "Isifinyezo sanyanga zonke sezinkinga ezintsha nezinguquko"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Engikwenzayo",
+          "paragraphs": [
+            "Ngisebenza kusukela kuskena nasekubuyekezweni okwenziwa ngesandla, bese ngilungisa izinkinga kumasifanekiso nasezingxenyeni ezibangela lezo zinkinga."
+          ],
+          "items": [
+            "Izindlela zekhibhodi, ukubonakala kokugxila, nokuhleleka kokugxila",
+            "Amagama, izindima, nezimo zezifundi zesikrini",
+            "Ukugqama kombala kuzo zombili izindikimba ezikhanyayo nezimnyama",
+            "Amalebula amafomu, imilayezo yamaphutha, nosayizi bethagethi",
+            "Izihloko zamakhasi, ama-landmark, nezimfanelo zolimi",
+            "Ukuhlolwa kokunyakaza, ukusondeza, nesakhiwo esiphendulayo"
+          ]
+        },
+        {
+          "heading": "Engingakwenzi",
+          "paragraphs": [
+            "Angiwathengisi ama-widget e-overlay yokufinyeleleka noma amaskripthi okuthobela imithetho okuzenzakalelayo. Ama-overlay ahlala phezu kwekhasi futhi awalungisi umaka ongaphansi, ngakho ubuchwepheshe bosizo busabhekana nezinkinga ezifanayo."
+          ]
+        },
+        {
+          "heading": "Kusebenza kanjani",
+          "steps": [
+            "Ukubuyekezwa okufushane kwamakhasi ambalwa ukuqinisekisa ububanzi nezinkinga eziyinhloko.",
+            "Isilinganiso esibhaliwe esihlanganisa amakhasi nezilungiso.",
+            "Izilungiso, ilogi yokulungisa enosuku, kanye nesifinyezo ngolimi olulula.",
+            "Ukuskena kwanyanga zonke okungakhethwa ngemuva kokuba umjikelezo wokuqala uqediwe."
+          ]
+        },
+        {
+          "heading": "Ububanzi nesaziso somthetho",
+          "paragraphs": [
+            "Ngihlinzeka ngokuhlolwa kobufinyeleleki kobuchwepheshe kanye nokulungiswa kwekhodi. Angilona ummeli futhi anginikezi izeluleko zomthetho, ukumelwa kwezomthetho, noma umbono mayelana nezibopho zakho ngaphansi kwe-ADA, i-Section 508, i-European Accessibility Act, noma omunye umthetho.",
+            "Angiqinisekisi ukuthi isayithi lizohlangabezana nayo yonke imibandela yempumelelo ye-WCAG 2.2, lidlule ithuluzi elithile lokuskena, noma ligweme isikhalazo sokufinyeleleka noma isimangalo somthetho. Amathuluzi azisebenzelayo nokuhlolwa ngesandla kuthola izinkinga ezihlukene, futhi akukho kubuyekezwa okuhlanganisa okuqukethwe noma ikhodi yomuntu wesithathu ngaphandle kobubanzi obuvunyelwene ngabo.",
+            "Izilungiso zisebenza kumakhasi, amathempulethi, nezingxenye ezisohlwini lwesilinganiso esibhaliwe. Ama-plugin omuntu wesithathu, ama-widget afakiwe, abahlinzeki bezinkokhelo, nokuqukethwe okwengezwe kamuva kungase kudinga umsebenzi ohlukile. Ngizokhombisa noma yini engiyitholayo ngaphandle kobubanzi.",
+            "Ukuqashwa kuholwa yisivumelwano sezinsizakalo esibhaliwe esihlukile. Ukusetshenziswa kwale webhusayithi kuhlanganiswa yi-Terms of Service ne-Privacy Policy."
+          ]
+        }
+      ],
+      "closing": "Uma ufuna umbono wesibili ngesayithi, ngitshele i-URL nokuthi yini okukhathazayo.",
+      "eyebrow": "Ukulungiswa kokufinyeleleka",
+      "disclaimer": "Umsebenzi wobuchwepheshe kusayithi lakho, hhayi izeluleko zomthetho.",
+      "cta_url": "Thumela i-URL yesayithi lakho",
+      "glance": "Kafushane",
+      "facts": [
+        {
+          "label": "Okuhlosiwe",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Ibanga elijwayelekile",
+          "value": "$450 kuya ku $2,500"
+        },
+        {
+          "label": "Kuphi",
+          "value": "Kude"
+        }
+      ],
+      "on_this_page": "Kuleli khasi",
+      "side_note": "Yonke imisebenzi yokubambisana inikwa intengo ebhaliwe ngemuva kokubuyekezwa okufushane."
+    }
+  },
+  "motion": {
+    "pause": "Misa ukunyakaza kwangemuva",
+    "play": "Qhubeka nokunyakaza kwangemuva"
   }
 }

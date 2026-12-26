@@ -37,7 +37,20 @@
     "scripting_library_description": "script za uendeshaji // lugha 6",
     "reclaim_4160_description": "mchezo wa chuo, uliorejeshwa / C++ na WASM",
     "turing_machines": "Mashine za Turing",
-    "scripting_library": "Maktaba ya script"
+    "scripting_library": "Maktaba ya script",
+    "main_navigation": "Urambazaji mkuu",
+    "destination_preview": "Onyesho la marudio",
+    "profession": "Mhandisi Mwandamizi wa Programu",
+    "experience": "Uzoefu",
+    "services": "Huduma",
+    "experience_description": "majukumu, ratiba, vyeti",
+    "services_description": "kile ninachoweza kujenga na kurekebisha kwa ajili yako",
+    "index_label": "Menyu",
+    "featured_group": "Zilizoangaziwa",
+    "directory_by_group": "Kwa kundi",
+    "lock_projects": "Funga mwonekano wa mradi",
+    "unlock_projects": "Fungua mwonekano wa mradi",
+    "open_page": "Fungua ukurasa"
   },
   "home": {
     "title": "Mhandisi Mwandamizi wa Rafu Kamili | Bidhaa na Mifumo",
@@ -48,8 +61,8 @@
       "fourth": "Mhandisi wa Programu ya Uzalishaji"
     },
     "footer": "Tumbu hili inapatikana katika lugha 100+.",
-    "descriptionA": "Mhandisi mkuu wa full-stack na miaka 6+ ya uzoefu katika kuandaa programu za web za uzalishaji na mifumo yaliyopatikana nyuma yake. Bahati nyangu ni kwenye React, Angular, .NET, Node.js, Java, C#, Go, na SQL: mipaka ya huduma, maelezo ya data, uthibitishaji wa umri na usimamizi wa uwezekano, na maagizo na majaribio ambayo hushughulikia kuwa na uwezo.",
-    "descriptionB": "Mfano mmoja ni SaaS ya takwanda ya ujenzi inayobadilisha data ya spreadsheet kuwa maelezo ya tayari kwa msanii. Sehemu ngumu ni kuweka mipangilio ya vigezo vya sawa, kuweka sheria za hisabati sahihi, na kuunda PDF ambayo mteja anaweza kutuma kwa mteja. Nianza kwenye mchakato unaobadilishwa na inayotokea wakati nambari ni sahihi.",
+    "descriptionA": "Mhandisi mkuu wa full-stack mwenye uzoefu wa 6+ miaka wa kujenga programu za wavuti za uzalishaji na mifumo inayowaunga mkono. Pia hutoa huduma za uhandisi kwa wateja: programu mpya, zana za ndani, ukaguzi wa msimbo, na maboresho katika ufikivu, SEO, usalama, utendaji, na usambazaji.",
+    "descriptionB": "Kazi za wateja zinajumuisha bidhaa mpya, zana za ndani, na mifumo iliyopo inayohitaji mapitio makini. Naweza kuchukua ujenzi kutoka kwa modeli ya kwanza ya data hadi usambazaji, au kushughulikia kipengele kimoja kama API, ukaguzi wa ufikivu, tatizo la utendaji, au hatua ya kuimarisha usalama.",
     "portfolio_button": "Kwingineko Yangu",
     "contact_button": "Wasiliana Nami",
     "about_button": "Kuhusu Mimi",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Tovuti kamili",
         "available_here": "Inafanya kazi hapa",
-        "minecraft_mod": "Mod ya Minecraft"
+        "minecraft_mod": "Mod ya Minecraft",
+        "client_website": "Tovuti ya mteja"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Majaribio ya lugha",
         "automation": "Zana za automatisering na data",
         "experience": "Uzoefu wa kitaaluma na kielimu",
-        "markets": "Masoko na mifumo ya biashara"
+        "markets": "Masoko na mifumo ya biashara",
+        "official_websites": "Tovuti rasmi zilizojengwa"
       },
       "browser_native": "Asili ya kivinjari / bila seva",
       "no_results": "Hakuna miradi inayolingana",
@@ -177,7 +192,16 @@
           "lens": "Faili moja ya en_us.json inayotumika kila eneo la lugha. Kubadilisha neno la Kiingereza haitahitaji kutengeneza faili 100 kwa mkono."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Kwa sasa",
+      "role": "Mhandisi Mwandamizi wa Programu katika Design Interactive",
+      "focus": "Programu za wavuti za full-stack na zana za ndani",
+      "based": "Orlando, FL",
+      "focus_label": "Mwelekeo",
+      "based_label": "Iko"
+    },
+    "business_link": "Unahitaji tovuti au marekebisho ya ufikivu? Patty G Technologies"
   },
   "about": {
     "title": "Kuhusu Mimi",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Engine ya matching ya limit-order-book inayopatikana na inaweza kuchemshwa. Engine ni Ruby pekee bila Rails; Rails 8 inaserve engine kwenye faili moja ya SQLite. Kila amri hupigwa kwenye write-ahead log kabla engine yonone, hivyo kila state ya book ni fold pekee, na replay huchanganywa kwenye fingerprints iliyopangwa wakati market ilikuwa live. Invariants kumi na nne hushindwa baada ya kila amri kwenye seeded fuzz suite, inakubali price-time priority, GTC/IOC/FOK, amends inayohifadhi au kuanguka queue position, na self-trade prevention. Browser hupata 10 Hz ladder kwenye Action Cable; amri hupanda kwenye HTTP.",
         "title": "Injini ya kuoanisha PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Tovuti rasmi ya Shelly Pearl Studio, duka la zawadi za mikono na alama huko Simpsonville, South Carolina. Imejengwa kwa Vue 3, TypeScript, na Vite, inawasilisha katalogi ya duka, inaunganisha miundo na Etsy, inakusanya maombi ya maagizo maalum kupitia fomu ya wavuti, na hutoa kurasa zilizotayarishwa awali na metadata safi kwa utafutaji na kushiriki."
       }
-    }
+    },
+    "sort_label": "Panga miradi",
+    "view_group": "Mwonekano wa mradi",
+    "grid_view": "Mwonekano wa gridi",
+    "list_view": "Mwonekano wa orodha",
+    "project_count_one": "mradi",
+    "project_count_other": "miradi"
   },
   "tiger_programming_language": {
     "title": "Lugha ya Kupanga Tiger"
@@ -422,7 +456,46 @@
     "title": "Wasiliana Nami",
     "header": "Maelezo ya Mawasiliano",
     "email": "contact@pattygcoding.com",
-    "description": "Najibu barua pepe na ujumbe wa LinkedIn. Ikiwa una nambari yangu, nitakupigia simba; ninapenda kusitengeneza hapa."
+    "description": "Najibu barua pepe na ujumbe wa LinkedIn. Ikiwa una nambari yangu, nitakupigia simba; ninapenda kusitengeneza hapa.",
+    "social_aria": "Viungo vya mawasiliano ya kijamii",
+    "eyebrow": "Wasiliana",
+    "statement": "Una mradi, hakiki, au hitilafu sugu? Tuma ujumbe na kile unachofanyia kazi na nitakujibu.",
+    "email_label": "Barua pepe",
+    "copy_email": "Nakili barua pepe",
+    "copy_hint": "Hufungua mteja wako wa barua pepe na anwani imejazwa.",
+    "based_in_label": "Iko",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Mtindo wa kufanya kazi",
+    "working_style_value": "Kwa mbali au kwenye eneo",
+    "reply_channel_label": "Njia ya kujibu",
+    "reply_channel_value": "Barua pepe au LinkedIn",
+    "form": {
+      "title": "Tuma swali",
+      "text": "Niambie unachojenga, kinachohitaji kurekebishwa, au unachotaka kukaguliwa. Nitakujibu kwa barua pepe.",
+      "name_label": "Jina",
+      "email_label": "Barua pepe",
+      "message_label": "Unafanya kazi gani?",
+      "message_hint": "Jumuisha mradi, tatizo, na tarehe yoyote ya mwisho muhimu.",
+      "required": "Inahitajika",
+      "captcha_label": "Uthibitishaji",
+      "submit": "Tuma swali",
+      "submitting": "Inatuma swali...",
+      "success_title": "Swali limetumwa",
+      "success_text": "Ujumbe wako umefika kwenye kikasha changu. Nitakujibu kwa barua pepe.",
+      "send_another": "Tuma swali lingine",
+      "privacy_note": "Ujumbe wako unatumwa kupitia Web3Forms kwa uthibitishaji wa hCaptcha hadi barua pepe yangu na hutumika tu kujibu swali lako.",
+      "privacy_link": "Sera ya Faragha",
+      "error_name": "Weka jina lako.",
+      "error_email_required": "Weka anwani yako ya barua pepe.",
+      "error_email_invalid": "Weka anwani halali ya barua pepe.",
+      "error_message": "Ongeza ujumbe mfupi.",
+      "error_captcha": "Kamilisha ukaguzi wa uthibitishaji.",
+      "error_generic": "Ombi halikuweza kutumwa. Jaribu tena, au nitumie barua pepe moja kwa moja.",
+      "error_timeout": "Ombi limeisha muda. Angalia muunganisho wako na ujaribu tena.",
+      "captcha_fallback": "Ikiwa ukaguzi wa uthibitishaji hautapakia, tuma barua pepe"
+    },
+    "footer_aria": "Kurasa za tovuti",
+    "footer_tagline": "Mhandisi Mkuu wa Full-Stack · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML si sahihi",
     "empty_input": "Weka JSON, YAML, XML, HTML, TOML, CSV au TSV kwa ukaguzi.",
     "too_large": "Ingizo ni kubwa mno (kiwango cha juu zaidi cha MB 1 kinaruhusiwa).",
-    "fixed_yaml_spacing": "YAML ilikuwa na nafasi/ujongezaji batili lakini imerekebishwa na kuumbizwa kiotomatiki.",
+    "fixed_yaml_spacing": "YAML ilikuwa na nafasi/uingizaji batili lakini imerekebishwa kiotomatiki na kupangwa.",
     "loading": "Inapakia Auto-Linter...",
     "waiting_for_input": "Inasubiri ingizo...",
     "load_failed": "Imeshindwa kupakia Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Pato:",
     "stop": "Acha",
     "program_input": "Ingizo la programu",
-    "legacy_repo": "Tazama utekelezaji wa zamani wa Go"
+    "legacy_repo": "Tazama utekelezaji wa zamani wa Go",
+    "example_files": "Faili za mfano",
+    "chart_aria": "Tiger dhidi ya CPython: kila sehemu ya itifaki iliyodaiwa iko sawa au mbele ya CPython",
+    "eyebrow": "PG / Lugha / Tiger",
+    "tagline": "Lugha maalum yenye kifasiri cha Rust, iliyokusanywa kuwa WebAssembly ili programu ziendeshwe hapa hapa kwenye kivinjari.",
+    "proof_interpreter": "Kifasiri cha Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Mkusanyiko wa programu 44",
+    "source_link": "Tazama msimbo chanzo kwenye GitHub",
+    "samples_included": "sampuli zimejumuishwa",
+    "preview_note": "Jaribu {{sample}} na {{count}} zaidi kwenye playground",
+    "playground_label": "Playground",
+    "playground_title": "Iendeshe kwenye kivinjari",
+    "benchmark_label": "Vipimo vya utendaji",
+    "benchmark_title": "Sawa na au mbele ya CPython.",
+    "benchmark_copy": "Sehemu nane zilizothibitishwa za mzigo mmoja maalum wa kazi ndani ya mchakato. Muda wa utekelezaji wa CPython ikilinganishwa na muda wa utekelezaji wa Tiger peke yake, huku muda wa kukusanya wa kila programu ukiondolewa pande zote mbili."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Nakili",
-    "copied": "Imenakiliwa!"
+    "copied": "Imenakiliwa!",
+    "label": "Nakili kwenye ubao wa kunakili",
+    "copied_status": "Imenakiliwa kwenye ubao wa kunakili.",
+    "error_status": "Imeshindwa kunakili. Chagua maandishi na uyanakili mwenyewe."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Nifuate"
+    "text_strip": "Nifuate",
+    "aria_label": "Viungo vya mitandao ya kijamii"
   },
   "languages": {
     "title": "Portfolio Translator",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Kuza",
         "zoom_out": "Zoom Out",
-        "reset": "Weka Mwonekano upya"
+        "reset": "Weka Mwonekano upya",
+        "rotate_left": "Zungusha globu kushoto",
+        "rotate_right": "Zungusha globu kulia"
       },
       "country_names": {
         "show": "Onyesha majina ya nchi",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Hakuna usaidizi wa lugha"
-    }
+    },
+    "search_placeholder": "Tafuta lugha...",
+    "options_label": "Lugha",
+    "choose": "Chagua lugha",
+    "search_label": "Tafuta lugha",
+    "available_count": "{count} zinapatikana"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Angalia msimbo wa chanzo kwenye GitHub"
+  },
+  "legal": {
+    "eyebrow": "Kisheria",
+    "updated_label": "Ilisasishwa mwisho",
+    "version_label": "Toleo",
+    "nav_label": "Kisheria",
+    "questions": "Maswali? Barua pepe",
+    "privacy": {
+      "link": "Sera ya Faragha",
+      "title": "Sera ya Faragha",
+      "description": "Jinsi pattygcoding.com inavyoshughulikia taarifa unapovinjari tovuti au kutuma ombi.",
+      "updated": "Desemba 24, 2026",
+      "intro": "Sera hii inatumika kwa pattygcoding.com na kurasa ninazoziendesha chini yake. Inaeleza ninachokusanya, kwa nini ninakikusanya, na chaguo ulizonazo. Haihusu tovuti za wahusika wengine ninazounganisha.",
+      "sections": [
+        {
+          "heading": "Taarifa ninazokusanya",
+          "paragraphs": [
+            "Unapowasilisha fomu ya mawasiliano, napokea jina, anwani ya barua pepe, na ujumbe unaotoa, pamoja na maelezo yoyote unayojumuisha. Fomu hiyo inatumwa kupitia Web3Forms na kuthibitishwa kwa hCaptcha.",
+            "Mtoa huduma wa uhosti na huduma za fomu huchakata data za kiufundi kama anwani ya IP, aina ya kivinjari, na alama za muda ili kuwasilisha tovuti, kuzuia matumizi mabaya, na kulinda fomu. Siendeshi vifuatiliaji vya matangazo wala kuuza taarifa binafsi.",
+            "Tovuti huhifadhi mapendeleo yako ya mada na lugha katika kivinjari chako. Mipangilio hiyo hubaki kwenye kifaa chako."
+          ]
+        },
+        {
+          "heading": "Jinsi ninavyotumia taarifa",
+          "items": [
+            "Kujibu ombi lako na kujadili mradi unaowezekana.",
+            "Kuandaa nukuu za bei, makubaliano, na ankara tunapofanya kazi pamoja.",
+            "Kutunza kumbukumbu zinazohitajika kwa uhasibu, kodi, na majukumu ya kisheria.",
+            "Kulinda tovuti na fomu dhidi ya barua taka, matumizi mabaya, na matukio ya usalama."
+          ]
+        },
+        {
+          "heading": "Watoa huduma",
+          "paragraphs": [
+            "Web3Forms huchakata mawasilisho ya fomu ya mawasiliano na kuyapeleka kwenye barua pepe yangu. Sera yake ya faragha iko katika https://web3forms.com/privacy.",
+            "hCaptcha hutoa ukaguzi wa uthibitishaji kwenye fomu ya mawasiliano. Sera yake ya faragha iko katika https://www.hcaptcha.com/privacy.",
+            "GitHub Pages huweka tovuti hii na inaweza kutunza kumbukumbu za kawaida za seva. Taarifa ya faragha ya GitHub iko katika https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Watoa huduma hawa wanaweza kuchakata data nchini Marekani au nchi nyingine wanazofanyia kazi."
+          ]
+        },
+        {
+          "heading": "Uhifadhi",
+          "paragraphs": [
+            "Ninatunza ujumbe wa maulizo na kumbukumbu za miradi kwa muda unaohitajika ili kujibu, kukamilisha kazi, na kutimiza mahitaji ya kisheria au ya uhasibu. Web3Forms na hCaptcha hutunza data chini ya sera zao wenyewe."
+          ]
+        },
+        {
+          "heading": "Chaguo na haki zako",
+          "paragraphs": [
+            "Unaweza kuniomba kufikia, kurekebisha, au kufuta taarifa binafsi ulizotuma kupitia fomu ya mawasiliano. Kulingana na mahali unapoishi, unaweza kuwa na haki za ziada chini ya sheria za faragha zinazotumika. Nitumie barua pepe na nitajibu kama inavyotakiwa na sheria. Ikiwa uko katika Eneo la Kiuchumi la Ulaya au Uingereza, pia una haki ya kulalamika kwa mamlaka yako ya ndani ya ulinzi wa data."
+          ]
+        },
+        {
+          "heading": "Usalama",
+          "paragraphs": [
+            "Natumia hatua za kiufundi na za shirika zinazofaa kulinda taarifa, lakini hakuna njia ya usambazaji au uhifadhi iliyo salama kabisa. Usitume nenosiri, namba za kitambulisho cha serikali, au namba za akaunti za kifedha kupitia fomu ya mawasiliano."
+          ]
+        },
+        {
+          "heading": "Watoto",
+          "paragraphs": [
+            "Tovuti hii imekusudiwa watu wazima na haielekezwi kwa watoto chini ya miaka 13. Sikusanyi kwa kujua taarifa binafsi kutoka kwa watoto."
+          ]
+        },
+        {
+          "heading": "Mabadiliko ya sera hii",
+          "paragraphs": [
+            "Ninaweza kusasisha sera hii wakati tovuti, huduma za fomu, au mahitaji ya kisheria yanapobadilika. Tarehe na toleo lililosasishwa juu linaonyesha lini ilibadilika."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Masharti ya Huduma",
+      "title": "Masharti ya Huduma",
+      "description": "Kanuni za kutumia pattygcoding.com na msingi wa kazi ya mradi.",
+      "updated": "Desemba 24, 2026",
+      "intro": "Masharti haya yanatumika kwa pattygcoding.com. Kwa kutumia tovuti, unakubali masharti haya. Ikiwa hukubali, usitumie tovuti.",
+      "sections": [
+        {
+          "heading": "Maudhui ya tovuti",
+          "paragraphs": [
+            "Tovuti inawasilisha kazi yangu, huduma, na maandishi ya kiufundi kwa taarifa ya jumla. Maelezo ya miradi, uchunguzi wa kesi, na mifano si ofa inayofunga, nukuu ya bei, au ahadi ya matokeo fulani. Majina ya wahusika wengine, nembo, na tovuti zilizounganishwa ni mali ya wamiliki wao."
+          ]
+        },
+        {
+          "heading": "Mikataba ya miradi",
+          "paragraphs": [
+            "Kazi ya mteja inasimamiwa na pendekezo au makubaliano ya maandishi yanayoeleza wigo, matokeo, ratiba, ada, masharti ya malipo, marekebisho, na umiliki. Ikiwa pendekezo linakinzana na masharti haya, pendekezo linasimamia mradi huo. Kazi haianzi hadi wigo na amana au malipo ya kwanza yathibitishwe."
+          ]
+        },
+        {
+          "heading": "Majukumu ya mteja",
+          "paragraphs": [
+            "Unakubali kutoa taarifa sahihi, maoni kwa wakati, ufikiaji wa akaunti au maudhui yanayohitajika kwa kazi, na mtu wa mawasiliano anayeweza kuidhinisha maamuzi. Ucheleweshaji wa maoni au ufikiaji unaweza kubadilisha ratiba."
+          ]
+        },
+        {
+          "heading": "Ada na mabadiliko",
+          "paragraphs": [
+            "Ada, hatua za malipo, na gharama zozote zinazojirudia zimeelezwa kwenye pendekezo. Kazi nje ya wigo uliokubaliwa inahitaji agizo la mabadiliko lililoandikwa au nukuu mpya kabla ya kuanza. Gharama za wahusika wengine kama vile hosting, vikoa, leseni, au huduma za kulipia hulipwa kando isipokuwa pendekezo liseme vinginevyo."
+          ]
+        },
+        {
+          "heading": "Mali miliki ya kiakili",
+          "paragraphs": [
+            "Baada ya malipo kamili, unapata haki za matokeo ya mwisho yaliyoelezwa kwenye pendekezo. Ninabaki na umiliki wa zana zangu zilizokuwepo awali, maktaba za msimbo, na mbinu, na ninaweza kutumia tena maarifa ya jumla na mbinu zisizo za siri. Isipokuwa tukubaliane vinginevyo kwa maandishi, ninaweza kuonyesha kazi iliyokamilika kwenye portfolio yangu na kuweka kiungo kwenye tovuti ya umma. Vipengele vya chanzo huria na vya wahusika wengine vinabaki chini ya leseni zao."
+          ]
+        },
+        {
+          "heading": "Usiri",
+          "paragraphs": [
+            "Ninatilia siri taarifa za biashara zisizo za umma unazoshiriki na kuzitumia kwa mradi tu. Hii haihusii taarifa ambazo ni za umma, zilizotengenezwa kwa kujitegemea, au zinazotakiwa kufichuliwa na sheria."
+          ]
+        },
+        {
+          "heading": "Upatikanaji wa tovuti na matumizi yanayokubalika",
+          "paragraphs": [
+            "Ninalenga kuweka tovuti ikipatikana na kuwa sahihi, lakini sihakikishii upatikanaji usiokatizwa au kwamba kila ukurasa hauna makosa. Usijaribu kuivunja, kuizidisha mzigo, kuchota data kwa wingi, au kutumia vibaya tovuti au fomu zake."
+          ]
+        },
+        {
+          "heading": "Kanusho",
+          "paragraphs": [
+            "Tovuti inatolewa kama ilivyo na kama inavyopatikana, bila dhamana ya aina yoyote kwa kiwango kamili kinachoruhusiwa na sheria. Baadhi ya miradi ni majaribio au mifano ya awali; si huduma za uzalishaji."
+          ]
+        },
+        {
+          "heading": "Ukomo wa dhima",
+          "paragraphs": [
+            "Kwa kiwango kamili kinachoruhusiwa na sheria, sihusiki na uharibifu usio wa moja kwa moja, wa bahati mbaya, maalum, unaotokana na matokeo, au wa adhabu, au kwa kupoteza faida, data, au fursa za biashara zinazotokana na matumizi ya tovuti. Kwa kazi za mradi zinazolipwa, vikomo vilivyo kwenye pendekezo lililosainiwa vinatumika. Hakuna kitu katika masharti haya kinachopunguza dhima ambayo haiwezi kupunguzwa chini ya sheria inayotumika."
+          ]
+        },
+        {
+          "heading": "Sheria inayotawala",
+          "paragraphs": [
+            "Masharti haya yanatawaliwa na sheria za Jimbo la Florida, Marekani, bila kuzingatia kanuni za mgongano wa sheria. Mgogoro wowote utashughulikiwa katika mahakama za jimbo au shirikisho zilizoko Orange County, Florida, isipokuwa sheria inayotumika itake vinginevyo."
+          ]
+        },
+        {
+          "heading": "Mabadiliko ya masharti haya",
+          "paragraphs": [
+            "Ninaweza kusasisha masharti haya wakati huduma zangu au tovuti inabadilika. Tarehe na toleo lililosasishwa juu linaonyesha lini ilibadilika. Kuendelea kutumia tovuti baada ya sasisho kunamaanisha unakubali masharti yaliyorekebishwa."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Ufikivu",
+      "title": "Taarifa ya Ufikivu",
+      "description": "Jinsi pattygcoding.com inavyofanya kazi kuelekea WCAG 2.2 AA na jinsi ya kuripoti kizuizi cha ufikivu.",
+      "updated": "Desemba 24, 2026",
+      "intro": "Nataka tovuti hii iweze kutumika na watu wengi iwezekanavyo, ikiwemo watumiaji wa kibodi, visomaji vya skrini, ukuzaji, na kupunguza mwendo. Lengo langu ni WCAG 2.2 Level AA. Taarifa hii inaeleza kilichopo, mipaka inayojulikana, na jinsi ya kuripoti tatizo.",
+      "sections": [
+        {
+          "heading": "Hali ya uzingatiaji",
+          "paragraphs": [
+            "Ninakagua tovuti dhidi ya WCAG 2.2 Level AA na kurekebisha masuala ninapoyagundua. Ukaguzi kamili huru haujakamilika, kwa hivyo bado sidai uzingatiaji kamili."
+          ]
+        },
+        {
+          "heading": "Kilichopo",
+          "items": [
+            "Vichwa vya maana, alama za muundo, na vidhibiti vilivyo na lebo kwenye kila ukurasa.",
+            "Kiungo cha kuruka, fokasi ya kibodi inayoonekana, menyu zinazotumika kwa kibodi, ramani, na Engineering Atlas.",
+            "Kitufe cha kubadilisha mandhari, kidhibiti cha kusimamisha mwendo, na usaidizi wa kupunguza mwendo kwa mandhari ya uhuishaji na matukio ya 3D.",
+            "Mbadala za maandishi na mwonekano wa orodha kwa atlasi shirikishi na ramani ya lugha.",
+            "Lebo za fomu, hitilafu za ndani ya mstari, ushughulikiaji wa fokasi ya kibodi, na mbadala ya barua pepe ya moja kwa moja kwa ukaguzi wa uthibitishaji.",
+            "Mipangilio inayojibadilisha kwa ukubwa wa skrini inayofanya kazi na ukuzaji wa kivinjari na ukubwa wa skrini za simu."
+          ]
+        },
+        {
+          "heading": "Mipaka inayojulikana",
+          "paragraphs": [
+            "Engineering Atlas na Language Globe ni vipengele vya kuona shirikishi. Vinatoa mwonekano wa orodha au mbadala za maandishi na vidhibiti vya kibodi, lakini baadhi ya mwingiliano wa 3D na ramani bado unaweza kuwa mgumu kwa baadhi ya watumiaji.",
+            "Baadhi ya maonyesho na majaribio ya miradi ya zamani yanaweza yasiyakidhi kila kigezo. Narekebisha masuala yaliyoripotiwa haraka iwezekanavyo.",
+            "Fomu ya maswali inatumia hCaptcha, huduma ya uthibitishaji ya wahusika wengine. Ikiwa ukaguzi hautapakia au huwezi kuukamilisha, tuma barua pepe kwa contact@pattygcoding.com ili unifikie kwa njia nyingine.",
+            "Sera hii na kurasa nyingine za kisheria zinapatikana kwa Kiingereza. Ikiwa unahitaji taarifa hii kwa lugha au muundo mwingine, nitumie barua pepe."
+          ]
+        },
+        {
+          "heading": "Upimaji",
+          "paragraphs": [
+            "Ninakagua tovuti kwa skan za kiotomatiki za axe kwenye kurasa na mandhari, pamoja na ukaguzi wa mikono wa kibodi, kupunguza mwendo, kukuza, simu, na kisomaji cha skrini. Matokeo huongoza marekebisho, lakini ukaguzi wa kiotomatiki haukamati kila kikwazo."
+          ]
+        },
+        {
+          "heading": "Maoni",
+          "paragraphs": [
+            "Tuma barua pepe kwa contact@pattygcoding.com ukiambatanisha ukurasa, kile ulichokuwa ukijaribu kufanya, na teknolojia saidizi au kivinjari ulichotumia. Ninalenga kujibu ndani ya siku tano za kazi na nitatoa njia mbadala inayoweza kufikiwa kwa kazi yoyote ambayo tovuti inazuia."
+          ]
+        },
+        {
+          "heading": "Mabadiliko ya taarifa hii",
+          "paragraphs": [
+            "Ninasasisha taarifa hii ninapobadilisha tovuti au kukamilisha ukaguzi mpya. Tarehe na toleo zilizosasishwa juu zinaonyesha ilibadilika lini."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Ruka hadi maudhui makuu",
+    "loading_page": "Inapakia ukurasa...",
+    "redirecting": "Inaelekeza kwa"
+  },
+  "error": {
+    "title": "Hitilafu imetokea",
+    "message": "Ukurasa haukuweza kupakiwa. Jaribu tena, au tumia menyu ya urambazaji kufungua ukurasa mwingine."
+  },
+  "experience": {
+    "title": "Uzoefu",
+    "description": "Uzoefu wa kitaaluma na vyeti vya Patrick Goodwin, mhandisi mkuu wa full-stack.",
+    "statement": "Miaka sita ya uhandisi wa full-stack katika bidhaa za SaaS, majukwaa ya bima, zana za elimu, na jamii za mtandaoni. Mfululizo wa matukio na sifa vilivyo hapa chini vinaonyesha majukumu na vyeti vilivyo nyuma ya kazi hii."
+  },
+  "services": {
+    "title": "Huduma",
+    "description": "Huduma za uundaji wa programu, ufikivu, SEO, usalama, utendaji, na matengenezo kutoka kwa Patrick Goodwin.",
+    "statement": "Ninaunda programu za wavuti na kusaidia timu kurekebisha zile wanazoendesha tayari. Hii inajumuisha ufikivu, SEO, usalama, utendaji, na kazi zisizo za kuvutia ambazo hufanya bidhaa iwe ya kutegemewa.",
+    "closing": "Una mradi, ukaguzi, au hitilafu sugu? Niambie unachoshughulikia.",
+    "groups": [
+      {
+        "title": "Jenga",
+        "entries": [
+          {
+            "title": "Uundaji wa programu za full-stack",
+            "text": "Programu mpya za wavuti, zana za ndani, na bidhaa za SaaS kuanzia modeli ya kwanza ya data hadi kiolesura kilichowekwa. React, Angular, TypeScript, .NET, Node.js, Go, na Python, huchaguliwa kulingana na kazi."
+          },
+          {
+            "title": "Uhandisi wa frontend",
+            "text": "Mtiririko tata wa kazi, dashibodi, fomu, na skrini za ripoti katika React au Angular. Ninabuni hali za tupu, kupakia, na hitilafu pamoja na njia kuu ya mafanikio."
+          },
+          {
+            "title": "Huduma za backend na API",
+            "text": "API za REST na utiririshaji, kazi za chinichini, miunganisho, na uthibitishaji. Ninabainisha mikataba, kuandika majaribio, na kuweka mipaka wazi."
+          },
+          {
+            "title": "Hifadhidata na uundaji wa modeli za data",
+            "text": "Skema, maswali, uhamishaji, na data ya ripoti kwenye SQL Server, PostgreSQL, MySQL, na SQLite. Ninashughulikia vikwazo na faharasa kabla data haijawa tatizo."
+          },
+          {
+            "title": "Uwekaji na uendeshaji otomatiki",
+            "text": "Njia za kujenga na kutoa, huduma zilizo katika kontena, ukaguzi wa CI, na uhosti kwenye Azure, AWS, Docker, na GitHub Pages. Ikiwa inaendeshwa kila wiki, ninaifanya iendeshwe otomatiki."
+          },
+          {
+            "title": "AI na uendeshaji otomatiki wa mtiririko wa kazi",
+            "text": "Wasaidizi wa ndani, mtiririko wa kazi wa hati, na kazi za kundi zinazounganisha modeli za lugha na data yako mwenyewe. Maagizo, gharama, mipaka ya kiwango, na njia za akiba hubaki wazi na zenye kikomo."
+          }
+        ]
+      },
+      {
+        "title": "Boresha",
+        "entries": [
+          {
+            "title": "Ufikivu na uzingatiaji wa WCAG",
+            "text": "Ukaguzi na marekebisho ya msimbo dhidi ya WCAG 2.2 AA. Njia za kibodi, mpangilio wa umakini, majina ya kisomaji cha skrini, utofautishaji, ukubwa wa malengo, mwendo uliopunguzwa, na muundo wa ukurasa unaowaunga mkono. Unapata matokeo kwa lugha rahisi pamoja na mabadiliko yanayotatua kila moja."
+          },
+          {
+            "title": "SEO ya kiufundi",
+            "text": "Uwezo wa kutambaa, metadata, URL za canonical, data iliyopangwa, ramani za tovuti, viungo vya ndani, na vichwa vya kurasa. Pia hukagua uhosti na sheria za kuandika upya zinazoamua kile injini za utafutaji zinaweza kufikia."
+          },
+          {
+            "title": "Ukaguzi na uimarishaji wa usalama",
+            "text": "Ukaguzi wa uthibitishaji, idhini, utunzaji wa pembejeo, hatari za utegemezi, uhifadhi wa siri, na chaguo-msingi zisizo salama. Ninapanga matokeo kwa kile kinachoweza kutumiwa vibaya kwanza na kujumuisha njia ya kurekebisha kwa kila moja."
+          },
+          {
+            "title": "Utendaji na Core Web Vitals",
+            "text": "Ukubwa wa kifurushi, kazi zinazozuia uonyeshaji, upakiaji wa picha na fonti, vichwa vya akiba, na maswali ya polepole. Ninapima kabla na baada ili uone mabadiliko katika muda halisi."
+          },
+          {
+            "title": "Uboreshaji wa mifumo ya zamani",
+            "text": "Uhamishaji kutoka kwa frameworks na runtimes za zamani, uboreshaji wa frameworks, na kubadilisha scripts dhaifu na zana ambazo timu yako inaweza kuzitunza."
+          },
+          {
+            "title": "Uendeshaji wa majaribio na QA kwa kiotomatiki",
+            "text": "Mkakati wa majaribio, ukaguzi wa msimbo, na ufunikaji wa majaribio ya vitengo na ya mwanzo hadi mwisho kwa Vitest, Playwright, xUnit, na zana ambazo mfumo wako wa teknolojia tayari unatumia. Lengo ni seti ya majaribio inayogundua hitilafu za kurudi nyuma kabla ya kutolewa."
+          },
+          {
+            "title": "Upangaji wa kiufundi na ukaguzi wa msimbo",
+            "text": "Tathmini ya pili ya usanifu, mtiririko wa data, uchaguzi wa watoa huduma, makadirio, au orodha ndefu ya kazi. Nanauliza maswali, ninaeleza faida na hasara, na kuandika mpango ambao timu yako inaweza kufuata."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Huduma za ufikivu",
+      "title": "Urekebishaji wa ufikivu",
+      "description": "Ukaguzi wa WCAG 2.2 AA na marekebisho ya ufikivu katika kiwango cha msimbo kwa tovuti za biashara, kutoka kwa Patrick Goodwin.",
+      "intro": "Ninakagua tovuti dhidi ya WCAG 2.2 AA na kurekebisha matatizo kwenye msimbo. Hii inajumuisha ufikivu wa kibodi, majina ya visomaji vya skrini, mpangilio wa kuzingatia, utofautishaji, ukubwa wa malengo, fomu, na muundo wa ukurasa unaowezesha hayo. Hii ni kazi ya kiufundi kwenye tovuti yako, si ushauri wa kisheria.",
+      "engagements_heading": "Kazi za ushauri",
+      "engagements_note": "Kila kazi hupatiwa bei kwa maandishi baada ya ukaguzi mfupi. Viwango vya kawaida:",
+      "engagements": [
+        {
+          "name": "Ukaguzi wa haraka wa ufikivu na marekebisho",
+          "price": "$450 hadi $850",
+          "summary": "Ukaguzi wa kiotomatiki na wa mikono wa violezo vyako vikuu, huku vizuizi vinavyoonekana zaidi vikirekebishwa.",
+          "includes": [
+            "Uchunguzi wa kiotomatiki pamoja na ukaguzi wa kibodi kwa mikono",
+            "Marekebisho ya utofautishaji, maandishi ya alt, lebo za fomu, na mitego ya kibodi",
+            "Rasimu fupi ya taarifa ya ufikivu kwa kurasa zilizo katika wigo"
+          ]
+        },
+        {
+          "name": "Urekebishaji kamili wa tovuti",
+          "price": "$1,200 hadi $2,500",
+          "summary": "Marekebisho ya kiwango cha violezo kwa tovuti ya kurasa 5 hadi 20 kwenye WordPress, Shopify, au mkusanyiko maalum wa React au HTML.",
+          "includes": [
+            "Marekebisho ya msimbo katika kurasa zilizo ndani ya wigo",
+            "Majaribio ya mtiririko wa kibodi na kisomaji cha skrini kwa kazi muhimu kama malipo au kuweka nafasi",
+            "Kumbukumbu ya marekebisho yenye tarehe ya mabadiliko yaliyofanywa"
+          ]
+        },
+        {
+          "name": "Ufuatiliaji wa kila mwezi",
+          "price": "$99 hadi $250 kwa mwezi",
+          "summary": "Uchunguzi wa kurudi nyuma baada ya masasisho ya programu-jalizi, mandhari, au maudhui, pamoja na marekebisho madogo na kumbukumbu inayoendelea.",
+          "includes": [
+            "Uchunguzi wa kiotomatiki unaorudiwa",
+            "Marekebisho madogo ndani ya wigo uliokubaliwa",
+            "Muhtasari wa kila mwezi wa masuala mapya na mabadiliko"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ninachofanya",
+          "paragraphs": [
+            "Ninaanza kwa uchunguzi na ukaguzi wa mikono, kisha kurekebisha masuala kwenye violezo na vipengele vinavyoyasababisha."
+          ],
+          "items": [
+            "Njia za kibodi, uonekano wa fokasi, na mpangilio wa fokasi",
+            "Majina, majukumu, na hali kwa visomaji vya skrini",
+            "Utofautishaji wa rangi katika mandhari nyepesi na nyeusi",
+            "Lebo za fomu, ujumbe wa hitilafu, na ukubwa wa malengo",
+            "Vichwa vya kurasa, alama za muktadha, na sifa za lugha",
+            "Ukaguzi wa mwendo, kukuza, na mpangilio unaojibadilisha"
+          ]
+        },
+        {
+          "heading": "Nisichofanya",
+          "paragraphs": [
+            "Siuuzi wijeti za tabaka la ufikivu au skripti za kiotomatiki za uzingatiaji. Tabaka huwekwa juu ya ukurasa na hazirekebishi msimbo wa msingi, kwa hivyo teknolojia saidizi bado hukutana na matatizo yale yale."
+          ]
+        },
+        {
+          "heading": "Jinsi inavyofanya kazi",
+          "steps": [
+            "Mapitio mafupi ya kurasa chache ili kuthibitisha wigo na masuala makuu.",
+            "Nukuu ya bei iliyoandikwa ikijumuisha kurasa na marekebisho.",
+            "Marekebisho, kumbukumbu ya urekebishaji yenye tarehe, na muhtasari kwa lugha rahisi.",
+            "Uchunguzi wa hiari wa kila mwezi baada ya awamu ya kwanza kukamilika."
+          ]
+        },
+        {
+          "heading": "Wigo na taarifa ya kisheria",
+          "paragraphs": [
+            "Ninatoa ukaguzi wa kiufundi wa ufikivu na urekebishaji wa msimbo. Mimi si wakili na sitoi ushauri wa kisheria, uwakilishi wa kisheria, wala maoni kuhusu wajibu wako chini ya ADA, Section 508, European Accessibility Act, au sheria nyingine yoyote.",
+            "Sihakikishi kwamba tovuti itatimiza kila kigezo cha mafanikio cha WCAG 2.2, itapita zana fulani ya uchunguzi, au itaepuka malalamiko ya ufikivu au dai la kisheria. Zana za kiotomatiki na upimaji wa mikono hukamata masuala tofauti, na hakuna mapitio yanayojumuisha maudhui au msimbo wa wahusika wengine nje ya wigo uliokubaliwa.",
+            "Marekebisho yanahusu kurasa, violezo, na vipengele vilivyoorodheshwa katika nukuu iliyoandikwa. Programu-jalizi za wahusika wengine, wijeti zilizopachikwa, watoa huduma za malipo, na maudhui yaliyoongezwa baadaye yanaweza kuhitaji kazi tofauti. Nitaonyesha chochote nitakachokiona nje ya wigo.",
+            "Ushirikiano unasimamiwa na makubaliano ya huduma yaliyoandikwa tofauti. Matumizi ya tovuti hii yanashughulikiwa na Masharti ya Huduma na Sera ya Faragha."
+          ]
+        }
+      ],
+      "closing": "Ikiwa unataka maoni ya pili kuhusu tovuti, niambie URL na unachohofia.",
+      "eyebrow": "Urekebishaji wa ufikivu",
+      "disclaimer": "Kazi ya kiufundi kwenye tovuti yako, si ushauri wa kisheria.",
+      "cta_url": "Tuma URL ya tovuti yako",
+      "glance": "Kwa muhtasari",
+      "facts": [
+        {
+          "label": "Lengo",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Masafa ya kawaida",
+          "value": "$450 hadi $2,500"
+        },
+        {
+          "label": "Wapi",
+          "value": "Kwa mbali"
+        }
+      ],
+      "on_this_page": "Kwenye ukurasa huu",
+      "side_note": "Kila kazi hupewa bei kwa maandishi baada ya mapitio mafupi."
+    }
+  },
+  "motion": {
+    "pause": "Sitisha mwendo wa mandharinyuma",
+    "play": "Endeleza mwendo wa mandharinyuma"
   }
 }

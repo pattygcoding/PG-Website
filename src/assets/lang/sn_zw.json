@@ -37,7 +37,20 @@
     "scripting_library_description": "mascript ekushanda oga // mitauro 6",
     "reclaim_4160_description": "mutambo wekoleji, wawedzerwa / C++ uye WASM",
     "turing_machines": "Mamashini eTuring",
-    "scripting_library": "Rizvimbo rekuchengetera script"
+    "scripting_library": "Rizvimbo rekuchengetera script",
+    "main_navigation": "Kufamba kukuru",
+    "destination_preview": "Kutarisa kwekwainoenda",
+    "profession": "Injiniya Mukuru weSoftware",
+    "experience": "Ruzivo",
+    "services": "Mabasa",
+    "experience_description": "mabasa, nguva, zvitupa",
+    "services_description": "zvandinogona kuvaka nekugadzirisa kwauri",
+    "index_label": "Menyu",
+    "featured_group": "Zvakasarudzwa",
+    "directory_by_group": "Neboka",
+    "lock_projects": "Kiya kutarisa kweprojekti",
+    "unlock_projects": "Kusunungura kutarisa kweprojekti",
+    "open_page": "Vhura peji"
   },
   "home": {
     "title": "Mukuru Akazara-Stack Injiniya | Product & Systems",
@@ -48,8 +61,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "This site is available in 100+ languages.",
-    "descriptionA": "Senior full-stack engineer with 6+ years of experience building production web applications and the systems behind them. Most of my work is in React, Angular, .NET, Node.js, Java, C#, Go, and SQL: service boundaries, data models, authentication and access control, and the deploys and tests that keep them running.",
-    "descriptionB": "One example is a construction estimating SaaS that turns spreadsheet data into client-ready proposals. The hard parts are mapping inconsistent columns, keeping the calculation rules correct, and producing a PDF a contractor can send to a client. I build around the workflow being replaced and what happens when the numbers are wrong.",
+    "descriptionA": "Injiniya mukuru wefull-stack ane makore 6+ eruzivo achivaka maweb app ari kushanda uye masisitimu ari kumashure kwazvo. Ndinopawo masevhisi einjiniya kune vatengi: maapplication matsva, maturusi emukati, kuongorora code, uye kuvandudza mukuwana, SEO, kuchengetedzwa, kushanda, uye kutumira.",
+    "descriptionB": "Basa revatengi rinobata zvigadzirwa zvitsva, maturusi emukati, uye masisitimu aripo anoda kuongororwa kwakatarisana. Ndinogona kutora kuvaka kubva kumodhi yedata yekutanga kusvika kutumira, kana kubata chikamu chimwe chete senge API, kuongorora kuwanikwa, dambudziko rekushanda, kana kusimbisa kuchengetedzwa.",
     "portfolio_button": "My Portfolio",
     "contact_button": "Ndibate",
     "about_button": "Nezvangu",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Saiti izere",
         "available_here": "Runs here",
-        "minecraft_mod": "Mod yeMinecraft"
+        "minecraft_mod": "Mod yeMinecraft",
+        "client_website": "Webhusaiti yemutengi"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Kuedza mutauro",
         "automation": "Zvishandiso zveautomation nedata",
         "experience": "Ruzivo rwehunyanzvi uye zvedzidzo",
-        "markets": "Mamiketi uye masystemu ekutengeserana"
+        "markets": "Mamiketi uye masystemu ekutengeserana",
+        "official_websites": "Mawebhusaiti epamutemo akavakwa"
       },
       "browser_native": "Yekuzvarwa ye browser / pasina server",
       "no_results": "Hapana mapurojekiti anofanana",
@@ -177,7 +192,16 @@
           "lens": "File ye-en_us.json inodziya zvose zvokurwadziwa. Kukurudzwa kweEnglish string haazvioni kuti uedze file 100 zviri mumaoko."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Parizvino",
+      "role": "Injiniya Mukuru weSoftware paDesign Interactive",
+      "focus": "Mapurogiramu ewebhu efull-stack nematurusi emukati",
+      "based": "Orlando, FL",
+      "focus_label": "Kutarisa",
+      "based_label": "Kunogara ku"
+    },
+    "business_link": "Unoda webhusaiti kana kugadzirisa kusvikika? Patty G Technologies"
   },
   "about": {
     "title": "Nezvangu",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Iyo deterministic, replayable limit-order-book matching engine. Engine inonzi pure Ruby kuno Rails; Rails 8 inoserve iti kuti SQLite file yemumwe. Every command inonzi appended to a write-ahead log panguva inenge engine inonzi one iti, so any past state of the book is one fold away, uye a replay inonzi checked against fingerprints recorded while the market was live. Fourteen invariants inonzi run after every command in a seeded fuzz suite, covering price-time priority, GTC/IOC/FOK, amends that keep or lose queue position, uye self-trade prevention. The browser inonzi gets a 10 Hz ladder over Action Cable; commands inonzi go up over HTTP.",
         "title": "Injini yekubatanidza PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Webhusaiti yepamutemo yeShelly Pearl Studio, chitoro chezvipo zvakagadzirwa nemaoko nemasaini muSimpsonville, South Carolina. Yakavakwa neVue 3, TypeScript, naVite, inoratidza katalogi yechitoro, inobatanidza madhizaini neEtsy, inounganidza zvikumbiro zveodha yakasarudzwa kuburikidza nefomu yewebhu, uye inotumira mapeji akafanogadzirwa ane metadata yakachena yekutsvaga nekugovera."
       }
-    }
+    },
+    "sort_label": "Ronga mapurojekiti",
+    "view_group": "Maonero epurojekiti",
+    "grid_view": "Maonero egridi",
+    "list_view": "Maonero erondedzero",
+    "project_count_one": "purojekiti",
+    "project_count_other": "mapurojekiti"
   },
   "tiger_programming_language": {
     "title": "Tiger Programming Mutauro"
@@ -422,7 +456,46 @@
     "title": "Ndibate",
     "header": "Contact Information",
     "email": "contact@pattygcoding.com",
-    "description": "Ndinotevera imeyi ndi LinkedIn messages. Ikawaziva nambara yangu, ndinogona kuita simba; ndinoda kuti handisi pano."
+    "description": "Ndinotevera imeyi ndi LinkedIn messages. Ikawaziva nambara yangu, ndinogona kuita simba; ndinoda kuti handisi pano.",
+    "social_aria": "Mabatanidzo esocial ekutaurirana",
+    "eyebrow": "Taura nesu",
+    "statement": "Une purojekiti, ongororo, kana bug yakaoma? Tumira tsamba ine zvauri kushanda pazviri uye ndichakudzokera.",
+    "email_label": "Imeyili",
+    "copy_email": "Kopa imeyili",
+    "copy_hint": "Inovhura mail client yako neadiresi yazadzwa.",
+    "based_in_label": "Kunogara ku",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Maitiro ekushanda",
+    "working_style_value": "Kure kana panzvimbo",
+    "reply_channel_label": "Nzira yekupindura",
+    "reply_channel_value": "Email kana LinkedIn",
+    "form": {
+      "title": "Tumira mubvunzo",
+      "text": "Ndiudze zvauri kuvaka, zvinoda kugadziriswa, kana zvaunoda kuti zviongororwe. Ndichapindura ne email.",
+      "name_label": "Zita",
+      "email_label": "Email",
+      "message_label": "Uri kushanda pachii?",
+      "message_hint": "Sanganisira chirongwa, dambudziko, uye chero nguva yekupedzisira inokosha.",
+      "required": "Zvinodiwa",
+      "captcha_label": "Kusimbiswa",
+      "submit": "Tumira mubvunzo",
+      "submitting": "Kuri kutumira mubvunzo...",
+      "success_title": "Mubvunzo watumirwa",
+      "success_text": "Chinyorwa chako chiri mu inbox yangu. Ndichapindura ne email.",
+      "send_another": "Tumira mumwe mubvunzo",
+      "privacy_note": "Chinyorwa chako chinotumirwa kuburikidza ne Web3Forms ne kusimbiswa kwe hCaptcha ku email yangu uye chinoshandiswa chete kupindura mubvunzo wako.",
+      "privacy_link": "Mutemo weKuvanzika",
+      "error_name": "Isa zita rako.",
+      "error_email_required": "Isa kero yako ye email.",
+      "error_email_invalid": "Isa kero ye email inoshanda.",
+      "error_message": "Wedzera meseji pfupi.",
+      "error_captcha": "Pedzisa cheki yekusimbisa.",
+      "error_generic": "Mubvunzo hauna kukwanisa kutumirwa. Edza zvakare, kana kunditumira email zvakananga.",
+      "error_timeout": "Chikumbiro chakapfuura nguva. Tarisa kubatana kwako uye edza zvakare.",
+      "captcha_fallback": "Kana cheki yekusimbisa ikasavhura, tumira email"
+    },
+    "footer_aria": "Mapeji esaiti",
+    "footer_tagline": "Injiniya Mukuru weFull-Stack · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML haisiriyo",
     "empty_input": "Isa JSON, YAML, XML, HTML, TOML, CSV kana TSV kuti uongorore.",
     "too_large": "Kupinza kwakakurisa (kupfuura 1MB inotenderwa).",
-    "fixed_yaml_spacing": "YAML yanga iine spacing/indentation isiriyo asi yakagadziridzwa otomatiki uye yakarongwa.",
+    "fixed_yaml_spacing": "YAML yaive nespacing/indentation isina kukodzera asi yagadziriswa otomatiki uye yakarongedzwa.",
     "loading": "Kuiswa kweAuto-Linter...",
     "waiting_for_input": "Takamirira kuiswa...",
     "load_failed": "Haatone kuisa Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Zvakabuda:",
     "stop": "Mira",
     "program_input": "Kupinda kwepurogiramu",
-    "legacy_repo": "Ona kushanda kwakare kweGo"
+    "legacy_repo": "Ona kushanda kwakare kweGo",
+    "example_files": "Mafaira emuenzaniso",
+    "chart_aria": "Tiger kana CPython: chikamu chega chega cheprotocol chakasimbiswa chiri pana kana mberi kweCPython",
+    "eyebrow": "PG / Mitauro / Tiger",
+    "tagline": "Mutauro wakasarudzika une Rust interpreter, wakagadzirwa kuWebAssembly kuti zvirongwa zvimhanye pano mubrowser.",
+    "proof_interpreter": "Rust interpreter",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Korasi yezvirongwa 44",
+    "source_link": "Tarisa source paGitHub",
+    "samples_included": "masampuli akasanganisirwa",
+    "preview_note": "Edza {{sample}} uye {{count}} zvimwe muplayground",
+    "playground_label": "Playground",
+    "playground_title": "Mhanyisa mubrowser",
+    "benchmark_label": "Mabenchmark",
+    "benchmark_title": "Pamwero kana kupfuura CPython.",
+    "benchmark_copy": "Zvikamu zvisere zvakasimbiswa zvebasa rimwe rakagadziriswa riri mukati memaitiro. Nguva yekuita yeCPython pamusoro penguva yekuita yega yeTiger, nekuvaka kwechirongwa chimwe nechimwe kubviswa kumativi ese."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Copy",
-    "copied": "Kopirwa!"
+    "copied": "Kopirwa!",
+    "label": "Kopa ku clipboard",
+    "copied_status": "Zvakopwa ku clipboard.",
+    "error_status": "Hazvigone kukopa. Sarudza chinyorwa uye chikope nemaoko."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Nditevere"
+    "text_strip": "Nditevere",
+    "aria_label": "Zvinongedzo zvemedia yemagariro"
   },
   "languages": {
     "title": "Portfolio Translator",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Zoom In",
         "zoom_out": "Zoom Out",
-        "reset": "Reset View"
+        "reset": "Reset View",
+        "rotate_left": "Tenderedza globe kuruboshwe",
+        "rotate_right": "Tenderedza globe kurudyi"
       },
       "country_names": {
         "show": "Ratidza mazita enyika",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Hapana tsigiro yemutauro"
-    }
+    },
+    "search_placeholder": "Tsvaga mitauro...",
+    "options_label": "Mitauro",
+    "choose": "Sarudza mutauro",
+    "search_label": "Tsvaga mitauro",
+    "available_count": "{count} iripo"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Ona kodhi yepakutanga paGitHub"
+  },
+  "legal": {
+    "eyebrow": "Zvemutemo",
+    "updated_label": "Kugadziridzwa kwekupedzisira",
+    "version_label": "Vhezheni",
+    "nav_label": "Zvemutemo",
+    "questions": "Mibvunzo? Email",
+    "privacy": {
+      "link": "Mutemo wekuvanzika",
+      "title": "Mutemo wekuvanzika",
+      "description": "Maitiro ainoita pattygcoding.com neruzivo paunotsvaga saiti kana kutumira mubvunzo.",
+      "updated": "Zvita 24, 2026",
+      "intro": "Mutemo uyu unoshanda kune pattygcoding.com nemapeji andinotungamira pasi payo. Unotsanangura zvandinounganidza, kuti nei ndichizviunganidza, uye sarudzo dzaunadzo. Hausanganisire masaiti evamwe mapato andinobatanidza nawo.",
+      "sections": [
+        {
+          "heading": "Ruzivo rwandinounganidza",
+          "paragraphs": [
+            "Paunotumira fomu yekubata, ndinogamuchira zita, kero yeemail, uye meseji yaunopa, pamwe chete nechero ruzivo rwaunosanganisira. Fomu yacho inotumirwa kuburikidza neWeb3Forms uye inosimbiswa nehCaptcha.",
+            "Mupi wehosting nemasevhisi efomu vanoshandisa data yehunyanzvi senge IP address, rudzi rwebrowser, uye nguva dzakanyorwa kuti vape saiti, vadzivise kushandiswa zvisizvo, uye vadzivirire fomu. Handishandisi matracker ekushambadzira kana kutengesa ruzivo rwemunhu.",
+            "Saiti inochengeta sarudzo dzako dzetheme nemutauro mubrowser yako. Zvirongwa izvi zvinogara pamudziyo wako."
+          ]
+        },
+        {
+          "heading": "Maitiro andinoshandisa ruzivo",
+          "items": [
+            "Kupindura mubvunzo wako uye kukurukura nezvepurojekiti inogona kuitika.",
+            "Kugadzira mitengo, zvibvumirano, nemabhiri patinoshanda pamwe chete.",
+            "Kuchengeta marekodhi anodiwa neaccounting, mutero, uye zvisungo zvemutemo.",
+            "Kudzivirira saiti nemafomu kubva kuspam, kushandiswa zvisizvo, uye zviitiko zvekuchengetedza."
+          ]
+        },
+        {
+          "heading": "Vanopa masevhisi",
+          "paragraphs": [
+            "Web3Forms inoshandisa zvinotumirwa nefomu yekubata uye inozvitumira kuemail yangu. Mutemo wayo wekuvanzika uri pa https://web3forms.com/privacy.",
+            "hCaptcha inopa cheki yekusimbisa pafomu yekubata. Mutemo wayo wekuvanzika uri pa https://www.hcaptcha.com/privacy.",
+            "GitHub Pages inogamuchira saiti uye inogona kuchengeta marekodhi akajairika eserver. Chirevo chekuvanzika cheGitHub chiri pa https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Vanopa masevhisi ava vanogona kushandisa data muUnited States kana dzimwe nyika dzavanoshanda."
+          ]
+        },
+        {
+          "heading": "Kuchengetwa",
+          "paragraphs": [
+            "Ndinochengeta mameseji emibvunzo nemarekodhi epurojekiti kwenguva inodiwa kuti ndipindure, ndipedze basa, uye ndisangane nezvinodiwa zvemutemo kana accounting. Web3Forms nehCaptcha vanochengeta data pasi pemitemo yavo."
+          ]
+        },
+        {
+          "heading": "Sarudzo dzako nekodzero dzako",
+          "paragraphs": [
+            "Unogona kundikumbira kuti ndiwane, ndigadzirise, kana kudzima ruzivo rwako rwega rwawakatumira kuburikidza nefomu rekuonana. Zvichienderana nekwamunogara, unogona kuva nekodzero dzekuwedzera pasi pemutemo wezvekuvanzika unoshanda. Ndiendere email uye ndichapindura sezvinodiwa nemutemo. Kana uri muEuropean Economic Area kana United Kingdom, unewo kodzero yekunyunyuta kune vanochengetedza data vemunharaunda."
+          ]
+        },
+        {
+          "heading": "Kuchengetedzwa",
+          "paragraphs": [
+            "Ndinoshandisa matanho akakodzera ehunyanzvi neesangano kuchengetedza ruzivo, asi hapana nzira yekutumira kana kuchengeta ine kuchengetedzwa zvizere. Usatumire mapassword, nhamba dzezvitupa zvehurumende, kana nhamba dzeakaunti dzemari kuburikidza nefomu rekuonana."
+          ]
+        },
+        {
+          "heading": "Vana",
+          "paragraphs": [
+            "Webhusaiti iyi yakagadzirirwa vanhu vakuru uye haina kunangiswa kuvana vari pasi pe13. Handitore ruzivo rwega kubva kuvana nenzira yekuziva."
+          ]
+        },
+        {
+          "heading": "Shanduko dzemutemo uyu",
+          "paragraphs": [
+            "Ndinogona kuvandudza mutemo uyu kana webhusaiti, masevhisi efomu, kana zvinodiwa nemutemo zvachinja. Zuva rakwavandudzwa neshanduro iri pamusoro zvinoratidza kuti zvakachinja riini."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Mitemo yeSevhisi",
+      "title": "Mitemo yeSevhisi",
+      "description": "Mitemo yekushandisa pattygcoding.com uye hwaro hwebasa repurojekiti.",
+      "updated": "Zvita 24, 2026",
+      "intro": "Mitemo iyi inoshanda kune pattygcoding.com. Nekushandisa webhusaiti, unobvumirana nemitemo iyi. Kana usingabvumirani, usashandise webhusaiti.",
+      "sections": [
+        {
+          "heading": "Zviri pawebhusaiti",
+          "paragraphs": [
+            "Webhusaiti inoratidza basa rangu, masevhisi, uye kunyora kwehunyanzvi kweruzivo rwese. Tsananguro dzepurojekiti, ongororo dzenyaya, nemienzaniso hazvisi chibvumirano chinosunga, mutengo wakatarwa, kana vimbiso yemhedzisiro yakati. Mazita evamwe, marogo, nesaitsi dzakabatanidzwa ndezvevaridzi vazvo."
+          ]
+        },
+        {
+          "heading": "Mabasa epurojekiti",
+          "paragraphs": [
+            "Basa remutengi rinotongwa nechirongwa chakanyorwa kana chibvumirano chinotsanangura huwandu hwebasa, zvinobudiswa, hurongwa, miripo, maitiro ekubhadhara, kugadziridzwa, uye uridzi. Kana chirongwa chichipesana nemitemo iyi, chirongwa ndicho chinotonga purojekiti iyoyo. Basa haritangi kusvika huwandu hwebasa uye dhipoziti kana kubhadhara kwekutanga zvasimbiswa."
+          ]
+        },
+        {
+          "heading": "Zvinosungirwa nemutengi",
+          "paragraphs": [
+            "Unobvuma kupa ruzivo rwakarongeka, mhinduro dzenguva, mukana wekuwana maakaunti kana zviri mukati zvinodiwa kubasa, uye munhu wekubatana anogona kubvumidza zvisarudzo. Kunonoka kwemhinduro kana mukana wekuwana kunogona kuchinja hurongwa."
+          ]
+        },
+        {
+          "heading": "Miripo neshanduko",
+          "paragraphs": [
+            "Mari, nhanho dzekubhadhara, uye chero mari inodzokororwa zvinotaurwa muchikumbiro. Basa kunze kwechikamu chakabvumiranwa rinoda odha yekuchinja yakanyorwa kana mutengo mutsva usati watanga. Mari dzevamwe vakadai sekuhost, madomain, marezinesi, kana masevhisi anobhadharwa zvinobhadharwa zvakaparadzana kunze kwekunge chikumbiro chataura neimwe nzira."
+          ]
+        },
+        {
+          "heading": "Pfuma yepfungwa",
+          "paragraphs": [
+            "Kubva wabhadhara zvizere, unowana kodzero dzezvakabudiswa zvekupedzisira zvinotsanangurwa muchikumbiro. Ini ndinoramba ndiri muridzi wematurusi angu aivepo, maraibhurari ekodhi, uye nzira, uye ndinogona kushandisazve ruzivo rwakajairika uye hunyanzvi husiri hwechivande. Kunze kwekunge tabvumirana neimwe nzira muchinyorwa, ndinogona kuratidza basa rakapera muportfolio yangu uye kubatanidza kune saiti yeruzhinji. Zvikamu zveopen-source uye zvevamwe zvinoramba zviri pasi pemarezinesi azvo."
+          ]
+        },
+        {
+          "heading": "Kuvanzika",
+          "paragraphs": [
+            "Ini ndinobata ruzivo rwebhizinesi rusiri rweruzhinji rwaunogovera sechivande uye ndinorushandisa chete pachirongwa. Izvi hazvibatanidzi ruzivo rwuri pachena, rwakagadzirwa rwakazvimirira, kana runosungirwa kuburitswa nemutemo."
+          ]
+        },
+        {
+          "heading": "Kuwanikwa kwesaiti uye kushandiswa kunotenderwa",
+          "paragraphs": [
+            "Ndinovavarira kuchengetedza saiti inowanikwa uye yakarurama, asi handivimbise kuti inowanikwa pasina kukanganiswa kana kuti mapeji ese haana kukanganisa. Usaedze kuputsa, kuwandisa mutoro, kukwevera data zvakanyanya, kana kushandisa zvisizvo saiti kana mafomu ayo."
+          ]
+        },
+        {
+          "heading": "Chirevo chekusavimbisa",
+          "paragraphs": [
+            "Saiti inopihwa sezvairi uye sezvainowanikwa, pasina vimbiso yemhando ipi zvayo kusvika pamwero mukuru unobvumirwa nemutemo. Mamwe mapurojekiti miedzo kana maprototype; haasi masevhisi ekushandisa chaizvo."
+          ]
+        },
+        {
+          "heading": "Kuganhurirwa kwemutoro",
+          "paragraphs": [
+            "Kusvika pamwero mukuru unobvumirwa nemutemo, handina mutoro wekukuvadzwa kusiri kwakananga, kwechiitiko, kwakasarudzika, kwemhedzisiro, kana kwechirango, kana kurasikirwa kwepurofiti, data, kana mikana yebhizinesi kunobva mukushandiswa kwesaiti. Kubasa rakapihwa mari, kuganhurirwa kuri muchikumbiro chakasainwa kunoshanda. Hapana chiri mumitemo iyi chinoganhurira mutoro usingagoni kuganhurirwa pasi pemutemo unoshanda."
+          ]
+        },
+        {
+          "heading": "Mutemo unotonga",
+          "paragraphs": [
+            "Mitemo iyi inotongwa nemitemo yeNyika yeFlorida, United States, pasina kutarisa mitemo yekusawirirana kwemitemo. Chero gakava richaitwa mudare renyika kana remubatanidzwa riri muOrange County, Florida, kunze kwekunge mutemo unoshanda uchida neimwe nzira."
+          ]
+        },
+        {
+          "heading": "Shanduko dzemitemo iyi",
+          "paragraphs": [
+            "Ndinogona kuvandudza mitemo iyi kana masevhisi angu kana saiti yangu yachinja. Zuva rakuvandudzwa uye vhezheni iri pamusoro zvinoratidza kuti yakachinja riini. Kuramba uchishandisa saiti mushure mekuvandudzwa kunoreva kuti unobvuma mitemo yakagadziridzwa."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Kusvikika",
+      "title": "Chirevo cheKusvikika",
+      "description": "Maitiro ainoita pattygcoding.com kusvika paWCAG 2.2 AA uye nzira yekushuma chipingamupinyi chekusvikika.",
+      "updated": "Zvita 24, 2026",
+      "intro": "Ndinoda kuti saiti iyi ishandiswe nevanhu vazhinji sezvinobvira, kusanganisira vashandisi vekhibhodi, vanoverenga skrini, vanokudza mavara, uye vanoderedza kufamba. Chinangwa changu iWCAG 2.2 Level AA. Chirevo ichi chinotsanangura zviripo, miganhu inozivikanwa, uye nzira yekushuma dambudziko.",
+      "sections": [
+        {
+          "heading": "Mamiriro ekutevedzera",
+          "paragraphs": [
+            "Ndiri kuongorora saiti ichi maererano neWCAG 2.2 Level AA uye ndiri kugadzirisa matambudziko pandinowaona. Ongororo yakazvimirira yakazara haisati yaitwa, saka handisati ndichiti ndinotevedzera zvizere."
+          ]
+        },
+        {
+          "heading": "Zviripo",
+          "items": [
+            "Misoro ine chirevo, nzvimbo dzakatarwa, uye zvinodzora zvine mazita papeji yega yega.",
+            "Chinongedzo chekusvetuka, kutaridzika kwekhibhodi pane chinenge chiri kushandiswa, mamenyu anoshanda nekhibhodi, mepu, uye Engineering Atlas.",
+            "Chinja-chinja chetheme, chinodzora chekumisa kufamba, uye rutsigiro rwekuderedza kufamba kune mabackground anofamba uye 3D scenes.",
+            "Zvinyorwa zvinotsiva uye maonero erondedzero einteractive atlas nemepu yemutauro.",
+            "Mazita emafomu, kukanganisa kunoratidzwa panzvimbo, kubata kwekutarisa kwekhibhodi, uye imwe nzira yekutumira email yakananga kune chekutarisa chekubvumikisa.",
+            "Mamiriro emapeji anochinja anoshanda nekukudza kwebrowser uye saizi dzeskrini dzenharembozha."
+          ]
+        },
+        {
+          "heading": "Miganhu inozivikanwa",
+          "paragraphs": [
+            "Engineering Atlas neLanguage Globe zvinhu zvinoratidzwa zvinoshanda. Zvinopa maonero erondedzero kana zvinyorwa zvinotsiva uye zvinodzora zvekhibhodi, asi kumwe kushandisana kwe3D nemepu kungave kwakaoma kune vamwe vashandisi.",
+            "Mamwe mademo emaprojekiti ekare nemiedzo zvinogona kusasangana nemhando yega yega. Ndinogadzirisa matambudziko akashumwa nekukurumidza sezvandinogona.",
+            "Fomu yekubvunza inoshandisa hCaptcha, sevhisi yekusimbisa yevamwe. Kana cheki ikasatanga kana ukasakwanisa kuipedza, tumira email kuna contact@pattygcoding.com kuti undisvike neimwe nzira.",
+            "Mutemo uyu nemamwe mapeji emutemo anowanikwa neChirungu. Kana uchida chirevo ichi mune mumwe mutauro kana fomati, nditumire email."
+          ]
+        },
+        {
+          "heading": "Kuyedza",
+          "paragraphs": [
+            "Ndinotarisa saiti neaxe scans dzotomatiki pamapeji nematepi, pamwe nekuongorora nemaoko kwekhibhodi, reduced-motion, zoom, nharembozha, uye screen-reader. Mhedzisiro inotungamira kugadzirisa, asi ongororo dzotomatiki hadzibati zvipingamupinyi zvese."
+          ]
+        },
+        {
+          "heading": "Mhinduro",
+          "paragraphs": [
+            "Tumira email kuna contact@pattygcoding.com uine peji, zvawanga uchiedza kuita, uye tekinoroji yekubatsira kana bhurawuza rawakashandisa. Ndinovavarira kupindura mukati memazuva mashanu ebhizinesi uye ndichapa imwe nzira inowanikwa kune chero basa rinosungwa nesaaiti."
+          ]
+        },
+        {
+          "heading": "Shanduko kuchirevo ichi",
+          "paragraphs": [
+            "Ndinochinja chirevo ichi pandinenge ndachinja saiti kana kupedza ongororo itsva. Zuva rakagadziridzwa uye vhezheni kumusoro zvinoratidza payakachinja."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Svetukira kune zviri mukati mekutanga",
+    "loading_page": "Peji iri kurodha...",
+    "redirecting": "Kutungamira kuenda ku"
+  },
+  "error": {
+    "title": "Pane chakanganisika",
+    "message": "Peji harina kukwanisa kurodhwa. Edza zvakare, kana shandisa menyu yekufambisa kuvhura imwe peji."
+  },
+  "experience": {
+    "title": "Ruzivo",
+    "description": "Ruzivo rwebasa uye zvitupa zvaPatrick Goodwin, injiniya mukuru wefull-stack.",
+    "statement": "Makore matanhatu einjiniya yefull-stack muzvigadzirwa zveSaaS, mapuratifomu einshuwarudzi, maturusi edzidzo, uye nharaunda dzepamhepo. Nguva uye zvitupa zviri pazasi zvinovhara mabasa uye zvitupa zviri kuseri kwebasa iri."
+  },
+  "services": {
+    "title": "Mabasa",
+    "description": "Kuvandudza maapplication, kuwanikwa, SEO, chengetedzo, kushanda, uye mabasa ekugadzirisa kubva kuna Patrick Goodwin.",
+    "statement": "Ndinovaka maweb application uye ndinobatsira zvikwata kugadzirisa ayo avanotova nawo. Izvi zvinosanganisira kuwanikwa, SEO, chengetedzo, kushanda, uye basa risingaoneki rinoita kuti chigadzirwa chivimbike.",
+    "closing": "Une purojekiti, ongororo, kana bug yakaoma? Ndiudze zvauri kushanda pazviri.",
+    "groups": [
+      {
+        "title": "Kuvaka",
+        "entries": [
+          {
+            "title": "Kuvandudza maapplication efull-stack",
+            "text": "Maapp ewebhu matsva, maturusi emukati, uye zvigadzirwa zveSaaS kubva kumodeli yedata yekutanga kusvika kune interface yakaiswa. React, Angular, TypeScript, .NET, Node.js, Go, naPython, zvinosarudzwa kuti zvienderane nebasa."
+          },
+          {
+            "title": "Uinjiniya wefrontend",
+            "text": "Mafambiro akaoma ebasa, madhashboard, mafomu, uye mascreen ekushuma muReact kana Angular. Ndinogadzira mamiriro asina chinhu, ekurodha, uye ekukanganisa pamwe nenhanho yekubudirira."
+          },
+          {
+            "title": "Masevhisi ebackend nemaAPI",
+            "text": "MaAPI eREST neekutenderera, mabasa ekumashure, kubatanidza, uye kusimbisa kuzivikanwa. Ndinotsanangura zvibvumirano, ndinonyora miedzo, uye ndinochengeta miganhu yakajeka."
+          },
+          {
+            "title": "Madhatabhesi uye kugadzira modhi yedata",
+            "text": "Maschema, maquery, kutama, uye data yekushuma paSQL Server, PostgreSQL, MySQL, neSQLite. Ndinoshanda nemiganhu nemaindeks kusati data yava dambudziko."
+          },
+          {
+            "title": "Kutumira uye otomatiki",
+            "text": "Mapipeline ekuvaka nekusunungura, masevhisi ari mucontainer, miedzo yeCI, uye hosting paAzure, AWS, Docker, neGitHub Pages. Kana ichimhanya vhiki rega rega, ndinoiita otomatiki."
+          },
+          {
+            "title": "AI uye otomatiki yemafambiro ebasa",
+            "text": "Vabatsiri vemukati, mafambiro emagwaro, uye mabasa ebatch anobatanidza mamodeli emutauro kudata rako. Maprompt, mitengo, miganhu yekumhanya, uye nzira dzekudzokera kumashure zvinoramba zvichionekwa uye zvakaganhurwa."
+          }
+        ]
+      },
+      {
+        "title": "Vandudza",
+        "entries": [
+          {
+            "title": "Kusvikika uye kutevedzera WCAG",
+            "text": "Maodhiti uye kugadzirisa kodhi zvichienderana neWCAG 2.2 AA. Nzira dzekhibhodi, kurongeka kwekutarisa, mazita e screen reader, mutsauko, saizi dzezvibodzwa, kuderedza kufamba, uye chimiro chepeji zviri kuseri kwazvo. Unowana zvakawanikwa nemutauro wakajeka pamwe neshanduko dzinogadzirisa chimwe nechimwe."
+          },
+          {
+            "title": "SEO yehunyanzvi",
+            "text": "Kukwanisa kukwira, metadata, maURL ecanonical, data yakarongwa, masitemap, malink emukati, uye mazita emapeji. Ndinotarisawo hosting nemitemo yekunyora patsva inosarudza izvo injini dzekutsvaga dzinogona kusvika."
+          },
+          {
+            "title": "Kuongorora nekumisa kuchengetedza",
+            "text": "Kuongorora kwekusimbisa kuzivikanwa, kupihwa mvumo, kubata zvinopinda, njodzi yezvinotsamira, kuchengetwa kwezvakavanzika, uye maitiro asina kuchengetedzwa. Ndinoronga zvakawanikwa nezviri kugona kushandiswa zvekutanga uye ndinobatanidza nzira yekugadzirisa kune chimwe nechimwe."
+          },
+          {
+            "title": "Kumhanya uye Core Web Vitals",
+            "text": "Saizi yebundle, basa rinovharira kugadzira, kurodha mifananidzo nemafont, maheader ecache, uye mibvunzo inononoka. Ndinoyera kusati uye mushure kuti uone shanduko munguva chaiyo."
+          },
+          {
+            "title": "Kuvandudza masisitimu ekare",
+            "text": "Kutama kubva kumaframework nemaruntime ekare, kusimudzira maframework, uye kutsiva mascript asina kusimba nematurusi anogona kuchengetwa nechikwata chenyu."
+          },
+          {
+            "title": "Kuyedza uye otomesheni yeQA",
+            "text": "Chirongwa chekuyedza, kuongorora code, kuvhara unit uye end-to-end neVitest, Playwright, xUnit, nematurusi ari kushandiswa ne stack yenyu. Chinangwa ndechekuita kuti test suite ibate kudzoka shure kusati kwaburitswa."
+          },
+          {
+            "title": "Kuronga tekinoroji uye kuongorora code",
+            "text": "Kuverenga kechipiri kwearchitecture, mafambiro edata, sarudzo dzevavendors, fungidziro, kana backlog yakazara. Ndinobvunza mibvunzo, ndotsanangura matradeoffs, uye ndonyora chirongwa chinogona kuteverwa nechikwata chenyu."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Masevhisi ekuwanikwa",
+      "title": "Kugadzirisa kuwanikwa",
+      "description": "Ongororo dzeWCAG 2.2 AA uye kugadzirisa kuwanikwa pamwero wecode kune mawebsite ebhizinesi, kubva kuna Patrick Goodwin.",
+      "intro": "Ndinotarisisa mawebsite achienzaniswa neWCAG 2.2 AA uye ndinogadzirisa matambudziko ari mucode. Izvi zvinosanganisira kushandiswa nekhibhodi, mazita escreen reader, kurongeka kwefocus, contrast, hukuru hwezvinangwa, mafomu, uye chimiro chepeji riri kuseri kwazvo. Iri ibasa rehunyanzvi pasaiti yenyu, harisi zano remutemo.",
+      "engagements_heading": "Mabasa",
+      "engagements_note": "Basa rega rega rinotaurwa mutsamba mushure mekuongorora kwenguva pfupi. Miganho yakajairika:",
+      "engagements": [
+        {
+          "name": "Ongororo yekukurumidza yekuwanikwa nekugadzirisa",
+          "price": "$450 kusvika $850",
+          "summary": "Ongororo yeautomated neyemaoko ematemplate enyu epakati, nezvimhingamupinyi zvinooneka zvakanyanya zvichigadziriswa.",
+          "includes": [
+            "Automated scan pamwe nekuongorora kwekhibhodi nemaoko",
+            "Kugadzirisa contrast, alt text, mazita emafomu, uye keyboard traps",
+            "Draft pfupi rechirevo rekuwanikwa kune mapeji ari muchikamu"
+          ]
+        },
+        {
+          "name": "Kugadzirisa saiti yese",
+          "price": "$1,200 kusvika $2,500",
+          "summary": "Kugadzirisa pamatanho ematemplate esaiti ine mapeji 5 kusvika 20 paWordPress, Shopify, kana paReact kana HTML stack yakagadzirwa.",
+          "includes": [
+            "Kugadzirisa kodhi pamapeji ari muchirongwa.",
+            "Miedzo yekufamba nekhibhodi uye yekuverenga ne screen reader kune mabasa akakosha akadai sekubhadhara kana kubhuka.",
+            "Rondedzero yekugadzirisa ine mazuva ezvakachinjwa."
+          ]
+        },
+        {
+          "name": "Kutarisira kwemwedzi nemwedzi.",
+          "price": "$99 kusvika $250 pamwedzi.",
+          "summary": "Kuongorora kwekudzokera shure mushure mekuvandudzwa kweplugin, theme, kana zvemukati, pamwe nekugadzirisa zvidiki uye rondedzero inoenderera.",
+          "includes": [
+            "Kuongorora kunodzokororwa kunongoitwa otomatiki.",
+            "Kugadzirisa zvidiki mukati mechirongwa chakabvumiranwa.",
+            "Pfupiso yepamwedzi yezvinetso zvitsva nezvakachinjwa."
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Zvandinoita",
+          "paragraphs": [
+            "Ndinoshanda kubva pakuongorora uye kuongorora nemaoko, ndobva ndagadzirisa zvinetso zviri mumatemplate nemakomponent ari kuseri kwazvo."
+          ],
+          "items": [
+            "Nzira dzekhibhodi, kuoneka kwefocus, uye kurongeka kwefocus.",
+            "Mazita, mabasa, uye mamiriro ezvinhu zve screen readers.",
+            "Kusiyana kwemavara mune ese ari maviri ma theme akajeka neakasviba.",
+            "Mazita emafomu, mameseji ekukanganisa, uye saizi dze target.",
+            "Misoro yemapeji, landmarks, uye hunhu hwemutauro.",
+            "Kuongorora kwekufamba, zoom, uye responsive layout."
+          ]
+        },
+        {
+          "heading": "Zvandisingaite",
+          "paragraphs": [
+            "Handitengesi ma widget e overlay ekugonesa kushandiswa kana ma script e otomatiki ekutevedzera. Ma overlay anogara pamusoro pepeji uye haagadzirise markup iri pasi, saka tekinoroji yekubatsira inosangana nematambudziko mamwe chete."
+          ]
+        },
+        {
+          "heading": "Maitiro ekushanda",
+          "steps": [
+            "Kuongorora kupfupi kwemapeji mashoma kusimbisa muganhu webasa uye nyaya huru.",
+            "Chikumbiro chemutengo chakanyorwa chinosanganisira mapeji uye kugadzirisa.",
+            "Kugadzirisa, rondedzero yekugadzirisa ine mazuva, uye pfupiso nemutauro wakajeka.",
+            "Kuongorora kwemwedzi nemwedzi kunosarudzwa mushure mekunge denderedzwa rekutanga rapera."
+          ]
+        },
+        {
+          "heading": "Muganhu webasa uye chiziviso chemutemo",
+          "paragraphs": [
+            "Ndinopa kuongorora kwehunyanzvi kwekusvikika uye kugadzirisa kodhi. Handisi gweta uye handipe mazano emutemo, kumiririra kwemutemo, kana maonero pamusoro pezvisungo zvako pasi pe ADA, Section 508, the European Accessibility Act, kana mumwe mutemo.",
+            "Handivimbise kuti saiti ichasangana nezvese zvinodiwa zvekubudirira zveWCAG 2.2, kupfuura chimwe chishandiso chekuongorora, kana kudzivirira chichemo chekusvikika kana chikumbiro chemutemo. Zvishandiso zvinoshanda zvoga uye kuedza kwemaoko zvinobata nyaya dzakasiyana, uye hapana kuongorora kunovhara zvemukati kana kodhi yevamwe kunze kwemuganhu webasa wakabvumiranwa.",
+            "Kugadzirisa kunoshanda kumapeji, matemplate, uye zvikamu zvakanyorwa muchikumbiro chemutengo chakanyorwa. Zvishandiso zvekuwedzera zvevamwe, mawidget akaiswa, vanopa mubhadharo, uye zvemukati zvinowedzerwa gare gare zvingada basa rakasiyana. Ndichataura chero chinhu chandinoona kunze kwemuganhu webasa.",
+            "Mabasa anotungamirwa nechimwe chibvumirano chebasa chakanyorwa. Kushandiswa kwewebhusaiti ino kunovharwa neMitemo Yebasa uye Mutemo Wepachivande."
+          ]
+        }
+      ],
+      "closing": "Kana uchida maonero echipiri pamusoro pesaiti, ndiudze URL uye zvauri kunetseka nazvo.",
+      "eyebrow": "Kugadzirisa kwekusvikika",
+      "disclaimer": "Basa rehunyanzvi pasaiti yako, kwete mazano emutemo.",
+      "cta_url": "Tumira URL yesaiti yako",
+      "glance": "Muchidimbu",
+      "facts": [
+        {
+          "label": "Chinangwa",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Muganhu wakajairika",
+          "value": "$450 kusvika $2,500"
+        },
+        {
+          "label": "Kupi",
+          "value": "Kure"
+        }
+      ],
+      "on_this_page": "Papeji rino",
+      "side_note": "Basa rega rega rinopihwa mutengo wakanyorwa mushure mekuongorora kwenguva pfupi."
+    }
+  },
+  "motion": {
+    "pause": "Misa kufamba kwemashure",
+    "play": "Tangazve kufamba kwemashure"
   }
 }

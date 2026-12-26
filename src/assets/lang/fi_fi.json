@@ -37,7 +37,20 @@
     "scripting_library_description": "automaatiokirjoitukset // 6 kieltä",
     "reclaim_4160_description": "opiskelijapeli, otettu takaisin / C++ ja WASM",
     "turing_machines": "Turingin koneet",
-    "scripting_library": "Skriptikirjasto"
+    "scripting_library": "Skriptikirjasto",
+    "main_navigation": "Päävalikko",
+    "destination_preview": "Kohteen esikatselu",
+    "profession": "Vanhempi ohjelmistokehittäjä",
+    "experience": "Kokemus",
+    "services": "Palvelut",
+    "experience_description": "roolit, aikajana, sertifikaatit",
+    "services_description": "mitä voin rakentaa ja korjata sinulle",
+    "index_label": "Valikko",
+    "featured_group": "Nostot",
+    "directory_by_group": "Ryhmittäin",
+    "lock_projects": "Lukitse projektinäkymä",
+    "unlock_projects": "Avaa projektinäkymä",
+    "open_page": "Avaa sivu"
   },
   "home": {
     "title": "Vanhempi Full-Stack-insinööri | Tuotteet ja järjestelmät",
@@ -48,8 +61,8 @@
       "fourth": "Tuotanto-ohjelmistosuunnittelija"
     },
     "footer": "Tämä sivusto on saatavilla 100+ kielellä.",
-    "descriptionA": "Kokenut full-stack-kehittäjä, jolla on yli 6 vuoden kokemus tuotantoverkkosovellusten ja niiden taustalla olevien järjestelmien rakentamisesta. Suurin osa työstäni on Reactissa, Angularissa, .NET:ssä, Node.js:ssä, Javassa, C#:ssa, Go:ssa ja SQL:ssä: palvelurajat, datamallit, todentaminen ja pääsynhallinta sekä käyttöönotot ja testit, jotka pitävät ne käynnissä.",
-    "descriptionB": "Yksi esimerkki on rakennusalan laskenta-SaaS, joka muuntaa taulukkolaskentadatan asiakasvalmiiksi tarjouksiksi. Vaikeita osia ovat epäjohdonmukaisten sarakkeiden yhdistäminen, laskentasääntöjen pitäminen oikeina ja PDF:n tuottaminen, jonka urakoitsija voi lähettää asiakkaalle. Rakennan korvattavan työnkulun ympärille ja huomioin, mitä tapahtuu, kun luvut ovat väärin.",
+    "descriptionA": "Vanhempi full-stack-insinööri, jolla on 6+ vuoden kokemus tuotantokäytössä olevien verkkosovellusten ja niiden taustalla olevien järjestelmien rakentamisesta. Tarjoan myös insinööripalveluja asiakkaille: uusia sovelluksia, sisäisiä työkaluja, koodikatselmuksia sekä parannuksia saavutettavuuteen, SEO:on, tietoturvaan, suorituskykyyn ja käyttöönottoon.",
+    "descriptionB": "Asiakastyö kattaa uudet tuotteet, sisäiset työkalut ja olemassa olevat järjestelmät, jotka tarvitsevat kohdennetun tarkastuksen. Voin viedä toteutuksen ensimmäisestä tietomallista käyttöönottoon tai hoitaa yhden osa-alueen, kuten API:n, saavutettavuuskatselmuksen, suorituskykyongelman tai tietoturvan kovennuskierroksen.",
     "portfolio_button": "Oma portfolioni",
     "contact_button": "Ota minuun yhteyttä",
     "about_button": "Tietoja minusta",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Täysi verkkosivusto",
         "available_here": "Toimii täällä",
-        "minecraft_mod": "Minecraft-mod"
+        "minecraft_mod": "Minecraft-mod",
+        "client_website": "Asiakkaan verkkosivusto"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Kielikokeet",
         "automation": "Automaatio- ja data-työkalut",
         "experience": "Ammatillinen ja koulutuksellinen kokemus",
-        "markets": "Markkinat ja kaupankäyntijärjestelmät"
+        "markets": "Markkinat ja kaupankäyntijärjestelmät",
+        "official_websites": "Rakennetut viralliset verkkosivustot"
       },
       "browser_native": "Selainnatiivi / ei palvelinta",
       "no_results": "Ei vastaavia projekteja",
@@ -177,7 +192,16 @@
           "lens": "Yksi en_us.json -tiedosto ohjaa jokaista kieliversiota. Englanninkielisen merkkijonon muuttaminen ei saa tarkoittaa 100 tiedoston muokkaamista käsin."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Tällä hetkellä",
+      "role": "Vanhempi ohjelmistokehittäjä, Design Interactive",
+      "focus": "Full-stack-verkkosovellukset ja sisäiset työkalut",
+      "based": "Orlando, FL",
+      "focus_label": "Painopiste",
+      "based_label": "Sijainti"
+    },
+    "business_link": "Tarvitsetko verkkosivuston tai saavutettavuuskorjauksen? Patty G Technologies"
   },
   "about": {
     "title": "Tietoja minusta",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Deterministinen ja toistettava raja-arvo-tilauskirjan yhdistämismoottori. Moottori on puhdasta Rubyä ilman Railsiä; Rails 8 tarjoaa sen yhden SQLite-tiedoston kautta. Jokainen komento lisätään ennakkoon kirjoitettavaan lokiin ennen kuin moottori näkee sen, joten kirjan mikä tahansa mennyt tila on yhden kertauksen päässä, ja toisto tarkistetaan sormenjälkiä vastaan, jotka on tallennettu markkinoiden ollessa käynnissä. Neljätoista invarianttia suoritetaan jokaisen komennon jälkeen siemenellä varustetussa sumutustestisarjassa, kattavat hinta-aika-etusijaisuuden, GTC/IOC/FOK:n, muutokset, jotka säilyttävät tai menettävät jonon sijainnin, ja itsekaupan eston. Selain saa 10 Hz:n tikkulistan Action Cable -yhteyden yli; komennot menevät ylös HTTP:n yli.",
         "title": "PIT-yhdistämismoottori"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Shelly Pearl Studion virallinen verkkosivusto. Shelly Pearl Studio on käsintehtyjen lahjojen ja kylttien kauppa Simpsonvillessä, South Carolinassa. Sivusto on rakennettu teknologioilla Vue 3, TypeScript ja Vite. Se esittelee kaupan luettelon, linkittää mallit Etsyyn, kerää räätälöityjen tilausten pyynnöt verkkolomakkeella ja toimittaa esirenderöidyt sivut siistillä metatiedolla hakua ja jakamista varten."
       }
-    }
+    },
+    "sort_label": "Lajittele projektit",
+    "view_group": "Projektinäkymä",
+    "grid_view": "Ruudukkonäkymä",
+    "list_view": "Listanäkymä",
+    "project_count_one": "projekti",
+    "project_count_other": "projektit"
   },
   "tiger_programming_language": {
     "title": "Tiger ohjelmointikieli"
@@ -422,7 +456,46 @@
     "title": "Ota minuun yhteyttä",
     "header": "Yhteystiedot",
     "email": "contact@pattygcoding.com",
-    "description": "Vastaan sähköposteihin ja LinkedIn-viesteihin. Jos sinulla on numeroni, soitan takaisin; en halua julkaista sitä täällä."
+    "description": "Vastaan sähköposteihin ja LinkedIn-viesteihin. Jos sinulla on numeroni, soitan takaisin; en halua julkaista sitä täällä.",
+    "social_aria": "Sosiaalisen median yhteyslinkit",
+    "eyebrow": "Yhteystiedot",
+    "statement": "Onko sinulla projekti, arviointi vai sitkeä bugi? Lähetä viesti siitä, mitä olet työstämässä, niin palaan asiaan.",
+    "email_label": "Sähköposti",
+    "copy_email": "Kopioi sähköposti",
+    "copy_hint": "Avaa sähköpostiohjelmasi osoite valmiiksi täytettynä.",
+    "based_in_label": "Sijainti",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Työtapa",
+    "working_style_value": "Etänä tai paikan päällä",
+    "reply_channel_label": "Vastauskanava",
+    "reply_channel_value": "Sähköposti tai LinkedIn",
+    "form": {
+      "title": "Lähetä tiedustelu",
+      "text": "Kerro, mitä olet rakentamassa, mitä pitää korjata tai mitä haluat tarkistettavan. Vastaan sähköpostitse.",
+      "name_label": "Nimi",
+      "email_label": "Sähköposti",
+      "message_label": "Minkä parissa työskentelet?",
+      "message_hint": "Kerro projekti, ongelma ja mahdollinen tärkeä määräaika.",
+      "required": "Pakollinen",
+      "captcha_label": "Vahvistus",
+      "submit": "Lähetä tiedustelu",
+      "submitting": "Lähetetään tiedustelua...",
+      "success_title": "Tiedustelu lähetetty",
+      "success_text": "Viestisi on saapunut postilaatikkooni. Vastaan sähköpostitse.",
+      "send_another": "Lähetä toinen tiedustelu",
+      "privacy_note": "Viestisi lähetetään Web3Forms-palvelun kautta hCaptcha-vahvistuksella sähköpostiini, ja sitä käytetään vain tiedusteluusi vastaamiseen.",
+      "privacy_link": "Tietosuojakäytäntö",
+      "error_name": "Anna nimesi.",
+      "error_email_required": "Anna sähköpostiosoitteesi.",
+      "error_email_invalid": "Anna kelvollinen sähköpostiosoite.",
+      "error_message": "Lisää lyhyt viesti.",
+      "error_captcha": "Suorita vahvistustarkistus loppuun.",
+      "error_generic": "Tiedustelua ei voitu lähettää. Yritä uudelleen tai lähetä minulle sähköpostia suoraan.",
+      "error_timeout": "Pyyntö aikakatkaistiin. Tarkista verkkoyhteytesi ja yritä uudelleen.",
+      "captcha_fallback": "Jos vahvistustarkistus ei lataudu, lähetä sähköpostia"
+    },
+    "footer_aria": "Sivuston sivut",
+    "footer_tagline": "Vanhempi full-stack-insinööri · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "Virheellinen YAML",
     "empty_input": "Anna JSON, YAML, XML, HTML, TOML, CSV tai TSV tarkistettavaksi.",
     "too_large": "Syöte liian suuri (enintään 1 Mt sallittu).",
-    "fixed_yaml_spacing": "YAML:ssä oli virheellinen väli/sisennys, mutta se on korjattu ja muotoiltu automaattisesti.",
+    "fixed_yaml_spacing": "YAMLissa oli virheellinen välistys/sisennys, mutta se on korjattu automaattisesti ja muotoiltu.",
     "loading": "Ladataan Auto-Linteriä...",
     "waiting_for_input": "Odotetaan syöttöä...",
     "load_failed": "Auto-Linterin lataus ei onnistunut.",
@@ -460,7 +533,22 @@
     "output": "Lähtö:",
     "stop": "Pysäytä",
     "program_input": "Ohjelman syöte",
-    "legacy_repo": "Näytä vanha Go-toteutus"
+    "legacy_repo": "Näytä vanha Go-toteutus",
+    "example_files": "Esimerkkitiedostot",
+    "chart_aria": "Tiger vs. CPython: jokainen ilmoitettu protokollaosio on CPythonin tasolla tai sitä edellä",
+    "eyebrow": "PG / Kielet / Tiger",
+    "tagline": "Räätälöity kieli, jossa on Rust-tulkki, käännetty WebAssemblyksi, jotta ohjelmat toimivat suoraan selaimessa.",
+    "proof_interpreter": "Rust-tulkki",
+    "proof_engines": "Tavukoodi + puuläpikäynti",
+    "proof_corpus": "44 ohjelman korpus",
+    "source_link": "Näytä lähdekoodi GitHubissa",
+    "samples_included": "esimerkkejä mukana",
+    "preview_note": "Kokeile {{sample}} ja {{count}} muuta kokeilualueella",
+    "playground_label": "Kokeilualue",
+    "playground_title": "Suorita se selaimessa",
+    "benchmark_label": "Vertailutestit",
+    "benchmark_title": "CPythonin tasolla tai sitä edellä.",
+    "benchmark_copy": "Kahdeksan vahvistettua osiota yhdestä kiinteästä prosessinsisäisestä työkuormasta. CPythonin suoritusaika suhteessa Tigerin pelkän suorituksen aikaan, kun kunkin ohjelman käännösaika on poistettu molemmilta puolilta."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopioida",
-    "copied": "Kopioitu!"
+    "copied": "Kopioitu!",
+    "label": "Kopioi leikepöydälle",
+    "copied_status": "Kopioitu leikepöydälle.",
+    "error_status": "Kopiointi epäonnistui. Valitse teksti ja kopioi se manuaalisesti."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Seuraa minua"
+    "text_strip": "Seuraa minua",
+    "aria_label": "Sosiaalisen median linkit"
   },
   "languages": {
     "title": "Portfolion kääntäjä",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Lähennä",
         "zoom_out": "Loitonna",
-        "reset": "Palauta näkymä"
+        "reset": "Palauta näkymä",
+        "rotate_left": "Kierrä maapalloa vasemmalle",
+        "rotate_right": "Kierrä maapalloa oikealle"
       },
       "country_names": {
         "show": "Näytä maiden nimet",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Ei kielitukea"
-    }
+    },
+    "search_placeholder": "Hae kieliä...",
+    "options_label": "Kielet",
+    "choose": "Valitse kieli",
+    "search_label": "Hae kieliä",
+    "available_count": "{count} saatavilla"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Näytä lähdekoodi GitHubissa"
+  },
+  "legal": {
+    "eyebrow": "Oikeudelliset tiedot",
+    "updated_label": "Viimeksi päivitetty",
+    "version_label": "Versio",
+    "nav_label": "Oikeudelliset tiedot",
+    "questions": "Kysymyksiä? Sähköposti",
+    "privacy": {
+      "link": "Tietosuojakäytäntö",
+      "title": "Tietosuojakäytäntö",
+      "description": "Miten pattygcoding.com käsittelee tietoja, kun selaa sivustoa tai lähetät tiedustelun.",
+      "updated": "24. joulukuuta 2026",
+      "intro": "Tämä käytäntö koskee pattygcoding.com-sivustoa ja sen alaisuudessa ylläpitämiäni sivuja. Siinä selitetään, mitä tietoja kerään, miksi kerään niitä ja mitkä valinnat sinulla on. Se ei koske kolmannen osapuolen sivustoja, joihin linkitän.",
+      "sections": [
+        {
+          "heading": "Keräämäni tiedot",
+          "paragraphs": [
+            "Kun lähetät yhteydenottolomakkeen, saan nimesi, sähköpostiosoitteesi ja viestisi sekä kaikki antamasi lisätiedot. Lomake toimitetaan Web3Forms-palvelun kautta ja vahvistetaan hCaptcha-palvelulla.",
+            "Hosting-palveluntarjoaja ja lomakepalvelut käsittelevät teknisiä tietoja, kuten IP-osoitetta, selaimen tyyppiä ja aikaleimoja, sivuston toimittamiseksi, väärinkäytön estämiseksi ja lomakkeen suojaamiseksi. En käytä mainosseurantaa enkä myy henkilötietoja.",
+            "Sivusto tallentaa teema- ja kieliasetuksesi selaimeesi. Nämä asetukset pysyvät laitteellasi."
+          ]
+        },
+        {
+          "heading": "Tietojen käyttö",
+          "items": [
+            "Vastata tiedusteluusi ja keskustella mahdollisesta projektista.",
+            "Valmistella tarjouksia, sopimuksia ja laskuja, kun teemme yhteistyötä.",
+            "Säilyttää kirjanpito-, vero- ja lakisääteisten velvoitteiden edellyttämät tiedot.",
+            "Suojata sivustoa ja lomakkeita roskapostilta, väärinkäytöltä ja tietoturvahäiriöiltä."
+          ]
+        },
+        {
+          "heading": "Palveluntarjoajat",
+          "paragraphs": [
+            "Web3Forms käsittelee yhteydenottolomakkeen lähetyksiä ja välittää ne sähköpostiini. Sen tietosuojakäytäntö on osoitteessa https://web3forms.com/privacy.",
+            "hCaptcha tarjoaa yhteydenottolomakkeen vahvistustarkistuksen. Sen tietosuojakäytäntö on osoitteessa https://www.hcaptcha.com/privacy.",
+            "GitHub Pages ylläpitää sivustoa ja voi säilyttää tavallisia palvelinlokeja. GitHubin tietosuojalausunto on osoitteessa https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Nämä palveluntarjoajat voivat käsitellä tietoja Yhdysvalloissa tai muissa maissa, joissa ne toimivat."
+          ]
+        },
+        {
+          "heading": "Säilytys",
+          "paragraphs": [
+            "Säilytän tiedusteluviestejä ja projektitietoja niin kauan kuin on tarpeen vastaamiseen, työn loppuunsaattamiseen ja laki- tai kirjanpitovaatimusten täyttämiseen. Web3Forms ja hCaptcha säilyttävät tietoja omien käytäntöjensä mukaisesti."
+          ]
+        },
+        {
+          "heading": "Valintasi ja oikeutesi",
+          "paragraphs": [
+            "Voit pyytää minua tarkastamaan, korjaamaan tai poistamaan henkilötiedot, jotka lähetit yhteydenottolomakkeen kautta. Asuinpaikastasi riippuen sinulla voi olla lisäoikeuksia sovellettavan tietosuojalainsäädännön nojalla. Lähetä minulle sähköpostia, niin vastaan lain edellyttämällä tavalla. Jos olet Euroopan talousalueella tai Yhdistyneessä kuningaskunnassa, sinulla on myös oikeus tehdä valitus paikalliselle tietosuojaviranomaisellesi."
+          ]
+        },
+        {
+          "heading": "Tietoturva",
+          "paragraphs": [
+            "Käytän kohtuullisia teknisiä ja organisatorisia toimenpiteitä tietojen suojaamiseksi, mutta mikään siirto- tai tallennusmenetelmä ei ole täysin turvallinen. Älä lähetä salasanoja, viranomaisten myöntämiä henkilötunnuksia tai rahoitustilinumeroita yhteydenottolomakkeen kautta."
+          ]
+        },
+        {
+          "heading": "Lapset",
+          "paragraphs": [
+            "Sivusto on tarkoitettu aikuisille, eikä sitä ole suunnattu alle 13-vuotiaille lapsille. En kerää tietoisesti lasten henkilötietoja."
+          ]
+        },
+        {
+          "heading": "Muutokset tähän käytäntöön",
+          "paragraphs": [
+            "Voin päivittää tätä käytäntöä, kun sivusto, lomakepalvelut tai lakisääteiset vaatimukset muuttuvat. Yläosassa näkyvä päivityspäivämäärä ja versio osoittavat, milloin käytäntöä on muutettu."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Käyttöehdot",
+      "title": "Käyttöehdot",
+      "description": "Säännöt pattygcoding.com-sivuston käytölle ja projektityön perusteet.",
+      "updated": "24. joulukuuta 2026",
+      "intro": "Nämä ehdot koskevat pattygcoding.com-sivustoa. Käyttämällä sivustoa hyväksyt nämä ehdot. Jos et hyväksy ehtoja, älä käytä sivustoa.",
+      "sections": [
+        {
+          "heading": "Sivuston sisältö",
+          "paragraphs": [
+            "Sivusto esittelee työtäni, palveluitani ja teknistä kirjoittamistani yleistä tietoa varten. Projektikuvaukset, tapaustutkimukset ja esimerkit eivät ole sitova tarjous, hinta-arvio tai lupaus tietystä tuloksesta. Kolmansien osapuolten nimet, logot ja linkitetyt sivustot kuuluvat niiden omistajille."
+          ]
+        },
+        {
+          "heading": "Projektitoimeksiannot",
+          "paragraphs": [
+            "Asiakastyötä koskee kirjallinen tarjous tai sopimus, jossa määritellään laajuus, toimitettavat, aikataulu, palkkiot, maksuehdot, tarkistukset ja omistusoikeus. Jos tarjous on ristiriidassa näiden ehtojen kanssa, tarjous on kyseisen projektin osalta ensisijainen. Työ ei ala ennen kuin laajuus ja ennakkomaksu tai ensimmäinen maksu on vahvistettu."
+          ]
+        },
+        {
+          "heading": "Asiakkaan vastuut",
+          "paragraphs": [
+            "Sitoudut toimittamaan oikeat tiedot, oikea-aikaisen palautteen, pääsyn työhön tarvittaviin tileihin tai sisältöihin sekä yhteyshenkilön, joka voi hyväksyä päätökset. Palautteen tai pääsyn viivästyminen voi muuttaa aikataulua."
+          ]
+        },
+        {
+          "heading": "Palkkiot ja muutokset",
+          "paragraphs": [
+            "Maksut, maksuvaiheet ja mahdolliset toistuvat kustannukset ilmoitetaan tarjouksessa. Sovitun laajuuden ulkopuolisesta työstä tarvitaan kirjallinen muutostilaus tai uusi tarjous ennen sen aloittamista. Kolmannen osapuolen kustannukset, kuten hosting, verkkotunnukset, lisenssit tai maksulliset palvelut, laskutetaan erikseen, ellei tarjouksessa toisin mainita."
+          ]
+        },
+        {
+          "heading": "Immateriaalioikeudet",
+          "paragraphs": [
+            "Kun maksu on suoritettu kokonaan, saat tarjouksessa kuvattujen lopullisten toimitusten oikeudet. Minä säilytän omistusoikeuden aiemmin luomiini työkaluihin, koodikirjastoihin ja menetelmiin, ja voin käyttää uudelleen yleistä tietämystä ja luottamuksellisia tietoja sisältämättömiä tekniikoita. Ellei kirjallisesti toisin sovita, voin esittää valmiin työn portfoliossani ja linkittää julkiseen sivustoon. Avoimen lähdekoodin ja kolmannen osapuolen komponentit pysyvät omien lisenssiensä alaisina."
+          ]
+        },
+        {
+          "heading": "Luottamuksellisuus",
+          "paragraphs": [
+            "Käsittelen jakamiasi ei-julkisia liiketoimintatietoja luottamuksellisina ja käytän niitä vain hankkeessa. Tämä ei koske tietoja, jotka ovat julkisia, itsenäisesti kehitettyjä tai jotka on lain mukaan pakko luovuttaa."
+          ]
+        },
+        {
+          "heading": "Sivuston käytettävyys ja hyväksyttävä käyttö",
+          "paragraphs": [
+            "Pyrin pitämään sivuston käytettävissä ja tietosisällöltään oikeana, mutta en takaa keskeytyksetöntä käyttöä enkä sitä, ettei jokaisella sivulla olisi virheitä. Älä yritä murtaa, ylikuormittaa, kaapia suuressa mittakaavassa tai väärinkäyttää sivustoa tai sen lomakkeita."
+          ]
+        },
+        {
+          "heading": "Vastuuvapaus",
+          "paragraphs": [
+            "Sivusto tarjotaan sellaisenaan ja sellaisena kuin se on saatavilla, ilman minkäänlaisia takuita siinä laajuudessa kuin laki sallii. Osa hankkeista on kokeiluja tai prototyyppejä; ne eivät ole tuotantopalveluja."
+          ]
+        },
+        {
+          "heading": "Vastuun rajoittaminen",
+          "paragraphs": [
+            "Siinä laajuudessa kuin laki sallii, en vastaa välillisistä, satunnaisista, erityisistä, seurannaisista tai rankaisevista vahingoista enkä menetetyistä voitoista, tiedoista tai liiketoimintamahdollisuuksista, jotka aiheutuvat sivuston käytöstä. Maksullisen hanketyön osalta sovelletaan allekirjoitetussa tarjouksessa määriteltyjä rajoituksia. Mikään näissä ehdoissa ei rajoita vastuuta, jota ei sovellettavan lain mukaan voida rajoittaa."
+          ]
+        },
+        {
+          "heading": "Sovellettava laki",
+          "paragraphs": [
+            "Näihin ehtoihin sovelletaan Floridan osavaltion, Yhdysvallat, lakia riita-asiain lainvalintasäännöistä riippumatta. Mahdolliset riidat käsitellään Floridan Orange Countyssa sijaitsevissa osavaltion tai liittovaltion tuomioistuimissa, ellei sovellettava laki edellytä muuta."
+          ]
+        },
+        {
+          "heading": "Näiden ehtojen muutokset",
+          "paragraphs": [
+            "Voin päivittää näitä ehtoja, kun palveluni tai sivustoni muuttuvat. Yläosassa näkyvät päivityspäivämäärä ja versio kertovat, milloin ehtoja on muutettu. Sivuston käytön jatkaminen päivityksen jälkeen tarkoittaa, että hyväksyt muutetut ehdot."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Saavutettavuus",
+      "title": "Saavutettavuusseloste",
+      "description": "Miten pattygcoding.com pyrkii WCAG 2.2 AA -tason saavutettavuuteen ja miten ilmoitat saavutettavuusesteestä.",
+      "updated": "24. joulukuuta 2026",
+      "intro": "Haluan, että tämä sivusto on mahdollisimman monen käytettävissä, mukaan lukien näppäimistön, ruudunlukijan, suurennoksen ja liikkeen vähentämisen käyttäjät. Tavoitteeni on WCAG 2.2 Level AA. Tässä selosteessa kuvataan käytössä olevat toimenpiteet, tunnetut rajoitukset ja se, miten ongelmasta voi ilmoittaa.",
+      "sections": [
+        {
+          "heading": "Vaatimustenmukaisuuden tila",
+          "paragraphs": [
+            "Arvioin sivustoa WCAG 2.2 Level AA -vaatimusten mukaisesti ja korjaan havaitsemiani ongelmia. Täydellistä riippumatonta auditointia ei ole vielä tehty, joten en väitä olevani vielä täysin vaatimustenmukainen."
+          ]
+        },
+        {
+          "heading": "Käytössä olevat toimenpiteet",
+          "items": [
+            "Semanttiset otsikot, maamerkit ja nimetyt säätimet jokaisella sivulla.",
+            "Ohita-linkki, näkyvä näppäimistökohdistus, näppäimistöllä käytettävät valikot, kartat ja Engineering Atlas.",
+            "Teeman vaihtopainike, liikkeen pysäytyspainike ja liikkeen vähentämisen tuki animoiduille taustoille ja 3D-kohtauksille.",
+            "Tekstivaihtoehdot ja luettelonäkymät interaktiiviselle atlakselle ja kielikartalle.",
+            "Lomakkeiden tunnisteet, lomakkeen sisäiset virheilmoitukset, näppäimistökohdistuksen käsittely ja suora sähköpostivaihtoehto vahvistustarkistukselle.",
+            "Mukautuvat asettelut, jotka toimivat selaimen zoomauksella ja mobiilinäyttöjen kokoisilla näytöillä."
+          ]
+        },
+        {
+          "heading": "Tunnetut rajoitukset",
+          "paragraphs": [
+            "Engineering Atlas ja Language Globe ovat interaktiivisia visuaalisia ominaisuuksia. Ne tarjoavat luettelonäkymiä tai tekstivaihtoehtoja ja näppäimistösäätimiä, mutta jotkin 3D- ja karttatoiminnot voivat silti olla vaikeita joillekin käyttäjille.",
+            "Jotkin vanhemmat projektidemot ja kokeilut eivät välttämättä täytä kaikkia kriteerejä. Korjaan ilmoitetut ongelmat mahdollisimman nopeasti.",
+            "Yhteydenottolomake käyttää hCaptcha-palvelua, joka on kolmannen osapuolen vahvistuspalvelu. Jos tarkistus ei lataudu tai et voi suorittaa sitä, lähetä sähköpostia osoitteeseen contact@pattygcoding.com ottaaksesi minuun yhteyttä muulla tavalla.",
+            "Tämä käytäntö ja muut oikeudelliset sivut ovat saatavilla englanniksi. Jos tarvitset tämän selosteen toisella kielellä tai muussa muodossa, lähetä minulle sähköpostia."
+          ]
+        },
+        {
+          "heading": "Testaus",
+          "paragraphs": [
+            "Tarkistan sivuston automaattisilla axe-skannauksilla eri sivuilla ja teemoilla sekä manuaalisilla näppäimistö-, liikkeen vähentämisen, zoomaamisen, mobiili- ja ruudunlukijatarkistuksilla. Tulokset ohjaavat korjauksia, mutta automaattiset tarkistukset eivät havaitse kaikkia esteitä."
+          ]
+        },
+        {
+          "heading": "Palaute",
+          "paragraphs": [
+            "Lähetä sähköpostia osoitteeseen contact@pattygcoding.com ja kerro sivu, mitä yritit tehdä sekä käyttämäsi avustava teknologia tai selain. Pyrin vastaamaan viiden arkipäivän kuluessa ja tarjoan saavutettavan vaihtoehdon kaikkiin tehtäviin, jotka sivusto estää."
+          ]
+        },
+        {
+          "heading": "Muutokset tähän lausuntoon",
+          "paragraphs": [
+            "Päivitän tätä lausuntoa, kun muutan sivustoa tai teen uuden arvioinnin. Yläosassa oleva päivityspäivämäärä ja versio näyttävät, milloin se on muuttunut."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Siirry pääsisältöön",
+    "loading_page": "Ladataan sivua...",
+    "redirecting": "Ohjataan kohteeseen"
+  },
+  "error": {
+    "title": "Jokin meni pieleen",
+    "message": "Sivua ei voitu ladata. Yritä uudelleen tai avaa toinen sivu navigointivalikosta."
+  },
+  "experience": {
+    "title": "Kokemus",
+    "description": "Patrick Goodwinin, senior full-stack -insinöörin, ammatillinen kokemus ja sertifikaatit.",
+    "statement": "Kuusi vuotta full-stack-kehitystä SaaS-tuotteissa, vakuutusalustoilla, koulutustyökaluissa ja verkkoyhteisöissä. Alla oleva aikajana ja pätevyydet kattavat työn taustalla olevat roolit ja sertifikaatit."
+  },
+  "services": {
+    "title": "Palvelut",
+    "description": "Patrick Goodwinin sovelluskehitys-, saavutettavuus-, SEO-, tietoturva-, suorituskyky- ja ylläpitopalvelut.",
+    "statement": "Rakennan verkkosovelluksia ja autan tiimejä korjaamaan jo käytössä olevia sovelluksia. Siihen kuuluvat saavutettavuus, SEO, tietoturva, suorituskyky ja se arkisempi työ, joka pitää tuotteen luotettavana.",
+    "closing": "Onko sinulla projekti, auditointi tai hankala ohjelmistovirhe? Kerro, mitä olet tekemässä.",
+    "groups": [
+      {
+        "title": "Rakentaminen",
+        "entries": [
+          {
+            "title": "Full-stack-sovelluskehitys",
+            "text": "Uudet verkkosovellukset, sisäiset työkalut ja SaaS-tuotteet ensimmäisestä tietomallista käyttöönotettuun käyttöliittymään. React, Angular, TypeScript, .NET, Node.js, Go ja Python valitaan työhön sopiviksi."
+          },
+          {
+            "title": "Frontend-kehitys",
+            "text": "Monimutkaiset työnkulut, koontinäytöt, lomakkeet ja raportointinäkymät Reactilla tai Angularilla. Suunnittelen tyhjät, lataus- ja virhetilat sekä onnistumispolun."
+          },
+          {
+            "title": "Backend-palvelut ja API:t",
+            "text": "REST- ja striimaus-API:t, taustatyöt, integraatiot ja autentikointi. Määrittelen sopimukset, kirjoitan testit ja pidän rajat selkeinä."
+          },
+          {
+            "title": "Tietokannat ja tietomallinnus",
+            "text": "Skeemat, kyselyt, migraatiot ja raportointidata SQL Server-, PostgreSQL-, MySQL- ja SQLite-tietokannoilla. Käyn läpi rajoitteet ja indeksit ennen kuin datasta tulee ongelma."
+          },
+          {
+            "title": "Käyttöönotto ja automaatio",
+            "text": "Build- ja release-putket, kontitetut palvelut, CI-tarkistukset ja hosting Azure-, AWS-, Docker- ja GitHub Pages -ympäristöissä. Jos se toistuu viikoittain, automatisoin sen."
+          },
+          {
+            "title": "Tekoäly ja työnkulkujen automatisointi",
+            "text": "Sisäiset avustajat, dokumenttityönkulut ja eräajot, jotka yhdistävät kielimallit omaan dataasi. Kehotteet, kustannukset, käyttörajoitukset ja varareitit pysyvät näkyvinä ja rajattuina."
+          }
+        ]
+      },
+      {
+        "title": "Paranna",
+        "entries": [
+          {
+            "title": "Saavutettavuus ja WCAG-vaatimustenmukaisuus",
+            "text": "Auditoinnit ja koodikorjaukset WCAG 2.2 AA -vaatimusten mukaisesti. Näppäimistöpolut, fokusjärjestys, ruudunlukijan nimet, kontrasti, kohdekoot, liikkeen vähentäminen ja niiden taustalla oleva sivurakenne. Saat selkokieliset havainnot ja muutokset, jotka korjaavat kunkin kohdan."
+          },
+          {
+            "title": "Tekninen SEO",
+            "text": "Crawlattavuus, metadata, canonical-URL:t, jäsennelty data, sitemapit, sisäiset linkit ja sivujen otsikot. Tarkistan myös hostingin ja uudelleenkirjoitussäännöt, jotka määrittävät, mitä hakukoneet voivat tavoittaa."
+          },
+          {
+            "title": "Tietoturvakatselmus ja vahvistaminen",
+            "text": "Katselmus autentikointiin, valtuutukseen, syötteiden käsittelyyn, riippuvuusriskeihin, salaisuuksien tallennukseen ja turvattomiin oletusasetuksiin. Järjestän havainnot sen mukaan, mitä voidaan hyödyntää ensin, ja sisällytän jokaiselle korjauspolun."
+          },
+          {
+            "title": "Suorituskyky ja Core Web Vitals",
+            "text": "Paketin koko, renderöinnin estävä työ, kuvien ja fonttien lataus, välimuistin otsakkeet ja hitaat kyselyt. Mittaan ennen ja jälkeen, jotta näet muutoksen todellisissa ajoituksissa."
+          },
+          {
+            "title": "Vanhojen järjestelmien modernisointi",
+            "text": "Siirtymät vanhemmista kehyksistä ja ajoympäristöistä, kehysten päivitykset sekä hauraiden skriptien korvaaminen työkaluilla, joita tiimisi pystyy ylläpitämään."
+          },
+          {
+            "title": "Testaus ja QA-automaatio",
+            "text": "Testistrategia, koodikatselmointi, yksikkö- ja end-to-end-kattavuus Vitest, Playwright, xUnit sekä stackisi jo käyttämät työkalut. Tavoitteena on testikokonaisuus, joka havaitsee regressiot ennen julkaisua."
+          },
+          {
+            "title": "Tekninen suunnittelu ja koodikatselmointi",
+            "text": "Toinen katsaus arkkitehtuuriin, tietovirtoihin, toimittajavalintoihin, arvioihin tai ruuhkaiseen työjonoon. Kysyn kysymyksiä, käyn läpi vaihtoehtojen edut ja haitat sekä kirjoitan suunnitelman, jota tiimisi voi noudattaa."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Saavutettavuuspalvelut",
+      "title": "Saavutettavuuden korjaukset",
+      "description": "Patrick Goodwin tarjoaa WCAG 2.2 AA -auditoinnit ja kooditason saavutettavuuskorjaukset yritysverkkosivustoille.",
+      "intro": "Arvioin verkkosivustoja WCAG 2.2 AA -vaatimusten mukaisesti ja korjaan ongelmat koodissa. Tämä kattaa näppäimistökäytön, ruudunlukijan nimet, kohdistusjärjestyksen, kontrastin, kohdekoon, lomakkeet ja niiden taustalla olevan sivurakenteen. Tämä on teknistä työtä sivustollasi, ei oikeudellista neuvontaa.",
+      "engagements_heading": "Toimeksiannot",
+      "engagements_note": "Jokainen toimeksianto hinnoitellaan kirjallisesti lyhyen arvioinnin jälkeen. Tyypilliset hintahaarukat:",
+      "engagements": [
+        {
+          "name": "Nopea saavutettavuusauditointi ja korjaukset",
+          "price": "$450 to $850",
+          "summary": "Keskeisten mallipohjien automaattinen ja manuaalinen tarkistus, ja näkyvimmät esteet korjataan.",
+          "includes": [
+            "Automaattinen skannaus ja manuaalinen näppäimistötarkistus",
+            "Korjaukset kontrastiin, alt-tekstiin, lomakkeiden tunnisteisiin ja näppäimistöansoihin",
+            "Lyhyt luonnos saavutettavuusselosteesta soveltamisalaan kuuluville sivuille"
+          ]
+        },
+        {
+          "name": "Koko sivuston saavutettavuuskorjaukset",
+          "price": "$1,200 to $2,500",
+          "summary": "Mallipohjatason korjaukset 5–20 sivun sivustolle WordPressillä, Shopifyllä tai räätälöidyllä React- tai HTML-teknologiapinolla.",
+          "includes": [
+            "Koodikorjaukset soveltamisalaan kuuluville sivuille",
+            "Näppäimistön ja ruudunlukijan kulun testaukset keskeisille tehtäville, kuten kassalle tai varaukselle",
+            "Päivätty korjausloki tehdyistä muutoksista"
+          ]
+        },
+        {
+          "name": "Kuukausittainen seuranta",
+          "price": "$99–$250 kuukaudessa",
+          "summary": "Regressioskannaukset liitännäis-, teema- tai sisältöpäivitysten jälkeen, pienet korjaukset ja jatkuva loki.",
+          "includes": [
+            "Toistuva automaattinen skannaus",
+            "Pienet korjaukset sovitun laajuuden sisällä",
+            "Kuukausiyhteenveto uusista ongelmista ja muutoksista"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Mitä teen",
+          "paragraphs": [
+            "Aloitan skannauksesta ja manuaalisesta tarkistuksesta ja korjaan sitten ongelmat niiden taustalla olevista malleista ja komponenteista."
+          ],
+          "items": [
+            "Näppäimistöpolut, fokuksen näkyvyys ja fokusjärjestys",
+            "Nimet, roolit ja tilat ruudunlukijoille",
+            "Värikontrasti sekä vaaleassa että tummassa teemassa",
+            "Lomakkeiden nimikkeet, virheilmoitukset ja kohteiden koot",
+            "Sivujen otsikot, maamerkit ja kielimääritteet",
+            "Liikkeen, zoomin ja responsiivisen asettelun tarkistukset"
+          ]
+        },
+        {
+          "heading": "Mitä en tee",
+          "paragraphs": [
+            "En myy saavutettavuuden overlay-widgettejä enkä automaattisia vaatimustenmukaisuusskriptejä. Overlayt ovat sivun päällä eivätkä korjaa taustalla olevaa merkintää, joten avustava teknologia törmää edelleen samoihin ongelmiin."
+          ]
+        },
+        {
+          "heading": "Näin se toimii",
+          "steps": [
+            "Lyhyt katsaus muutamaan sivuun, jolla vahvistetaan laajuus ja tärkeimmät ongelmat.",
+            "Kirjallinen tarjous, jossa on mukana sivut ja korjaukset.",
+            "Korjaukset, päivätty korjausloki ja selkokielinen yhteenveto.",
+            "Valinnaiset kuukausittaiset skannaukset ensimmäisen kierroksen jälkeen."
+          ]
+        },
+        {
+          "heading": "Laajuus ja oikeudellinen huomautus",
+          "paragraphs": [
+            "Tarjoan teknistä saavutettavuusauditointia ja koodikorjauksia. En ole lakimies enkä anna oikeudellista neuvontaa, oikeudellista edustusta tai lausuntoa velvoitteistanne ADA:n, Section 508:n, European Accessibility Actin tai minkään muun lain nojalla.",
+            "En takaa, että sivusto täyttää jokaisen WCAG 2.2 -onnistumiskriteerin, läpäisee tietyn skannaustyökalun tai välttää saavutettavuusvalituksen tai oikeudellisen vaatimuksen. Automaattiset työkalut ja manuaalinen testaus havaitsevat eri ongelmia, eikä mikään katsaus kata sovitun laajuuden ulkopuolista sisältöä tai kolmannen osapuolen koodia.",
+            "Korjaukset koskevat kirjallisessa tarjouksessa lueteltuja sivuja, malleja ja komponentteja. Kolmannen osapuolen liitännäiset, upotetut widgetit, maksupalveluntarjoajat ja myöhemmin lisätty sisältö voivat vaatia erillistä työtä. Tuon esiin kaiken, mitä löydän sovitun laajuuden ulkopuolelta.",
+            "Toimeksiannoista sovitaan erillisessä kirjallisessa palvelusopimuksessa. Tämän verkkosivuston käyttöön sovelletaan käyttöehtoja ja tietosuojakäytäntöä."
+          ]
+        }
+      ],
+      "closing": "Jos haluat toisen mielipiteen sivustosta, kerro URL-osoite ja mikä sinua huolettaa.",
+      "eyebrow": "Saavutettavuuskorjaukset",
+      "disclaimer": "Teknistä työtä sivustollesi, ei oikeudellista neuvontaa.",
+      "cta_url": "Lähetä sivustosi URL-osoite",
+      "glance": "Yhdellä silmäyksellä",
+      "facts": [
+        {
+          "label": "Tavoite",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Tyypillinen vaihteluväli",
+          "value": "$450–$2,500"
+        },
+        {
+          "label": "Missä",
+          "value": "Etä"
+        }
+      ],
+      "on_this_page": "Tällä sivulla",
+      "side_note": "Jokainen toimeksianto hinnoitellaan kirjallisesti lyhyen arvioinnin jälkeen."
+    }
+  },
+  "motion": {
+    "pause": "Pysäytä taustan liike",
+    "play": "Jatka taustan liikettä"
   }
 }

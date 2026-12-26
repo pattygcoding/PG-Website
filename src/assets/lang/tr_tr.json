@@ -37,7 +37,20 @@
     "scripting_library_description": "otomasyon betikleri // 6 dil",
     "reclaim_4160_description": "üniversite oyunu, yeniden kuruldu / C++ ve WASM",
     "turing_machines": "Turing makineleri",
-    "scripting_library": "Betik kitaplığı"
+    "scripting_library": "Betik kitaplığı",
+    "main_navigation": "Ana gezinme",
+    "destination_preview": "Hedef önizlemesi",
+    "profession": "Kıdemli Yazılım Mühendisi",
+    "experience": "Deneyim",
+    "services": "Hizmetler",
+    "experience_description": "roller, zaman çizelgesi, sertifikalar",
+    "services_description": "sizin için neler geliştirebilir ve düzeltebilirim",
+    "index_label": "Menü",
+    "featured_group": "Öne çıkanlar",
+    "directory_by_group": "Gruba göre",
+    "lock_projects": "Proje görünümünü kilitle",
+    "unlock_projects": "Proje görünümünün kilidini aç",
+    "open_page": "Sayfayı aç"
   },
   "home": {
     "title": "Kıdemli Tam Yığın Mühendisi | Ürün ve Sistemler",
@@ -48,8 +61,8 @@
       "fourth": "Üretim Yazılımı Mühendisi"
     },
     "footer": "Bu site 100+ dilde kullanılabilir.",
-    "descriptionA": "6+ yıllık deneyime sahip kıdemli full-stack mühendisi; üretim web uygulamaları ve arkalarındaki sistemleri geliştiriyorum. İşimin çoğu React, Angular, .NET, Node.js, Java, C#, Go ve SQL üzerine: servis sınırları, veri modelleri, kimlik doğrulama ve erişim kontrolü, ayrıca bunları ayakta tutan dağıtımlar ve testler.",
-    "descriptionB": "Bir örnek, elektronik tablo verilerini müşteriye hazır tekliflere dönüştüren bir inşaat maliyet tahmini SaaS'ı. Zor kısımlar tutarsız sütunları eşlemek, hesaplama kurallarını doğru tutmak ve bir müteahhidin müşteriye gönderebileceği bir PDF üretmek. Yerine geçtiğim iş akışını ve sayılar yanlış olduğunda ne olacağını merkeze alarak geliştiriyorum.",
+    "descriptionA": "6+ yıl deneyimli kıdemli full-stack mühendisi; üretim ortamındaki web uygulamaları ve arkalarındaki sistemleri geliştiriyorum. Ayrıca müşterilere mühendislik hizmetleri sunuyorum: yeni uygulamalar, dahili araçlar, kod incelemeleri ve erişilebilirlik, SEO, güvenlik, performans ve dağıtım alanlarında iyileştirmeler.",
+    "descriptionB": "Müşteri işleri yeni ürünleri, dahili araçları ve odaklanmış bir iyileştirme gerektiren mevcut sistemleri kapsar. Bir yapıyı ilk veri modelinden dağıtıma kadar götürebilir veya API, erişilebilirlik incelemesi, performans sorunu ya da güvenlik sertleştirme turu gibi tek bir parçayı ele alabilirim.",
     "portfolio_button": "Portföyüm",
     "contact_button": "Bana Ulaşın",
     "about_button": "Hakkımda",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Tam web sitesi",
         "available_here": "Burada çalışıyor",
-        "minecraft_mod": "Minecraft modu"
+        "minecraft_mod": "Minecraft modu",
+        "client_website": "Müşteri web sitesi"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Dil deneyleri",
         "automation": "Otomasyon ve veri araçları",
         "experience": "Profesyonel ve eğitim deneyimi",
-        "markets": "Piyasalar ve işlem sistemleri"
+        "markets": "Piyasalar ve işlem sistemleri",
+        "official_websites": "Oluşturulan resmi web siteleri"
       },
       "browser_native": "Tarayıcı yerel / sunucusuz",
       "no_results": "Eşleşen proje yok",
@@ -177,7 +192,16 @@
           "lens": "Tek bir en_us.json dosyası tüm yerel ayarları yönetir. Bir İngilizce dizeyi değiştirmek 100 dosyayı elle düzenlemek anlamına gelmemeli."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Şu anda",
+      "role": "Design Interactive'te Kıdemli Yazılım Mühendisi",
+      "focus": "Tam yığın web uygulamaları ve dahili araçlar",
+      "based": "Orlando, FL",
+      "focus_label": "Odak",
+      "based_label": "Merkez"
+    },
+    "business_link": "Bir web sitesine veya erişilebilirlik düzeltmesine mi ihtiyacınız var? Patty G Technologies"
   },
   "about": {
     "title": "Hakkımda",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Deterministik ve yeniden oynatılabilir bir limit emir defteri eşleştirme motoru. Motor saf Ruby ile yazılmıştır ve içinde Rails yoktur; Rails 8 onu tek bir SQLite dosyası üzerinden sunar. Her komut, motor onu görmeden önce bir yazma öncesi günlüğe eklenir; böylece defterin herhangi bir geçmiş durumu tek bir katlamayla elde edilir ve yeniden oynatma, piyasa canlıyken kaydedilen parmak izlerine karşı doğrulanır. Tohumlanmış bir fuzz test paketinde her komuttan sonra on dört değişmez çalışır; fiyat-zaman önceliği, GTC/IOC/FOK, kuyruk konumunu koruyan veya kaybeden değişiklikler ve kendi kendine işlem önleme bunlara dahildir. Tarayıcı Action Cable üzerinden 10 Hz'lik bir merdiven alır; komutlar HTTP üzerinden yukarı gider.",
         "title": "PIT eşleştirme motoru"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Shelly Pearl Studio'nun resmi web sitesi; Simpsonville, South Carolina'da el yapımı hediye ve tabela dükkânı. Vue 3, TypeScript ve Vite ile geliştirildi; mağaza kataloğunu sunar, tasarımları Etsy'ye bağlar, özel sipariş taleplerini bir web formu üzerinden toplar ve arama ile paylaşım için temiz meta veriler içeren önceden oluşturulmuş sayfaları yayına alır."
       }
-    }
+    },
+    "sort_label": "Projeleri sırala",
+    "view_group": "Proje görünümü",
+    "grid_view": "Izgara görünümü",
+    "list_view": "Liste görünümü",
+    "project_count_one": "proje",
+    "project_count_other": "projeler"
   },
   "tiger_programming_language": {
     "title": "Tiger Programlama Dili"
@@ -422,7 +456,46 @@
     "title": "Bana Ulaşın",
     "header": "İletişim Bilgileri",
     "email": "contact@pattygcoding.com",
-    "description": "E-postaya ve LinkedIn mesajlarına yanıt veriyorum. Numaram sizde varsa geri ararım; burada paylaşmamayı tercih ediyorum."
+    "description": "E-postaya ve LinkedIn mesajlarına yanıt veriyorum. Numaram sizde varsa geri ararım; burada paylaşmamayı tercih ediyorum.",
+    "social_aria": "Sosyal iletişim bağlantıları",
+    "eyebrow": "İletişim",
+    "statement": "Bir projeniz, incelemeniz veya inatçı bir hatanız mı var? Üzerinde çalıştığınız konuyla ilgili bir not gönderin, size geri döneceğim.",
+    "email_label": "E-posta",
+    "copy_email": "E-postayı kopyala",
+    "copy_hint": "Posta istemcinizi adres önceden doldurulmuş olarak açar.",
+    "based_in_label": "Merkez",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Çalışma şekli",
+    "working_style_value": "Uzaktan veya yerinde",
+    "reply_channel_label": "Yanıt kanalı",
+    "reply_channel_value": "E-posta veya LinkedIn",
+    "form": {
+      "title": "Talep gönder",
+      "text": "Ne geliştirdiğinizi, nelerin düzeltilmesi gerektiğini veya nelerin incelenmesini istediğinizi yazın. E-posta ile yanıt vereceğim.",
+      "name_label": "Ad",
+      "email_label": "E-posta",
+      "message_label": "Neyin üzerinde çalışıyorsunuz?",
+      "message_hint": "Projeyi, sorunu ve önemli olan varsa son tarihi ekleyin.",
+      "required": "Zorunlu",
+      "captcha_label": "Doğrulama",
+      "submit": "Talep gönder",
+      "submitting": "Talep gönderiliyor...",
+      "success_title": "Talep gönderildi",
+      "success_text": "Notunuz gelen kutumda. E-posta ile yanıt vereceğim.",
+      "send_another": "Başka bir talep gönder",
+      "privacy_note": "Notunuz, hCaptcha doğrulamasıyla Web3Forms üzerinden e-posta adresime gönderilir ve yalnızca talebinize yanıt vermek için kullanılır.",
+      "privacy_link": "Gizlilik Politikası",
+      "error_name": "Adınızı girin.",
+      "error_email_required": "E-posta adresinizi girin.",
+      "error_email_invalid": "Geçerli bir e-posta adresi girin.",
+      "error_message": "Kısa bir mesaj ekleyin.",
+      "error_captcha": "Doğrulama kontrolünü tamamlayın.",
+      "error_generic": "Talep gönderilemedi. Tekrar deneyin veya bana doğrudan e-posta gönderin.",
+      "error_timeout": "İstek zaman aşımına uğradı. Bağlantınızı kontrol edip tekrar deneyin.",
+      "captcha_fallback": "Doğrulama kontrolü yüklenmezse, e-posta gönderin"
+    },
+    "footer_aria": "Site sayfaları",
+    "footer_tagline": "Kıdemli Full-Stack Mühendisi · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -460,7 +533,22 @@
     "output": "Çıkış:",
     "stop": "Durdur",
     "program_input": "Program girişi",
-    "legacy_repo": "Eski Go uygulamasını görüntüle"
+    "legacy_repo": "Eski Go uygulamasını görüntüle",
+    "example_files": "Örnek dosyalar",
+    "chart_aria": "Tiger ile CPython: iddia edilen her protokol bölümü CPython seviyesinde veya önünde",
+    "eyebrow": "PG / Diller / Tiger",
+    "tagline": "Rust yorumlayıcısına sahip özel bir dil; WebAssembly'ye derlenerek programların doğrudan tarayıcıda çalışmasını sağlar.",
+    "proof_interpreter": "Rust yorumlayıcısı",
+    "proof_engines": "Bayt kodu + ağaç yürüyüşü",
+    "proof_corpus": "44 programlık derlem",
+    "source_link": "GitHub'da kaynak kodu görüntüleyin",
+    "samples_included": "örnekler dahil",
+    "preview_note": "{{sample}} ve {{count}} ek örneği oyun alanında deneyin",
+    "playground_label": "Oyun alanı",
+    "playground_title": "Tarayıcıda çalıştırın",
+    "benchmark_label": "Kıyaslamalar",
+    "benchmark_title": "CPython ile aynı veya daha ileride.",
+    "benchmark_copy": "Tek bir sabit süreç içi iş yükünün sekiz doğrulanmış bölümü. CPython yürütme süresinin Tiger yalnızca yürütme süresine oranı; her programın derleme süresi her iki taraftan da çıkarılmıştır."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopyala",
-    "copied": "Kopyalandı!"
+    "copied": "Kopyalandı!",
+    "label": "Panoya kopyala",
+    "copied_status": "Panoya kopyalandı.",
+    "error_status": "Kopyalanamadı. Metni seçip el ile kopyalayın."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Beni takip et"
+    "text_strip": "Beni takip et",
+    "aria_label": "Sosyal medya bağlantıları"
   },
   "languages": {
     "title": "Portföy Çevirmeni",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Yakınlaştır",
         "zoom_out": "Uzaklaştır",
-        "reset": "Görünümü Sıfırla"
+        "reset": "Görünümü Sıfırla",
+        "rotate_left": "Dünyayı sola döndür",
+        "rotate_right": "Dünyayı sağa döndür"
       },
       "country_names": {
         "show": "Ülke adlarını göster",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Dil desteği yok"
-    }
+    },
+    "search_placeholder": "Dilleri ara...",
+    "options_label": "Diller",
+    "choose": "Bir dil seçin",
+    "search_label": "Dilleri ara",
+    "available_count": "{count} mevcut"
   },
   "logotext": "PATRİK",
   "repo_button": {
     "label": "GitHub'da kaynak kodu görüntüle"
+  },
+  "legal": {
+    "eyebrow": "Yasal",
+    "updated_label": "Son güncelleme",
+    "version_label": "Sürüm",
+    "nav_label": "Yasal",
+    "questions": "Sorularınız mı var? E-posta",
+    "privacy": {
+      "link": "Gizlilik Politikası",
+      "title": "Gizlilik Politikası",
+      "description": "pattygcoding.com'un siteyi gezerken veya bir talep gönderdiğinizde bilgileri nasıl işlediği.",
+      "updated": "24 Aralık 2026",
+      "intro": "Bu politika pattygcoding.com ve altında yönettiğim sayfalar için geçerlidir. Neleri topladığımı, neden topladığımı ve sahip olduğunuz seçenekleri açıklar. Bağlantı verdiğim üçüncü taraf siteleri kapsamaz.",
+      "sections": [
+        {
+          "heading": "Topladığım bilgiler",
+          "paragraphs": [
+            "İletişim formunu gönderdiğinizde, sağladığınız ad, e-posta adresi ve mesajı, eklediğiniz tüm ayrıntılarla birlikte alırım. Form Web3Forms aracılığıyla iletilir ve hCaptcha ile doğrulanır.",
+            "Barındırma sağlayıcısı ve form hizmetleri; siteyi sunmak, kötüye kullanımı önlemek ve formu korumak için IP adresi, tarayıcı türü ve zaman damgaları gibi teknik verileri işler. Reklam izleyicileri çalıştırmam veya kişisel bilgileri satmam.",
+            "Site, tema ve dil tercihlerinizi tarayıcınızda saklar. Bu ayarlar cihazınızda kalır."
+          ]
+        },
+        {
+          "heading": "Bilgileri nasıl kullanırım",
+          "items": [
+            "Talebinizi yanıtlamak ve olası bir projeyi görüşmek.",
+            "Birlikte çalıştığımızda teklifleri, sözleşmeleri ve faturaları hazırlamak.",
+            "Muhasebe, vergi ve yasal yükümlülükler için gerekli kayıtları tutmak.",
+            "Siteyi ve formları spam, kötüye kullanım ve güvenlik olaylarından korumak."
+          ]
+        },
+        {
+          "heading": "Hizmet sağlayıcılar",
+          "paragraphs": [
+            "Web3Forms, iletişim formu gönderimlerini işler ve e-postama iletir. Gizlilik politikası https://web3forms.com/privacy adresindedir.",
+            "hCaptcha, iletişim formundaki doğrulama kontrolünü sağlar. Gizlilik politikası https://www.hcaptcha.com/privacy adresindedir.",
+            "GitHub Pages siteyi barındırır ve standart sunucu günlüklerini tutabilir. GitHub'ın gizlilik bildirimi https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement adresindedir.",
+            "Bu sağlayıcılar verileri Amerika Birleşik Devletleri'nde veya faaliyet gösterdikleri diğer ülkelerde işleyebilir."
+          ]
+        },
+        {
+          "heading": "Saklama",
+          "paragraphs": [
+            "Talep mesajlarını ve proje kayıtlarını; yanıt vermek, işi tamamlamak ve yasal veya muhasebe gerekliliklerini karşılamak için gerektiği sürece saklarım. Web3Forms ve hCaptcha verileri kendi politikalarına göre saklar."
+          ]
+        },
+        {
+          "heading": "Seçenekleriniz ve haklarınız",
+          "paragraphs": [
+            "İletişim formu aracılığıyla gönderdiğiniz kişisel bilgilere erişmemi, bunları düzeltmemi veya silmemi talep edebilirsiniz. Yaşadığınız yere bağlı olarak, geçerli gizlilik hukuku kapsamında ek haklara sahip olabilirsiniz. Bana e-posta gönderin; yasaların gerektirdiği şekilde yanıt vereceğim. Avrupa Ekonomik Alanı veya Birleşik Krallık'taysanız, yerel veri koruma otoritenize şikayette bulunma hakkınız da vardır."
+          ]
+        },
+        {
+          "heading": "Güvenlik",
+          "paragraphs": [
+            "Bilgileri korumak için makul teknik ve idari önlemler kullanıyorum; ancak hiçbir iletim veya depolama yöntemi tamamen güvenli değildir. İletişim formu aracılığıyla parola, resmi kimlik numarası veya finansal hesap numarası göndermeyin."
+          ]
+        },
+        {
+          "heading": "Çocuklar",
+          "paragraphs": [
+            "Site yetişkinlere yöneliktir ve 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamıyorum."
+          ]
+        },
+        {
+          "heading": "Bu politikadaki değişiklikler",
+          "paragraphs": [
+            "Site, form hizmetleri veya yasal gereklilikler değiştiğinde bu politikayı güncelleyebilirim. Üstteki güncelleme tarihi ve sürüm, ne zaman değiştiğini gösterir."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Hizmet Şartları",
+      "title": "Hizmet Şartları",
+      "description": "pattygcoding.com'u kullanma kuralları ve proje çalışmalarının temeli.",
+      "updated": "24 Aralık 2026",
+      "intro": "Bu şartlar pattygcoding.com için geçerlidir. Siteyi kullanarak bu şartları kabul etmiş olursunuz. Kabul etmiyorsanız siteyi kullanmayın.",
+      "sections": [
+        {
+          "heading": "Site içeriği",
+          "paragraphs": [
+            "Site, çalışmalarımı, hizmetlerimi ve teknik yazılarımı genel bilgi amacıyla sunar. Proje açıklamaları, vaka çalışmaları ve örnekler bağlayıcı bir teklif, fiyat teklifi veya belirli bir sonuç vaadi değildir. Üçüncü taraf adları, logoları ve bağlantılı siteler sahiplerine aittir."
+          ]
+        },
+        {
+          "heading": "Proje anlaşmaları",
+          "paragraphs": [
+            "Müşteri çalışmaları; kapsam, teslimatlar, takvim, ücretler, ödeme koşulları, revizyonlar ve mülkiyeti belirten yazılı bir teklif veya sözleşmeye tabidir. Teklif bu şartlarla çelişirse, o proje için teklif geçerlidir. Kapsam ve ön ödeme veya ilk ödeme onaylanana kadar çalışma başlamaz."
+          ]
+        },
+        {
+          "heading": "Müşteri sorumlulukları",
+          "paragraphs": [
+            "Doğru bilgi sağlamayı, zamanında geri bildirimde bulunmayı, çalışma için gereken hesaplara veya içeriğe erişim sağlamayı ve kararları onaylayabilecek bir iletişim kişisi belirlemeyi kabul edersiniz. Geri bildirim veya erişimdeki gecikmeler takvimi değiştirebilir."
+          ]
+        },
+        {
+          "heading": "Ücretler ve değişiklikler",
+          "paragraphs": [
+            "Ücretler, ödeme aşamaları ve varsa tekrarlayan maliyetler teklifte belirtilir. Kararlaştırılan kapsam dışındaki işler, başlamadan önce yazılı bir değişiklik emri veya yeni bir teklif gerektirir. Barındırma, alan adları, lisanslar veya ücretli hizmetler gibi üçüncü taraf maliyetleri, teklifte aksi belirtilmedikçe ayrıca faturalandırılır."
+          ]
+        },
+        {
+          "heading": "Fikri mülkiyet",
+          "paragraphs": [
+            "Tam ödeme sonrasında, teklifte açıklanan nihai teslimatların haklarını alırsınız. Önceden var olan araçlarımın, kod kütüphanelerimin ve yöntemlerimin sahipliği bende kalır; genel bilgiyi ve gizli olmayan teknikleri yeniden kullanabilirim. Yazılı olarak aksi kararlaştırılmadıkça, tamamlanan işi portföyümde gösterebilir ve herkese açık siteye bağlantı verebilirim. Açık kaynaklı ve üçüncü taraf bileşenler kendi lisanslarına tabi kalır."
+          ]
+        },
+        {
+          "heading": "Gizlilik",
+          "paragraphs": [
+            "Paylaştığınız kamuya açık olmayan iş bilgilerini gizli tutar ve yalnızca proje için kullanırım. Bu, kamuya açık, bağımsız olarak geliştirilmiş veya yasayla açıklanması zorunlu bilgileri kapsamaz."
+          ]
+        },
+        {
+          "heading": "Site kullanılabilirliği ve kabul edilebilir kullanım",
+          "paragraphs": [
+            "Siteyi kullanılabilir ve doğru tutmayı amaçlarım; ancak kesintisiz erişimi veya her sayfanın hatasız olduğunu garanti etmem. Siteyi veya formlarını kırmaya, aşırı yüklemeye, büyük ölçekte kazımaya veya kötüye kullanmaya çalışmayın."
+          ]
+        },
+        {
+          "heading": "Sorumluluk reddi",
+          "paragraphs": [
+            "Site, yürürlükteki yasaların izin verdiği azami ölçüde, herhangi bir garanti olmaksızın olduğu gibi ve mevcut olduğu şekilde sunulur. Bazı projeler deney veya prototiptir; üretim hizmetleri değildir."
+          ]
+        },
+        {
+          "heading": "Sorumluluğun sınırlandırılması",
+          "paragraphs": [
+            "Yürürlükteki yasaların izin verdiği azami ölçüde, sitenin kullanımından kaynaklanan dolaylı, arızi, özel, sonuç olarak ortaya çıkan veya cezai zararlardan ya da kâr, veri veya iş fırsatı kayıplarından sorumlu değilim. Ücretli proje çalışmaları için imzalanan teklifteki sınırlamalar geçerlidir. Bu şartlardaki hiçbir hüküm, yürürlükteki yasalar uyarınca sınırlandırılamayacak sorumluluğu sınırlamaz."
+          ]
+        },
+        {
+          "heading": "Uygulanacak hukuk",
+          "paragraphs": [
+            "Bu şartlar, kanunlar ihtilafı kuralları dikkate alınmaksızın Amerika Birleşik Devletleri Florida Eyaleti yasalarına tabidir. Yürürlükteki yasalar aksini gerektirmedikçe, her türlü uyuşmazlık Florida, Orange County'de bulunan eyalet veya federal mahkemelerde görülür."
+          ]
+        },
+        {
+          "heading": "Bu şartlardaki değişiklikler",
+          "paragraphs": [
+            "Hizmetlerim veya sitem değiştiğinde bu şartları güncelleyebilirim. Üstteki güncelleme tarihi ve sürüm, ne zaman değiştiğini gösterir. Bir güncellemeden sonra siteyi kullanmaya devam etmeniz, revize edilmiş şartları kabul ettiğiniz anlamına gelir."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Erişilebilirlik",
+      "title": "Erişilebilirlik Beyanı",
+      "description": "pattygcoding.com'un WCAG 2.2 AA'ya yönelik nasıl çalıştığı ve bir erişilebilirlik engelini nasıl bildireceğiniz.",
+      "updated": "24 Aralık 2026",
+      "intro": "Bu sitenin klavye, ekran okuyucu, büyütme ve hareketi azaltma kullanıcıları dahil olmak üzere mümkün olduğunca çok kişi tarafından kullanılabilir olmasını istiyorum. Hedefim WCAG 2.2 Level AA. Bu beyan, nelerin mevcut olduğunu, bilinen sınırlamaları ve bir sorunu nasıl bildireceğinizi açıklar.",
+      "sections": [
+        {
+          "heading": "Uygunluk durumu",
+          "paragraphs": [
+            "Siteyi WCAG 2.2 Level AA'ya göre inceliyor ve bulduğum sorunları düzeltiyorum. Tam bağımsız bir denetim tamamlanmadı, bu nedenle henüz tam uygunluk iddia etmiyorum."
+          ]
+        },
+        {
+          "heading": "Mevcut olanlar",
+          "items": [
+            "Her sayfada anlamsal başlıklar, yer işaretleri ve etiketli kontroller.",
+            "Atlamalı bağlantı, görünür klavye odağı, klavyeyle kullanılabilen menüler, haritalar ve Engineering Atlas.",
+            "Tema geçişi, hareketi duraklatma kontrolü ve animasyonlu arka planlar ile 3D sahneler için hareketi azaltma desteği.",
+            "Etkileşimli atlas ve dil haritası için metin alternatifleri ve liste görünümleri.",
+            "Form etiketleri, satır içi hatalar, klavye odağı yönetimi ve doğrulama kontrolüne doğrudan e-posta alternatifi.",
+            "Tarayıcı yakınlaştırması ve mobil ekran boyutlarıyla çalışan duyarlı düzenler."
+          ]
+        },
+        {
+          "heading": "Bilinen sınırlamalar",
+          "paragraphs": [
+            "Engineering Atlas ve Language Globe etkileşimli görsel özelliklerdir. Liste görünümleri veya metin alternatifleri ve klavye kontrolleri sunarlar, ancak bazı 3D ve harita etkileşimleri bazı kullanıcılar için hâlâ zor olabilir.",
+            "Bazı eski proje demoları ve deneyler her ölçütü karşılamayabilir. Bildirilen sorunları mümkün olduğunca hızlı düzeltiyorum.",
+            "Talep formu, üçüncü taraf bir doğrulama hizmeti olan hCaptcha'yı kullanır. Kontrol yüklenmezse veya tamamlayamazsanız, bana başka bir yolla ulaşmak için contact@pattygcoding.com adresine e-posta gönderin.",
+            "Bu politika ve diğer yasal sayfalar İngilizce olarak sunulmaktadır. Bu beyana başka bir dilde veya biçimde ihtiyacınız varsa bana e-posta gönderin."
+          ]
+        },
+        {
+          "heading": "Test",
+          "paragraphs": [
+            "Siteyi sayfalar ve temalar genelinde otomatik axe taramalarıyla, ayrıca manuel klavye, hareket azaltma, yakınlaştırma, mobil ve ekran okuyucu kontrolleriyle inceliyorum. Sonuçlar düzeltmelere yön verir, ancak otomatik kontroller her engeli yakalamaz."
+          ]
+        },
+        {
+          "heading": "Geri bildirim",
+          "paragraphs": [
+            "Sayfayı, ne yapmaya çalıştığınızı ve kullandığınız yardımcı teknolojiyi veya tarayıcıyı belirterek contact@pattygcoding.com adresine e-posta gönderin. Beş iş günü içinde yanıt vermeyi hedefliyorum ve sitenin engellediği her görev için erişilebilir bir alternatif sunacağım."
+          ]
+        },
+        {
+          "heading": "Bu bildirimdeki değişiklikler",
+          "paragraphs": [
+            "Siteyi değiştirdiğimde veya yeni bir incelemeyi tamamladığımda bu bildirimi güncellerim. Üstteki güncelleme tarihi ve sürüm, ne zaman değiştiğini gösterir."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Ana içeriğe geç",
+    "loading_page": "Sayfa yükleniyor...",
+    "redirecting": "Yönlendiriliyor:"
+  },
+  "error": {
+    "title": "Bir sorun oluştu",
+    "message": "Sayfa yüklenemedi. Tekrar deneyin veya başka bir sayfa açmak için gezinme menüsünü kullanın."
+  },
+  "experience": {
+    "title": "Deneyim",
+    "description": "Kıdemli full-stack mühendisi Patrick Goodwin'in profesyonel deneyimi ve sertifikaları.",
+    "statement": "SaaS ürünleri, sigorta platformları, eğitim araçları ve çevrimiçi topluluklarda altı yıllık full-stack mühendisliği. Aşağıdaki zaman çizelgesi ve belgeler, bu çalışmanın arkasındaki rolleri ve sertifikaları kapsar."
+  },
+  "services": {
+    "title": "Hizmetler",
+    "description": "Patrick Goodwin'den uygulama geliştirme, erişilebilirlik, SEO, güvenlik, performans ve bakım hizmetleri.",
+    "statement": "Web uygulamaları geliştiriyorum ve ekiplerin halihazırda çalıştırdıkları uygulamaları düzeltmelerine yardımcı oluyorum. Buna erişilebilirlik, SEO, güvenlik, performans ve bir ürünü güvenilir tutan gösterişsiz işler de dahil.",
+    "closing": "Bir projeniz, denetiminiz veya inatçı bir hatanız mı var? Üzerinde çalıştığınız şeyi anlatın.",
+    "groups": [
+      {
+        "title": "Geliştirme",
+        "entries": [
+          {
+            "title": "Full-stack uygulama geliştirme",
+            "text": "İlk veri modelinden yayına alınmış arayüze kadar yeni web uygulamaları, dahili araçlar ve SaaS ürünleri. React, Angular, TypeScript, .NET, Node.js, Go ve Python; işe uyacak şekilde seçilir."
+          },
+          {
+            "title": "Frontend mühendisliği",
+            "text": "React veya Angular ile karmaşık iş akışları, panolar, formlar ve raporlama ekranları. Başarılı akışın yanı sıra boş, yükleniyor ve hata durumlarını da tasarlıyorum."
+          },
+          {
+            "title": "Backend hizmetleri ve API'ler",
+            "text": "REST ve akış API'leri, arka plan işleri, entegrasyonlar ve kimlik doğrulama. Sözleşmeleri tanımlar, testleri yazar ve sınırları net tutarım."
+          },
+          {
+            "title": "Veritabanları ve veri modelleme",
+            "text": "SQL Server, PostgreSQL, MySQL ve SQLite üzerinde şemalar, sorgular, migrasyonlar ve raporlama verileri. Veriler sorun haline gelmeden önce kısıtları ve dizinleri ele alırım."
+          },
+          {
+            "title": "Dağıtım ve otomasyon",
+            "text": "Derleme ve sürüm işlem hatları, konteynerleştirilmiş hizmetler, CI kontrolleri ve Azure, AWS, Docker ile GitHub Pages üzerinde barındırma. Haftada bir çalışıyorsa otomatikleştiririm."
+          },
+          {
+            "title": "Yapay zeka ve iş akışı otomasyonu",
+            "text": "Dil modellerini kendi verilerinize bağlayan dahili asistanlar, belge iş akışları ve toplu işler. İstemler, maliyetler, hız sınırları ve geri dönüş yolları görünür ve üst sınırla sınırlı kalır."
+          }
+        ]
+      },
+      {
+        "title": "İyileştir",
+        "entries": [
+          {
+            "title": "Erişilebilirlik ve WCAG uyumluluğu",
+            "text": "WCAG 2.2 AA'ya göre denetimler ve kod düzeltmeleri. Klavye yolları, odak sırası, ekran okuyucu adları, kontrast, hedef boyutları, azaltılmış hareket ve bunların arkasındaki sayfa yapısı. Her birini çözen değişikliklerle birlikte sade dille yazılmış bulgular alırsınız."
+          },
+          {
+            "title": "Teknik SEO",
+            "text": "Taranabilirlik, meta veriler, kanonik URL'ler, yapılandırılmış veriler, site haritaları, iç bağlantılar ve sayfa başlıkları. Ayrıca arama motorlarının neleri erişebileceğini belirleyen barındırma ve yeniden yazma kurallarını da kontrol ederim."
+          },
+          {
+            "title": "Güvenlik incelemesi ve güçlendirme",
+            "text": "Kimlik doğrulama, yetkilendirme, girdi işleme, bağımlılık riski, gizli bilgi depolama ve güvenli olmayan varsayılanların incelenmesi. Bulguları önce istismar edilebilecek olanlara göre sıralar ve her biri için bir düzeltme yolu eklerim."
+          },
+          {
+            "title": "Performans ve Core Web Vitals",
+            "text": "Paket boyutu, işlemeyi engelleyen işler, görsel ve yazı tipi yükleme, önbellek başlıkları ve yavaş sorgular. Değişimi gerçek zamanlamalarda görebilmeniz için öncesini ve sonrasını ölçerim."
+          },
+          {
+            "title": "Eski sistem modernizasyonu",
+            "text": "Eski framework'ler ve çalışma zamanlarından geçiş, framework yükseltmeleri ve kırılgan betikleri ekibinizin bakımını yapabileceği araçlarla değiştirme."
+          },
+          {
+            "title": "Test ve QA otomasyonu",
+            "text": "Test stratejisi, kod incelemesi, Vitest, Playwright, xUnit ve yığınınızın zaten kullandığı araçlarla birim ve uçtan uca kapsam. Amaç, sürümden önce regresyonları yakalayan bir test paketidir."
+          },
+          {
+            "title": "Teknik planlama ve kod incelemesi",
+            "text": "Mimari, veri akışı, satıcı seçimleri, tahminler veya yoğun bir backlog hakkında ikinci bir değerlendirme. Sorular sorar, ödünleşimleri açıklar ve ekibinizin takip edebileceği bir plan yazarım."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Erişilebilirlik hizmetleri",
+      "title": "Erişilebilirlik düzeltmeleri",
+      "description": "Patrick Goodwin tarafından işletme web siteleri için WCAG 2.2 AA denetimleri ve kod düzeyinde erişilebilirlik düzeltmeleri.",
+      "intro": "Web sitelerini WCAG 2.2 AA'ya göre inceler ve sorunları kodda düzeltirim. Bu; klavye erişimi, ekran okuyucu adları, odak sırası, kontrast, hedef boyutları, formlar ve bunların arkasındaki sayfa yapısını kapsar. Bu, siteniz üzerinde yapılan teknik bir çalışmadır; hukuki danışmanlık değildir.",
+      "engagements_heading": "Çalışmalar",
+      "engagements_note": "Her çalışma, kısa bir incelemenin ardından yazılı olarak fiyatlandırılır. Tipik aralıklar:",
+      "engagements": [
+        {
+          "name": "Hızlı erişilebilirlik denetimi ve düzeltmeler",
+          "price": "$450 to $850",
+          "summary": "Temel şablonlarınızın otomatik ve manuel incelemesi; en görünür engeller düzeltilir.",
+          "includes": [
+            "Otomatik tarama artı manuel klavye incelemesi",
+            "Kontrast, alt metin, form etiketleri ve klavye tuzakları için düzeltmeler",
+            "Kapsamdaki sayfalar için kısa bir taslak erişilebilirlik beyanı"
+          ]
+        },
+        {
+          "name": "Site genelinde erişilebilirlik düzeltmesi",
+          "price": "$1,200 to $2,500",
+          "summary": "WordPress, Shopify veya özel React ya da HTML yığınındaki 5 ila 20 sayfalık bir site için şablon düzeyinde düzeltmeler.",
+          "includes": [
+            "Kapsamdaki sayfalarda kod düzeltmeleri",
+            "Ödeme veya rezervasyon gibi temel görevler için klavye ve ekran okuyucu akış testleri",
+            "Yapılan değişikliklerin tarihli düzeltme günlüğü"
+          ]
+        },
+        {
+          "name": "Aylık izleme",
+          "price": "Ayda $99 ila $250",
+          "summary": "Eklenti, tema veya içerik güncellemelerinden sonra küçük düzeltmeler ve sürekli bir günlükle regresyon taramaları.",
+          "includes": [
+            "Yinelenen otomatik tarama",
+            "Mutabık kalınan kapsam dahilinde küçük düzeltmeler",
+            "Yeni sorunların ve değişikliklerin aylık özeti"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Yaptıklarım",
+          "paragraphs": [
+            "Tarama ve manuel inceleme ile başlar, ardından sorunları bunların arkasındaki şablon ve bileşenlerde düzeltirim."
+          ],
+          "items": [
+            "Klavye yolları, odak görünürlüğü ve odak sırası",
+            "Ekran okuyucular için adlar, roller ve durumlar",
+            "Hem açık hem koyu temalarda renk kontrastı",
+            "Form etiketleri, hata mesajları ve hedef boyutları",
+            "Sayfa başlıkları, yer işaretleri ve dil öznitelikleri",
+            "Hareket, yakınlaştırma ve duyarlı düzen kontrolleri"
+          ]
+        },
+        {
+          "heading": "Yapmadıklarım",
+          "paragraphs": [
+            "Erişilebilirlik kaplama bileşenleri veya otomatik uyumluluk betikleri satmıyorum. Kaplamalar sayfanın üzerinde durur ve alttaki işaretlemeyi onarmaz; bu nedenle yardımcı teknolojiler aynı sorunlarla karşılaşmaya devam eder."
+          ]
+        },
+        {
+          "heading": "Nasıl çalışır",
+          "steps": [
+            "Kapsamı ve ana sorunları doğrulamak için birkaç sayfanın kısa bir incelemesi.",
+            "Sayfaları ve düzeltmeleri içeren yazılı bir teklif.",
+            "Düzeltmeler, tarihli bir iyileştirme günlüğü ve sade bir dille özet.",
+            "İlk tur tamamlandıktan sonra isteğe bağlı aylık taramalar."
+          ]
+        },
+        {
+          "heading": "Kapsam ve yasal bildirim",
+          "paragraphs": [
+            "Teknik erişilebilirlik denetimi ve kod iyileştirmesi sağlıyorum. Avukat değilim; ADA, Section 508, European Accessibility Act veya başka herhangi bir yasa kapsamındaki yükümlülükleriniz hakkında hukuki danışmanlık, hukuki temsil veya görüş sunmuyorum.",
+            "Bir sitenin her WCAG 2.2 başarı ölçütünü karşılayacağını, belirli bir tarama aracından geçeceğini veya bir erişilebilirlik şikâyetinden ya da hukuki talepten kaçınacağını garanti etmiyorum. Otomatik araçlar ve manuel testler farklı sorunları yakalar ve hiçbir inceleme, mutabık kalınan kapsam dışındaki içeriği veya üçüncü taraf kodunu kapsamaz.",
+            "Düzeltmeler, yazılı teklifte listelenen sayfalar, şablonlar ve bileşenler için geçerlidir. Üçüncü taraf eklentileri, gömülü widget'lar, ödeme sağlayıcıları ve sonradan eklenen içerik ayrı çalışma gerektirebilir. Kapsam dışında bulduğum her şeyi belirteceğim.",
+            "Hizmet ilişkileri ayrı bir yazılı hizmet sözleşmesiyle yönetilir. Bu web sitesinin kullanımı Hizmet Şartları ve Gizlilik Politikası kapsamındadır."
+          ]
+        }
+      ],
+      "closing": "Bir site hakkında ikinci bir görüş istiyorsanız URL'yi ve endişelendiğiniz konuları bana bildirin.",
+      "eyebrow": "Erişilebilirlik iyileştirmesi",
+      "disclaimer": "Sitenizde teknik çalışma, hukuki danışmanlık değil.",
+      "cta_url": "Site URL'nizi gönderin",
+      "glance": "Bir bakışta",
+      "facts": [
+        {
+          "label": "Hedef",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Tipik aralık",
+          "value": "$450 ile $2,500 arası"
+        },
+        {
+          "label": "Nerede",
+          "value": "Uzaktan"
+        }
+      ],
+      "on_this_page": "Bu sayfada",
+      "side_note": "Her iş, kısa bir incelemenin ardından yazılı olarak fiyatlandırılır."
+    }
+  },
+  "motion": {
+    "pause": "Arka plan hareketini duraklat",
+    "play": "Arka plan hareketini sürdür"
   }
 }

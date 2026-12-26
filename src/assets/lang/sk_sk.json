@@ -37,7 +37,20 @@
     "scripting_library_description": "automatizačné skripty // 6 jazykov",
     "reclaim_4160_description": "vysokoškolská hra, opäť získaná / C++ a WASM",
     "turing_machines": "Turingove stroje",
-    "scripting_library": "Knižnica skriptov"
+    "scripting_library": "Knižnica skriptov",
+    "main_navigation": "Hlavná navigácia",
+    "destination_preview": "Náhľad cieľa",
+    "profession": "Senior softvérový inžinier",
+    "experience": "Skúsenosti",
+    "services": "Služby",
+    "experience_description": "roly, časová os, certifikácie",
+    "services_description": "čo pre vás dokážem vytvoriť a opraviť",
+    "index_label": "Menu",
+    "featured_group": "Vybrané",
+    "directory_by_group": "Podľa skupiny",
+    "lock_projects": "Uzamknúť zobrazenie projektu",
+    "unlock_projects": "Odomknúť zobrazenie projektu",
+    "open_page": "Otvoriť stránku"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Produkt a systémy",
@@ -48,8 +61,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Táto stránka je k dispozícii v 100+ jazykoch.",
-    "descriptionA": "Senior full-stack inžinier s viac ako 6 rokmi skúseností s tvorbou produkčných webových aplikácií a systémov za nimi. Väčšina mojej práce je v React, Angular, .NET, Node.js, Java, C#, Go a SQL: hranice služieb, dátové modely, overovanie a prístupové práva a nasadenia a testy, ktoré ich udržujú v chode.",
-    "descriptionB": "Jedným príkladem je SaaS na odhadovanie stavebných nákladov, ktorý mení dáta z tabuliek na návrhy pripravené pre klientov. Ťažké časti sú mapovanie nekonzistentných stĺpcov, udržiavanie správnych pravidiel výpočtov a vytváranie PDF, ktoré môže dodávateľ poslať klientovi. Stavím okolo pracovného postupu, ktorý sa nahrádza, a toho, čo sa stane, keď sú čísla nesprávne.",
+    "descriptionA": "Senior full-stack inžinier s 6+ rokmi skúseností s vývojom produkčných webových aplikácií a systémov, ktoré za nimi stoja. Klientom tiež poskytujem inžinierske služby: nové aplikácie, interné nástroje, recenzie kódu a zlepšenia v oblasti prístupnosti, SEO, bezpečnosti, výkonu a nasadenia.",
+    "descriptionB": "Zákazky pre klientov zahŕňajú nové produkty, interné nástroje a existujúce systémy, ktoré potrebujú cielenú úpravu. Môžem viesť vývoj od prvého dátového modelu až po nasadenie alebo sa postarať o jednu časť, napríklad API, revíziu prístupnosti, problém s výkonom alebo posilnenie bezpečnosti.",
     "portfolio_button": "Moje portfólio",
     "contact_button": "Kontaktujte ma",
     "about_button": "O mne",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Plná webová stránka",
         "available_here": "Beží tu",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Klientska webová stránka"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Jazykové experimenty",
         "automation": "Nástroje na automatizáciu a dáta",
         "experience": "Profesijná a vzdelávacia skúsenosť",
-        "markets": "Trhy a obchodné systémy"
+        "markets": "Trhy a obchodné systémy",
+        "official_websites": "Vytvorené oficiálne webové stránky"
       },
       "browser_native": "Natívne v prehliadači / bez servera",
       "no_results": "Žiadne zodpovedajúce projekty",
@@ -177,7 +192,16 @@
           "lens": "Jeden súbor en_us.json riadiť všetky verzie jazyka. Zmena anglického reťazca by nemala znamenat ručnú úpravu 100 súborov."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Aktuálne",
+      "role": "Senior softvérový inžinier v Design Interactive",
+      "focus": "Full-stack webové aplikácie a interné nástroje",
+      "based": "Orlando, FL",
+      "focus_label": "Zameranie",
+      "based_label": "Sídlo v"
+    },
+    "business_link": "Potrebujete webovú stránku alebo opravu prístupnosti? Patty G Technologies"
   },
   "about": {
     "title": "O mne",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Deterministický, opakovateľný matching engine limitného objednávkového knihu. Engine je čistý Ruby bez Rails; Rails 8 ho obsluhuje cez jeden súbor SQLite. Každý príkaz sa pridá do write-ahead logu predtým, než ho engine spracuje, takže akýkoľvek minulý stav knihy je jeden fold ďaleko, a opakovanie sa skontroluje proti otlačkom zaznamenaným počas živého trhu. Štrnásť invariantov beží po každom príkazu v seeded fuzz suite, pokrývajúce price-time priority, GTC/IOC/FOK, amendy, ktoré zachovávajú alebo stratia pozíciu vo fronte, a prevenciu vlastného obchodu. Prehliadač dostáva 10 Hz žrebník cez Action Cable; príkazy idú cez HTTP.",
         "title": "PIT párovací engine"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Oficiálna webová stránka Shelly Pearl Studio, obchodu s ručne vyrábanými darčekmi a nápismi v Simpsonville v Južnej Karolíne. Postavená na Vue 3, TypeScript a Vite, predstavuje katalóg obchodu, prepája dizajny s Etsy, zhromažďuje požiadavky na vlastné objednávky prostredníctvom webového formulára a poskytuje predrenderované stránky s čistými metadátmi pre vyhľadávanie a zdieľanie."
       }
-    }
+    },
+    "sort_label": "Zoradiť projekty",
+    "view_group": "Zobrazenie projektu",
+    "grid_view": "Mriežkové zobrazenie",
+    "list_view": "Zoznamové zobrazenie",
+    "project_count_one": "projekt",
+    "project_count_other": "projekty"
   },
   "tiger_programming_language": {
     "title": "Programovací jazyk Tiger"
@@ -422,7 +456,46 @@
     "title": "Kontaktujte ma",
     "header": "Kontaktné informácie",
     "email": "contact@pattygcoding.com",
-    "description": "Odpovedám na e-maily a správy cez LinkedIn. Ak máte moje číslo, zavolám späť; radšej ho sem neuvádzam."
+    "description": "Odpovedám na e-maily a správy cez LinkedIn. Ak máte moje číslo, zavolám späť; radšej ho sem neuvádzam.",
+    "social_aria": "Odkazy na sociálne kontakty",
+    "eyebrow": "Kontakt",
+    "statement": "Máte projekt, recenziu alebo tvrdohlavú chybu? Pošlite správu o tom, na čom pracujete, a ozvem sa vám.",
+    "email_label": "E-mail",
+    "copy_email": "Kopírovať e-mail",
+    "copy_hint": "Otvorí váš poštový klient s vyplnenou adresou.",
+    "based_in_label": "Sídlo v",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Štýl práce",
+    "working_style_value": "Na diaľku alebo na mieste",
+    "reply_channel_label": "Kanál odpovede",
+    "reply_channel_value": "E-mail alebo LinkedIn",
+    "form": {
+      "title": "Odoslať dopyt",
+      "text": "Napíšte mi, čo vytvárate, čo treba opraviť alebo čo chcete skontrolovať. Odpoviem e-mailom.",
+      "name_label": "Meno",
+      "email_label": "E-mail",
+      "message_label": "Na čom pracujete?",
+      "message_hint": "Uveďte projekt, problém a prípadný dôležitý termín.",
+      "required": "Povinné",
+      "captcha_label": "Overenie",
+      "submit": "Odoslať dopyt",
+      "submitting": "Odosiela sa dopyt...",
+      "success_title": "Dopyt odoslaný",
+      "success_text": "Vaša správa je v mojej schránke. Odpoviem e-mailom.",
+      "send_another": "Odoslať ďalší dopyt",
+      "privacy_note": "Vaša správa sa odošle cez Web3Forms s overením hCaptcha na môj e-mail a použije sa iba na odpoveď na váš dopyt.",
+      "privacy_link": "Zásady ochrany osobných údajov",
+      "error_name": "Zadajte svoje meno.",
+      "error_email_required": "Zadajte svoju e-mailovú adresu.",
+      "error_email_invalid": "Zadajte platnú e-mailovú adresu.",
+      "error_message": "Pridajte krátku správu.",
+      "error_captcha": "Dokončite overenie.",
+      "error_generic": "Dopyt sa nepodarilo odoslať. Skúste to znova alebo mi napíšte priamo e-mailom.",
+      "error_timeout": "Požiadavka vypršala. Skontrolujte pripojenie a skúste to znova.",
+      "captcha_fallback": "Ak sa overenie nenačíta, pošlite e-mail"
+    },
+    "footer_aria": "Stránky webu",
+    "footer_tagline": "Senior full-stack inžinier · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -460,7 +533,22 @@
     "output": "výstup:",
     "stop": "Zastaviť",
     "program_input": "Vstup programu",
-    "legacy_repo": "Zobraziť staršiu implementáciu v Go"
+    "legacy_repo": "Zobraziť staršiu implementáciu v Go",
+    "example_files": "Príkladové súbory",
+    "chart_aria": "Tiger versus CPython: každá overená sekcia protokolu je na úrovni CPythonu alebo lepšia",
+    "eyebrow": "PG / Jazyky / Tiger",
+    "tagline": "Vlastný jazyk s interpretom v Ruste, skompilovaný do WebAssembly, takže programy bežia priamo v prehliadači.",
+    "proof_interpreter": "Interpret v Ruste",
+    "proof_engines": "Bajtkód + stromové prechádzanie",
+    "proof_corpus": "Korpus 44 programov",
+    "source_link": "Zobraziť zdroj na GitHub",
+    "samples_included": "zahrnuté ukážky",
+    "preview_note": "Vyskúšajte {{sample}} a ďalších {{count}} v playgrounde",
+    "playground_label": "Playground",
+    "playground_title": "Spustiť v prehliadači",
+    "benchmark_label": "Benchmarky",
+    "benchmark_title": "Na úrovni CPython alebo lepšie.",
+    "benchmark_copy": "Osem overených častí jednej pevnej pracovnej záťaže v rámci procesu. Čas vykonania CPython vydelený časom samostatného vykonania Tiger, pričom kompilácia každého programu je odstránená z oboch strán."
   },
   "tab": {
     "title": "Patrik Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopírovať",
-    "copied": "Skopírované!"
+    "copied": "Skopírované!",
+    "label": "Kopírovať do schránky",
+    "copied_status": "Skopírované do schránky.",
+    "error_status": "Nepodarilo sa skopírovať. Vyberte text a skopírujte ho manuálne."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Nasleduj ma"
+    "text_strip": "Nasleduj ma",
+    "aria_label": "Odkazy na sociálne médiá"
   },
   "languages": {
     "title": "Prekladač portfólia",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Priblížiť",
         "zoom_out": "Oddialiť",
-        "reset": "Obnoviť zobrazenie"
+        "reset": "Obnoviť zobrazenie",
+        "rotate_left": "Otočiť glóbus doľava",
+        "rotate_right": "Otočiť glóbus doprava"
       },
       "country_names": {
         "show": "Zobraziť názvy krajín",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Žiadna jazyková podpora"
-    }
+    },
+    "search_placeholder": "Hľadať jazyky...",
+    "options_label": "Jazyky",
+    "choose": "Vyberte jazyk",
+    "search_label": "Hľadať jazyky",
+    "available_count": "{count} dostupných"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Zobraziť zdrojový kód na GitHub"
+  },
+  "legal": {
+    "eyebrow": "Právne informácie",
+    "updated_label": "Naposledy aktualizované",
+    "version_label": "Verzia",
+    "nav_label": "Právne informácie",
+    "questions": "Otázky? E-mail",
+    "privacy": {
+      "link": "Zásady ochrany osobných údajov",
+      "title": "Zásady ochrany osobných údajov",
+      "description": "Ako pattygcoding.com spracúva informácie, keď prehliadate stránku alebo odošlete dopyt.",
+      "updated": "24. decembra 2026",
+      "intro": "Tieto zásady sa vzťahujú na pattygcoding.com a stránky, ktoré pod ním prevádzkujem. Vysvetľujú, aké údaje zhromažďujem, prečo ich zhromažďujem a aké máte možnosti. Nevzťahujú sa na stránky tretích strán, na ktoré odkazujem.",
+      "sections": [
+        {
+          "heading": "Informácie, ktoré zhromažďujem",
+          "paragraphs": [
+            "Keď odošlete kontaktný formulár, dostanem meno, e-mailovú adresu a správu, ktoré uvediete, spolu s akýmikoľvek ďalšími údajmi, ktoré zahrniete. Formulár sa doručuje prostredníctvom Web3Forms a overuje sa pomocou hCaptcha.",
+            "Poskytovateľ hostingu a služby formulára spracúvajú technické údaje, ako je IP adresa, typ prehliadača a časové značky, na doručovanie stránky, predchádzanie zneužitiu a ochranu formulára. Neprevádzkujem reklamné sledovače ani nepredávam osobné údaje.",
+            "Stránka ukladá vaše preferencie motívu a jazyka do prehliadača. Tieto nastavenia zostávajú vo vašom zariadení."
+          ]
+        },
+        {
+          "heading": "Ako používam informácie",
+          "items": [
+            "Odpovedať na váš dopyt a diskutovať o možnom projekte.",
+            "Pripravovať cenové ponuky, zmluvy a faktúry, keď spolupracujeme.",
+            "Uchovávať záznamy potrebné na splnenie účtovných, daňových a právnych povinností.",
+            "Chrániť stránku a formuláre pred spamom, zneužitím a bezpečnostnými incidentmi."
+          ]
+        },
+        {
+          "heading": "Poskytovatelia služieb",
+          "paragraphs": [
+            "Web3Forms spracúva odoslané kontaktné formuláre a preposiela ich na môj e-mail. Jeho zásady ochrany osobných údajov sú na https://web3forms.com/privacy.",
+            "hCaptcha poskytuje overenie v kontaktnom formulári. Jej zásady ochrany osobných údajov sú na https://www.hcaptcha.com/privacy.",
+            "GitHub Pages hostuje stránku a môže uchovávať štandardné serverové záznamy. Vyhlásenie o ochrane osobných údajov spoločnosti GitHub je na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Títo poskytovatelia môžu spracúvať údaje v Spojených štátoch alebo v iných krajinách, kde pôsobia."
+          ]
+        },
+        {
+          "heading": "Uchovávanie",
+          "paragraphs": [
+            "Správy z dopytov a záznamy o projektoch uchovávam tak dlho, ako je potrebné na odpoveď, dokončenie práce a splnenie právnych alebo účtovných požiadaviek. Web3Forms a hCaptcha uchovávajú údaje podľa svojich vlastných zásad."
+          ]
+        },
+        {
+          "heading": "Vaše možnosti a práva",
+          "paragraphs": [
+            "Môžete ma požiadať o prístup k osobným údajom, ktoré ste odoslali prostredníctvom kontaktného formulára, ich opravu alebo vymazanie. V závislosti od miesta, kde žijete, môžete mať ďalšie práva podľa platných právnych predpisov o ochrane súkromia. Napíšte mi e-mail a odpoviem v rozsahu a lehote vyžadovanej zákonom. Ak sa nachádzate v Európskom hospodárskom priestore alebo Spojenom kráľovstve, máte tiež právo podať sťažnosť miestnemu úradu na ochranu osobných údajov."
+          ]
+        },
+        {
+          "heading": "Bezpečnosť",
+          "paragraphs": [
+            "Používam primerané technické a organizačné opatrenia na ochranu informácií, ale žiadny spôsob prenosu ani ukladania nie je úplne bezpečný. Prostredníctvom kontaktného formulára neposielajte heslá, čísla štátnych dokladov ani čísla finančných účtov."
+          ]
+        },
+        {
+          "heading": "Deti",
+          "paragraphs": [
+            "Stránka je určená dospelým a nie je určená deťom mladším ako 13 rokov. Vedome nezhromažďujem osobné údaje od detí."
+          ]
+        },
+        {
+          "heading": "Zmeny týchto zásad",
+          "paragraphs": [
+            "Tieto zásady môžem aktualizovať, keď sa zmení stránka, služby formulára alebo právne požiadavky. Dátum aktualizácie a verzia v hornej časti ukazujú, kedy sa zmenili."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Podmienky používania služby",
+      "title": "Podmienky používania služby",
+      "description": "Pravidlá používania pattygcoding.com a základ pre projektovú prácu.",
+      "updated": "24. decembra 2026",
+      "intro": "Tieto podmienky sa vzťahujú na pattygcoding.com. Používaním stránky súhlasíte s týmito podmienkami. Ak nesúhlasíte, stránku nepoužívajte.",
+      "sections": [
+        {
+          "heading": "Obsah stránky",
+          "paragraphs": [
+            "Stránka predstavuje moju prácu, služby a technické písanie na všeobecné informačné účely. Opisy projektov, prípadové štúdie a príklady nie sú záväznou ponukou, cenovou ponukou ani prísľubom konkrétneho výsledku. Názvy, logá a prepojené stránky tretích strán patria ich vlastníkom."
+          ]
+        },
+        {
+          "heading": "Projektové zákazky",
+          "paragraphs": [
+            "Klientska práca sa riadi písomnou ponukou alebo dohodou, ktorá uvádza rozsah, výstupy, harmonogram, odmeny, platobné podmienky, revízie a vlastníctvo. Ak je ponuka v rozpore s týmito podmienkami, pre daný projekt má prednosť ponuka. Práca sa nezačne, kým nie je potvrdený rozsah a záloha alebo prvá platba."
+          ]
+        },
+        {
+          "heading": "Zodpovednosti klienta",
+          "paragraphs": [
+            "Súhlasíte, že poskytnete presné informácie, včasnú spätnú väzbu, prístup k účtom alebo obsahu potrebnému na prácu a kontaktnú osobu, ktorá môže schvaľovať rozhodnutia. Oneskorenia v spätnej väzbe alebo prístupe môžu zmeniť harmonogram."
+          ]
+        },
+        {
+          "heading": "Poplatky a zmeny",
+          "paragraphs": [
+            "Poplatky, fázy platby a akékoľvek opakujúce sa náklady sú uvedené v ponuke. Práce mimo dohodnutého rozsahu vyžadujú pred začatím písomnú zmenu objednávky alebo novú cenovú ponuku. Náklady tretích strán, ako sú hosting, domény, licencie alebo platené služby, sa účtujú samostatne, ak ponuka neuvádza inak."
+          ]
+        },
+        {
+          "heading": "Duševné vlastníctvo",
+          "paragraphs": [
+            "Po úplnom zaplatení získate práva na konečné výstupy opísané v ponuke. Vlastníctvo svojich existujúcich nástrojov, knižníc kódu a metód si ponechávam a môžem znovu použiť všeobecné znalosti a techniky, ktoré nie sú dôverné. Ak sa písomne nedohodneme inak, môžem hotovú prácu uviesť vo svojom portfóliu a odkázať na verejnú stránku. Komponenty s otvoreným zdrojovým kódom a komponenty tretích strán zostávajú pod vlastnými licenciami."
+          ]
+        },
+        {
+          "heading": "Dôvernosť",
+          "paragraphs": [
+            "Neverejné obchodné informácie, ktoré zdieľate, považujem za dôverné a používam ich iba na projekt. Toto sa nevzťahuje na informácie, ktoré sú verejné, nezávisle vyvinuté alebo ktorých zverejnenie vyžaduje zákon."
+          ]
+        },
+        {
+          "heading": "Dostupnosť stránky a prijateľné používanie",
+          "paragraphs": [
+            "Usilujem sa udržiavať stránku dostupnú a presnú, ale nezaručujem neprerušovaný prístup ani to, že každá stránka je bez chýb. Nepokúšajte sa stránku alebo jej formuláre narušiť, preťažiť, vo veľkom rozsahu extrahovať údaje ani inak zneužiť."
+          ]
+        },
+        {
+          "heading": "Vylúčenie zodpovednosti",
+          "paragraphs": [
+            "Stránka sa poskytuje tak, ako je, a podľa dostupnosti, bez akýchkoľvek záruk v maximálnej miere povolenej zákonom. Niektoré projekty sú experimenty alebo prototypy; nie sú produkčnými službami."
+          ]
+        },
+        {
+          "heading": "Obmedzenie zodpovednosti",
+          "paragraphs": [
+            "V maximálnej miere povolenej zákonom nenesiem zodpovednosť za nepriame, náhodné, osobitné, následné alebo sankčné škody ani za stratu zisku, údajov alebo obchodných príležitostí vyplývajúcu z používania stránky. Pri platených projektových prácach platia obmedzenia uvedené v podpísanej ponuke. Nič v týchto podmienkach neobmedzuje zodpovednosť, ktorú podľa platných právnych predpisov nemožno obmedziť."
+          ]
+        },
+        {
+          "heading": "Rozhodné právo",
+          "paragraphs": [
+            "Tieto podmienky sa riadia právom štátu Florida v Spojených štátoch bez ohľadu na pravidlá o kolízii právnych predpisov. Akýkoľvek spor sa bude riešiť na štátnych alebo federálnych súdoch v Orange County, Florida, ak platné právo nevyžaduje inak."
+          ]
+        },
+        {
+          "heading": "Zmeny týchto podmienok",
+          "paragraphs": [
+            "Tieto podmienky môžem aktualizovať, keď sa zmenia moje služby alebo web. Dátum aktualizácie a verzia v hornej časti ukazujú, kedy sa zmenili. Ďalším používaním webu po aktualizácii akceptujete revidované podmienky."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Prístupnosť",
+      "title": "Vyhlásenie o prístupnosti",
+      "description": "Ako pattygcoding.com pracuje na dosiahnutí WCAG 2.2 AA a ako nahlásiť prekážku v prístupnosti.",
+      "updated": "24. decembra 2026",
+      "intro": "Chcem, aby bol tento web použiteľný pre čo najviac ľudí, vrátane používateľov klávesnice, čítačky obrazovky, zväčšovania a obmedzeného pohybu. Mojím cieľom je WCAG 2.2 Level AA. Toto vyhlásenie opisuje, čo je zavedené, známe obmedzenia a ako nahlásiť problém.",
+      "sections": [
+        {
+          "heading": "Stav zhody",
+          "paragraphs": [
+            "Web kontrolujem podľa WCAG 2.2 Level AA a problémy opravujem, keď ich nájdem. Úplný nezávislý audit zatiaľ nebol dokončený, preto zatiaľ netvrdím, že je plne v súlade."
+          ]
+        },
+        {
+          "heading": "Čo je zavedené",
+          "items": [
+            "Sémantické nadpisy, orientačné body a označené ovládacie prvky na každej stránke.",
+            "Odkaz na preskočenie obsahu, viditeľné zameranie klávesnice, menu, mapy a Engineering Atlas ovládateľné klávesnicou.",
+            "Prepínač témy, ovládanie pozastavenia pohybu a podpora obmedzeného pohybu pre animované pozadia a 3D scény.",
+            "Textové alternatívy a zobrazenia zoznamu pre interaktívny atlas a jazykovú mapu.",
+            "Označenia formulárov, chyby priamo v formulári, spracovanie zamerania klávesnice a priama e-mailová alternatíva k overovacej kontrole.",
+            "Responzívne rozloženia, ktoré fungujú so zväčšením prehliadača a mobilnými veľkosťami obrazovky."
+          ]
+        },
+        {
+          "heading": "Známe obmedzenia",
+          "paragraphs": [
+            "Engineering Atlas a Language Globe sú interaktívne vizuálne prvky. Poskytujú zobrazenia zoznamu alebo textové alternatívy a ovládanie klávesnicou, ale niektoré 3D a mapové interakcie môžu byť pre niektorých používateľov stále náročné.",
+            "Niektoré staršie ukážky projektov a experimenty nemusia spĺňať všetky kritériá. Nahlásené problémy opravujem tak rýchlo, ako môžem.",
+            "Formulár na otázky používa hCaptcha, overovaciu službu tretej strany. Ak sa kontrola nenačíta alebo ju nemôžete dokončiť, napíšte na contact@pattygcoding.com, aby ste ma kontaktovali iným spôsobom.",
+            "Tieto zásady a ostatné právne stránky sú dostupné v angličtine. Ak potrebujete toto vyhlásenie v inom jazyku alebo formáte, napíšte mi."
+          ]
+        },
+        {
+          "heading": "Testovanie",
+          "paragraphs": [
+            "Stránku kontrolujem automatizovanými skenmi axe naprieč stránkami a témami, plus manuálnymi kontrolami klávesnice, zníženého pohybu, priblíženia, mobilu a čítačiek obrazovky. Výsledky usmerňujú opravy, ale automatizované kontroly nezachytia každú bariéru."
+          ]
+        },
+        {
+          "heading": "Spätná väzba",
+          "paragraphs": [
+            "Napíšte na contact@pattygcoding.com s uvedením stránky, čo ste sa snažili urobiť a akú asistenčnú technológiu alebo prehliadač ste použili. Snažím sa odpovedať do piatich pracovných dní a ponúknem prístupnú alternatívu pre každú úlohu, ktorú stránka blokuje."
+          ]
+        },
+        {
+          "heading": "Zmeny tohto vyhlásenia",
+          "paragraphs": [
+            "Toto vyhlásenie aktualizujem, keď zmením stránku alebo dokončím novú revíziu. Dátum aktualizácie a verzia v hornej časti ukazujú, kedy sa zmenilo."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Preskočiť na hlavný obsah",
+    "loading_page": "Načítava sa stránka...",
+    "redirecting": "Presmerovanie na"
+  },
+  "error": {
+    "title": "Niečo sa pokazilo",
+    "message": "Stránku sa nepodarilo načítať. Skúste to znova alebo použite navigačné menu na otvorenie inej stránky."
+  },
+  "experience": {
+    "title": "Skúsenosti",
+    "description": "Profesionálne skúsenosti a certifikácie – Patrick Goodwin, senior full-stack inžinier.",
+    "statement": "Šesť rokov full-stack inžinierstva v SaaS produktoch, poisťovacích platformách, vzdelávacích nástrojoch a online komunitách. Časová os a kvalifikácie nižšie pokrývajú roly a certifikácie za touto prácou."
+  },
+  "services": {
+    "title": "Služby",
+    "description": "Služby vývoja aplikácií, prístupnosti, SEO, bezpečnosti, výkonu a údržby od Patricka Goodwina.",
+    "statement": "Staviam webové aplikácie a pomáham tímom opravovať tie, ktoré už prevádzkujú. Zahŕňa to prístupnosť, SEO, bezpečnosť, výkon a nevábnu prácu, ktorá udržuje produkt spoľahlivý.",
+    "closing": "Máte projekt, audit alebo tvrdohlavú chybu? Povedzte mi, na čom pracujete.",
+    "groups": [
+      {
+        "title": "Vývoj",
+        "entries": [
+          {
+            "title": "Full-stack vývoj aplikácií",
+            "text": "Nové webové aplikácie, interné nástroje a SaaS produkty od prvého dátového modelu až po nasadené rozhranie. React, Angular, TypeScript, .NET, Node.js, Go a Python, zvolené podľa charakteru práce."
+          },
+          {
+            "title": "Frontendový vývoj",
+            "text": "Zložité pracovné postupy, dashboardy, formuláre a reportovacie obrazovky v Reacte alebo Angulare. Navrhujem prázdne, načítavacie a chybové stavy spolu s hlavnou úspešnou cestou."
+          },
+          {
+            "title": "Backendové služby a API",
+            "text": "REST a streamingové API, úlohy na pozadí, integrácie a autentifikácia. Definujem kontrakty, píšem testy a udržiavam jasné hranice."
+          },
+          {
+            "title": "Databázy a dátové modelovanie",
+            "text": "Schémy, dotazy, migrácie a reportovacie dáta na SQL Server, PostgreSQL, MySQL a SQLite. Riešim obmedzenia a indexy skôr, než sa z dát stane problém."
+          },
+          {
+            "title": "Nasadenie a automatizácia",
+            "text": "Buildovacie a release pipeline, kontajnerizované služby, CI kontroly a hosting na Azure, AWS, Docker a GitHub Pages. Ak sa niečo spúšťa každý týždeň, automatizujem to."
+          },
+          {
+            "title": "AI a automatizácia pracovných postupov",
+            "text": "Interní asistenti, dokumentové pracovné postupy a dávkové úlohy, ktoré prepájajú jazykové modely s vašimi vlastnými dátami. Prompty, náklady, limity rýchlosti a záložné cesty zostávajú viditeľné a ohraničené."
+          }
+        ]
+      },
+      {
+        "title": "Vylepšiť",
+        "entries": [
+          {
+            "title": "Prístupnosť a súlad s WCAG",
+            "text": "Audity a opravy kódu podľa WCAG 2.2 AA. Klávesnicové cesty, poradie fokusu, názvy pre čítačky obrazovky, kontrast, veľkosti cieľov, znížený pohyb a štruktúra stránky, ktorá je za nimi. Dostanete zistenia zrozumiteľným jazykom so zmenami, ktoré každé z nich riešia."
+          },
+          {
+            "title": "Technické SEO",
+            "text": "Prehľadávateľnosť, metadáta, kanonické URL, štruktúrované dáta, sitemapy, interné odkazy a titulky stránok. Kontrolujem aj hosting a pravidlá prepisov, ktoré určujú, čo môžu vyhľadávače dosiahnuť."
+          },
+          {
+            "title": "Bezpečnostná kontrola a posilnenie",
+            "text": "Kontrola autentifikácie, autorizácie, spracovania vstupov, rizika závislostí, ukladania tajných údajov a nebezpečných predvolených nastavení. Zistenia zoradím podľa toho, čo sa dá zneužiť ako prvé, a ku každému pridám postup opravy."
+          },
+          {
+            "title": "Výkon a Core Web Vitals",
+            "text": "Veľkosť balíka, práca blokujúca vykresľovanie, načítavanie obrázkov a písiem, hlavičky cache a pomalé dotazy. Meriam pred a po, aby ste videli zmenu v reálnych časoch."
+          },
+          {
+            "title": "Modernizácia starších systémov",
+            "text": "Migrácie zo starších frameworkov a runtimeov, upgrady frameworkov a nahradenie krehkých skriptov nástrojmi, ktoré váš tím dokáže udržiavať."
+          },
+          {
+            "title": "Testovanie a automatizácia QA",
+            "text": "Testovacia stratégia, revízia kódu, pokrytie unit a end-to-end testami s Vitest, Playwright, xUnit a nástrojmi, ktoré váš stack už používa. Cieľom je testovacia sada, ktorá zachytí regresie pred vydaním."
+          },
+          {
+            "title": "Technické plánovanie a revízia kódu",
+            "text": "Druhý pohľad na architektúru, tok dát, výber dodávateľov, odhady alebo preplnený backlog. Kladiem otázky, vysvetľujem kompromisy a napíšem plán, ktorý váš tím dokáže nasledovať."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Služby prístupnosti",
+      "title": "Náprava prístupnosti",
+      "description": "Audity WCAG 2.2 AA a opravy prístupnosti na úrovni kódu pre firemné webové stránky, ktoré poskytuje Patrick Goodwin.",
+      "intro": "Kontrolujem webové stránky podľa WCAG 2.2 AA a opravujem problémy v kóde. Zahŕňa to prístup z klávesnice, názvy pre čítačky obrazovky, poradie fokusu, kontrast, veľkosti cieľov, formuláre a štruktúru stránky, ktorá je za nimi. Ide o technickú prácu na vašej stránke, nie o právne poradenstvo.",
+      "engagements_heading": "Zákazky",
+      "engagements_note": "Každá zákazka je ocenená písomne po krátkom posúdení. Typické rozsahy:",
+      "engagements": [
+        {
+          "name": "Rýchly audit prístupnosti a opravy",
+          "price": "$450 až $850",
+          "summary": "Automatizovaná a manuálna kontrola vašich kľúčových šablón s opravou najviditeľnejších prekážok.",
+          "includes": [
+            "Automatizovaný sken plus manuálna kontrola klávesnice",
+            "Opravy kontrastu, alt textov, označení formulárov a pascí klávesnice",
+            "Krátky návrh vyhlásenia o prístupnosti pre stránky v rozsahu"
+          ]
+        },
+        {
+          "name": "Kompletná náprava webu",
+          "price": "$1,200 až $2,500",
+          "summary": "Opravy na úrovni šablón pre web s 5 až 20 stránkami na WordPress, Shopify alebo vlastnom React či HTML základe.",
+          "includes": [
+            "Opravy kódu na stránkach v rozsahu",
+            "Testy toku klávesnice a čítačky obrazovky pre kľúčové úlohy, ako je pokladňa alebo rezervácia",
+            "Dátumovaný záznam o vykonaných opravách a zmenách"
+          ]
+        },
+        {
+          "name": "Mesačný monitoring",
+          "price": "$99 až $250 mesačne",
+          "summary": "Regresné skeny po aktualizáciách doplnkov, témy alebo obsahu, s drobnými opravami a priebežným záznamom.",
+          "includes": [
+            "Opakovaný automatizovaný sken",
+            "Drobné opravy v dohodnutom rozsahu",
+            "Mesačný súhrn nových problémov a zmien"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Čo robím",
+          "paragraphs": [
+            "Vychádzam zo skenu a manuálnej kontroly, potom opravím problémy v šablónach a komponentoch, ktoré za nimi stoja."
+          ],
+          "items": [
+            "Cesty klávesnice, viditeľnosť fokusu a poradie fokusu",
+            "Názvy, roly a stavy pre čítačky obrazovky",
+            "Kontrast farieb v svetlej aj tmavej téme",
+            "Označenia formulárov, chybové správy a veľkosti cieľov",
+            "Nadpisy stránok, orientačné body a jazykové atribúty",
+            "Kontroly pohybu, priblíženia a responzívneho rozloženia"
+          ]
+        },
+        {
+          "heading": "Čo nerobím",
+          "paragraphs": [
+            "Nepredávam widgety prístupnostných prekrytí ani automatizované skripty na súlad. Prekrytia sedia na vrchu stránky a neopravujú základný značkovací kód, takže asistenčné technológie stále narážajú na rovnaké problémy."
+          ]
+        },
+        {
+          "heading": "Ako to funguje",
+          "steps": [
+            "Krátka kontrola niekoľkých strán na potvrdenie rozsahu a hlavných problémov.",
+            "Písomná cenová ponuka so zahrnutými stránkami a opravami.",
+            "Opravy, datovaný záznam o odstraňovaní nedostatkov a zhrnutie zrozumiteľným jazykom.",
+            "Voliteľné mesačné skeny po dokončení prvého kola."
+          ]
+        },
+        {
+          "heading": "Rozsah a právne upozornenie",
+          "paragraphs": [
+            "Poskytujem technický audit prístupnosti a opravy kódu. Nie som právnik a neposkytujem právne poradenstvo, právne zastúpenie ani stanovisko k vašim povinnostiam podľa ADA, Section 508, European Accessibility Act alebo akéhokoľvek iného zákona.",
+            "Nezaručujem, že stránka splní každé kritérium úspešnosti WCAG 2.2, prejde konkrétnym skenovacím nástrojom alebo sa vyhne sťažnosti na prístupnosť či právnemu nároku. Automatizované nástroje a manuálne testovanie zachytávajú rôzne problémy a žiadna kontrola nepokrýva obsah ani kód tretích strán mimo dohodnutého rozsahu.",
+            "Opravy sa vzťahujú na stránky, šablóny a komponenty uvedené v písomnej cenovej ponuke. Pluginy tretích strán, vložené widgety, poskytovatelia platieb a neskôr pridaný obsah môžu vyžadovať samostatnú prácu. Upozorním na všetko, čo nájdem mimo rozsahu.",
+            "Zákazky sa riadia samostatnou písomnou zmluvou o poskytovaní služieb. Používanie tejto webovej stránky sa riadi Podmienkami používania a Zásadami ochrany osobných údajov."
+          ]
+        }
+      ],
+      "closing": "Ak chcete druhý názor na stránku, pošlite mi URL a napíšte, čoho sa obávate.",
+      "eyebrow": "Náprava prístupnosti",
+      "disclaimer": "Technická práca na vašej stránke, nie právne poradenstvo.",
+      "cta_url": "Pošlite URL svojej stránky",
+      "glance": "V skratke",
+      "facts": [
+        {
+          "label": "Cieľ",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Typický rozsah",
+          "value": "$450 až $2,500"
+        },
+        {
+          "label": "Kde",
+          "value": "Na diaľku"
+        }
+      ],
+      "on_this_page": "Na tejto stránke",
+      "side_note": "Každá spolupráca je po krátkom posúdení ocenená písomne."
+    }
+  },
+  "motion": {
+    "pause": "Pozastaviť pohyb na pozadí",
+    "play": "Obnoviť pohyb na pozadí"
   }
 }

@@ -37,7 +37,20 @@
     "scripting_library_description": "skripte za automatizaciju // 6 jezika",
     "reclaim_4160_description": "fakultetska igra, ponovo osvojena / C++ i WASM",
     "turing_machines": "Turingove mašine",
-    "scripting_library": "Biblioteka skripti"
+    "scripting_library": "Biblioteka skripti",
+    "main_navigation": "Glavna navigacija",
+    "destination_preview": "Pregled odredišta",
+    "profession": "Viši softverski inženjer",
+    "experience": "Iskustvo",
+    "services": "Usluge",
+    "experience_description": "uloge, vremenska linija, certifikati",
+    "services_description": "šta mogu izgraditi i popraviti za vas",
+    "index_label": "Meni",
+    "featured_group": "Istaknuto",
+    "directory_by_group": "Po grupi",
+    "lock_projects": "Zaključaj prikaz projekta",
+    "unlock_projects": "Otključaj prikaz projekta",
+    "open_page": "Otvori stranicu"
   },
   "home": {
     "title": "Senior Full-Stack inženjer | Proizvodi i sistemi",
@@ -48,8 +61,8 @@
       "fourth": "Softverski inženjer za produkciju"
     },
     "footer": "Ova stranica je dostupna na 100+ jezika.",
-    "descriptionA": "Stariji full-stack inženjer sa 6+ godina iskustva u izgradnji web aplikacija za produkciju i sistema iza njih. Većina mog rada je u Reactu, Angularu, .NET-u, Node.js-u, Javi, C#-u, Go-u i SQL-u: granice servisa, modeli podataka, autentikacija i kontrola pristupa, te deployovi i testovi koji ih održavaju u radu.",
-    "descriptionB": "Jedan primer je SaaS za procjenu građevinskih radova koji pretvara podatke iz tablica u predloge spremni za klijenta. Teško je mapirati nekonzistentne kolone, održavati tačna pravila računanja i izraditi PDF koji izvođač može poslati klijentu. Gradim oko toka posla koji se zamjenjuje i što se događa kada su brojevi netočni.",
+    "descriptionA": "Viši full-stack inženjer sa 6+ godina iskustva u izradi produkcijskih web aplikacija i sistema koji ih podržavaju. Također pružam inženjerske usluge klijentima: nove aplikacije, interne alate, preglede koda i poboljšanja u oblastima pristupačnosti, SEO, sigurnosti, performansi i implementacije.",
+    "descriptionB": "Rad za klijente obuhvata nove proizvode, interne alate i postojeće sisteme kojima je potreban fokusiran pregled. Mogu preuzeti izgradnju od prvog modela podataka do implementacije ili obraditi jedan segment kao što su API, pregled pristupačnosti, problem s performansama ili jačanje sigurnosti.",
     "portfolio_button": "Moj portfolio",
     "contact_button": "Kontaktirajte me",
     "about_button": "O meni",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Potpuna web stranica",
         "available_here": "Radi ovdje",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Web stranica klijenta"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Jezički eksperimenti",
         "automation": "Alati za automatizaciju i podatke",
         "experience": "Profesionalno i obrazovno iskustvo",
-        "markets": "Tržišta i sistemi za trgovanje"
+        "markets": "Tržišta i sistemi za trgovanje",
+        "official_websites": "Izgrađene zvanične web stranice"
       },
       "browser_native": "Izvorno u pregledniku / bez servera",
       "no_results": "Nema odgovarajućih projekata",
@@ -177,7 +192,16 @@
           "lens": "Jedna datoteka en_us.json pokreće svaki lokalitet. Promjena engleskog stringa ne bi smjela značiti ručno uređivanje 100 datoteka."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Trenutno",
+      "role": "Viši softverski inženjer u Design Interactive",
+      "focus": "Full-stack web aplikacije i interni alati",
+      "based": "Orlando, FL",
+      "focus_label": "Fokus",
+      "based_label": "Sa sjedištem u"
+    },
+    "business_link": "Trebate web stranicu ili ispravku pristupačnosti? Patty G Technologies"
   },
   "about": {
     "title": "O meni",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Deterministički, ponovljiv engine za pariranje knjige narudžbi s limitom. Engine je čisti Ruby bez Railsa; Rails 8 poslužuje ga preko jedne SQLite datoteke. Svaka naredba se dodaje u zapisnik unaprijednog upisa prije nego engine vidi naredbu, tako da bilo koje prošlo stanje knjige je jednom fold-om daleko, a ponovljavanje se provjerava prema otiscima zabilježenim dok je tržište bilo aktivno. Četrnaest invaranata se pokreće nakon svake naredbe u seediranom fuzz setu, pokrivajući prioritet cijena-vrijeme, GTC/IOC/FOK, izmene koje zadržavaju ili gube poziciju u redu i sprečavanje samoprodaje. Pretraživač dobija 10 Hz ljestvicu preko Action Cable-a; naredbe se šalju preko HTTP-a.",
         "title": "PIT motor za spajanje"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Zvanična web stranica za Shelly Pearl Studio, trgovinu ručno izrađenih poklona i natpisa u Simpsonville, South Carolina. Izgrađena s Vue 3, TypeScript i Vite, predstavlja katalog trgovine, povezuje dizajne s Etsyjem, prikuplja zahtjeve za prilagođene narudžbe putem web obrasca i isporučuje predrenderirane stranice s čistim metapodacima za pretraživanje i dijeljenje."
       }
-    }
+    },
+    "sort_label": "Sortiraj projekte",
+    "view_group": "Prikaz projekata",
+    "grid_view": "Mrežasti prikaz",
+    "list_view": "Prikaz liste",
+    "project_count_one": "projekat",
+    "project_count_other": "projekti"
   },
   "tiger_programming_language": {
     "title": "Tiger programski jezik"
@@ -422,7 +456,46 @@
     "title": "Kontaktirajte me",
     "header": "Kontakt informacije",
     "email": "contact@pattygcoding.com",
-    "description": "Odgovaram na e-poruke i LinkedIn poruke. Ako imate moj broj, pozvat ću vas nazad; radije ne bih ga objavio ovdje."
+    "description": "Odgovaram na e-poruke i LinkedIn poruke. Ako imate moj broj, pozvat ću vas nazad; radije ne bih ga objavio ovdje.",
+    "social_aria": "Linkovi za kontakt na društvenim mrežama",
+    "eyebrow": "Kontakt",
+    "statement": "Imate projekat, recenziju ili tvrdoglav bug? Pošaljite poruku o tome na čemu radite i javit ću vam se.",
+    "email_label": "Email",
+    "copy_email": "Kopiraj email",
+    "copy_hint": "Otvara vaš email klijent s unesenom adresom.",
+    "based_in_label": "Sa sjedištem u",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Stil rada",
+    "working_style_value": "Na daljinu ili na lokaciji",
+    "reply_channel_label": "Kanal za odgovor",
+    "reply_channel_value": "E-pošta ili LinkedIn",
+    "form": {
+      "title": "Pošaljite upit",
+      "text": "Recite mi šta gradite, šta treba popraviti ili šta želite da pregledam. Odgovorit ću vam putem e-pošte.",
+      "name_label": "Ime",
+      "email_label": "E-pošta",
+      "message_label": "Na čemu radite?",
+      "message_hint": "Navedite projekat, problem i sve bitne rokove.",
+      "required": "Obavezno",
+      "captcha_label": "Verifikacija",
+      "submit": "Pošalji upit",
+      "submitting": "Slanje upita...",
+      "success_title": "Upit je poslan",
+      "success_text": "Vaša poruka je stigla u moj prijemni sandučić. Odgovorit ću vam putem e-pošte.",
+      "send_another": "Pošaljite još jedan upit",
+      "privacy_note": "Vaša poruka se šalje putem Web3Forms uz hCaptcha verifikaciju na moju e-poštu i koristi se samo za odgovor na vaš upit.",
+      "privacy_link": "Politika privatnosti",
+      "error_name": "Unesite svoje ime.",
+      "error_email_required": "Unesite svoju adresu e-pošte.",
+      "error_email_invalid": "Unesite važeću adresu e-pošte.",
+      "error_message": "Dodajte kratku poruku.",
+      "error_captcha": "Dovršite provjeru verifikacije.",
+      "error_generic": "Upit nije mogao biti poslan. Pokušajte ponovo ili mi pošaljite e-mail direktno.",
+      "error_timeout": "Zahtjev je istekao. Provjerite vezu i pokušajte ponovo.",
+      "captcha_fallback": "Ako se provjera verifikacije ne učita, pošaljite e-mail"
+    },
+    "footer_aria": "Stranice sajta",
+    "footer_tagline": "Viši full-stack inženjer · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "Nevažeći YAML",
     "empty_input": "Unesite JSON, YAML, XML, HTML, TOML, CSV ili TSV za provjeru.",
     "too_large": "Unos je prevelik (dozvoljeno najviše 1MB).",
-    "fixed_yaml_spacing": "YAML je imao nevažeći razmak/uvlačenje, ali je automatski popravljen i formatiran.",
+    "fixed_yaml_spacing": "YAML je imao neispravne razmake/uvlačenje, ali je automatski ispravljen i formatiran.",
     "loading": "Učitavanje Auto-Lintera...",
     "waiting_for_input": "Čeka se unos...",
     "load_failed": "Nije moguće učitati Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Izlaz:",
     "stop": "Zaustavi",
     "program_input": "Ulaz programa",
-    "legacy_repo": "Prikaži staru Go implementaciju"
+    "legacy_repo": "Prikaži staru Go implementaciju",
+    "example_files": "Primjeri datoteka",
+    "chart_aria": "Tiger naspram CPython-a: svaki navedeni dio protokola je na razini CPython-a ili ispred njega",
+    "eyebrow": "PG / Jezici / Tiger",
+    "tagline": "Prilagođeni jezik sa Rust interpretatorom, kompajliran u WebAssembly kako bi se programi izvršavali upravo ovdje u pregledniku.",
+    "proof_interpreter": "Rust interpretator",
+    "proof_engines": "Bajtkod + obilazak stabla",
+    "proof_corpus": "Korpus od 44 programa",
+    "source_link": "Pogledajte izvorni kod na GitHubu",
+    "samples_included": "uključeni primjeri",
+    "preview_note": "Isprobajte {{sample}} i još {{count}} u playgroundu",
+    "playground_label": "Playground",
+    "playground_title": "Pokrenite u pregledniku",
+    "benchmark_label": "Benchmarkovi",
+    "benchmark_title": "Na nivou CPython-a ili ispred njega.",
+    "benchmark_copy": "Osam potvrđenih sekcija jednog fiksnog radnog opterećenja unutar procesa. Vrijeme izvršavanja CPython-a u odnosu na vrijeme samostalnog izvršavanja Tiger-a, pri čemu je vrijeme kompajliranja svakog programa uklonjeno s obje strane."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopiraj",
-    "copied": "Kopirano!"
+    "copied": "Kopirano!",
+    "label": "Kopiraj u međuspremnik",
+    "copied_status": "Kopirano u međuspremnik.",
+    "error_status": "Kopiranje nije moguće. Odaberite tekst i kopirajte ga ručno."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Prati me"
+    "text_strip": "Prati me",
+    "aria_label": "Linkovi društvenih mreža"
   },
   "languages": {
     "title": "Portfolio Translator",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Zoom In",
         "zoom_out": "Zoom Out",
-        "reset": "Resetujte prikaz"
+        "reset": "Resetujte prikaz",
+        "rotate_left": "Rotiraj globus ulijevo",
+        "rotate_right": "Rotiraj globus udesno"
       },
       "country_names": {
         "show": "Prikaži nazive zemalja",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Nema jezičke podrške"
-    }
+    },
+    "search_placeholder": "Pretraži jezike...",
+    "options_label": "Jezici",
+    "choose": "Odaberite jezik",
+    "search_label": "Pretraži jezike",
+    "available_count": "Dostupno: {count}"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Prikaži izvorni kod na GitHubu"
+  },
+  "legal": {
+    "eyebrow": "Pravne informacije",
+    "updated_label": "Posljednje ažuriranje",
+    "version_label": "Verzija",
+    "nav_label": "Pravne informacije",
+    "questions": "Pitanja? E-pošta",
+    "privacy": {
+      "link": "Politika privatnosti",
+      "title": "Politika privatnosti",
+      "description": "Kako pattygcoding.com postupa s informacijama kada pregledate stranicu ili pošaljete upit.",
+      "updated": "24. decembar 2026.",
+      "intro": "Ova politika primjenjuje se na pattygcoding.com i stranice koje vodim pod tim domenom. Objašnjava šta prikupljam, zašto to prikupljam i koje izbore imate. Ne obuhvata web stranice trećih strana na koje upućujem linkove.",
+      "sections": [
+        {
+          "heading": "Informacije koje prikupljam",
+          "paragraphs": [
+            "Kada pošaljete kontakt formu, primam ime, adresu e-pošte i poruku koju navedete, zajedno sa svim detaljima koje uključite. Forma se dostavlja putem Web3Forms i provjerava pomoću hCaptcha.",
+            "Pružalac usluga hostinga i servisi za forme obrađuju tehničke podatke kao što su IP adresa, vrsta preglednika i vremenske oznake radi dostave stranice, sprječavanja zloupotrebe i zaštite forme. Ne koristim reklamne trackere niti prodajem lične podatke.",
+            "Stranica čuva vaše postavke teme i jezika u vašem pregledniku. Te postavke ostaju na vašem uređaju."
+          ]
+        },
+        {
+          "heading": "Kako koristim informacije",
+          "items": [
+            "Odgovoriti na vaš upit i razgovarati o mogućem projektu.",
+            "Pripremiti ponude, ugovore i fakture kada sarađujemo.",
+            "Čuvati evidenciju potrebnu za računovodstvene, poreske i pravne obaveze.",
+            "Zaštititi stranicu i forme od spama, zloupotrebe i sigurnosnih incidenata."
+          ]
+        },
+        {
+          "heading": "Pružaoci usluga",
+          "paragraphs": [
+            "Web3Forms obrađuje poslate kontakt forme i prosljeđuje ih na moju adresu e-pošte. Njegova politika privatnosti nalazi se na https://web3forms.com/privacy.",
+            "hCaptcha pruža provjeru verifikacije na kontakt formi. Njena politika privatnosti nalazi se na https://www.hcaptcha.com/privacy.",
+            "GitHub Pages hostuje stranicu i može čuvati standardne serverske dnevnike. GitHub izjava o privatnosti nalazi se na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Ovi pružaoci usluga mogu obrađivati podatke u Sjedinjenim Američkim Državama ili drugim zemljama u kojima posluju."
+          ]
+        },
+        {
+          "heading": "Čuvanje podataka",
+          "paragraphs": [
+            "Poruke upita i evidenciju projekata čuvam onoliko dugo koliko je potrebno za odgovor, završetak posla i ispunjavanje pravnih ili računovodstvenih zahtjeva. Web3Forms i hCaptcha čuvaju podatke prema vlastitim politikama."
+          ]
+        },
+        {
+          "heading": "Vaši izbori i prava",
+          "paragraphs": [
+            "Možete me zamoliti da pristupim, ispravim ili izbrišem lične podatke koje ste poslali putem kontakt forme. Ovisno o tome gdje živite, možete imati dodatna prava prema primjenjivom zakonu o privatnosti. Pošaljite mi e-mail i odgovorit ću kako to zakon zahtijeva. Ako ste u Evropskom ekonomskom prostoru ili Ujedinjenom Kraljevstvu, također imate pravo podnijeti pritužbu lokalnom organu za zaštitu podataka."
+          ]
+        },
+        {
+          "heading": "Sigurnost",
+          "paragraphs": [
+            "Koristim razumne tehničke i organizacijske mjere za zaštitu informacija, ali nijedna metoda prijenosa ili pohrane nije potpuno sigurna. Ne šaljite lozinke, brojeve državnih identifikacijskih dokumenata ili brojeve financijskih računa putem kontakt forme."
+          ]
+        },
+        {
+          "heading": "Djeca",
+          "paragraphs": [
+            "Stranica je namijenjena odraslima i nije usmjerena na djecu mlađu od 13 godina. Ne prikupljam svjesno lične podatke od djece."
+          ]
+        },
+        {
+          "heading": "Izmjene ove politike",
+          "paragraphs": [
+            "Mogu ažurirati ovu politiku kada se promijene stranica, usluge obrasca ili zakonski zahtjevi. Datum ažuriranja i verzija na vrhu pokazuju kada je promijenjena."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Uslovi korištenja",
+      "title": "Uslovi korištenja",
+      "description": "Pravila za korištenje pattygcoding.com i osnova za projektni rad.",
+      "updated": "24. decembar 2026.",
+      "intro": "Ovi uslovi primjenjuju se na pattygcoding.com. Korištenjem stranice prihvatate ove uslove. Ako se ne slažete, nemojte koristiti stranicu.",
+      "sections": [
+        {
+          "heading": "Sadržaj stranice",
+          "paragraphs": [
+            "Stranica predstavlja moj rad, usluge i tehničko pisanje radi općih informacija. Opisi projekata, studije slučaja i primjeri nisu obavezujuća ponuda, predračun ili obećanje određenog rezultata. Imena trećih strana, logotipi i povezane stranice pripadaju njihovim vlasnicima."
+          ]
+        },
+        {
+          "heading": "Projektni angažmani",
+          "paragraphs": [
+            "Rad za klijente uređen je pisanim predlogom ili ugovorom koji navodi obim, isporuke, raspored, naknade, uslove plaćanja, revizije i vlasništvo. Ako je predlog u suprotnosti s ovim uslovima, predlog ima prednost za taj projekat. Rad ne počinje dok se obim i avans ili prva uplata ne potvrde."
+          ]
+        },
+        {
+          "heading": "Odgovornosti klijenta",
+          "paragraphs": [
+            "Slažete se da ćete pružiti tačne informacije, pravovremene povratne informacije, pristup računima ili sadržaju potrebnom za rad i kontakt osobu koja može odobriti odluke. Kašnjenja u povratnim informacijama ili pristupu mogu promijeniti raspored."
+          ]
+        },
+        {
+          "heading": "Naknade i izmjene",
+          "paragraphs": [
+            "Naknade, faze plaćanja i eventualni ponavljajući troškovi navedeni su u ponudi. Rad izvan dogovorenog obima zahtijeva pisanu naredbu za izmjenu ili novu ponudu prije početka. Troškovi trećih strana kao što su hosting, domene, licence ili plaćene usluge naplaćuju se odvojeno osim ako ponuda ne kaže drugačije."
+          ]
+        },
+        {
+          "heading": "Intelektualno vlasništvo",
+          "paragraphs": [
+            "Nakon pune uplate, dobijate prava na konačne rezultate opisane u ponudi. Zadržavam vlasništvo nad svojim postojećim alatima, bibliotekama koda i metodama, te mogu ponovo koristiti opće znanje i nekonfidijalne tehnike. Osim ako se pismeno ne dogovorimo drugačije, mogu prikazati završeni rad u svom portfoliju i povezati se na javnu stranicu. Komponente otvorenog koda i trećih strana ostaju pod vlastitim licencama."
+          ]
+        },
+        {
+          "heading": "Povjerljivost",
+          "paragraphs": [
+            "Poslovne informacije koje nisu javne i koje podijelite sa mnom tretiram kao povjerljive i koristim ih samo za projekat. To ne obuhvata informacije koje su javne, nezavisno razvijene ili koje se moraju otkriti po zakonu."
+          ]
+        },
+        {
+          "heading": "Dostupnost stranice i prihvatljivo korištenje",
+          "paragraphs": [
+            "Nastojim održavati stranicu dostupnom i tačnom, ali ne garantujem neprekidan pristup niti da je svaka stranica bez grešaka. Nemojte pokušavati oštetiti, preopteretiti, masovno prikupljati podatke ili zloupotrijebiti stranicu ili njene obrasce."
+          ]
+        },
+        {
+          "heading": "Odricanje od odgovornosti",
+          "paragraphs": [
+            "Stranica se pruža takva kakva jeste i u mjeri u kojoj je dostupna, bez ikakvih garancija u najvećoj mjeri dopuštenoj zakonom. Neki projekti su eksperimenti ili prototipi; nisu produkcijske usluge."
+          ]
+        },
+        {
+          "heading": "Ograničenje odgovornosti",
+          "paragraphs": [
+            "U najvećoj mjeri dopuštenoj zakonom, nisam odgovoran za indirektnu, slučajnu, posebnu, posljedičnu ili kaznenu štetu, niti za izgubljenu dobit, podatke ili poslovne prilike nastale korištenjem stranice. Za plaćeni projektni rad primjenjuju se ograničenja iz potpisane ponude. Ništa u ovim uslovima ne ograničava odgovornost koja se ne može ograničiti prema važećem zakonu."
+          ]
+        },
+        {
+          "heading": "Mjerodavno pravo",
+          "paragraphs": [
+            "Ovi uslovi uređeni su zakonima države Florida, Sjedinjene Američke Države, bez obzira na pravila o sukobu zakona. Svaki spor rješavat će se pred državnim ili saveznim sudovima u okrugu Orange, Florida, osim ako važeći zakon zahtijeva drugačije."
+          ]
+        },
+        {
+          "heading": "Izmjene ovih uslova",
+          "paragraphs": [
+            "Ove uslove mogu ažurirati kada se moje usluge ili stranica promijene. Datum ažuriranja i verzija na vrhu pokazuju kada je došlo do promjene. Nastavak korištenja stranice nakon ažuriranja znači da prihvatate izmijenjene uslove."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Pristupačnost",
+      "title": "Izjava o pristupačnosti",
+      "description": "Kako pattygcoding.com radi na WCAG 2.2 AA i kako prijaviti prepreku u pristupačnosti.",
+      "updated": "24. decembar 2026.",
+      "intro": "Želim da ova stranica bude upotrebljiva za što veći broj ljudi, uključujući korisnike koji koriste tastaturu, čitače ekrana, uvećanje i smanjeno kretanje. Moj cilj je WCAG 2.2 Level AA. Ova izjava opisuje šta je implementirano, poznata ograničenja i kako prijaviti problem.",
+      "sections": [
+        {
+          "heading": "Status usklađenosti",
+          "paragraphs": [
+            "Trenutno pregledam stranicu u odnosu na WCAG 2.2 Level AA i ispravljam probleme kada ih pronađem. Potpuna nezavisna revizija nije završena, pa još ne tvrdim potpunu usklađenost."
+          ]
+        },
+        {
+          "heading": "Šta je implementirano",
+          "items": [
+            "Semantički naslovi, orijentiri i označene kontrole na svakoj stranici.",
+            "Link za preskakanje, vidljiv fokus tastature, meniji, mape i Engineering Atlas koji se mogu koristiti tastaturom.",
+            "Prekidač teme, kontrola za pauziranje kretanja i podrška za smanjeno kretanje za animirane pozadine i 3D scene.",
+            "Tekstualne alternative i prikazi liste za interaktivni atlas i mapu jezika.",
+            "Oznake polja, greške u liniji, upravljanje fokusom tastature i direktna email alternativa za verifikacijsku provjeru.",
+            "Responzivni rasporedi koji rade s uvećanjem preglednika i mobilnim veličinama ekrana."
+          ]
+        },
+        {
+          "heading": "Poznata ograničenja",
+          "paragraphs": [
+            "Engineering Atlas i Language Globe su interaktivne vizualne funkcije. Pružaju prikaze liste ili tekstualne alternative i kontrole tastature, ali neke 3D i map interakcije mogu i dalje biti teške za neke korisnike.",
+            "Neki stariji projektni demo primjeri i eksperimenti možda ne ispunjavaju svaki kriterij. Prijavljene probleme ispravljam što je brže moguće.",
+            "Obrazac za upit koristi hCaptcha, uslugu verifikacije treće strane. Ako se provjera ne učita ili je ne možete završiti, pošaljite email na contact@pattygcoding.com da me kontaktirate na drugi način.",
+            "Ova politika i ostale pravne stranice dostupne su na engleskom. Ako vam je potrebna ova izjava na drugom jeziku ili u drugom formatu, pošaljite mi email."
+          ]
+        },
+        {
+          "heading": "Testiranje",
+          "paragraphs": [
+            "Stranicu provjeravam automatiziranim axe skeniranjima na stranicama i temama, uz ručne provjere tastature, smanjenog kretanja, zumiranja, mobilnih uređaja i čitača ekrana. Rezultati usmjeravaju ispravke, ali automatizirane provjere ne otkrivaju svaku barijeru."
+          ]
+        },
+        {
+          "heading": "Povratne informacije",
+          "paragraphs": [
+            "Pošaljite e-mail na contact@pattygcoding.com s navedenom stranicom, onim što ste pokušavali učiniti i tehnologijom pomoći ili preglednikom koji ste koristili. Nastojim odgovoriti u roku od pet radnih dana i ponudit ću pristupačnu alternativu za svaki zadatak koji stranica blokira."
+          ]
+        },
+        {
+          "heading": "Promjene ove izjave",
+          "paragraphs": [
+            "Ovu izjavu ažuriram kada promijenim stranicu ili završim novu reviziju. Datum ažuriranja i verzija na vrhu pokazuju kada je došlo do promjene."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Preskoči na glavni sadržaj",
+    "loading_page": "Učitavanje stranice...",
+    "redirecting": "Preusmjeravanje na"
+  },
+  "error": {
+    "title": "Nešto je pošlo po zlu",
+    "message": "Stranica se nije mogla učitati. Pokušajte ponovo ili upotrijebite navigacijski meni za otvaranje druge stranice."
+  },
+  "experience": {
+    "title": "Iskustvo",
+    "description": "Profesionalno iskustvo i certifikati za Patricka Goodwina, višeg full-stack inženjera.",
+    "statement": "Šest godina full-stack inženjeringa na SaaS proizvodima, platformama za osiguranje, obrazovnim alatima i online zajednicama. Vremenska linija i kvalifikacije u nastavku obuhvataju uloge i certifikate koji stoje iza rada."
+  },
+  "services": {
+    "title": "Usluge",
+    "description": "Usluge razvoja aplikacija, pristupačnosti, SEO-a, sigurnosti, performansi i održavanja od Patricka Goodwina.",
+    "statement": "Gradim web aplikacije i pomažem timovima da poprave one koje već koriste. To uključuje pristupačnost, SEO, sigurnost, performanse i nezahvalan posao koji održava proizvod pouzdanim.",
+    "closing": "Imate projekat, reviziju ili tvrdoglav bug? Recite mi na čemu radite.",
+    "groups": [
+      {
+        "title": "Izgradnja",
+        "entries": [
+          {
+            "title": "Full-stack razvoj aplikacija",
+            "text": "Nove web aplikacije, interni alati i SaaS proizvodi od prvog modela podataka do isporučenog interfejsa. React, Angular, TypeScript, .NET, Node.js, Go i Python, odabrani prema potrebama posla."
+          },
+          {
+            "title": "Frontend inženjering",
+            "text": "Složeni tokovi rada, nadzorne ploče, obrasci i ekrani za izvještavanje u Reactu ili Angularu. Dizajniram prazna stanja, stanja učitavanja i stanja greške, kao i osnovni tok."
+          },
+          {
+            "title": "Backend servisi i API-ji",
+            "text": "REST i streaming API-ji, pozadinski poslovi, integracije i autentifikacija. Definišem ugovore, pišem testove i održavam jasne granice."
+          },
+          {
+            "title": "Baze podataka i modeliranje podataka",
+            "text": "Šeme, upiti, migracije i podaci za izvještavanje na SQL Serveru, PostgreSQL-u, MySQL-u i SQLite-u. Bavim se ograničenjima i indeksima prije nego što podaci postanu problem."
+          },
+          {
+            "title": "Implementacija i automatizacija",
+            "text": "Pipeline-ovi za build i release, kontejnerizovani servisi, CI provjere i hosting na Azure, AWS, Docker i GitHub Pages. Ako se izvršava svake sedmice, automatizujem ga."
+          },
+          {
+            "title": "AI i automatizacija tokova rada",
+            "text": "Interni asistenti, tokovi rada s dokumentima i batch poslovi koji povezuju jezičke modele s vašim podacima. Promptovi, troškovi, ograničenja brzine i rezervni putevi ostaju vidljivi i ograničeni."
+          }
+        ]
+      },
+      {
+        "title": "Poboljšajte",
+        "entries": [
+          {
+            "title": "Pristupačnost i usklađenost s WCAG-om",
+            "text": "Revizije i ispravke koda prema WCAG 2.2 AA. Putanje tastature, redoslijed fokusa, nazivi za čitače ekrana, kontrast, veličine ciljeva, smanjeno kretanje i struktura stranice koja stoji iza njih. Dobijate nalaze na jednostavnom jeziku s promjenama koje rješavaju svaki od njih."
+          },
+          {
+            "title": "Tehnički SEO",
+            "text": "Mogućnost indeksiranja, metapodaci, kanonski URL-ovi, strukturirani podaci, sitemap-ovi, interni linkovi i naslovi stranica. Također provjeravam hosting i pravila prepisivanja koja određuju šta pretraživači mogu dosegnuti."
+          },
+          {
+            "title": "Sigurnosna revizija i jačanje",
+            "text": "Revizija autentifikacije, autorizacije, obrade unosa, rizika zavisnosti, pohrane tajni i nesigurnih zadanih vrijednosti. Nalaze rangiram prema tome šta se prvo može iskoristiti i za svaki uključujem putanju ispravke."
+          },
+          {
+            "title": "Performanse i Core Web Vitals",
+            "text": "Veličina bundle-a, rad koji blokira renderovanje, učitavanje slika i fontova, zaglavlja keša i spori upiti. Mjerim prije i poslije kako biste vidjeli promjenu u stvarnim vremenima."
+          },
+          {
+            "title": "Modernizacija naslijeđenih sistema",
+            "text": "Migracije sa starijih okvira i okruženja, nadogradnje okvira i zamjena krhkih skripti alatima koje vaš tim može održavati."
+          },
+          {
+            "title": "Automatizacija testiranja i QA",
+            "text": "Strategija testiranja, pregled koda, jedinična i end-to-end pokrivenost uz Vitest, Playwright, xUnit i alate koje vaš stack već koristi. Cilj je skup testova koji hvata regresije prije objave."
+          },
+          {
+            "title": "Tehničko planiranje i pregled koda",
+            "text": "Drugo mišljenje o arhitekturi, toku podataka, izboru dobavljača, procjenama ili pretrpanom backlogu. Postavljam pitanja, izlažem kompromise i pišem plan koji vaš tim može slijediti."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Usluge pristupačnosti",
+      "title": "Otklanjanje problema pristupačnosti",
+      "description": "WCAG 2.2 AA revizije i ispravke pristupačnosti na nivou koda za poslovne web stranice, od Patrick Goodwin.",
+      "intro": "Pregledam web stranice u skladu s WCAG 2.2 AA i ispravljam probleme u kodu. To pokriva pristup tastaturi, nazive za čitače ekrana, redoslijed fokusa, kontrast, veličine ciljeva, forme i strukturu stranice koja stoji iza njih. Ovo je tehnički rad na vašoj stranici, a ne pravni savjet.",
+      "engagements_heading": "Angažmani",
+      "engagements_note": "Svaki angažman dobija pisanu ponudu nakon kratkog pregleda. Tipični rasponi:",
+      "engagements": [
+        {
+          "name": "Brza revizija pristupačnosti i ispravke",
+          "price": "$450 do $850",
+          "summary": "Automatska i ručna revizija vaših osnovnih šablona, uz ispravke najvidljivijih blokada.",
+          "includes": [
+            "Automatsko skeniranje plus ručna provjera tastature",
+            "Ispravke za kontrast, alt tekst, oznake formi i zamke tastature",
+            "Kratak nacrt izjave o pristupačnosti za stranice u obuhvatu"
+          ]
+        },
+        {
+          "name": "Potpuna remedijacija stranice",
+          "price": "$1,200 do $2,500",
+          "summary": "Ispravke na nivou šablona za web stranicu od 5 do 20 stranica na WordPressu, Shopifyju ili prilagođenom React ili HTML stacku.",
+          "includes": [
+            "Ispravke koda na stranicama obuhvaćenim opsegom",
+            "Testiranje toka tastature i čitača ekrana za ključne zadatke kao što su naplata ili rezervacija",
+            "Dnevnik ispravki s datumima za izvršene promjene"
+          ]
+        },
+        {
+          "name": "Mjesečno praćenje",
+          "price": "$99 do $250 mjesečno",
+          "summary": "Regresijsko skeniranje nakon ažuriranja dodataka, teme ili sadržaja, uz manje ispravke i tekuću evidenciju.",
+          "includes": [
+            "Redovno automatizovano skeniranje",
+            "Manje ispravke u okviru dogovorenog opsega",
+            "Mjesečni sažetak novih problema i promjena"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Šta radim",
+          "paragraphs": [
+            "Radim na osnovu skeniranja i ručne provjere, a zatim ispravljam probleme u šablonima i komponentama koje stoje iza njih."
+          ],
+          "items": [
+            "Putanje tastature, vidljivost fokusa i redoslijed fokusa",
+            "Nazivi, uloge i stanja za čitače ekrana",
+            "Kontrast boja u svijetloj i tamnoj temi",
+            "Oznake polja obrasca, poruke o greškama i veličine ciljeva",
+            "Naslovi stranica, orijentacijske oznake i atributi jezika",
+            "Provjere animacija, zumiranja i prilagodljivog rasporeda"
+          ]
+        },
+        {
+          "heading": "Šta ne radim",
+          "paragraphs": [
+            "Ne prodajem widgete za preklapanje pristupačnosti niti automatizovane skripte za usklađenost. Preklapanja stoje iznad stranice i ne ispravljaju osnovni markup, pa pomoćne tehnologije i dalje nailaze na iste probleme."
+          ]
+        },
+        {
+          "heading": "Kako funkcioniše",
+          "steps": [
+            "Kratak pregled nekoliko stranica radi potvrde obima i glavnih problema.",
+            "Pisana ponuda koja uključuje stranice i ispravke.",
+            "Ispravke, zapis o otklanjanju problema s datumima i sažetak jednostavnim jezikom.",
+            "Opcionalno mjesečno skeniranje nakon završetka prve runde."
+          ]
+        },
+        {
+          "heading": "Obim i pravna napomena",
+          "paragraphs": [
+            "Pružam tehničku reviziju pristupačnosti i ispravke koda. Nisam pravnik i ne pružam pravne savjete, pravno zastupanje ni mišljenje o vašim obavezama prema ADA, Section 508, European Accessibility Act ili bilo kojem drugom zakonu.",
+            "Ne garantujem da će stranica ispuniti svaki kriterij uspjeha WCAG 2.2, proći određeni alat za skeniranje ili izbjeći pritužbu zbog pristupačnosti ili pravni zahtjev. Automatski alati i ručno testiranje otkrivaju različite probleme, a nijedna revizija ne obuhvata sadržaj ni kod trećih strana izvan dogovorenog obima.",
+            "Ispravke se odnose na stranice, predloške i komponente navedene u pisanoj ponudi. Dodaci trećih strana, ugrađeni widgeti, pružatelji usluga plaćanja i naknadno dodan sadržaj mogu zahtijevati poseban rad. Ukazat ću na sve što pronađem izvan obima.",
+            "Angažmani su uređeni posebnim pisanim ugovorom o uslugama. Korištenje ove web stranice obuhvaćeno je Uslovima korištenja i Politikom privatnosti."
+          ]
+        }
+      ],
+      "closing": "Ako želite drugo mišljenje o stranici, pošaljite mi URL i navedite šta vas zabrinjava.",
+      "eyebrow": "Ispravke pristupačnosti",
+      "disclaimer": "Tehnički rad na vašoj stranici, ne pravni savjet.",
+      "cta_url": "Pošaljite URL svoje stranice",
+      "glance": "Ukratko",
+      "facts": [
+        {
+          "label": "Cilj",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Tipičan raspon",
+          "value": "$450 do $2,500"
+        },
+        {
+          "label": "Gdje",
+          "value": "Na daljinu"
+        }
+      ],
+      "on_this_page": "Na ovoj stranici",
+      "side_note": "Za svaki angažman se izdaje pisana ponuda nakon kratkog pregleda."
+    }
+  },
+  "motion": {
+    "pause": "Pauziraj pozadinsko kretanje",
+    "play": "Nastavi pozadinsko kretanje"
   }
 }

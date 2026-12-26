@@ -37,7 +37,20 @@
     "scripting_library_description": "自動化指令碼 // 6 種語言",
     "reclaim_4160_description": "大學遊戲，重製 / C++ 與 WASM",
     "turing_machines": "圖靈機",
-    "scripting_library": "指令碼庫"
+    "scripting_library": "指令碼庫",
+    "main_navigation": "主要導覽",
+    "destination_preview": "目的地預覽",
+    "profession": "資深軟體工程師",
+    "experience": "經歷",
+    "services": "服務",
+    "experience_description": "職務、時間線、認證",
+    "services_description": "我能為您打造與修復的內容",
+    "index_label": "選單",
+    "featured_group": "精選",
+    "directory_by_group": "依群組",
+    "lock_projects": "鎖定專案檢視",
+    "unlock_projects": "解除鎖定專案檢視",
+    "open_page": "開啟頁面"
   },
   "home": {
     "title": "高級全端工程師|產品與系統",
@@ -48,8 +61,8 @@
       "fourth": "正式環境軟體工程師"
     },
     "footer": "本網站提供 100 多種語言版本。",
-    "descriptionA": "資深全端工程師，擁有 6 年以上建置正式環境網頁應用程式及其背後系統的經驗。我的工作大多使用 React、Angular、.NET、Node.js、Java、C#、Go 與 SQL：服務邊界、資料模型、身分驗證與存取控制，以及讓這些系統持續運作的部署與測試。",
-    "descriptionB": "其中一個例子是一套建築估算 SaaS，能將試算表資料轉換成可直接交給客戶的提案。困難之處在於對應不一致的欄位、確保計算規則正確，以及產出承包商可以寄給客戶的 PDF。我建置時會以被取代的工作流程為核心，並考量數字出錯時會發生什麼事。",
+    "descriptionA": "資深全端工程師，擁有 6+ 年經驗，打造正式環境的網頁應用程式及其背後系統。我也為客戶提供工程服務：新應用程式、內部工具、程式碼審查，以及無障礙、SEO、安全性、效能與部署方面的改善。",
+    "descriptionB": "客戶工作涵蓋新產品、內部工具，以及需要重點處理的現有系統。我可以從最初的資料模型一路負責到部署，或處理單一項目，例如 API、無障礙審查、效能問題或安全性強化。",
     "portfolio_button": "我的投資組合",
     "contact_button": "聯絡我",
     "about_button": "關於我",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "完整網站",
         "available_here": "可在此執行",
-        "minecraft_mod": "Minecraft 模組"
+        "minecraft_mod": "Minecraft 模組",
+        "client_website": "客戶網站"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "語言實驗",
         "automation": "自動化與資料工具",
         "experience": "專業與教育經驗",
-        "markets": "市場與交易系統"
+        "markets": "市場與交易系統",
+        "official_websites": "已建置的官方網站"
       },
       "browser_native": "瀏覽器原生 / 無需伺服器",
       "no_results": "沒有相符的專案",
@@ -177,7 +192,16 @@
           "lens": "一個 en_us.json 檔案驅動所有語系。修改一個英文字串不應該意味著要手動編輯 100 個檔案。"
         }
       }
-    }
+    },
+    "now": {
+      "label": "目前",
+      "role": "Design Interactive 資深軟體工程師",
+      "focus": "全端網頁應用程式與內部工具",
+      "based": "佛羅里達州奧蘭多",
+      "focus_label": "專注領域",
+      "based_label": "所在地"
+    },
+    "business_link": "需要網站或無障礙修正嗎？Patty G Technologies"
   },
   "about": {
     "title": "關於我",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "一個確定性、可重播的限價訂單簿撮合引擎。引擎本身是純 Ruby，不含 Rails；Rails 8 透過單一 SQLite 檔案提供服務。每個指令在引擎處理之前都會先附加到預寫日誌，因此訂單簿的任何過去狀態都只需一次摺疊即可取得，而重播結果會與市場運行期間記錄的指紋進行比對。在帶種子的模糊測試套件中，每個指令之後都會執行十四項不變量，涵蓋價格時間優先順序、GTC/IOC/FOK、保留或失去佇列位置的修改，以及自成交防範。瀏覽器透過 Action Cable 取得 10 Hz 的階梯報價；指令則透過 HTTP 上傳。",
         "title": "PIT 撮合引擎"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Shelly Pearl Studio 的官方網站，該工作室是位於南卡羅來納州 Simpsonville 的手作禮品與招牌商店。網站以 Vue 3、TypeScript 和 Vite 打造，展示商店目錄、將設計連結至 Etsy、透過網頁表單收集客製訂單需求，並提供預先渲染的頁面與簡潔的中繼資料，以利搜尋與分享。"
       }
-    }
+    },
+    "sort_label": "專案排序",
+    "view_group": "專案檢視",
+    "grid_view": "格狀檢視",
+    "list_view": "清單檢視",
+    "project_count_one": "專案",
+    "project_count_other": "專案"
   },
   "tiger_programming_language": {
     "title": "老虎程式語言"
@@ -422,7 +456,46 @@
     "title": "聯絡我",
     "header": "聯絡資訊",
     "email": "contact@pattygcoding.com",
-    "description": "我會回覆電子郵件和 LinkedIn 訊息。如果你有我的電話號碼，我會回電；我傾向不把號碼公布在這裡。"
+    "description": "我會回覆電子郵件和 LinkedIn 訊息。如果你有我的電話號碼，我會回電；我傾向不把號碼公布在這裡。",
+    "social_aria": "社群聯絡連結",
+    "eyebrow": "聯絡",
+    "statement": "有專案、評價或棘手的錯誤嗎？請傳訊息說明您正在處理的內容，我會回覆您。",
+    "email_label": "電子郵件",
+    "copy_email": "複製電子郵件",
+    "copy_hint": "開啟您的郵件用戶端並填入地址。",
+    "based_in_label": "所在地",
+    "based_in_value": "佛羅里達州奧蘭多",
+    "working_style_label": "工作方式",
+    "working_style_value": "遠端或現場",
+    "reply_channel_label": "回覆管道",
+    "reply_channel_value": "電子郵件或 LinkedIn",
+    "form": {
+      "title": "送出詢問",
+      "text": "請告訴我您正在打造什麼、需要修正什麼，或希望我審閱什麼。我會以電子郵件回覆。",
+      "name_label": "姓名",
+      "email_label": "電子郵件",
+      "message_label": "您目前正在處理什麼？",
+      "message_hint": "請包含專案內容、問題，以及任何重要的截止期限。",
+      "required": "必填",
+      "captcha_label": "驗證",
+      "submit": "送出詢問",
+      "submitting": "正在送出詢問...",
+      "success_title": "詢問已送出",
+      "success_text": "您的訊息已進入我的收件匣。我會以電子郵件回覆。",
+      "send_another": "再送出一則詢問",
+      "privacy_note": "您的訊息會透過 Web3Forms 並經 hCaptcha 驗證後傳送到我的電子郵件，且僅用於回覆您的詢問。",
+      "privacy_link": "隱私權政策",
+      "error_name": "請輸入您的姓名。",
+      "error_email_required": "請輸入您的電子郵件地址。",
+      "error_email_invalid": "請輸入有效的電子郵件地址。",
+      "error_message": "新增簡短訊息。",
+      "error_captcha": "請完成驗證檢查。",
+      "error_generic": "無法送出詢問。請重試，或直接寄電子郵件給我。",
+      "error_timeout": "請求逾時。請檢查網路連線後重試。",
+      "captcha_fallback": "若驗證檢查無法載入，請寄電子郵件至"
+    },
+    "footer_aria": "網站頁面",
+    "footer_tagline": "資深全端工程師 · 佛羅里達州奧蘭多"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "無效的 YAML",
     "empty_input": "請輸入要檢查的 JSON、YAML、XML、HTML、TOML、CSV 或 TSV。",
     "too_large": "輸入太大（允許最大 1MB）。",
-    "fixed_yaml_spacing": "YAML 的間距/縮排無效，但已自動修復和格式化。",
+    "fixed_yaml_spacing": "YAML 的間距/縮排無效，但已自動修正並格式化。",
     "loading": "正在載入 Auto-Linter...",
     "waiting_for_input": "等待輸入...",
     "load_failed": "無法載入 Auto-Linter。",
@@ -460,7 +533,22 @@
     "output": "輸出：",
     "stop": "停止",
     "program_input": "程式輸入",
-    "legacy_repo": "檢視 Go 遺留實作"
+    "legacy_repo": "檢視 Go 遺留實作",
+    "example_files": "範例檔案",
+    "chart_aria": "Tiger 對比 CPython：每個已斷言的協定章節皆達到或優於 CPython",
+    "eyebrow": "PG / 語言 / Tiger",
+    "tagline": "自訂語言，具備 Rust 解譯器，並編譯為 WebAssembly，讓程式可直接在瀏覽器中執行。",
+    "proof_interpreter": "Rust 解譯器",
+    "proof_engines": "位元組碼 + 樹狀走訪",
+    "proof_corpus": "44 個程式的語料庫",
+    "source_link": "在 GitHub 上檢視原始碼",
+    "samples_included": "內含範例",
+    "preview_note": "在試玩區試用 {{sample}} 及另外 {{count}} 個",
+    "playground_label": "試玩區",
+    "playground_title": "在瀏覽器中執行",
+    "benchmark_label": "基準測試",
+    "benchmark_title": "達到或超越 CPython。",
+    "benchmark_copy": "單一固定程序內工作負載的八個斷言區段。CPython 執行時間除以 Tiger 單獨執行時間，且雙方皆扣除各程式的編譯時間。"
   },
   "tab": {
     "title": "帕特里克·古德溫",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "複製",
-    "copied": "複製了！"
+    "copied": "複製了！",
+    "label": "複製到剪貼簿",
+    "copied_status": "已複製到剪貼簿。",
+    "error_status": "無法複製。請選取文字並手動複製。"
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "領英",
     "youtube": "Youtube",
-    "text_strip": "跟我來"
+    "text_strip": "跟我來",
+    "aria_label": "社群媒體連結"
   },
   "languages": {
     "title": "作品集翻譯",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "放大",
         "zoom_out": "縮小",
-        "reset": "重置視圖"
+        "reset": "重置視圖",
+        "rotate_left": "向左旋轉地球",
+        "rotate_right": "向右旋轉地球"
       },
       "country_names": {
         "show": "顯示國家名稱",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "沒有語言支援"
-    }
+    },
+    "search_placeholder": "搜尋語言...",
+    "options_label": "語言",
+    "choose": "選擇語言",
+    "search_label": "搜尋語言",
+    "available_count": "{count} 個可用"
   },
   "logotext": "派崔克",
   "repo_button": {
     "label": "在 GitHub 上檢視原始碼"
+  },
+  "legal": {
+    "eyebrow": "法律資訊",
+    "updated_label": "最後更新",
+    "version_label": "版本",
+    "nav_label": "法律資訊",
+    "questions": "有疑問？寄電子郵件",
+    "privacy": {
+      "link": "隱私權政策",
+      "title": "隱私權政策",
+      "description": "pattygcoding.com 如何處理您瀏覽網站或傳送詢問時所提供的資訊。",
+      "updated": "2026年12月24日",
+      "intro": "本政策適用於 pattygcoding.com 及我在其下經營的頁面。本政策說明我蒐集哪些資訊、為何蒐集，以及您可做的選擇。本政策不涵蓋我連結的第三方網站。",
+      "sections": [
+        {
+          "heading": "我蒐集的資訊",
+          "paragraphs": [
+            "當您提交聯絡表單時，我會收到您提供的姓名、電子郵件地址和訊息，以及您包含的任何詳細資料。表單透過 Web3Forms 傳送，並以 hCaptcha 驗證。",
+            "託管服務供應商和表單服務會處理 IP 位址、瀏覽器類型及時間戳記等技術資料，以提供網站、防止濫用並保護表單。我不會執行廣告追蹤器，也不會出售個人資訊。",
+            "網站會將您的主題和語言偏好設定儲存在您的瀏覽器中。這些設定會保留在您的裝置上。"
+          ]
+        },
+        {
+          "heading": "我如何使用資訊",
+          "items": [
+            "回覆您的詢問並討論可能的專案。",
+            "在我們合作時準備報價、協議和發票。",
+            "保留會計、稅務和法律義務所需的記錄。",
+            "保護網站和表單免受垃圾訊息、濫用和安全事件影響。"
+          ]
+        },
+        {
+          "heading": "服務供應商",
+          "paragraphs": [
+            "Web3Forms 會處理聯絡表單提交內容並轉寄至我的電子郵件。其隱私權政策位於 https://web3forms.com/privacy。",
+            "hCaptcha 提供聯絡表單上的驗證檢查。其隱私權政策位於 https://www.hcaptcha.com/privacy。",
+            "GitHub Pages 託管本網站，並可能保留標準伺服器日誌。GitHub 的隱私權聲明位於 https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。",
+            "這些供應商可能會在美國或其營運的其他國家/地區處理資料。"
+          ]
+        },
+        {
+          "heading": "保留期限",
+          "paragraphs": [
+            "我會在回覆、完成工作及符合法律或會計要求所需的期間內保留詢問訊息和專案記錄。Web3Forms 和 hCaptcha 會依其自身政策保留資料。"
+          ]
+        },
+        {
+          "heading": "您的選擇與權利",
+          "paragraphs": [
+            "您可以要求我存取、更正或刪除您透過聯絡表單傳送的個人資訊。依您居住地而定，您可能享有適用隱私法下的其他權利。請寄電子郵件給我，我會依法律要求回應。若您位於歐洲經濟區或英國，您也有權向當地資料保護主管機關提出申訴。"
+          ]
+        },
+        {
+          "heading": "安全性",
+          "paragraphs": [
+            "我採用合理的技術與組織措施來保護資訊，但任何傳輸或儲存方式都無法完全安全。請勿透過聯絡表單傳送密碼、政府身分證號碼或金融帳戶號碼。"
+          ]
+        },
+        {
+          "heading": "兒童",
+          "paragraphs": [
+            "本網站供成年人使用，並非針對 13 歲以下兒童。我不會明知而收集兒童的個人資訊。"
+          ]
+        },
+        {
+          "heading": "本政策變更",
+          "paragraphs": [
+            "當網站、表單服務或法律要求變更時，我可能會更新本政策。頂部的更新日期與版本會顯示變更時間。"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "服務條款",
+      "title": "服務條款",
+      "description": "使用 pattygcoding.com 的規則及專案工作的基礎。",
+      "updated": "2026年12月24日",
+      "intro": "本條款適用於 pattygcoding.com。使用本網站即表示您同意本條款。若不同意，請勿使用本網站。",
+      "sections": [
+        {
+          "heading": "網站內容",
+          "paragraphs": [
+            "本網站展示我的作品、服務與技術寫作，僅供一般資訊參考。專案說明、案例研究與範例不構成具約束力的要約、報價或對特定結果的承諾。第三方名稱、標誌與連結網站歸其所有者所有。"
+          ]
+        },
+        {
+          "heading": "專案合作",
+          "paragraphs": [
+            "客戶工作以書面提案或協議為準，其中載明範圍、交付項目、時程、費用、付款條件、修訂與所有權。若提案與本條款衝突，該專案以提案為準。在範圍及訂金或首付款確認前，工作不會開始。"
+          ]
+        },
+        {
+          "heading": "客戶責任",
+          "paragraphs": [
+            "您同意提供準確資訊、及時回饋、工作所需之帳戶或內容存取權，以及可核准決策的聯絡人。回饋或存取延遲可能改變時程。"
+          ]
+        },
+        {
+          "heading": "費用與變更",
+          "paragraphs": [
+            "費用、付款階段及任何經常性成本均載明於提案中。超出約定範圍的工作，須在開始前取得書面變更單或新報價。除非提案另有說明，否則主機、網域、授權或付費服務等第三方成本將另行計費。"
+          ]
+        },
+        {
+          "heading": "智慧財產權",
+          "paragraphs": [
+            "全額付款後，您將取得提案中所述最終交付項目的權利。我保留既有工具、程式碼庫及方法的所有權，並可重複使用一般知識及非機密技術。除非我們另有書面約定，否則我可在作品集中展示完成的工作，並連結至公開網站。開源及第三方元件仍依其各自授權條款處理。"
+          ]
+        },
+        {
+          "heading": "保密",
+          "paragraphs": [
+            "我會將您分享的非公開商業資訊視為機密，且僅用於本專案。本條不涵蓋已公開、獨立開發或依法須揭露的資訊。"
+          ]
+        },
+        {
+          "heading": "網站可用性與可接受使用",
+          "paragraphs": [
+            "我致力於維持網站可用且正確，但不保證存取不中斷，或每個頁面均無錯誤。請勿嘗試破壞、超載、大規模擷取，或濫用本網站或其表單。"
+          ]
+        },
+        {
+          "heading": "免責聲明",
+          "paragraphs": [
+            "本網站係依現狀及現有可用性提供，在法律允許的最大範圍內，不提供任何種類的保證。部分專案為實驗或原型，並非正式生產服務。"
+          ]
+        },
+        {
+          "heading": "責任限制",
+          "paragraphs": [
+            "在法律允許的最大範圍內，對於因使用本網站而產生的間接、附帶、特殊、後果性或懲罰性損害，或利潤、資料或商業機會損失，我不負任何責任。對於付費專案工作，適用已簽署提案中的限制。本條款不限制依適用法律不得限制的責任。"
+          ]
+        },
+        {
+          "heading": "準據法",
+          "paragraphs": [
+            "本條款受美國佛羅里達州法律管轄，不適用其法律衝突規則。除適用法律另有要求外，任何爭議將由位於佛羅里達州橘郡的州法院或聯邦法院處理。"
+          ]
+        },
+        {
+          "heading": "本條款之變更",
+          "paragraphs": [
+            "當我的服務或網站變更時，我可能會更新這些條款。頂部的更新日期與版本會顯示變更時間。更新後繼續使用本網站，即表示您接受修訂後的條款。"
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "無障礙",
+      "title": "無障礙聲明",
+      "description": "pattygcoding.com 如何朝 WCAG 2.2 AA 邁進，以及如何回報無障礙障礙。",
+      "updated": "2026年12月24日",
+      "intro": "我希望盡可能讓更多人可以使用本網站，包括鍵盤、螢幕閱讀器、放大功能與減少動態效果的使用者。我的目標是 WCAG 2.2 Level AA。本聲明說明目前已有的措施、已知限制，以及如何回報問題。",
+      "sections": [
+        {
+          "heading": "符合性狀態",
+          "paragraphs": [
+            "我正在依據 WCAG 2.2 Level AA 審查本網站，並在發現問題時進行修正。尚未完成完整的獨立稽核，因此我目前不宣稱完全符合。"
+          ]
+        },
+        {
+          "heading": "已實施的措施",
+          "items": [
+            "每個頁面都有語意標題、地標與具標籤的控制項。",
+            "跳至主要內容連結、可見的鍵盤焦點、可用鍵盤操作的選單、地圖與 Engineering Atlas。",
+            "主題切換、暫停動態效果控制項，以及針對動畫背景與 3D 場景的減少動態效果支援。",
+            "互動式圖集與語言地圖的文字替代方案與清單檢視。",
+            "表單標籤、行內錯誤、鍵盤焦點處理，以及驗證檢查的直接電子郵件替代方式。",
+            "可配合瀏覽器縮放與行動裝置螢幕尺寸的回應式版面。"
+          ]
+        },
+        {
+          "heading": "已知限制",
+          "paragraphs": [
+            "Engineering Atlas 與 Language Globe 是互動式視覺功能。它們提供清單檢視或文字替代方案及鍵盤控制，但部分 3D 與地圖互動對某些使用者而言仍可能較難操作。",
+            "部分較舊的專案示範與實驗可能未符合每項準則。我會盡快修正回報的問題。",
+            "詢問表單使用 hCaptcha，這是第三方驗證服務。如果驗證無法載入或您無法完成驗證，請寄信至 contact@pattygcoding.com，以便透過其他方式聯絡我。",
+            "本政策與其他法律頁面僅提供英文版。如果您需要以其他語言或格式取得本聲明，請寄信給我。"
+          ]
+        },
+        {
+          "heading": "測試",
+          "paragraphs": [
+            "我會使用自動化 axe 掃描檢查各頁面與主題，並進行手動鍵盤、減少動態效果、縮放、行動裝置與螢幕閱讀器檢查。結果會用來指導修正，但自動化檢查無法捕捉所有障礙。"
+          ]
+        },
+        {
+          "heading": "意見回饋",
+          "paragraphs": [
+            "請寄信至 contact@pattygcoding.com，並提供頁面、您嘗試執行的操作，以及您使用的輔助技術或瀏覽器。我會盡量在五個工作天內回覆，並會為網站阻礙的任何任務提供無障礙替代方案。"
+          ]
+        },
+        {
+          "heading": "本聲明的變更",
+          "paragraphs": [
+            "當我變更網站或完成新的審查時，我會更新本聲明。頂部的更新日期與版本會顯示變更時間。"
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "跳至主要內容",
+    "loading_page": "正在載入頁面...",
+    "redirecting": "正在重新導向至"
+  },
+  "error": {
+    "title": "發生錯誤",
+    "message": "無法載入頁面。請再試一次，或使用導覽選單開啟其他頁面。"
+  },
+  "experience": {
+    "title": "經歷",
+    "description": "Patrick Goodwin（資深全端工程師）的專業經歷與認證。",
+    "statement": "六年全端工程經驗，涵蓋 SaaS 產品、保險平台、教育工具與線上社群。下方時間軸與證照涵蓋這些工作背後的職務與認證。"
+  },
+  "services": {
+    "title": "服務",
+    "description": "Patrick Goodwin 提供的應用程式開發、無障礙、SEO、安全性、效能與維護服務。",
+    "statement": "我建置網頁應用程式，並協助團隊修正他們現有的應用程式。這包括無障礙、SEO、安全性、效能，以及讓產品保持可靠的那些不起眼工作。",
+    "closing": "有專案、稽核或棘手的錯誤嗎？告訴我您正在處理什麼。",
+    "groups": [
+      {
+        "title": "建置",
+        "entries": [
+          {
+            "title": "全端應用程式開發",
+            "text": "從第一個資料模型到已部署介面，打造全新網頁應用程式、內部工具與 SaaS 產品。依工作需求選用 React、Angular、TypeScript、.NET、Node.js、Go 與 Python。"
+          },
+          {
+            "title": "前端工程",
+            "text": "以 React 或 Angular 建構複雜工作流程、儀表板、表單與報表畫面。除了正常流程，我也會設計空白、載入與錯誤狀態。"
+          },
+          {
+            "title": "後端服務與 API",
+            "text": "REST 與串流 API、背景作業、整合與身分驗證。我會定義契約、撰寫測試，並保持邊界清楚。"
+          },
+          {
+            "title": "資料庫與資料建模",
+            "text": "在 SQL Server、PostgreSQL、MySQL 與 SQLite 上處理結構描述、查詢、遷移與報表資料。我會在資料成為問題之前先處理好限制條件與索引。"
+          },
+          {
+            "title": "部署與自動化",
+            "text": "建置與發佈管線、容器化服務、CI 檢查，以及 Azure、AWS、Docker 與 GitHub Pages 上的託管。只要每週都會執行，我就會將其自動化。"
+          },
+          {
+            "title": "AI 與工作流程自動化",
+            "text": "內部助理、文件工作流程與批次工作，將語言模型連結到你的自有資料。提示詞、成本、速率限制與備援路徑皆保持可見並設有上限。"
+          }
+        ]
+      },
+      {
+        "title": "改善",
+        "entries": [
+          {
+            "title": "無障礙與 WCAG 合規",
+            "text": "依據 WCAG 2.2 AA 進行稽核與程式碼修正。涵蓋鍵盤操作路徑、焦點順序、螢幕閱讀器名稱、對比、目標尺寸、減少動態效果，以及其背後的頁面結構。你會取得以淺白語言說明的發現，以及解決每一項問題的變更。"
+          },
+          {
+            "title": "技術 SEO",
+            "text": "可檢索性、中繼資料、標準網址、結構化資料、網站地圖、內部連結與頁面標題。我也會檢查託管與重寫規則，因為它們決定搜尋引擎能觸及哪些內容。"
+          },
+          {
+            "title": "安全性審查與強化",
+            "text": "審查身分驗證、授權、輸入處理、相依性風險、密鑰儲存與不安全的預設值。我會依可被利用的優先順序排列發現，並為每一項提供修正路徑。"
+          },
+          {
+            "title": "效能與 Core Web Vitals",
+            "text": "套件大小、阻擋渲染的工作、圖片與字型載入、快取標頭與緩慢查詢。我會在變更前後進行量測，讓你能以實際時間看到差異。"
+          },
+          {
+            "title": "舊系統現代化",
+            "text": "從舊版框架與執行環境遷移、升級框架，並以團隊可維護的工具取代脆弱腳本。"
+          },
+          {
+            "title": "測試與 QA 自動化",
+            "text": "測試策略、程式碼審查、使用 Vitest、Playwright、xUnit 及您技術堆疊既有工具進行單元與端對端測試。目標是建立能在發佈前捕捉回歸問題的測試套件。"
+          },
+          {
+            "title": "技術規劃與程式碼審查",
+            "text": "針對架構、資料流、供應商選擇、估算或堆積的待辦清單提供第二意見。我會提出問題、說明取捨，並撰寫團隊可遵循的計畫。"
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "無障礙服務",
+      "title": "無障礙修正",
+      "description": "由 Patrick Goodwin 提供商業網站的 WCAG 2.2 AA 稽核與程式碼層級無障礙修正。",
+      "intro": "我會依 WCAG 2.2 AA 檢視網站並在程式碼中修正問題。涵蓋鍵盤操作、螢幕閱讀器名稱、焦點順序、對比、目標尺寸、表單，以及其背後的頁面結構。這是針對您網站的技術工作，並非法律建議。",
+      "engagements_heading": "合作方案",
+      "engagements_note": "每項合作皆於簡短檢視後以書面報價。常見範圍：",
+      "engagements": [
+        {
+          "name": "快速無障礙稽核與修正",
+          "price": "$450 至 $850",
+          "summary": "自動化與手動檢視您的核心範本，並修正最明顯的阻礙。",
+          "includes": [
+            "自動化掃描加上手動鍵盤檢視",
+            "修正對比、替代文字、表單標籤與鍵盤陷阱",
+            "為範圍內頁面撰寫簡短的無障礙聲明草稿"
+          ]
+        },
+        {
+          "name": "全站無障礙修正",
+          "price": "$1,200 至 $2,500",
+          "summary": "針對 5 至 20 頁的網站，在 WordPress、Shopify 或自訂 React 或 HTML 技術堆疊上進行範本層級的修正。",
+          "includes": [
+            "在範圍內的頁面進行程式碼修正",
+            "針對結帳或預約等關鍵任務，進行鍵盤與螢幕閱讀器流程測試",
+            "附日期的修正紀錄，列出所做的變更"
+          ]
+        },
+        {
+          "name": "每月監測",
+          "price": "每月 $99 至 $250",
+          "summary": "在外掛、佈景主題或內容更新後進行回歸掃描，並包含小幅修正與持續更新的紀錄。",
+          "includes": [
+            "定期自動掃描",
+            "在約定範圍內進行小幅修正",
+            "每月摘要，列出新問題與變更"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "我的工作內容",
+          "paragraphs": [
+            "我會從掃描與人工審查著手，接著修正問題背後的範本與元件。"
+          ],
+          "items": [
+            "鍵盤操作路徑、焦點可見性與焦點順序",
+            "供螢幕閱讀器辨識的名稱、角色與狀態",
+            "淺色與深色主題中的色彩對比",
+            "表單標籤、錯誤訊息與目標大小",
+            "頁面標題、地標與語言屬性",
+            "動態效果、縮放與響應式版面檢查"
+          ]
+        },
+        {
+          "heading": "我不提供的服務",
+          "paragraphs": [
+            "我不販售無障礙覆蓋層小工具或自動化合規指令碼。覆蓋層只是疊在頁面上，並不會修正底層標記，因此輔助技術仍會遇到相同的問題。"
+          ]
+        },
+        {
+          "heading": "服務流程",
+          "steps": [
+            "快速檢視幾個頁面，以確認範圍和主要問題。",
+            "提供書面報價，列出包含的頁面與修正項目。",
+            "完成修正、提供註明日期的修復紀錄，以及以淺白語言撰寫的摘要。",
+            "第一輪完成後，可選擇每月掃描。"
+          ]
+        },
+        {
+          "heading": "範圍與法律聲明",
+          "paragraphs": [
+            "我提供技術性無障礙稽核與程式碼修復。我不是律師，不提供法律建議、法律代理，也不就您在 ADA、Section 508、European Accessibility Act 或任何其他法律下的義務提供意見。",
+            "我不保證網站會符合每一項 WCAG 2.2 成功準則、通過特定掃描工具，或避免無障礙申訴或法律索賠。自動化工具與人工測試各自能發現不同問題，且任何檢視都不涵蓋約定範圍外的內容或第三方程式碼。",
+            "修正適用於書面報價中列出的頁面、範本與元件。第三方外掛、嵌入小工具、付款服務供應商及之後新增的內容可能需要另行處理。我會指出任何在範圍外發現的事項。",
+            "合作關係受另行簽訂的書面服務協議規範。本網站的使用受服務條款與隱私權政策規範。"
+          ]
+        }
+      ],
+      "closing": "如果您想針對某個網站尋求第二意見，請告訴我 URL 以及您擔心的事項。",
+      "eyebrow": "無障礙修復",
+      "disclaimer": "針對您網站的技術工作，並非法律建議。",
+      "cta_url": "傳送您的網站 URL",
+      "glance": "概覽",
+      "facts": [
+        {
+          "label": "目標",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "一般範圍",
+          "value": "$450 至 $2,500"
+        },
+        {
+          "label": "地點",
+          "value": "遠端"
+        }
+      ],
+      "on_this_page": "本頁內容",
+      "side_note": "每次合作都會在簡短評估後以書面報價。"
+    }
+  },
+  "motion": {
+    "pause": "暫停背景動態",
+    "play": "恢復背景動態"
   }
 }

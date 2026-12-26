@@ -37,7 +37,20 @@
     "scripting_library_description": "scripturi de automatizare // 6 limbaje",
     "reclaim_4160_description": "joc de facultate, recuperat / C++ și WASM",
     "turing_machines": "Mașini Turing",
-    "scripting_library": "Bibliotecă de scripturi"
+    "scripting_library": "Bibliotecă de scripturi",
+    "main_navigation": "Navigare principală",
+    "destination_preview": "Previzualizare destinație",
+    "profession": "Inginer software senior",
+    "experience": "Experiență",
+    "services": "Servicii",
+    "experience_description": "roluri, cronologie, certificări",
+    "services_description": "ce pot construi și remedia pentru dumneavoastră",
+    "index_label": "Meniu",
+    "featured_group": "Recomandate",
+    "directory_by_group": "Pe grupuri",
+    "lock_projects": "Blochează vizualizarea proiectului",
+    "unlock_projects": "Deblochează vizualizarea proiectului",
+    "open_page": "Deschide pagina"
   },
   "home": {
     "title": "Inginer Senior Full-Stack | Produs și sisteme",
@@ -48,8 +61,8 @@
       "fourth": "Inginer Software de Producție"
     },
     "footer": "Acest site este disponibil în 100+ de limbi.",
-    "descriptionA": "Inginer senior full-stack cu 6+ ani de experiență în construirea de aplicații web de producție și sistemele din spatele lor. Majoritatea lucrului meu este în React, Angular, .NET, Node.js, Java, C#, Go și SQL: limite ale serviciilor, modele de date, autentificare și control de acces, și deploy-urile și testele care le țin în funcțiune.",
-    "descriptionB": "Un exemplu este un SaaS de estimare pentru construcții care transformă date din foaile de calcul în propuneri gata pentru clienți. Părțile dificile sunt maparea coloanelor inconsistente, păstrarea corectă a regulilor de calcul și producerea unui PDF pe care un contractor poate trimite unui client. Construiesc în jurul fluxului de lucru care este înlocuit și ce se întâmplă când numerele sunt greșite.",
+    "descriptionA": "Inginer full-stack senior cu 6+ ani de experiență în construirea aplicațiilor web de producție și a sistemelor din spatele lor. Ofer, de asemenea, servicii de inginerie pentru clienți: aplicații noi, instrumente interne, revizuiri de cod și îmbunătățiri pentru accesibilitate, SEO, securitate, performanță și implementare.",
+    "descriptionB": "Lucrările pentru clienți acoperă produse noi, instrumente interne și sisteme existente care necesită o intervenție țintită. Pot duce o construcție de la primul model de date până la implementare sau mă pot ocupa de o singură componentă, cum ar fi un API, o revizuire de accesibilitate, o problemă de performanță sau o intervenție de consolidare a securității.",
     "portfolio_button": "Portofoliul meu",
     "contact_button": "Contactați-mă",
     "about_button": "Despre mine",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Site web complet",
         "available_here": "Rulează aici",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Site web client"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Experimente de limbaj",
         "automation": "Instrumente de automatizare și date",
         "experience": "Experiență profesională și educațională",
-        "markets": "Piețe și sisteme de tranzacționare"
+        "markets": "Piețe și sisteme de tranzacționare",
+        "official_websites": "Site-uri oficiale construite"
       },
       "browser_native": "Nativ în browser / fără server",
       "no_results": "Niciun proiect potrivit",
@@ -177,7 +192,16 @@
           "lens": "Un singur fișier en_us.json stă la baza tuturor localizărilor. Modificarea unui șir în engleză nu ar trebui să însemne editarea manuală a 100 de fișiere."
         }
       }
-    }
+    },
+    "now": {
+      "label": "În prezent",
+      "role": "Inginer software senior la Design Interactive",
+      "focus": "Aplicații web full-stack și instrumente interne",
+      "based": "Orlando, FL",
+      "focus_label": "Focus",
+      "based_label": "Cu sediul în"
+    },
+    "business_link": "Ai nevoie de un site web sau de o remediere a accesibilității? Patty G Technologies"
   },
   "about": {
     "title": "Despre mine",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Un motor de potrivire de carte de ordine cu limită determinist și reîmprospătabil. Motorul este pur Ruby, fără Rails; Rails 8 îl servește peste un singur fișier SQLite. Fiecare comandă este adăugată la un jurnal de scriere înainte de a fi văzut de motor, astfel încât orice stare trecută a cărții este la un distanță de o pliere, iar o reîmprospătare este verificată împotriva amprentelor înregistrate în timp ce piața era activă. Patruzeci de invariante rulează după fiecare comandă într-o suită de fuzzing cu seme, acoperind prioritatea preț-timp, GTC/IOC/FOK, modificările care păstrează sau pierd poziția în coadă și prevenirea tranzacțiilor cu propriul cont. Browserul primește o scară de 10 Hz peste Action Cable; comenzile merg în sus peste HTTP.",
         "title": "Motor de potrivire PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Site-ul oficial pentru Shelly Pearl Studio, un magazin de cadouri și plăcuțe lucrate manual în Simpsonville, Carolina de Sud. Construit cu Vue 3, TypeScript și Vite, prezintă catalogul magazinului, leagă modelele de Etsy, colectează cereri de comenzi personalizate printr-un formular web și livrează pagini pre-randate cu metadate curate pentru căutare și partajare."
       }
-    }
+    },
+    "sort_label": "Sortează proiectele",
+    "view_group": "Vizualizare proiect",
+    "grid_view": "Vizualizare grilă",
+    "list_view": "Vizualizare listă",
+    "project_count_one": "proiect",
+    "project_count_other": "proiecte"
   },
   "tiger_programming_language": {
     "title": "Limbajul de programare Tiger"
@@ -422,7 +456,46 @@
     "title": "Contactați-mă",
     "header": "Informații de contact",
     "email": "contact@pattygcoding.com",
-    "description": "Răspund la e-mailuri și mesaje de pe LinkedIn. Dacă aveți numărul meu de telefon, vă voi întoarce apelul; prefer să nu-l publicez aici."
+    "description": "Răspund la e-mailuri și mesaje de pe LinkedIn. Dacă aveți numărul meu de telefon, vă voi întoarce apelul; prefer să nu-l publicez aici.",
+    "social_aria": "Linkuri de contact pe rețelele sociale",
+    "eyebrow": "Contact",
+    "statement": "Ai un proiect, o recenzie sau un bug încăpățânat? Trimite un mesaj despre ce lucrezi și îți voi răspunde.",
+    "email_label": "E-mail",
+    "copy_email": "Copiază e-mailul",
+    "copy_hint": "Deschide clientul tău de e-mail cu adresa completată.",
+    "based_in_label": "Cu sediul în",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Stil de lucru",
+    "working_style_value": "De la distanță sau la fața locului",
+    "reply_channel_label": "Canal de răspuns",
+    "reply_channel_value": "Email sau LinkedIn",
+    "form": {
+      "title": "Trimiteți o solicitare",
+      "text": "Spuneți-mi ce construiți, ce trebuie remediat sau ce doriți să revizuiți. Vă voi răspunde prin email.",
+      "name_label": "Nume",
+      "email_label": "Email",
+      "message_label": "La ce lucrați?",
+      "message_hint": "Includeți proiectul, problema și orice termen limită relevant.",
+      "required": "Obligatoriu",
+      "captcha_label": "Verificare",
+      "submit": "Trimiteți solicitarea",
+      "submitting": "Se trimite solicitarea...",
+      "success_title": "Solicitarea a fost trimisă",
+      "success_text": "Mesajul dvs. a ajuns în căsuța mea de email. Vă voi răspunde prin email.",
+      "send_another": "Trimiteți o altă solicitare",
+      "privacy_note": "Mesajul dvs. este trimis prin Web3Forms cu verificare hCaptcha la adresa mea de email și este folosit doar pentru a răspunde solicitării dvs.",
+      "privacy_link": "Politica de confidențialitate",
+      "error_name": "Introduceți numele.",
+      "error_email_required": "Introduceți adresa de email.",
+      "error_email_invalid": "Introduceți o adresă de email validă.",
+      "error_message": "Adăugați un mesaj scurt.",
+      "error_captcha": "Finalizați verificarea.",
+      "error_generic": "Solicitarea nu a putut fi trimisă. Încercați din nou sau trimiteți-mi un e-mail direct.",
+      "error_timeout": "Cererea a expirat. Verificați conexiunea și încercați din nou.",
+      "captcha_fallback": "Dacă verificarea nu se încarcă, trimiteți un e-mail la"
+    },
+    "footer_aria": "Pagini site",
+    "footer_tagline": "Inginer Full-Stack Senior · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML nevalid",
     "empty_input": "Introduceți JSON, YAML, XML, HTML, TOML, CSV sau TSV pentru verificare.",
     "too_large": "Intrare prea mare (maximum 1 MB permis).",
-    "fixed_yaml_spacing": "YAML a avut spațiere/indentare nevalidă, dar a fost remediată și formatată automat.",
+    "fixed_yaml_spacing": "YAML avea spațiere/indentare invalidă, dar a fost corectat automat și formatat.",
     "loading": "Se încarcă Auto-Linter...",
     "waiting_for_input": "Se așteaptă intrarea...",
     "load_failed": "Auto-Linter nu a putut fi încărcat.",
@@ -460,7 +533,22 @@
     "output": "Ieșire:",
     "stop": "Oprește",
     "program_input": "Intrare program",
-    "legacy_repo": "Vezi implementarea Go veche"
+    "legacy_repo": "Vezi implementarea Go veche",
+    "example_files": "Fișiere exemplu",
+    "chart_aria": "Tiger versus CPython: fiecare secțiune de protocol asertată este la nivelul CPython sau înaintea acestuia",
+    "eyebrow": "PG / Limbaje / Tiger",
+    "tagline": "Un limbaj propriu cu interpretor Rust, compilat în WebAssembly, astfel încât programele rulează direct în browser.",
+    "proof_interpreter": "Interpretor Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Corpus de 44 de programe",
+    "source_link": "Vedeți codul sursă pe GitHub",
+    "samples_included": "exemple incluse",
+    "preview_note": "Încercați {{sample}} și încă {{count}} în playground",
+    "playground_label": "Playground",
+    "playground_title": "Rulați-l în browser",
+    "benchmark_label": "Benchmark-uri",
+    "benchmark_title": "La nivelul CPython sau înaintea acestuia.",
+    "benchmark_copy": "Opt secțiuni declarate ale unei singure sarcini fixe în proces. Timpul de execuție CPython raportat la timpul de execuție Tiger în mod izolat, cu timpul de compilare al fiecărui program eliminat din ambele părți."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Copie",
-    "copied": "Copiat!"
+    "copied": "Copiat!",
+    "label": "Copiați în clipboard",
+    "copied_status": "Copiat în clipboard.",
+    "error_status": "Nu se poate copia. Selectați textul și copiați-l manual."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Urmați-mă"
+    "text_strip": "Urmați-mă",
+    "aria_label": "Linkuri către rețelele sociale"
   },
   "languages": {
     "title": "Traducător de portofoliu",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Măriți",
         "zoom_out": "Micșorați",
-        "reset": "Resetați vizualizarea"
+        "reset": "Resetați vizualizarea",
+        "rotate_left": "Rotiți globul la stânga",
+        "rotate_right": "Rotiți globul la dreapta"
       },
       "country_names": {
         "show": "Afișează numele țărilor",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Fără suport lingvistic"
-    }
+    },
+    "search_placeholder": "Căutați limbi...",
+    "options_label": "Limbi",
+    "choose": "Alegeți o limbă",
+    "search_label": "Căutați limbi",
+    "available_count": "{count} disponibile"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Vezi codul sursă pe GitHub"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "updated_label": "Ultima actualizare",
+    "version_label": "Versiune",
+    "nav_label": "Legal",
+    "questions": "Întrebări? E-mail",
+    "privacy": {
+      "link": "Politica de confidențialitate",
+      "title": "Politica de confidențialitate",
+      "description": "Cum gestionează pattygcoding.com informațiile atunci când navigați pe site sau trimiteți o solicitare.",
+      "updated": "24 decembrie 2026",
+      "intro": "Această politică se aplică pentru pattygcoding.com și paginile pe care le administrez în cadrul acestuia. Explică ce colectez, de ce colectez și ce opțiuni aveți. Nu acoperă site-urile terțe către care fac link.",
+      "sections": [
+        {
+          "heading": "Informațiile pe care le colectez",
+          "paragraphs": [
+            "Când trimiteți formularul de contact, primesc numele, adresa de e-mail și mesajul pe care le furnizați, împreună cu orice detalii includeți. Formularul este livrat prin Web3Forms și verificat cu hCaptcha.",
+            "Furnizorul de găzduire și serviciile de formular procesează date tehnice precum adresa IP, tipul browserului și marcajele temporale pentru a livra site-ul, a preveni abuzul și a proteja formularul. Nu utilizez trackere publicitare și nu vând informații personale.",
+            "Site-ul stochează preferințele dvs. de temă și limbă în browser. Aceste setări rămân pe dispozitivul dvs."
+          ]
+        },
+        {
+          "heading": "Cum utilizez informațiile",
+          "items": [
+            "Pentru a răspunde la solicitarea dvs. și a discuta un posibil proiect.",
+            "Pentru a pregăti oferte, acorduri și facturi atunci când colaborăm.",
+            "Pentru a păstra evidențele necesare pentru obligațiile contabile, fiscale și legale.",
+            "Pentru a proteja site-ul și formularele împotriva spamului, abuzului și incidentelor de securitate."
+          ]
+        },
+        {
+          "heading": "Furnizori de servicii",
+          "paragraphs": [
+            "Web3Forms procesează trimiterile formularului de contact și le transmite la adresa mea de e-mail. Politica sa de confidențialitate este disponibilă la https://web3forms.com/privacy.",
+            "hCaptcha asigură verificarea pe formularul de contact. Politica sa de confidențialitate este disponibilă la https://www.hcaptcha.com/privacy.",
+            "GitHub Pages găzduiește site-ul și poate păstra jurnale standard ale serverului. Declarația de confidențialitate a GitHub este disponibilă la https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Acești furnizori pot procesa date în Statele Unite ale Americii sau în alte țări în care își desfășoară activitatea."
+          ]
+        },
+        {
+          "heading": "Păstrarea datelor",
+          "paragraphs": [
+            "Păstrez mesajele de solicitare și evidențele proiectelor atât timp cât este necesar pentru a răspunde, a finaliza lucrările și a respecta cerințele legale sau contabile. Web3Forms și hCaptcha păstrează datele conform propriilor politici."
+          ]
+        },
+        {
+          "heading": "Opțiunile și drepturile dvs.",
+          "paragraphs": [
+            "Poți să-mi ceri să accesez, să corectez sau să șterg informațiile personale pe care le-ai trimis prin formularul de contact. În funcție de locul unde locuiești, poți avea drepturi suplimentare conform legislației aplicabile privind confidențialitatea. Trimite-mi un e-mail și voi răspunde conform cerințelor legii. Dacă te afli în Spațiul Economic European sau Regatul Unit, ai și dreptul de a depune o plângere la autoritatea locală de protecție a datelor."
+          ]
+        },
+        {
+          "heading": "Securitate",
+          "paragraphs": [
+            "Folosesc măsuri tehnice și organizatorice rezonabile pentru a proteja informațiile, dar nicio metodă de transmitere sau stocare nu este complet sigură. Nu trimite parole, numere de identificare guvernamentale sau numere de cont financiar prin formularul de contact."
+          ]
+        },
+        {
+          "heading": "Copii",
+          "paragraphs": [
+            "Site-ul este destinat adulților și nu se adresează copiilor sub 13 ani. Nu colectez cu bună știință informații personale de la copii."
+          ]
+        },
+        {
+          "heading": "Modificări ale acestei politici",
+          "paragraphs": [
+            "Pot actualiza această politică atunci când site-ul, serviciile de formulare sau cerințele legale se schimbă. Data și versiunea actualizate din partea de sus arată când a fost modificată."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Termeni și condiții",
+      "title": "Termeni și condiții",
+      "description": "Regulile pentru utilizarea pattygcoding.com și baza pentru lucrările de proiect.",
+      "updated": "24 decembrie 2026",
+      "intro": "Acești termeni se aplică pentru pattygcoding.com. Prin utilizarea site-ului, ești de acord cu acești termeni. Dacă nu ești de acord, nu utiliza site-ul.",
+      "sections": [
+        {
+          "heading": "Conținutul site-ului",
+          "paragraphs": [
+            "Site-ul prezintă munca mea, serviciile și scrierile tehnice cu titlu informativ general. Descrierile proiectelor, studiile de caz și exemplele nu constituie o ofertă obligatorie, o cotație sau o promisiune privind un anumit rezultat. Numele, logo-urile și site-urile terțe linkate aparțin proprietarilor lor."
+          ]
+        },
+        {
+          "heading": "Colaborări pentru proiecte",
+          "paragraphs": [
+            "Lucrările pentru clienți sunt reglementate de o propunere sau un acord scris care precizează sfera, livrabilele, calendarul, onorariile, termenele de plată, reviziile și proprietatea. Dacă propunerea intră în conflict cu acești termeni, propunerea prevalează pentru acel proiect. Lucrările nu încep până când sfera și avansul sau prima plată nu sunt confirmate."
+          ]
+        },
+        {
+          "heading": "Responsabilitățile clientului",
+          "paragraphs": [
+            "Ești de acord să furnizezi informații corecte, feedback în timp util, acces la conturile sau conținutul necesar pentru lucrare și o persoană de contact care poate aproba deciziile. Întârzierile în feedback sau acces pot modifica calendarul."
+          ]
+        },
+        {
+          "heading": "Onorarii și modificări",
+          "paragraphs": [
+            "Taxele, etapele de plată și eventualele costuri recurente sunt menționate în propunere. Lucrările în afara domeniului convenit necesită un ordin de modificare scris sau o ofertă nouă înainte de a începe. Costurile terților, cum ar fi găzduirea, domeniile, licențele sau serviciile plătite, se facturează separat, cu excepția cazului în care propunerea prevede altfel."
+          ]
+        },
+        {
+          "heading": "Proprietate intelectuală",
+          "paragraphs": [
+            "După plata integrală, primiți drepturile asupra livrabilelor finale descrise în propunere. Păstrez proprietatea asupra instrumentelor, bibliotecilor de cod și metodelor mele preexistente și pot reutiliza cunoștințele generale și tehnicile neconfidențiale. Cu excepția cazului în care convenim altfel în scris, pot prezenta lucrarea finalizată în portofoliul meu și pot include un link către site-ul public. Componentele open-source și cele ale terților rămân sub licențele lor proprii."
+          ]
+        },
+        {
+          "heading": "Confidențialitate",
+          "paragraphs": [
+            "Tratez informațiile de afaceri nepublicate pe care le împărtășiți ca fiind confidențiale și le folosesc doar pentru proiect. Aceasta nu acoperă informațiile care sunt publice, dezvoltate independent sau care trebuie divulgate conform legii."
+          ]
+        },
+        {
+          "heading": "Disponibilitatea site-ului și utilizarea acceptabilă",
+          "paragraphs": [
+            "Îmi propun să mențin site-ul disponibil și corect, dar nu garantez accesul neîntrerupt sau că fiecare pagină este lipsită de erori. Nu încercați să spargeți, să supraîncărcați, să extrageți date la scară largă sau să utilizați abuziv site-ul ori formularele acestuia."
+          ]
+        },
+        {
+          "heading": "Declinare de responsabilitate",
+          "paragraphs": [
+            "Site-ul este furnizat „așa cum este” și „așa cum este disponibil”, fără garanții de niciun fel, în măsura maximă permisă de lege. Unele proiecte sunt experimente sau prototipuri; ele nu sunt servicii de producție."
+          ]
+        },
+        {
+          "heading": "Limitarea răspunderii",
+          "paragraphs": [
+            "În măsura maximă permisă de lege, nu răspund pentru daune indirecte, incidentale, speciale, consecvențiale sau punitive, nici pentru pierderea de profituri, date sau oportunități de afaceri care decurg din utilizarea site-ului. Pentru lucrările de proiect plătite, se aplică limitările din propunerea semnată. Nimic din acești termeni nu limitează răspunderea care nu poate fi limitată conform legii aplicabile."
+          ]
+        },
+        {
+          "heading": "Legea aplicabilă",
+          "paragraphs": [
+            "Acești termeni sunt guvernați de legile statului Florida, Statele Unite ale Americii, fără a ține cont de normele privind conflictul de legi. Orice litigiu va fi soluționat în instanțele statale sau federale din comitatul Orange, Florida, cu excepția cazului în care legea aplicabilă prevede altfel."
+          ]
+        },
+        {
+          "heading": "Modificări ale acestor termeni",
+          "paragraphs": [
+            "Pot actualiza acești termeni când serviciile sau site-ul meu se schimbă. Data și versiunea actualizate din partea de sus arată când s-a schimbat. Continuarea utilizării site-ului după o actualizare înseamnă că accepți termenii revizuiți."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Accesibilitate",
+      "title": "Declarație de accesibilitate",
+      "description": "Cum pattygcoding.com lucrează pentru WCAG 2.2 AA și cum se raportează o barieră de accesibilitate.",
+      "updated": "24 decembrie 2026",
+      "intro": "Vreau ca acest site să fie utilizabil de cât mai multe persoane, inclusiv utilizatori de tastatură, cititoare de ecran, mărire și mișcare redusă. Ținta mea este WCAG 2.2 Level AA. Această declarație descrie ce este implementat, limitările cunoscute și cum se raportează o problemă.",
+      "sections": [
+        {
+          "heading": "Stare de conformitate",
+          "paragraphs": [
+            "Revizuiesc site-ul față de WCAG 2.2 Level AA și remediez problemele pe măsură ce le găsesc. Un audit independent complet nu a fost finalizat, așa că nu declar încă conformitate completă."
+          ]
+        },
+        {
+          "heading": "Ce este implementat",
+          "items": [
+            "Titluri semantice, repere și controale etichetate pe fiecare pagină.",
+            "Un link de salt, focus vizibil pentru tastatură, meniuri operabile cu tastatura, hărți și Engineering Atlas.",
+            "Un comutator de temă, un control pentru pauza mișcării și suport pentru mișcare redusă pentru fundalurile animate și scenele 3D.",
+            "Alternative textuale și vizualizări în listă pentru atlasul interactiv și harta lingvistică.",
+            "Etichete de formular, erori inline, gestionarea focusului cu tastatura și o alternativă directă prin e-mail la verificarea de securitate.",
+            "Aspecte responsive care funcționează cu zoom-ul browserului și dimensiunile ecranelor mobile."
+          ]
+        },
+        {
+          "heading": "Limitări cunoscute",
+          "paragraphs": [
+            "Engineering Atlas și Language Globe sunt funcții vizuale interactive. Ele oferă vizualizări în listă sau alternative textuale și controale cu tastatura, dar unele interacțiuni 3D și cu hărți pot fi încă dificile pentru unii utilizatori.",
+            "Unele demo-uri și experimente de proiect mai vechi pot să nu îndeplinească fiecare criteriu. Remediaz problemele raportate cât de repede pot.",
+            "Formularul de solicitare folosește hCaptcha, un serviciu de verificare terță parte. Dacă verificarea nu se încarcă sau nu o poți finaliza, trimite e-mail la contact@pattygcoding.com pentru a mă contacta în alt mod.",
+            "Această politică și celelalte pagini legale sunt disponibile în engleză. Dacă ai nevoie de această declarație în altă limbă sau format, trimite-mi e-mail."
+          ]
+        },
+        {
+          "heading": "Testare",
+          "paragraphs": [
+            "Verific site-ul cu scanări automate axe pe pagini și teme, plus verificări manuale cu tastatura, mișcare redusă, zoom, mobil și cititor de ecran. Rezultatele ghidează corectările, dar verificările automate nu prind toate barierele."
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "paragraphs": [
+            "Trimite un e-mail la contact@pattygcoding.com cu pagina, ce încercai să faci și tehnologia asistivă sau browserul folosit. Îmi propun să răspund în cinci zile lucrătoare și voi oferi o alternativă accesibilă pentru orice sarcină pe care site-ul o blochează."
+          ]
+        },
+        {
+          "heading": "Modificări ale acestei declarații",
+          "paragraphs": [
+            "Actualizez această declarație când modific site-ul sau finalizez o nouă evaluare. Data actualizării și versiunea din partea de sus arată când a fost modificată."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Sari la conținutul principal",
+    "loading_page": "Se încarcă pagina...",
+    "redirecting": "Redirecționare către"
+  },
+  "error": {
+    "title": "Ceva a mers greșit",
+    "message": "Pagina nu a putut fi încărcată. Încearcă din nou sau folosește meniul de navigare pentru a deschide altă pagină."
+  },
+  "experience": {
+    "title": "Experiență",
+    "description": "Experiență profesională și certificări pentru Patrick Goodwin, inginer full-stack senior.",
+    "statement": "Șase ani de inginerie full-stack în produse SaaS, platforme de asigurări, instrumente educaționale și comunități online. Cronologia și acreditările de mai jos acoperă rolurile și certificările din spatele muncii."
+  },
+  "services": {
+    "title": "Servicii",
+    "description": "Servicii de dezvoltare a aplicațiilor, accesibilitate, SEO, securitate, performanță și întreținere oferite de Patrick Goodwin.",
+    "statement": "Construiesc aplicații web și ajut echipele să le remedieze pe cele pe care le folosesc deja. Aceasta include accesibilitate, SEO, securitate, performanță și munca mai puțin spectaculoasă care menține un produs fiabil.",
+    "closing": "Ai un proiect, un audit sau un bug încăpățânat? Spune-mi la ce lucrezi.",
+    "groups": [
+      {
+        "title": "Construire",
+        "entries": [
+          {
+            "title": "Dezvoltare de aplicații full-stack",
+            "text": "Aplicații web noi, instrumente interne și produse SaaS, de la primul model de date până la interfața implementată. React, Angular, TypeScript, .NET, Node.js, Go și Python, alese pentru a se potrivi lucrării."
+          },
+          {
+            "title": "Inginerie frontend",
+            "text": "Fluxuri de lucru complexe, tablouri de bord, formulare și ecrane de raportare în React sau Angular. Proiectez stările fără date, de încărcare și de eroare, alături de fluxul normal."
+          },
+          {
+            "title": "Servicii backend și API-uri",
+            "text": "API-uri REST și de streaming, sarcini în fundal, integrări și autentificare. Definiesc contractele, scriu testele și mențin limitele clare."
+          },
+          {
+            "title": "Baze de date și modelare a datelor",
+            "text": "Scheme, interogări, migrări și date de raportare pe SQL Server, PostgreSQL, MySQL și SQLite. Analizez constrângerile și indexurile înainte ca datele să devină o problemă."
+          },
+          {
+            "title": "Implementare și automatizare",
+            "text": "Fluxuri de build și lansare, servicii containerizate, verificări CI și găzduire pe Azure, AWS, Docker și GitHub Pages. Dacă rulează săptămânal, îl automatizez."
+          },
+          {
+            "title": "IA și automatizarea fluxurilor de lucru",
+            "text": "Asistenți interni, fluxuri de lucru pentru documente și sarcini în lot care conectează modelele lingvistice la datele dvs. Prompturile, costurile, limitele de rată și căile de rezervă rămân vizibile și plafonate."
+          }
+        ]
+      },
+      {
+        "title": "Îmbunătățire",
+        "entries": [
+          {
+            "title": "Accesibilitate și conformitate WCAG",
+            "text": "Audituri și corecturi de cod conform WCAG 2.2 AA. Trasee de tastatură, ordinea focalizării, nume pentru cititoarele de ecran, contrast, dimensiuni ale țintelor, mișcare redusă și structura paginii din spatele lor. Primiți constatări în limbaj simplu, împreună cu modificările care rezolvă fiecare problemă."
+          },
+          {
+            "title": "SEO tehnic",
+            "text": "Scanabilitate, metadate, URL-uri canonice, date structurate, hărți ale site-ului, linkuri interne și titluri de pagină. Verific și regulile de găzduire și rescriere care decid ce pot accesa motoarele de căutare."
+          },
+          {
+            "title": "Evaluare și consolidare a securității",
+            "text": "O evaluare a autentificării, autorizării, gestionării datelor de intrare, riscului dependențelor, stocării secretelor și valorilor implicite nesigure. Clasific constatările după ce poate fi exploatat mai întâi și includ o cale de remediere pentru fiecare."
+          },
+          {
+            "title": "Performanță și Core Web Vitals",
+            "text": "Dimensiunea pachetului, activități care blochează randarea, încărcarea imaginilor și fonturilor, antetele de cache și interogările lente. Măsor înainte și după, astfel încât să vedeți schimbarea în timpi reali."
+          },
+          {
+            "title": "Modernizarea sistemelor legacy",
+            "text": "Migrări de pe framework-uri și medii de execuție mai vechi, actualizări de framework-uri și înlocuirea scripturilor fragile cu instrumente pe care echipa ta le poate întreține."
+          },
+          {
+            "title": "Testare și automatizare QA",
+            "text": "Strategie de testare, revizuire de cod, acoperire unitară și end-to-end cu Vitest, Playwright, xUnit și instrumentele pe care le folosește deja stack-ul tău. Scopul este o suită de teste care prinde regresiile înainte de lansare."
+          },
+          {
+            "title": "Planificare tehnică și revizuire de cod",
+            "text": "O a doua opinie privind arhitectura, fluxul de date, alegerile de furnizori, estimările sau un backlog aglomerat. Pun întrebări, expun compromisurile și scriu un plan pe care echipa ta îl poate urma."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Servicii de accesibilitate",
+      "title": "Remediere a accesibilității",
+      "description": "Audituri WCAG 2.2 AA și corecturi de accesibilitate la nivel de cod pentru site-uri de business, de la Patrick Goodwin.",
+      "intro": "Verific site-urile conform WCAG 2.2 AA și remediez problemele în cod. Aceasta acoperă accesul de la tastatură, numele pentru cititoarele de ecran, ordinea focalizării, contrastul, dimensiunile țintelor, formularele și structura paginii din spatele acestora. Aceasta este muncă tehnică pe site-ul tău, nu consultanță juridică.",
+      "engagements_heading": "Colaborări",
+      "engagements_note": "Fiecare colaborare este cotată în scris după o scurtă evaluare. Intervale tipice:",
+      "engagements": [
+        {
+          "name": "Audit rapid de accesibilitate și remedieri",
+          "price": "de la $450 la $850",
+          "summary": "Evaluare automată și manuală a șabloanelor principale, cu remedierea celor mai vizibile blocaje.",
+          "includes": [
+            "Scanare automată plus evaluare manuală a tastaturii",
+            "Remedieri pentru contrast, text alternativ, etichete de formular și capcane de tastatură",
+            "O scurtă schiță de declarație de accesibilitate pentru paginile vizate"
+          ]
+        },
+        {
+          "name": "Remediere completă a site-ului",
+          "price": "de la $1,200 la $2,500",
+          "summary": "Corecții la nivel de șablon pentru un site de 5 până la 20 de pagini pe WordPress, Shopify sau un stack React sau HTML personalizat.",
+          "includes": [
+            "Corecții de cod pe paginile vizate",
+            "Teste de flux cu tastatura și cititor de ecran pentru sarcini cheie, cum ar fi finalizarea comenzii sau rezervarea",
+            "Un jurnal de remediere datat cu modificările efectuate"
+          ]
+        },
+        {
+          "name": "Monitorizare lunară",
+          "price": "De la $99 la $250 pe lună",
+          "summary": "Scanări de regresie după actualizări de plugin, temă sau conținut, cu corecții minore și un jurnal continuu.",
+          "includes": [
+            "Scanare automată recurentă",
+            "Corecții mici în cadrul scopului convenit",
+            "Un rezumat lunar al problemelor noi și al modificărilor"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ce fac",
+          "paragraphs": [
+            "Pornesc de la o scanare și o revizuire manuală, apoi corectez problemele din șabloanele și componentele care le generează."
+          ],
+          "items": [
+            "Căi de navigare cu tastatura, vizibilitatea focusului și ordinea focusului",
+            "Nume, roluri și stări pentru cititoarele de ecran",
+            "Contrastul culorilor în temele deschise și întunecate",
+            "Etichete de formular, mesaje de eroare și dimensiuni ale țintelor",
+            "Titluri de pagină, repere și atribute de limbă",
+            "Verificări ale mișcării, zoomului și aspectului responsive"
+          ]
+        },
+        {
+          "heading": "Ce nu fac",
+          "paragraphs": [
+            "Nu vând widgeturi overlay de accesibilitate sau scripturi automate de conformitate. Overlay-urile se suprapun peste pagină și nu repară markupul de bază, astfel încât tehnologiile asistive întâmpină în continuare aceleași probleme."
+          ]
+        },
+        {
+          "heading": "Cum funcționează",
+          "steps": [
+            "O scurtă evaluare a câtorva pagini pentru a confirma domeniul și problemele principale.",
+            "O ofertă scrisă cu paginile și corecțiile incluse.",
+            "Corecțiile, un jurnal de remediere cu date și un rezumat în limbaj simplu.",
+            "Scanări lunare opționale după finalizarea primei runde."
+          ]
+        },
+        {
+          "heading": "Domeniu de aplicare și notificare juridică",
+          "paragraphs": [
+            "Ofer auditare tehnică de accesibilitate și remediere a codului. Nu sunt avocat și nu ofer consultanță juridică, reprezentare juridică sau o opinie cu privire la obligațiile dumneavoastră în temeiul ADA, Section 508, the European Accessibility Act sau al oricărei alte legi.",
+            "Nu garantez că un site va îndeplini fiecare criteriu de succes WCAG 2.2, va trece un anumit instrument de scanare sau va evita o reclamație privind accesibilitatea ori o pretenție legală. Instrumentele automate și testarea manuală identifică probleme diferite, iar nicio evaluare nu acoperă conținutul sau codul terților din afara domeniului convenit.",
+            "Corecțiile se aplică paginilor, șabloanelor și componentelor enumerate în oferta scrisă. Pluginurile terțe, widgeturile încorporate, furnizorii de plăți și conținutul adăugat ulterior pot necesita lucrări separate. Voi semnala orice găsesc în afara domeniului.",
+            "Colaborările sunt reglementate de un acord separat scris privind serviciile. Utilizarea acestui site este reglementată de Termenii serviciului și Politica de confidențialitate."
+          ]
+        }
+      ],
+      "closing": "Dacă doriți o a doua opinie despre un site, spuneți-mi URL-ul și ce vă îngrijorează.",
+      "eyebrow": "Remediere a accesibilității",
+      "disclaimer": "Lucrări tehnice pe site-ul dumneavoastră, nu consultanță juridică.",
+      "cta_url": "Trimiteți URL-ul site-ului dumneavoastră",
+      "glance": "Pe scurt",
+      "facts": [
+        {
+          "label": "Țintă",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Interval tipic",
+          "value": "$450 to $2,500"
+        },
+        {
+          "label": "Unde",
+          "value": "De la distanță"
+        }
+      ],
+      "on_this_page": "Pe această pagină",
+      "side_note": "Fiecare colaborare primește o ofertă în scris după o scurtă evaluare."
+    }
+  },
+  "motion": {
+    "pause": "Oprește mișcarea fundalului",
+    "play": "Reia mișcarea fundalului"
   }
 }

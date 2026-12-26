@@ -37,7 +37,20 @@
     "scripting_library_description": "script tự động hóa // 6 ngôn ngữ",
     "reclaim_4160_description": "trò chơi đại học, được tái thiết / C++ & WASM",
     "turing_machines": "Máy Turing",
-    "scripting_library": "Thư viện script"
+    "scripting_library": "Thư viện script",
+    "main_navigation": "Điều hướng chính",
+    "destination_preview": "Xem trước điểm đến",
+    "profession": "Kỹ sư phần mềm cấp cao",
+    "experience": "Kinh nghiệm",
+    "services": "Dịch vụ",
+    "experience_description": "vai trò, mốc thời gian, chứng chỉ",
+    "services_description": "những gì tôi có thể xây dựng và khắc phục cho bạn",
+    "index_label": "Trình đơn",
+    "featured_group": "Nổi bật",
+    "directory_by_group": "Theo nhóm",
+    "lock_projects": "Khóa chế độ xem dự án",
+    "unlock_projects": "Mở khóa chế độ xem dự án",
+    "open_page": "Mở trang"
   },
   "home": {
     "title": "Kỹ sư Full-Stack cấp cao | Sản phẩm & Hệ thống",
@@ -48,8 +61,8 @@
       "fourth": "Kỹ sư Phần mềm Sản xuất"
     },
     "footer": "Trang web này có sẵn bằng 100+ ngôn ngữ.",
-    "descriptionA": "Kỹ sư full-stack cấp cao với hơn 6 năm kinh nghiệm xây dựng các ứng dụng web sản xuất và các hệ thống đằng sau chúng. Hầu hết công việc của tôi là trong React, Angular, .NET, Node.js, Java, C#, Go và SQL: ranh giới dịch vụ, mô hình dữ liệu, xác thực và kiểm soát quyền truy cập, và các bản triển khai và kiểm tra giúp chúng hoạt động.",
-    "descriptionB": "Một ví dụ là một SaaS ước tính xây dựng chuyển dữ liệu bảng tính thành đề xuất sẵn sàng gửi cho khách hàng. Những phần khó là ánh xạ các cột không nhất quán, giữ các quy tắc tính toán chính xác và tạo ra một PDF mà nhà thầu có thể gửi cho khách hàng. Tôi xây dựng xung quanh quy trình công việc đang được thay thế và những gì xảy ra khi các con số sai.",
+    "descriptionA": "Kỹ sư full-stack cấp cao với 6+ năm kinh nghiệm xây dựng ứng dụng web production và các hệ thống phía sau. Tôi cũng cung cấp dịch vụ kỹ thuật cho khách hàng: ứng dụng mới, công cụ nội bộ, đánh giá mã nguồn và cải tiến về khả năng truy cập, SEO, bảo mật, hiệu suất và triển khai.",
+    "descriptionB": "Công việc cho khách hàng bao gồm sản phẩm mới, công cụ nội bộ và các hệ thống hiện có cần một đợt rà soát tập trung. Tôi có thể đảm nhận toàn bộ quá trình xây dựng từ mô hình dữ liệu đầu tiên đến triển khai, hoặc xử lý một phần như API, đánh giá khả năng truy cập, vấn đề hiệu suất hoặc đợt tăng cường bảo mật.",
     "portfolio_button": "Danh mục đầu tư của tôi",
     "contact_button": "Liên hệ với tôi",
     "about_button": "Giới thiệu về tôi",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Trang web đầy đủ",
         "available_here": "Chạy ở đây",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Trang web khách hàng"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Thử nghiệm ngôn ngữ",
         "automation": "Công cụ tự động hóa và dữ liệu",
         "experience": "Kinh nghiệm chuyên môn và giáo dục",
-        "markets": "Thị trường và hệ thống giao dịch"
+        "markets": "Thị trường và hệ thống giao dịch",
+        "official_websites": "Trang web chính thức đã xây dựng"
       },
       "browser_native": "Gốc trình duyệt / không máy chủ",
       "no_results": "Không có dự án phù hợp",
@@ -177,7 +192,16 @@
           "lens": "Một tệp en_us.json điều khiển mọi ngôn ngữ. Việc thay đổi một chuỗi tiếng Anh không nên có nghĩa là phải chỉnh sửa 100 tệp theo cách thủ công."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Hiện tại",
+      "role": "Kỹ sư phần mềm cấp cao tại Design Interactive",
+      "focus": "Ứng dụng web full-stack và công cụ nội bộ",
+      "based": "Orlando, FL",
+      "focus_label": "Trọng tâm",
+      "based_label": "Trụ sở tại"
+    },
+    "business_link": "Cần một trang web hoặc sửa lỗi khả năng truy cập? Patty G Technologies"
   },
   "about": {
     "title": "Giới thiệu về tôi",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Một khớp lệnh sổ đặt hàng giới hạn xác định và có thể chơi lại. Khớp lệnh là Ruby thuần không có Rails; Rails 8 cung cấp nó qua một tệp SQLite duy nhất. Mọi lệnh được thêm vào nhật ký ghi trước trước khi khớp lệnh thấy nó, do đó bất kỳ trạng thái quá khứ nào của sổ đặt hàng chỉ cần một lần gấp, và một lần chơi lại được kiểm tra đối với dấu vân tay được ghi lại khi thị trường đang hoạt động. Mười bốn bất biến chạy sau mỗi lệnh trong một bộ fuzz có hạt giống, bao gồm ưu tiên giá-thời gian, GTC/IOC/FOK, các sửa đổi giữ hoặc mất vị trí hàng đợi và ngăn chặn tự giao dịch. Trình duyệt nhận một thang 10 Hz qua Action Cable; các lệnh được gửi qua HTTP.",
         "title": "Engine khớp lệnh PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Trang web chính thức của Shelly Pearl Studio, một cửa hàng quà tặng và biển hiệu thủ công ở Simpsonville, South Carolina. Được xây dựng bằng Vue 3, TypeScript và Vite, trang trình bày danh mục cửa hàng, liên kết các mẫu thiết kế đến Etsy, thu thập yêu cầu đặt hàng tùy chỉnh qua biểu mẫu web và xuất bản các trang được kết xuất trước với siêu dữ liệu sạch cho tìm kiếm và chia sẻ."
       }
-    }
+    },
+    "sort_label": "Sắp xếp dự án",
+    "view_group": "Chế độ xem dự án",
+    "grid_view": "Chế độ xem lưới",
+    "list_view": "Chế độ xem danh sách",
+    "project_count_one": "dự án",
+    "project_count_other": "dự án"
   },
   "tiger_programming_language": {
     "title": "Ngôn ngữ lập trình Tiger"
@@ -422,7 +456,46 @@
     "title": "Liên hệ với tôi",
     "header": "Thông tin liên hệ",
     "email": "contact@pattygcoding.com",
-    "description": "Tôi trả lời email và tin nhắn LinkedIn. Nếu bạn có số điện thoại của tôi, tôi sẽ gọi lại; tôi không muốn đăng số đó ở đây."
+    "description": "Tôi trả lời email và tin nhắn LinkedIn. Nếu bạn có số điện thoại của tôi, tôi sẽ gọi lại; tôi không muốn đăng số đó ở đây.",
+    "social_aria": "Liên kết liên hệ trên mạng xã hội",
+    "eyebrow": "Liên hệ",
+    "statement": "Có một dự án, một đánh giá hay một lỗi khó xử lý? Hãy gửi lời nhắn về những gì bạn đang làm và tôi sẽ phản hồi.",
+    "email_label": "Email",
+    "copy_email": "Sao chép email",
+    "copy_hint": "Mở ứng dụng thư của bạn với địa chỉ đã được điền sẵn.",
+    "based_in_label": "Trụ sở tại",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Phong cách làm việc",
+    "working_style_value": "Từ xa hoặc tại chỗ",
+    "reply_channel_label": "Kênh phản hồi",
+    "reply_channel_value": "Email hoặc LinkedIn",
+    "form": {
+      "title": "Gửi yêu cầu",
+      "text": "Hãy cho tôi biết bạn đang xây dựng gì, điều gì cần khắc phục hoặc nội dung nào bạn muốn được xem xét. Tôi sẽ phản hồi qua email.",
+      "name_label": "Họ tên",
+      "email_label": "Email",
+      "message_label": "Bạn đang làm gì?",
+      "message_hint": "Hãy nêu rõ dự án, vấn đề và mọi thời hạn quan trọng.",
+      "required": "Bắt buộc",
+      "captcha_label": "Xác minh",
+      "submit": "Gửi yêu cầu",
+      "submitting": "Đang gửi yêu cầu...",
+      "success_title": "Đã gửi yêu cầu",
+      "success_text": "Lời nhắn của bạn đã được gửi đến hộp thư của tôi. Tôi sẽ phản hồi qua email.",
+      "send_another": "Gửi yêu cầu khác",
+      "privacy_note": "Lời nhắn của bạn được gửi qua Web3Forms với xác minh hCaptcha đến email của tôi và chỉ được dùng để phản hồi yêu cầu của bạn.",
+      "privacy_link": "Chính sách quyền riêng tư",
+      "error_name": "Nhập họ tên của bạn.",
+      "error_email_required": "Nhập địa chỉ email của bạn.",
+      "error_email_invalid": "Nhập địa chỉ email hợp lệ.",
+      "error_message": "Thêm một tin nhắn ngắn.",
+      "error_captcha": "Hoàn tất bước xác minh.",
+      "error_generic": "Không thể gửi yêu cầu. Hãy thử lại hoặc gửi email trực tiếp cho tôi.",
+      "error_timeout": "Yêu cầu đã hết thời gian chờ. Kiểm tra kết nối và thử lại.",
+      "captcha_fallback": "Nếu bước xác minh không tải được, hãy gửi email"
+    },
+    "footer_aria": "Các trang trên site",
+    "footer_tagline": "Kỹ sư Full-Stack cấp cao · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML không hợp lệ",
     "empty_input": "Hãy nhập JSON, YAML, XML, HTML, TOML, CSV hoặc TSV để kiểm tra.",
     "too_large": "Đầu vào quá lớn (cho phép tối đa 1MB).",
-    "fixed_yaml_spacing": "YAML có khoảng cách/thụt lề không hợp lệ nhưng đã được tự động sửa và định dạng.",
+    "fixed_yaml_spacing": "YAML có khoảng trắng/thụt lề không hợp lệ nhưng đã được tự động sửa và định dạng.",
     "loading": "Đang tải Auto-Linter...",
     "waiting_for_input": "Đang chờ nhập liệu...",
     "load_failed": "Không thể tải Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Đầu ra:",
     "stop": "Dừng",
     "program_input": "Đầu vào chương trình",
-    "legacy_repo": "Xem bản hiện thực Go kế thừa"
+    "legacy_repo": "Xem bản hiện thực Go kế thừa",
+    "example_files": "Tệp ví dụ",
+    "chart_aria": "Tiger so với CPython: mọi phần giao thức được khẳng định đều ngang hoặc vượt CPython",
+    "eyebrow": "PG / Ngôn ngữ / Tiger",
+    "tagline": "Một ngôn ngữ tùy chỉnh với trình thông dịch Rust, được biên dịch sang WebAssembly để chương trình chạy ngay trong trình duyệt.",
+    "proof_interpreter": "Trình thông dịch Rust",
+    "proof_engines": "Bytecode + duyệt cây",
+    "proof_corpus": "Bộ 44 chương trình",
+    "source_link": "Xem mã nguồn trên GitHub",
+    "samples_included": "mẫu đi kèm",
+    "preview_note": "Thử {{sample}} và thêm {{count}} mẫu nữa trong playground",
+    "playground_label": "Playground",
+    "playground_title": "Chạy ngay trong trình duyệt",
+    "benchmark_label": "Điểm chuẩn",
+    "benchmark_title": "Ngang bằng hoặc vượt CPython.",
+    "benchmark_copy": "Tám phần được khẳng định của một khối lượng công việc cố định trong tiến trình. Thời gian thực thi CPython trên thời gian thực thi riêng của Tiger, với thời gian biên dịch của từng chương trình được loại bỏ ở cả hai bên."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Sao chép",
-    "copied": "Đã sao chép!"
+    "copied": "Đã sao chép!",
+    "label": "Sao chép vào bảng nhớ tạm",
+    "copied_status": "Đã sao chép vào bảng nhớ tạm.",
+    "error_status": "Không thể sao chép. Hãy chọn văn bản và sao chép thủ công."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Theo tôi"
+    "text_strip": "Theo tôi",
+    "aria_label": "Liên kết mạng xã hội"
   },
   "languages": {
     "title": "Trình dịch danh mục đầu tư",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Phóng to",
         "zoom_out": "Thu nhỏ",
-        "reset": "Đặt lại chế độ xem"
+        "reset": "Đặt lại chế độ xem",
+        "rotate_left": "Xoay địa cầu sang trái",
+        "rotate_right": "Xoay địa cầu sang phải"
       },
       "country_names": {
         "show": "Hiện tên quốc gia",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Không hỗ trợ ngôn ngữ"
-    }
+    },
+    "search_placeholder": "Tìm kiếm ngôn ngữ...",
+    "options_label": "Ngôn ngữ",
+    "choose": "Chọn ngôn ngữ",
+    "search_label": "Tìm kiếm ngôn ngữ",
+    "available_count": "{count} khả dụng"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Xem mã nguồn trên GitHub"
+  },
+  "legal": {
+    "eyebrow": "Pháp lý",
+    "updated_label": "Cập nhật lần cuối",
+    "version_label": "Phiên bản",
+    "nav_label": "Pháp lý",
+    "questions": "Có câu hỏi? Email",
+    "privacy": {
+      "link": "Chính sách quyền riêng tư",
+      "title": "Chính sách quyền riêng tư",
+      "description": "Cách pattygcoding.com xử lý thông tin khi bạn duyệt trang web hoặc gửi yêu cầu.",
+      "updated": "24 tháng 12, 2026",
+      "intro": "Chính sách này áp dụng cho pattygcoding.com và các trang tôi vận hành dưới tên miền này. Chính sách giải thích những gì tôi thu thập, lý do thu thập và các lựa chọn của bạn. Chính sách không bao gồm các trang web bên thứ ba mà tôi liên kết tới.",
+      "sections": [
+        {
+          "heading": "Thông tin tôi thu thập",
+          "paragraphs": [
+            "Khi bạn gửi biểu mẫu liên hệ, tôi nhận được tên, địa chỉ email và tin nhắn bạn cung cấp, cùng với mọi chi tiết bạn đính kèm. Biểu mẫu được gửi qua Web3Forms và xác minh bằng hCaptcha.",
+            "Nhà cung cấp dịch vụ lưu trữ và dịch vụ biểu mẫu xử lý dữ liệu kỹ thuật như địa chỉ IP, loại trình duyệt và dấu thời gian để cung cấp trang web, ngăn chặn lạm dụng và bảo vệ biểu mẫu. Tôi không chạy trình theo dõi quảng cáo hoặc bán thông tin cá nhân.",
+            "Trang web lưu tùy chọn giao diện và ngôn ngữ của bạn trong trình duyệt. Các cài đặt đó vẫn ở trên thiết bị của bạn."
+          ]
+        },
+        {
+          "heading": "Cách tôi sử dụng thông tin",
+          "items": [
+            "Trả lời yêu cầu của bạn và trao đổi về một dự án tiềm năng.",
+            "Chuẩn bị báo giá, thỏa thuận và hóa đơn khi chúng ta hợp tác.",
+            "Lưu giữ hồ sơ theo yêu cầu của kế toán, thuế và nghĩa vụ pháp lý.",
+            "Bảo vệ trang web và biểu mẫu khỏi thư rác, lạm dụng và sự cố bảo mật."
+          ]
+        },
+        {
+          "heading": "Nhà cung cấp dịch vụ",
+          "paragraphs": [
+            "Web3Forms xử lý các bài gửi biểu mẫu liên hệ và chuyển tiếp chúng đến email của tôi. Chính sách quyền riêng tư của dịch vụ tại https://web3forms.com/privacy.",
+            "hCaptcha cung cấp bước xác minh trên biểu mẫu liên hệ. Chính sách quyền riêng tư của dịch vụ tại https://www.hcaptcha.com/privacy.",
+            "GitHub Pages lưu trữ trang web và có thể lưu nhật ký máy chủ tiêu chuẩn. Tuyên bố quyền riêng tư của GitHub tại https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Các nhà cung cấp này có thể xử lý dữ liệu tại Hoa Kỳ hoặc các quốc gia khác nơi họ hoạt động."
+          ]
+        },
+        {
+          "heading": "Lưu giữ",
+          "paragraphs": [
+            "Tôi lưu giữ tin nhắn yêu cầu và hồ sơ dự án trong thời gian cần thiết để phản hồi, hoàn thành công việc và đáp ứng các yêu cầu pháp lý hoặc kế toán. Web3Forms và hCaptcha lưu giữ dữ liệu theo chính sách riêng của họ."
+          ]
+        },
+        {
+          "heading": "Các lựa chọn và quyền của bạn",
+          "paragraphs": [
+            "Bạn có thể yêu cầu tôi truy cập, chỉnh sửa hoặc xóa thông tin cá nhân mà bạn đã gửi qua biểu mẫu liên hệ. Tùy theo nơi bạn sinh sống, bạn có thể có thêm các quyền theo luật bảo mật hiện hành. Hãy gửi email cho tôi và tôi sẽ phản hồi theo yêu cầu của pháp luật. Nếu bạn ở Khu vực Kinh tế Châu Âu hoặc Vương quốc Anh, bạn cũng có quyền khiếu nại với cơ quan bảo vệ dữ liệu địa phương."
+          ]
+        },
+        {
+          "heading": "Bảo mật",
+          "paragraphs": [
+            "Tôi áp dụng các biện pháp kỹ thuật và tổ chức hợp lý để bảo vệ thông tin, nhưng không có phương thức truyền tải hoặc lưu trữ nào an toàn tuyệt đối. Không gửi mật khẩu, số giấy tờ tùy thân của chính phủ hoặc số tài khoản tài chính qua biểu mẫu liên hệ."
+          ]
+        },
+        {
+          "heading": "Trẻ em",
+          "paragraphs": [
+            "Trang web dành cho người lớn và không hướng đến trẻ em dưới 13 tuổi. Tôi không cố ý thu thập thông tin cá nhân từ trẻ em."
+          ]
+        },
+        {
+          "heading": "Thay đổi chính sách này",
+          "paragraphs": [
+            "Tôi có thể cập nhật chính sách này khi trang web, dịch vụ biểu mẫu hoặc yêu cầu pháp lý thay đổi. Ngày cập nhật và phiên bản ở đầu trang cho biết thời điểm thay đổi."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Điều khoản dịch vụ",
+      "title": "Điều khoản dịch vụ",
+      "description": "Các quy tắc sử dụng pattygcoding.com và cơ sở cho công việc dự án.",
+      "updated": "Ngày 24 tháng 12 năm 2026",
+      "intro": "Các điều khoản này áp dụng cho pattygcoding.com. Bằng việc sử dụng trang web, bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không sử dụng trang web.",
+      "sections": [
+        {
+          "heading": "Nội dung trang web",
+          "paragraphs": [
+            "Trang web giới thiệu công việc, dịch vụ và bài viết kỹ thuật của tôi nhằm mục đích thông tin chung. Mô tả dự án, nghiên cứu tình huống và ví dụ không phải là đề nghị, báo giá hoặc cam kết có tính ràng buộc về một kết quả cụ thể. Tên, logo và trang web được liên kết của bên thứ ba thuộc về chủ sở hữu tương ứng."
+          ]
+        },
+        {
+          "heading": "Thỏa thuận dự án",
+          "paragraphs": [
+            "Công việc cho khách hàng được điều chỉnh bởi đề xuất hoặc thỏa thuận bằng văn bản nêu rõ phạm vi, sản phẩm bàn giao, tiến độ, phí, điều khoản thanh toán, số lần chỉnh sửa và quyền sở hữu. Nếu đề xuất mâu thuẫn với các điều khoản này, đề xuất sẽ chi phối đối với dự án đó. Công việc không bắt đầu cho đến khi phạm vi và khoản đặt cọc hoặc khoản thanh toán đầu tiên được xác nhận."
+          ]
+        },
+        {
+          "heading": "Trách nhiệm của khách hàng",
+          "paragraphs": [
+            "Bạn đồng ý cung cấp thông tin chính xác, phản hồi kịp thời, quyền truy cập vào tài khoản hoặc nội dung cần thiết cho công việc và một đầu mối liên hệ có thể phê duyệt các quyết định. Sự chậm trễ trong phản hồi hoặc quyền truy cập có thể làm thay đổi tiến độ."
+          ]
+        },
+        {
+          "heading": "Phí và thay đổi",
+          "paragraphs": [
+            "Phí, các giai đoạn thanh toán và mọi chi phí định kỳ được nêu trong đề xuất. Công việc ngoài phạm vi đã thỏa thuận cần có lệnh thay đổi bằng văn bản hoặc báo giá mới trước khi bắt đầu. Chi phí bên thứ ba như lưu trữ, tên miền, giấy phép hoặc dịch vụ trả phí được tính riêng trừ khi đề xuất có quy định khác."
+          ]
+        },
+        {
+          "heading": "Quyền sở hữu trí tuệ",
+          "paragraphs": [
+            "Sau khi thanh toán đầy đủ, bạn nhận được quyền đối với các sản phẩm bàn giao cuối cùng được mô tả trong đề xuất. Tôi giữ quyền sở hữu đối với công cụ, thư viện mã và phương pháp có sẵn của mình, và tôi có thể tái sử dụng kiến thức chung và các kỹ thuật không bảo mật. Trừ khi chúng ta thỏa thuận khác bằng văn bản, tôi có thể trưng bày công việc hoàn thành trong danh mục dự án của mình và liên kết đến trang web công khai. Các thành phần mã nguồn mở và bên thứ ba vẫn tuân theo giấy phép riêng của chúng."
+          ]
+        },
+        {
+          "heading": "Bảo mật",
+          "paragraphs": [
+            "Tôi coi thông tin kinh doanh không công khai mà bạn chia sẻ là bảo mật và chỉ sử dụng thông tin đó cho dự án. Điều này không bao gồm thông tin đã công khai, được phát triển độc lập hoặc phải tiết lộ theo pháp luật."
+          ]
+        },
+        {
+          "heading": "Khả năng sẵn có của trang web và sử dụng hợp lý",
+          "paragraphs": [
+            "Tôi cố gắng duy trì trang web luôn sẵn có và chính xác, nhưng tôi không đảm bảo truy cập không bị gián đoạn hoặc mọi trang đều không có lỗi. Không cố gắng phá hoại, làm quá tải, thu thập dữ liệu quy mô lớn hoặc lạm dụng trang web hay các biểu mẫu của trang web."
+          ]
+        },
+        {
+          "heading": "Tuyên bố miễn trừ trách nhiệm",
+          "paragraphs": [
+            "Trang web được cung cấp nguyên trạng và theo khả năng sẵn có, không có bất kỳ bảo đảm nào trong phạm vi tối đa được pháp luật cho phép. Một số dự án là thử nghiệm hoặc nguyên mẫu; chúng không phải là dịch vụ sản xuất."
+          ]
+        },
+        {
+          "heading": "Giới hạn trách nhiệm",
+          "paragraphs": [
+            "Trong phạm vi tối đa được pháp luật cho phép, tôi không chịu trách nhiệm đối với thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, hệ quả hoặc trừng phạt, hoặc đối với lợi nhuận, dữ liệu hoặc cơ hội kinh doanh bị mất phát sinh từ việc sử dụng trang web. Đối với công việc dự án có trả phí, các giới hạn trong đề xuất đã ký sẽ được áp dụng. Không nội dung nào trong các điều khoản này giới hạn trách nhiệm không thể bị giới hạn theo pháp luật áp dụng."
+          ]
+        },
+        {
+          "heading": "Luật điều chỉnh",
+          "paragraphs": [
+            "Các điều khoản này được điều chỉnh bởi pháp luật của State of Florida, United States, không xét đến các quy tắc xung đột pháp luật. Mọi tranh chấp sẽ được xử lý tại tòa án tiểu bang hoặc liên bang tại Orange County, Florida, trừ khi pháp luật áp dụng yêu cầu khác."
+          ]
+        },
+        {
+          "heading": "Thay đổi các điều khoản này",
+          "paragraphs": [
+            "Tôi có thể cập nhật các điều khoản này khi dịch vụ hoặc trang web của tôi thay đổi. Ngày cập nhật và phiên bản ở đầu trang cho biết thời điểm thay đổi. Việc tiếp tục sử dụng trang web sau khi cập nhật đồng nghĩa với việc bạn chấp nhận các điều khoản đã sửa đổi."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Khả năng truy cập",
+      "title": "Tuyên bố về khả năng truy cập",
+      "description": "Cách pattygcoding.com hướng tới WCAG 2.2 AA và cách báo cáo rào cản về khả năng truy cập.",
+      "updated": "24 tháng 12 năm 2026",
+      "intro": "Tôi muốn trang web này có thể được sử dụng bởi càng nhiều người càng tốt, bao gồm người dùng bàn phím, trình đọc màn hình, phóng to và giảm chuyển động. Mục tiêu của tôi là WCAG 2.2 Cấp AA. Tuyên bố này mô tả những gì đã được triển khai, các giới hạn đã biết và cách báo cáo sự cố.",
+      "sections": [
+        {
+          "heading": "Trạng thái tuân thủ",
+          "paragraphs": [
+            "Tôi đang rà soát trang web theo WCAG 2.2 Cấp AA và khắc phục các vấn đề khi phát hiện. Một cuộc kiểm toán độc lập đầy đủ chưa được hoàn tất, vì vậy tôi chưa tuyên bố tuân thủ đầy đủ."
+          ]
+        },
+        {
+          "heading": "Những gì đã được triển khai",
+          "items": [
+            "Tiêu đề ngữ nghĩa, các vùng mốc và điều khiển có nhãn trên mọi trang.",
+            "Liên kết bỏ qua, tiêu điểm bàn phím hiển thị, menu, bản đồ và Engineering Atlas có thể thao tác bằng bàn phím.",
+            "Nút chuyển giao diện, điều khiển tạm dừng chuyển động và hỗ trợ giảm chuyển động cho nền động và cảnh 3D.",
+            "Văn bản thay thế và chế độ xem danh sách cho atlas tương tác và bản đồ ngôn ngữ.",
+            "Nhãn biểu mẫu, lỗi nội tuyến, xử lý tiêu điểm bàn phím và phương án email trực tiếp thay cho bước xác minh.",
+            "Bố cục đáp ứng hoạt động với tính năng thu phóng của trình duyệt và kích thước màn hình di động."
+          ]
+        },
+        {
+          "heading": "Các giới hạn đã biết",
+          "paragraphs": [
+            "Engineering Atlas và Language Globe là các tính năng trực quan tương tác. Chúng cung cấp chế độ xem danh sách hoặc văn bản thay thế và điều khiển bằng bàn phím, nhưng một số tương tác 3D và bản đồ vẫn có thể khó khăn đối với một số người dùng.",
+            "Một số bản demo và thử nghiệm dự án cũ hơn có thể không đáp ứng mọi tiêu chí. Tôi khắc phục các vấn đề được báo cáo nhanh nhất có thể.",
+            "Biểu mẫu yêu cầu sử dụng hCaptcha, một dịch vụ xác minh của bên thứ ba. Nếu bước kiểm tra không tải được hoặc bạn không thể hoàn tất, hãy gửi email đến contact@pattygcoding.com để liên hệ với tôi theo cách khác.",
+            "Chính sách này và các trang pháp lý khác hiện có bằng tiếng Anh. Nếu bạn cần tuyên bố này bằng ngôn ngữ hoặc định dạng khác, hãy gửi email cho tôi."
+          ]
+        },
+        {
+          "heading": "Kiểm thử",
+          "paragraphs": [
+            "Tôi kiểm tra trang web bằng quét axe tự động trên các trang và chủ đề, cùng với kiểm tra thủ công bằng bàn phím, giảm chuyển động, thu phóng, di động và trình đọc màn hình. Kết quả giúp định hướng việc sửa lỗi, nhưng kiểm tra tự động không phát hiện mọi rào cản."
+          ]
+        },
+        {
+          "heading": "Phản hồi",
+          "paragraphs": [
+            "Gửi email đến contact@pattygcoding.com kèm trang, điều bạn đang cố thực hiện và công nghệ hỗ trợ hoặc trình duyệt bạn đã dùng. Tôi hướng đến phản hồi trong vòng năm ngày làm việc và sẽ cung cấp phương án thay thế có thể truy cập được cho bất kỳ tác vụ nào trang web gây cản trở."
+          ]
+        },
+        {
+          "heading": "Các thay đổi đối với tuyên bố này",
+          "paragraphs": [
+            "Tôi cập nhật tuyên bố này khi thay đổi trang web hoặc hoàn thành một đợt đánh giá mới. Ngày cập nhật và phiên bản ở đầu trang cho biết thời điểm thay đổi."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Chuyển đến nội dung chính",
+    "loading_page": "Đang tải trang...",
+    "redirecting": "Đang chuyển hướng đến"
+  },
+  "error": {
+    "title": "Đã xảy ra lỗi",
+    "message": "Không thể tải trang. Hãy thử lại hoặc dùng menu điều hướng để mở trang khác."
+  },
+  "experience": {
+    "title": "Kinh nghiệm",
+    "description": "Kinh nghiệm chuyên môn và chứng chỉ của Patrick Goodwin, kỹ sư full-stack cấp cao.",
+    "statement": "Sáu năm kỹ thuật full-stack trên các sản phẩm SaaS, nền tảng bảo hiểm, công cụ giáo dục và cộng đồng trực tuyến. Dòng thời gian và thông tin chứng chỉ bên dưới bao gồm các vai trò và chứng chỉ đằng sau công việc."
+  },
+  "services": {
+    "title": "Dịch vụ",
+    "description": "Dịch vụ phát triển ứng dụng, khả năng truy cập, SEO, bảo mật, hiệu suất và bảo trì từ Patrick Goodwin.",
+    "statement": "Tôi xây dựng ứng dụng web và giúp các nhóm sửa những ứng dụng họ đang vận hành. Điều đó bao gồm khả năng truy cập, SEO, bảo mật, hiệu suất và những công việc ít hào nhoáng giúp sản phẩm luôn đáng tin cậy.",
+    "closing": "Bạn có dự án, một đợt đánh giá hay một lỗi khó xử lý? Hãy cho tôi biết bạn đang làm gì.",
+    "groups": [
+      {
+        "title": "Xây dựng",
+        "entries": [
+          {
+            "title": "Phát triển ứng dụng full-stack",
+            "text": "Ứng dụng web mới, công cụ nội bộ và sản phẩm SaaS từ mô hình dữ liệu đầu tiên đến giao diện đã triển khai. React, Angular, TypeScript, .NET, Node.js, Go và Python, được chọn để phù hợp với công việc."
+          },
+          {
+            "title": "Kỹ thuật frontend",
+            "text": "Quy trình phức tạp, bảng điều khiển, biểu mẫu và màn hình báo cáo bằng React hoặc Angular. Tôi thiết kế các trạng thái trống, đang tải và lỗi cùng với luồng thành công."
+          },
+          {
+            "title": "Dịch vụ backend và API",
+            "text": "API REST và API truyền phát, tác vụ nền, tích hợp và xác thực. Tôi định nghĩa hợp đồng, viết kiểm thử và giữ ranh giới rõ ràng."
+          },
+          {
+            "title": "Cơ sở dữ liệu và mô hình hóa dữ liệu",
+            "text": "Lược đồ, truy vấn, migration và dữ liệu báo cáo trên SQL Server, PostgreSQL, MySQL và SQLite. Tôi xử lý các ràng buộc và chỉ mục trước khi dữ liệu trở thành vấn đề."
+          },
+          {
+            "title": "Triển khai và tự động hóa",
+            "text": "Quy trình build và phát hành, dịch vụ container hóa, kiểm tra CI và hosting trên Azure, AWS, Docker và GitHub Pages. Nếu việc đó chạy hàng tuần, tôi sẽ tự động hóa."
+          },
+          {
+            "title": "AI và tự động hóa quy trình",
+            "text": "Trợ lý nội bộ, quy trình tài liệu và tác vụ theo lô kết nối mô hình ngôn ngữ với dữ liệu của bạn. Prompt, chi phí, giới hạn tốc độ và đường dự phòng luôn hiển thị và được giới hạn."
+          }
+        ]
+      },
+      {
+        "title": "Cải thiện",
+        "entries": [
+          {
+            "title": "Khả năng truy cập và tuân thủ WCAG",
+            "text": "Kiểm toán và sửa mã theo WCAG 2.2 AA. Đường dẫn bàn phím, thứ tự tiêu điểm, tên cho trình đọc màn hình, độ tương phản, kích thước mục tiêu, giảm chuyển động và cấu trúc trang phía sau. Bạn nhận được phát hiện bằng ngôn ngữ đơn giản cùng các thay đổi để khắc phục từng vấn đề."
+          },
+          {
+            "title": "SEO kỹ thuật",
+            "text": "Khả năng crawl, metadata, URL canonical, dữ liệu có cấu trúc, sitemap, liên kết nội bộ và tiêu đề trang. Tôi cũng kiểm tra hosting và quy tắc rewrite quyết định những gì công cụ tìm kiếm có thể truy cập."
+          },
+          {
+            "title": "Đánh giá và tăng cường bảo mật",
+            "text": "Đánh giá xác thực, phân quyền, xử lý đầu vào, rủi ro phụ thuộc, lưu trữ bí mật và mặc định không an toàn. Tôi xếp hạng các phát hiện theo mức độ có thể bị khai thác trước tiên và kèm theo hướng khắc phục cho từng vấn đề."
+          },
+          {
+            "title": "Hiệu suất và Core Web Vitals",
+            "text": "Kích thước bundle, công việc chặn render, tải hình ảnh và phông chữ, header bộ nhớ đệm và truy vấn chậm. Tôi đo trước và sau để bạn thấy thay đổi bằng thời gian thực tế."
+          },
+          {
+            "title": "Hiện đại hóa hệ thống cũ",
+            "text": "Di chuyển khỏi các framework và runtime cũ, nâng cấp framework, và thay thế các script dễ hỏng bằng công cụ mà đội ngũ của bạn có thể bảo trì."
+          },
+          {
+            "title": "Kiểm thử và tự động hóa QA",
+            "text": "Chiến lược kiểm thử, đánh giá mã, độ bao phủ unit và end-to-end với Vitest, Playwright, xUnit, và các công cụ mà stack của bạn đã sử dụng. Mục tiêu là một bộ kiểm thử phát hiện hồi quy trước khi phát hành."
+          },
+          {
+            "title": "Lập kế hoạch kỹ thuật và đánh giá mã",
+            "text": "Một góc nhìn thứ hai về kiến trúc, luồng dữ liệu, lựa chọn nhà cung cấp, ước tính hoặc backlog quá tải. Tôi đặt câu hỏi, trình bày các đánh đổi và viết kế hoạch mà đội ngũ của bạn có thể theo dõi."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Dịch vụ trợ năng",
+      "title": "Khắc phục lỗi trợ năng",
+      "description": "Đánh giá WCAG 2.2 AA và sửa lỗi trợ năng ở cấp mã cho website doanh nghiệp, do Patrick Goodwin thực hiện.",
+      "intro": "Tôi đánh giá website theo WCAG 2.2 AA và sửa các vấn đề trong mã. Nội dung bao gồm truy cập bằng bàn phím, tên cho trình đọc màn hình, thứ tự focus, độ tương phản, kích thước mục tiêu, biểu mẫu và cấu trúc trang phía sau chúng. Đây là công việc kỹ thuật trên site của bạn, không phải tư vấn pháp lý.",
+      "engagements_heading": "Gói hợp tác",
+      "engagements_note": "Mỗi gói hợp tác đều được báo giá bằng văn bản sau một đợt đánh giá ngắn. Khoảng giá điển hình:",
+      "engagements": [
+        {
+          "name": "Đánh giá trợ năng nhanh và sửa lỗi",
+          "price": "$450 đến $850",
+          "summary": "Đánh giá tự động và thủ công các template cốt lõi của bạn, đồng thời sửa các rào cản dễ thấy nhất.",
+          "includes": [
+            "Quét tự động kèm đánh giá bàn phím thủ công",
+            "Sửa lỗi độ tương phản, văn bản thay thế, nhãn biểu mẫu và bẫy bàn phím",
+            "Bản nháp ngắn về tuyên bố trợ năng cho các trang trong phạm vi"
+          ]
+        },
+        {
+          "name": "Khắc phục trợ năng toàn site",
+          "price": "$1,200 đến $2,500",
+          "summary": "Sửa lỗi cấp mẫu cho trang web từ 5 đến 20 trang trên WordPress, Shopify hoặc stack React hoặc HTML tùy chỉnh.",
+          "includes": [
+            "Sửa mã trên các trang trong phạm vi",
+            "Kiểm thử luồng bàn phím và trình đọc màn hình cho các tác vụ chính như thanh toán hoặc đặt chỗ",
+            "Nhật ký khắc phục có ngày tháng ghi lại các thay đổi đã thực hiện"
+          ]
+        },
+        {
+          "name": "Giám sát hàng tháng",
+          "price": "$99 đến $250 mỗi tháng",
+          "summary": "Quét hồi quy sau khi cập nhật plugin, theme hoặc nội dung, kèm sửa lỗi nhỏ và nhật ký liên tục.",
+          "includes": [
+            "Quét tự động định kỳ",
+            "Sửa lỗi nhỏ trong phạm vi đã thỏa thuận",
+            "Bản tóm tắt hàng tháng về các vấn đề mới và thay đổi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Những gì tôi làm",
+          "paragraphs": [
+            "Tôi làm việc dựa trên kết quả quét và đánh giá thủ công, sau đó sửa các vấn đề trong mẫu và thành phần phía sau chúng."
+          ],
+          "items": [
+            "Đường dẫn bàn phím, khả năng hiển thị tiêu điểm và thứ tự tiêu điểm",
+            "Tên, vai trò và trạng thái cho trình đọc màn hình",
+            "Độ tương phản màu ở cả giao diện sáng và tối",
+            "Nhãn biểu mẫu, thông báo lỗi và kích thước vùng mục tiêu",
+            "Tiêu đề trang, mốc điều hướng và thuộc tính ngôn ngữ",
+            "Kiểm tra chuyển động, thu phóng và bố cục đáp ứng"
+          ]
+        },
+        {
+          "heading": "Những gì tôi không làm",
+          "paragraphs": [
+            "Tôi không bán widget lớp phủ trợ năng hoặc script tuân thủ tự động. Lớp phủ nằm trên trang và không sửa markup bên dưới, nên công nghệ hỗ trợ vẫn gặp cùng những vấn đề đó."
+          ]
+        },
+        {
+          "heading": "Cách hoạt động",
+          "steps": [
+            "Đánh giá nhanh một vài trang để xác nhận phạm vi và các vấn đề chính.",
+            "Báo giá bằng văn bản gồm các trang và nội dung sửa chữa.",
+            "Các sửa chữa, nhật ký khắc phục có ngày tháng và bản tóm tắt bằng ngôn ngữ dễ hiểu.",
+            "Quét hàng tháng tùy chọn sau khi hoàn tất vòng đầu tiên."
+          ]
+        },
+        {
+          "heading": "Phạm vi và thông báo pháp lý",
+          "paragraphs": [
+            "Tôi cung cấp dịch vụ kiểm toán khả năng tiếp cận kỹ thuật và khắc phục mã. Tôi không phải luật sư và không cung cấp tư vấn pháp lý, đại diện pháp lý hoặc ý kiến về nghĩa vụ của bạn theo ADA, Section 508, European Accessibility Act hoặc bất kỳ luật nào khác.",
+            "Tôi không đảm bảo rằng một trang web sẽ đáp ứng mọi tiêu chí thành công WCAG 2.2, vượt qua một công cụ quét cụ thể hoặc tránh được khiếu nại về khả năng tiếp cận hoặc yêu cầu pháp lý. Công cụ tự động và kiểm thử thủ công phát hiện các vấn đề khác nhau, và không có đánh giá nào bao gồm nội dung hoặc mã bên thứ ba ngoài phạm vi đã thỏa thuận.",
+            "Các sửa chữa áp dụng cho các trang, mẫu và thành phần được liệt kê trong báo giá bằng văn bản. Plugin bên thứ ba, widget nhúng, nhà cung cấp thanh toán và nội dung được thêm sau có thể cần công việc riêng. Tôi sẽ chỉ ra bất kỳ điều gì tôi phát hiện ngoài phạm vi.",
+            "Các hợp đồng dịch vụ được điều chỉnh bởi một thỏa thuận dịch vụ bằng văn bản riêng. Việc sử dụng trang web này được điều chỉnh bởi Điều khoản Dịch vụ và Chính sách Quyền riêng tư."
+          ]
+        }
+      ],
+      "closing": "Nếu bạn muốn ý kiến thứ hai về một trang web, hãy cho tôi biết URL và điều bạn đang lo ngại.",
+      "eyebrow": "Khắc phục khả năng tiếp cận",
+      "disclaimer": "Công việc kỹ thuật trên trang web của bạn, không phải tư vấn pháp lý.",
+      "cta_url": "Gửi URL trang web của bạn",
+      "glance": "Tóm tắt nhanh",
+      "facts": [
+        {
+          "label": "Mục tiêu",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Khoảng giá điển hình",
+          "value": "$450 đến $2,500"
+        },
+        {
+          "label": "Nơi",
+          "value": "Từ xa"
+        }
+      ],
+      "on_this_page": "Trên trang này",
+      "side_note": "Mọi hợp tác đều được báo giá bằng văn bản sau một buổi đánh giá ngắn."
+    }
+  },
+  "motion": {
+    "pause": "Tạm dừng chuyển động nền",
+    "play": "Tiếp tục chuyển động nền"
   }
 }

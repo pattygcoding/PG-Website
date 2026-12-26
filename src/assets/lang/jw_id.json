@@ -37,7 +37,20 @@
     "scripting_library_description": "script otomatisasi // 6 basa",
     "reclaim_4160_description": "dolanan kuliah, dibalèkaké manèh / C++ lan WASM",
     "turing_machines": "Mesin Turing",
-    "scripting_library": "Pustaka script"
+    "scripting_library": "Pustaka script",
+    "main_navigation": "Navigasi utama",
+    "destination_preview": "Pratinjau tujuan",
+    "profession": "Insinyur Piranti Lunak Senior",
+    "experience": "Pengalaman",
+    "services": "Layanan",
+    "experience_description": "peran, garis waktu, sertifikasi",
+    "services_description": "apa sing bisa dakbangun lan dakbenerake kanggo sampeyan",
+    "index_label": "Menu",
+    "featured_group": "Unggulan",
+    "directory_by_group": "Miturut grup",
+    "lock_projects": "Kunci tampilan proyek",
+    "unlock_projects": "Buka kunci tampilan proyek",
+    "open_page": "Bukak kaca"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Produk & Sistem",
@@ -48,8 +61,8 @@
       "fourth": "Insinyur Perangkat Lunak Produksi"
     },
     "footer": "Situsi iki tersedia ing 100+ basa.",
-    "descriptionA": "Insinyur full-stack senior karo pengalaman 6+ taun ngembangake aplikasi web produksi lan sistem di balik loro. Kebanyakan karo saya yaiku React, Angular, .NET, Node.js, Java, C#, Go, lan SQL: batas layanan, model data, otentikasi lan kontrol akses, lan deploy ujian sing njaga loro tetep mlaku.",
-    "descriptionB": "Salah sawijining conto yaiku SaaS estimasi konstruksi sing ngowahi data spreadsheet dadi proposal siap klien. Bagian sing sulit yaiku nemtokake kolom sing ora konsisten, njaga aturan perhitungan bener, lan nggawe PDF sing bisa dikirim kontraktor karo klien. Saya ngembangake karo alur kerja sing diganti lan apa sing kedadeyan nalika angka salah.",
+    "descriptionA": "Insinyur full-stack senior kanthi pengalaman 6+ taun mbangun aplikasi web produksi lan sistem sing ana ing mburine. Aku uga nyedhiyakake layanan rekayasa kanggo klien: aplikasi anyar, alat internal, review kode, lan perbaikan ing aksesibilitas, SEO, keamanan, kinerja, lan deployment.",
+    "descriptionB": "Karya klien nyakup produk anyar, alat internal, lan sistem sing wis ana sing butuh penanganan fokus. Aku bisa nggarap build saka model data pisanan nganti deployment, utawa nangani siji bagean kayata API, review aksesibilitas, masalah kinerja, utawa hardening keamanan.",
     "portfolio_button": "Portofolio Kula",
     "contact_button": "Kontak Aku",
     "about_button": "Babagan Aku",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Situs web lengkap",
         "available_here": "Ngrun ing sini",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Situs web klien"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Eksperimen basa",
         "automation": "Piranti otomatisasi & data",
         "experience": "Pengalaman profesional & pendidikan",
-        "markets": "Pasar lan sistem dagang"
+        "markets": "Pasar lan sistem dagang",
+        "official_websites": "Situs web resmi sing wis dibangun"
       },
       "browser_native": "Pribumi browser / tanpa server",
       "no_results": "Ora ana proyek sing cocog",
@@ -177,7 +192,16 @@
           "lens": "Siji file en_us.json ngatur saben locale. Ngowahi string Inggris ora tegese nggawe 100 file manual."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Saiki",
+      "role": "Insinyur Piranti Lunak Senior ing Design Interactive",
+      "focus": "Aplikasi web full-stack lan piranti internal",
+      "based": "Orlando, FL",
+      "focus_label": "Fokus",
+      "based_label": "Adhedhasar ing"
+    },
+    "business_link": "Butuh situs web utawa perbaikan aksesibilitas? Patty G Technologies"
   },
   "about": {
     "title": "Babagan Aku",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Mesin pencocokan buku pesanan batas sing deterministik, bisa diulang. Mesin iki murni Ruby ora ana Rails; Rails 8 nyajikake liwat siji berkas SQLite. Setiap perintah ditambahi ke catatan write-ahead before engine ndelok, supaya state sing tak terpaksane saka buku bisa diakses siji operasi, lan replay dicek karo sidik jari sing dicatat nalika pasar aktif. Caturbelas invariants jalani setelih perintah in fuzz suite sing di-seed, ngatur price-time priority, GTC/IOC/FOK, perubahan sing njaga utawa ilang position antrian, lan pencegahan self-trade. Browser dapet tangga 10 Hz liwat Action Cable; perintah dikirim liwat HTTP.",
         "title": "Mesin mbandingakake PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Situs web resmi kanggo Shelly Pearl Studio, toko hadiah lan papan tandha buatan tangan ing Simpsonville, South Carolina. Dibangun nganggo Vue 3, TypeScript, lan Vite, situs iki nampilake katalog toko, nyambungake desain menyang Etsy, nglumpukake panjaluk pesenan khusus liwat formulir web, lan ngirim kaca sing wis diprerender kanthi metadata sing resik kanggo panelusuran lan enggo bareng."
       }
-    }
+    },
+    "sort_label": "Urutake proyek",
+    "view_group": "Tampilan proyek",
+    "grid_view": "Tampilan grid",
+    "list_view": "Tampilan dhaptar",
+    "project_count_one": "proyek",
+    "project_count_other": "proyek"
   },
   "tiger_programming_language": {
     "title": "Basa Pemrograman Tiger"
@@ -422,7 +456,46 @@
     "title": "Kontak Aku",
     "header": "Informasi Kontak",
     "email": "contact@pattygcoding.com",
-    "description": "Aku ngjawab email lan pesan LinkedIn. Yen sampeyan duwe nomer aku, aku bakal telpon balik; aku ora suka nempatake iku ing sini."
+    "description": "Aku ngjawab email lan pesan LinkedIn. Yen sampeyan duwe nomer aku, aku bakal telpon balik; aku ora suka nempatake iku ing sini.",
+    "social_aria": "Tautan kontak sosial",
+    "eyebrow": "Kontak",
+    "statement": "Duwe proyek, review, utawa bug sing angel diatasi? Kirim cathetan babagan sing lagi digarap, lan aku bakal mangsuli.",
+    "email_label": "Email",
+    "copy_email": "Salin email",
+    "copy_hint": "Mbukak klien email sampeyan kanthi alamat sing wis diisi.",
+    "based_in_label": "Adhedhasar ing",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Gaya kerja",
+    "working_style_value": "Remote utawa on-site",
+    "reply_channel_label": "Saluran balesan",
+    "reply_channel_value": "Email utawa LinkedIn",
+    "form": {
+      "title": "Kirim pitakon",
+      "text": "Kandhakna apa sing lagi dibangun, apa sing perlu didandani, utawa apa sing pengin ditinjau. Aku bakal mbalas liwat email.",
+      "name_label": "Jeneng",
+      "email_label": "Email",
+      "message_label": "Apa sing lagi digarap?",
+      "message_hint": "Sertakake proyek, masalah, lan tenggat wektu sing penting.",
+      "required": "Wajib",
+      "captcha_label": "Verifikasi",
+      "submit": "Kirim pitakon",
+      "submitting": "Ngirim pitakon...",
+      "success_title": "Pitakon wis dikirim",
+      "success_text": "Cathetan sampeyan wis ana ing kothak mlebu. Aku bakal mbalas liwat email.",
+      "send_another": "Kirim pitakon liyane",
+      "privacy_note": "Cathetan sampeyan dikirim liwat Web3Forms kanthi verifikasi hCaptcha menyang emailku lan mung digunakake kanggo mbalas pitakon sampeyan.",
+      "privacy_link": "Kebijakan Privasi",
+      "error_name": "Lebokake jeneng sampeyan.",
+      "error_email_required": "Lebokake alamat email sampeyan.",
+      "error_email_invalid": "Lebokake alamat email sing valid.",
+      "error_message": "Tambahake pesen cendhak.",
+      "error_captcha": "Rampungake pamriksan verifikasi.",
+      "error_generic": "Pitakon ora bisa dikirim. Coba maneh, utawa kirim email langsung menyang aku.",
+      "error_timeout": "Panjaluk wis entek wektu. Priksa sambungan sampeyan banjur coba maneh.",
+      "captcha_fallback": "Yen pamriksan verifikasi ora bisa dimuat, email"
+    },
+    "footer_aria": "Kaca situs",
+    "footer_tagline": "Insinyur Full-Stack Senior · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML ora sah",
     "empty_input": "Lebokno JSON, YAML, XML, HTML, TOML, CSV utawa TSV kanggo dipriksa.",
     "too_large": "Input gedhe banget (maks 1MB diidini).",
-    "fixed_yaml_spacing": "YAML nduweni spasi/indentasi sing ora bener nanging wis didandani lan diformat kanthi otomatis.",
+    "fixed_yaml_spacing": "YAML duwe spasi/indentasi sing ora valid nanging wis didandani otomatis lan diformat.",
     "loading": "Mbukak Auto-Linter...",
     "waiting_for_input": "Nunggu masukan...",
     "load_failed": "Ora bisa mbukak Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Output:",
     "stop": "Mungkasi",
     "program_input": "Input program",
-    "legacy_repo": "Delok implementasi Go lawas"
+    "legacy_repo": "Delok implementasi Go lawas",
+    "example_files": "File conto",
+    "chart_aria": "Tiger lawan CPython: saben bagean protokol sing ditegesake wis padha utawa luwih maju tinimbang CPython",
+    "eyebrow": "PG / Basa / Tiger",
+    "tagline": "Basa khusus kanthi interpreter Rust, dikompilasi menyang WebAssembly supaya program bisa mlaku langsung ing browser.",
+    "proof_interpreter": "Interpreter Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Korpus 44 program",
+    "source_link": "Deleng sumber ing GitHub",
+    "samples_included": "conto kalebu",
+    "preview_note": "Coba {{sample}} lan {{count}} liyane ing playground",
+    "playground_label": "Playground",
+    "playground_title": "Jalankake ing browser",
+    "benchmark_label": "Benchmark",
+    "benchmark_title": "Padha utawa luwih cepet tinimbang CPython.",
+    "benchmark_copy": "Wolung bagean sing ditegesake saka siji beban kerja in-process sing tetep. Wektu eksekusi CPython tinimbang wektu eksekusi Tiger piyambak, kanthi kompilasi saben program dibusak saka loro-lorone."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Nyalin",
-    "copied": "Disalin!"
+    "copied": "Disalin!",
+    "label": "Salin menyang papan klip",
+    "copied_status": "Wis disalin menyang papan klip.",
+    "error_status": "Ora bisa nyalin. Pilih teks kasebut banjur salin kanthi manual."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Tindakake aku"
+    "text_strip": "Tindakake aku",
+    "aria_label": "Pranala media sosial"
   },
   "languages": {
     "title": "Penerjemah Portofolio",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Zoom In",
         "zoom_out": "Zoom Out",
-        "reset": "Reset Tampilan"
+        "reset": "Reset Tampilan",
+        "rotate_left": "Puter globe ngiwa",
+        "rotate_right": "Puter globe nengen"
       },
       "country_names": {
         "show": "Tuduhna jeneng negara",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Ora ana dhukungan basa"
-    }
+    },
+    "search_placeholder": "Golek basa...",
+    "options_label": "Basa",
+    "choose": "Pilih basa",
+    "search_label": "Golek basa",
+    "available_count": "{count} kasedhiya"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Deleng kode sumber ing GitHub"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "updated_label": "Pungkasan dianyari",
+    "version_label": "Versi",
+    "nav_label": "Legal",
+    "questions": "Pitakon? Email",
+    "privacy": {
+      "link": "Kawicaksanan Privasi",
+      "title": "Kawicaksanan Privasi",
+      "description": "Cara pattygcoding.com nangani informasi nalika panjenengan njelajahi situs utawa ngirim pitakon.",
+      "updated": "24 Desember 2026",
+      "intro": "Kabijakan iki ditrapake kanggo pattygcoding.com lan kaca-kaca sing kula kelola ing ngisor iki. Iki nerangake apa sing kula kumpulake, kenapa kula kumpulake, lan pilihan sing panjenengan duwe. Iki ora nyakup situs pihak katelu sing kula tautake.",
+      "sections": [
+        {
+          "heading": "Informasi sing kula kumpulake",
+          "paragraphs": [
+            "Nalika panjenengan ngirim formulir kontak, kula nampa jeneng, alamat email, lan pesen sing panjenengan paringake, uga rincian apa wae sing panjenengan lebokake. Formulir kasebut dikirim liwat Web3Forms lan dipriksa nganggo hCaptcha.",
+            "Penyedia hosting lan layanan formulir ngolah data teknis kayata alamat IP, jinis browser, lan stempel wektu kanggo nyedhiyakake situs, nyegah penyalahgunaan, lan nglindhungi formulir. Kula ora nglakokake pelacak iklan utawa ngedol informasi pribadi.",
+            "Situs nyimpen preferensi tema lan basa panjenengan ing browser panjenengan. Setelan kasebut tetep ana ing piranti panjenengan."
+          ]
+        },
+        {
+          "heading": "Cara kula nggunakake informasi",
+          "items": [
+            "Mbalas pitakon panjenengan lan ngrembug proyek sing bisa ditindakake.",
+            "Nyiapake penawaran, perjanjian, lan tagihan nalika kita kerja bareng.",
+            "Nyimpen cathetan sing dibutuhake kanggo akuntansi, pajak, lan kewajiban hukum.",
+            "Nglindhungi situs lan formulir saka spam, penyalahgunaan, lan insiden keamanan."
+          ]
+        },
+        {
+          "heading": "Penyedia layanan",
+          "paragraphs": [
+            "Web3Forms ngolah kiriman formulir kontak lan nerusake menyang email kula. Kabijakan privasi kasebut ana ing https://web3forms.com/privacy.",
+            "hCaptcha nyedhiyakake pemeriksaan verifikasi ing formulir kontak. Kabijakan privasi kasebut ana ing https://www.hcaptcha.com/privacy.",
+            "GitHub Pages dadi host situs lan bisa uga nyimpen log server standar. Pernyataan privasi GitHub ana ing https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Penyedia kasebut bisa ngolah data ing Amerika Serikat utawa negara liya ing ngendi dheweke beroperasi."
+          ]
+        },
+        {
+          "heading": "Panyimpenan",
+          "paragraphs": [
+            "Kula nyimpen pesen pitakon lan cathetan proyek sajrone dibutuhake kanggo mbalas, ngrampungake karya, lan netepi syarat hukum utawa akuntansi. Web3Forms lan hCaptcha nyimpen data miturut kabijakan dhewe-dhewe."
+          ]
+        },
+        {
+          "heading": "Pilihan lan hak panjenengan",
+          "paragraphs": [
+            "Panjenengan bisa njaluk kula kanggo ngakses, mbenerake, utawa mbusak informasi pribadi sing Panjenengan kirim liwat formulir kontak. Gumantung ing ngendi Panjenengan manggon, Panjenengan bisa uga duwe hak tambahan miturut hukum privasi sing berlaku. Kirim email marang kula lan kula bakal nanggapi kaya sing diwajibake dening hukum. Yen Panjenengan ana ing Wilayah Ekonomi Eropa utawa Inggris Raya, Panjenengan uga duwe hak kanggo ngeluh menyang otoritas perlindungan data lokal."
+          ]
+        },
+        {
+          "heading": "Keamanan",
+          "paragraphs": [
+            "Kula nggunakake langkah teknis lan organisasi sing wajar kanggo nglindhungi informasi, nanging ora ana cara transmisi utawa panyimpenan sing aman banget. Aja ngirim tembung sandhi, nomor identifikasi pemerintah, utawa nomor akun finansial liwat formulir kontak."
+          ]
+        },
+        {
+          "heading": "Bocah",
+          "paragraphs": [
+            "Situs iki ditujokake kanggo wong diwasa lan ora ditujokake kanggo bocah-bocah ing sangisore 13 taun. Kula ora kanthi sengaja ngumpulake informasi pribadi saka bocah-bocah."
+          ]
+        },
+        {
+          "heading": "Owah-owahan kabijakan iki",
+          "paragraphs": [
+            "Kula bisa nganyari kabijakan iki nalika situs, layanan formulir, utawa syarat hukum owah. Tanggal lan versi sing dianyari ing ndhuwur nuduhake kapan owah-owahan kasebut."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Syarat Layanan",
+      "title": "Syarat Layanan",
+      "description": "Aturan kanggo nggunakake pattygcoding.com lan dhasar kanggo karya proyek.",
+      "updated": "24 Desember 2026",
+      "intro": "Syarat-syarat iki ditrapake kanggo pattygcoding.com. Kanthi nggunakake situs iki, Panjenengan setuju karo syarat-syarat iki. Yen Panjenengan ora setuju, aja nggunakake situs iki.",
+      "sections": [
+        {
+          "heading": "Isi situs",
+          "paragraphs": [
+            "Situs iki nampilake karya, layanan, lan tulisan teknis kula kanggo informasi umum. Deskripsi proyek, studi kasus, lan conto dudu tawaran, penawaran harga, utawa janji asil tartamtu sing ngiket. Jeneng, logo, lan situs sing disambung saka pihak katelu dadi duweke sing duwe."
+          ]
+        },
+        {
+          "heading": "Panggawean proyek",
+          "paragraphs": [
+            "Karya klien diatur dening proposal utawa perjanjian tertulis sing nyatakake ruang lingkup, asil sing kudu diwenehake, jadwal, biaya, syarat pembayaran, revisi, lan kepemilikan. Yen proposal bertentangan karo syarat-syarat iki, proposal sing berlaku kanggo proyek kasebut. Karya ora diwiwiti nganti ruang lingkup lan deposit utawa pembayaran pisanan dikonfirmasi."
+          ]
+        },
+        {
+          "heading": "Tanggung jawab klien",
+          "paragraphs": [
+            "Panjenengan setuju nyedhiyakake informasi sing akurat, umpan balik sing tepat wektu, akses menyang akun utawa konten sing dibutuhake kanggo karya, lan titik kontak sing bisa nyetujoni keputusan. Keterlambatan umpan balik utawa akses bisa ngganti jadwal."
+          ]
+        },
+        {
+          "heading": "Biaya lan owah-owahan",
+          "paragraphs": [
+            "Biaya, tahapan pembayaran, lan biaya berulang apa wae diandharake ing proposal. Pakaryan ing njaba ruang lingkup sing disepakati mbutuhake change order tertulis utawa penawaran anyar sadurunge diwiwiti. Biaya pihak katelu kayata hosting, domain, lisensi, utawa layanan berbayar ditagihake kanthi kapisah kajaba proposal nyatakake liya."
+          ]
+        },
+        {
+          "heading": "Kekayaan intelektual",
+          "paragraphs": [
+            "Sawise pembayaran lengkap, panjenengan entuk hak kanggo asil pungkasan sing diterangake ing proposal. Kula tetep nduweni kepemilikan piranti, pustaka kode, lan metode sing wis ana sadurunge, lan kula bisa nggunakake maneh kawruh umum lan teknik sing ora rahasia. Kajaba kita sarujuk liya kanthi tertulis, kula bisa nuduhake karya sing wis rampung ing portofolio kula lan ngubungake menyang situs publik. Komponen open-source lan pihak katelu tetep ing lisensi dhewe-dhewe."
+          ]
+        },
+        {
+          "heading": "Kerahasiaan",
+          "paragraphs": [
+            "Kula nganggep informasi bisnis non-publik sing panjenengan barengake minangka rahasia lan mung digunakake kanggo proyek kasebut. Iki ora kalebu informasi sing wis publik, dikembangake kanthi mandiri, utawa wajib diungkapake miturut hukum."
+          ]
+        },
+        {
+          "heading": "Kasedhiyan situs lan panggunaan sing ditrima",
+          "paragraphs": [
+            "Kula ngupaya supaya situs tetep kasedhiya lan akurat, nanging kula ora njamin akses tanpa gangguan utawa saben kaca bebas saka kesalahan. Aja nyoba ngrusak, mbebani, nge-scrape kanthi skala gedhe, utawa nyalahi panggunaan situs utawa formulir kasebut."
+          ]
+        },
+        {
+          "heading": "Penafian",
+          "paragraphs": [
+            "Situs iki diwenehake apa anane lan kasedhiya, tanpa jaminan apa wae nganti wates paling gedhe sing diidinake dening hukum. Sawetara proyek minangka eksperimen utawa prototipe; dudu layanan produksi."
+          ]
+        },
+        {
+          "heading": "Watesan tanggung jawab",
+          "paragraphs": [
+            "Nganti wates paling gedhe sing diidinake dening hukum, kula ora tanggung jawab kanggo kerusakan ora langsung, insidental, khusus, konsekuensial, utawa punitif, utawa kanggo kelangan bathi, data, utawa kesempatan bisnis sing muncul saka panggunaan situs. Kanggo pakaryan proyek berbayar, watesan ing proposal sing ditandatangani bakal ditrapake. Ora ana ing syarat-syarat iki sing mbatesi tanggung jawab sing ora bisa diwatesi miturut hukum sing berlaku."
+          ]
+        },
+        {
+          "heading": "Hukum sing ngatur",
+          "paragraphs": [
+            "Syarat-syarat iki diatur dening hukum Negara Bagian Florida, Amerika Serikat, tanpa nggatekake aturan konflik hukum. Sembarang sengketa bakal ditangani ing pengadilan negara bagian utawa federal sing ana ing Orange County, Florida, kajaba hukum sing berlaku mbutuhake liya."
+          ]
+        },
+        {
+          "heading": "Owah-owahan ing syarat-syarat iki",
+          "paragraphs": [
+            "Kula bisa nganyari syarat-syarat iki nalika layanan utawa situs kula owah. Tanggal lan versi sing dianyari ing ndhuwur nuduhake kapan owah-owahan kasebut kedadeyan. Yen sampeyan terus nggunakake situs sawise nganyari, tegese sampeyan nampa syarat sing wis diowahi."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Aksesibilitas",
+      "title": "Pernyataan Aksesibilitas",
+      "description": "Cara pattygcoding.com ngupayakake WCAG 2.2 AA lan cara nglaporake alangan aksesibilitas.",
+      "updated": "24 Desember 2026",
+      "intro": "Kula pengin situs iki bisa digunakake dening sabisane wong, kalebu pangguna keyboard, pembaca layar, pembesaran, lan sing ngurangi gerakan. Target kula yaiku WCAG 2.2 Level AA. Pernyataan iki njlentrehake apa sing wis ana, watesan sing dingerteni, lan cara nglaporake masalah.",
+      "sections": [
+        {
+          "heading": "Status kesesuaian",
+          "paragraphs": [
+            "Kula lagi nliti situs iki miturut WCAG 2.2 Level AA lan ndandani masalah nalika ditemokake. Audit independen lengkap durung rampung, mula kula durung ngklaim kesesuaian lengkap."
+          ]
+        },
+        {
+          "heading": "Apa sing wis ana",
+          "items": [
+            "Judhul semantik, landmark, lan kontrol sing dilabeli ing saben kaca.",
+            "Tautan skip, fokus keyboard sing katon, menu, peta, lan Engineering Atlas sing bisa dioperasikake nganggo keyboard.",
+            "Toggle tema, kontrol kanggo ngaso gerakan, lan dhukungan reduced-motion kanggo latar animasi lan adegan 3D.",
+            "Alternatif teks lan tampilan dhaptar kanggo atlas interaktif lan peta basa.",
+            "Label formulir, kesalahan inline, penanganan fokus keyboard, lan alternatif email langsung kanggo pemeriksaan verifikasi.",
+            "Tata letak responsif sing bisa digunakake karo zoom browser lan ukuran layar seluler."
+          ]
+        },
+        {
+          "heading": "Watesan sing dingerteni",
+          "paragraphs": [
+            "Engineering Atlas lan Language Globe minangka fitur visual interaktif. Loro-lorone nyedhiyakake tampilan dhaptar utawa alternatif teks lan kontrol keyboard, nanging sawetara interaksi 3D lan peta isih bisa angel kanggo sawetara pangguna.",
+            "Sawetara demo proyek lan eksperimen sing luwih lawas bisa uga ora nyukupi saben kriteria. Kula ndandani masalah sing dilaporake sabisane.",
+            "Formulir pitakon nggunakake hCaptcha, layanan verifikasi pihak katelu. Yen pemeriksaan ora bisa dimuat utawa sampeyan ora bisa ngrampungake, kirim email menyang contact@pattygcoding.com kanggo ngubungi kula kanthi cara liya.",
+            "Kabijakan iki lan kaca hukum liyane kasedhiya ing basa Inggris. Yen sampeyan butuh pernyataan iki ing basa utawa format liya, kirim email menyang kula."
+          ]
+        },
+        {
+          "heading": "Pengujian",
+          "paragraphs": [
+            "Kula mriksa situs nganggo pemindaian axe otomatis ing kaca lan tema, uga pemeriksaan manual keyboard, reduced-motion, zoom, seluler, lan pembaca layar. Asil kasebut dadi pandhuan kanggo ndandani, nanging pemeriksaan otomatis ora bisa nemokake kabeh alangan."
+          ]
+        },
+        {
+          "heading": "Umpan balik",
+          "paragraphs": [
+            "Kirim email menyang contact@pattygcoding.com kanthi nyebutake kaca, apa sing arep sampeyan lakoni, lan teknologi bantu utawa browser sing sampeyan gunakake. Kula ngupaya mbalas sajrone limang dina kerja lan bakal menehi alternatif sing bisa diakses kanggo tugas apa wae sing diblokir dening situs."
+          ]
+        },
+        {
+          "heading": "Owah-owahan ing pernyataan iki",
+          "paragraphs": [
+            "Kula nganyari pernyataan iki nalika kula ngganti situs utawa ngrampungake review anyar. Tanggal lan versi sing dianyari ing ndhuwur nuduhake kapan owah-owahan kasebut ditindakake."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Langsung menyang konten utama",
+    "loading_page": "Ngamot kaca...",
+    "redirecting": "Ngalihake menyang"
+  },
+  "error": {
+    "title": "Ana sing salah",
+    "message": "Kaca ora bisa diamot. Coba maneh, utawa gunakake menu navigasi kanggo mbukak kaca liya."
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "description": "Pengalaman profesional lan sertifikasi kanggo Patrick Goodwin, insinyur full-stack senior.",
+    "statement": "Enem taun rekayasa full-stack ing produk SaaS, platform asuransi, alat pendidikan, lan komunitas online. Garis wektu lan kredensial ing ngisor iki nyakup peran lan sertifikasi sing ndhukung karya kasebut."
+  },
+  "services": {
+    "title": "Layanan",
+    "description": "Layanan pangembangan aplikasi, aksesibilitas, SEO, keamanan, performa, lan pangopènan saka Patrick Goodwin.",
+    "statement": "Kula nggawe aplikasi web lan mbantu tim ndandani aplikasi sing wis padha jalanake. Iku kalebu aksesibilitas, SEO, keamanan, performa, lan karya sing ora glamor sing njaga produk tetep bisa diandelake.",
+    "closing": "Duwe proyek, audit, utawa bug sing bandel? Critakna marang kula apa sing lagi sampeyan garap.",
+    "groups": [
+      {
+        "title": "Bangun",
+        "entries": [
+          {
+            "title": "Pangembangan aplikasi full-stack",
+            "text": "Aplikasi web anyar, piranti internal, lan produk SaaS saka model data pisanan nganti antarmuka sing wis di-deploy. React, Angular, TypeScript, .NET, Node.js, Go, lan Python, dipilih supaya cocog karo pakaryan."
+          },
+          {
+            "title": "Rekayasa frontend",
+            "text": "Alur kerja kompleks, dashboard, formulir, lan layar laporan ing React utawa Angular. Aku ngrancang status kosong, loading, lan error bebarengan karo jalur normal."
+          },
+          {
+            "title": "Layanan backend lan API",
+            "text": "API REST lan streaming, tugas latar mburi, integrasi, lan autentikasi. Aku nemtokake kontrak, nulis tes, lan njaga watese tetep jelas."
+          },
+          {
+            "title": "Basis data lan pemodelan data",
+            "text": "Skema, query, migrasi, lan data laporan ing SQL Server, PostgreSQL, MySQL, lan SQLite. Aku nggarap constraint lan indeks sadurunge data dadi masalah."
+          },
+          {
+            "title": "Deployment lan otomatisasi",
+            "text": "Pipeline build lan release, layanan container, pemeriksaan CI, lan hosting ing Azure, AWS, Docker, lan GitHub Pages. Yen mlaku saben minggu, aku otomatisake."
+          },
+          {
+            "title": "AI lan otomatisasi alur kerja",
+            "text": "Asisten internal, alur kerja dokumen, lan tugas batch sing nyambungake model basa menyang data sampeyan dhewe. Prompt, biaya, rate limit, lan jalur fallback tetep katon lan diwatesi."
+          }
+        ]
+      },
+      {
+        "title": "Ningkatake",
+        "entries": [
+          {
+            "title": "Aksesibilitas lan kepatuhan WCAG",
+            "text": "Audit lan perbaikan kode miturut WCAG 2.2 AA. Jalur keyboard, urutan fokus, jeneng screen reader, kontras, ukuran target, reduced motion, lan struktur halaman sing ana ing mburine. Sampeyan entuk temuan nganggo basa sing gampang karo owah-owahan sing ngrampungake saben temuan."
+          },
+          {
+            "title": "SEO teknis",
+            "text": "Crawlability, metadata, URL kanonik, data terstruktur, sitemap, tautan internal, lan judul halaman. Aku uga mriksa hosting lan aturan rewrite sing nemtokake apa sing bisa digayuh mesin pencari."
+          },
+          {
+            "title": "Tinjauan lan penguatan keamanan",
+            "text": "Tinjauan babagan autentikasi, otorisasi, penanganan input, risiko dependensi, panyimpenan rahasia, lan default sing ora aman. Aku ngurutake temuan miturut apa sing bisa dieksploitasi luwih dhisik lan nyakup jalur perbaikan kanggo saben temuan."
+          },
+          {
+            "title": "Kinerja lan Core Web Vitals",
+            "text": "Ukuran bundle, pakaryan sing ngalangi render, loading gambar lan font, header cache, lan query sing alon. Aku ngukur sadurunge lan sawise supaya sampeyan bisa ndeleng owah-owahan ing wektu nyata."
+          },
+          {
+            "title": "Modernisasi sistem lawas",
+            "text": "Migrasi saka framework lan runtime sing luwih lawas, upgrade framework, lan ngganti skrip sing rapuh nganggo alat sing bisa dirawat tim sampeyan."
+          },
+          {
+            "title": "Otomatisasi pengujian lan QA",
+            "text": "Strategi pengujian, review kode, cakupan unit lan end-to-end nganggo Vitest, Playwright, xUnit, lan alat sing wis digunakake stack sampeyan. Tujuane yaiku suite tes sing bisa nyekel regresi sadurunge rilis."
+          },
+          {
+            "title": "Perencanaan teknis lan review kode",
+            "text": "Pandangan kapindho babagan arsitektur, aliran data, pilihan vendor, estimasi, utawa backlog sing akeh. Kula nyuwun pirsa, njlentrehake tradeoff, lan nulis rencana sing bisa ditindakake tim sampeyan."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Layanan aksesibilitas",
+      "title": "Perbaikan aksesibilitas",
+      "description": "Audit WCAG 2.2 AA lan perbaikan aksesibilitas ing tingkat kode kanggo situs web bisnis, saka Patrick Goodwin.",
+      "intro": "Kula mriksa situs web miturut WCAG 2.2 AA lan ndandani masalah ing kode. Iki kalebu akses keyboard, jeneng screen reader, urutan fokus, kontras, ukuran target, formulir, lan struktur halaman sing ana ing mburine. Iki minangka karya teknis ing situs sampeyan, dudu saran hukum.",
+      "engagements_heading": "Penugasan",
+      "engagements_note": "Saben penugasan diwenehi penawaran tertulis sawise review singkat. Kisaran umum:",
+      "engagements": [
+        {
+          "name": "Audit aksesibilitas cepet lan perbaikan",
+          "price": "$450 nganti $850",
+          "summary": "Review otomatis lan manual kanggo template inti sampeyan, kanthi blocker sing paling katon wis didandani.",
+          "includes": [
+            "Pemindaian otomatis plus review keyboard manual",
+            "Perbaikan kanggo kontras, alt text, label formulir, lan keyboard trap",
+            "Draf pernyataan aksesibilitas singkat kanggo halaman sing kalebu ing ruang lingkup"
+          ]
+        },
+        {
+          "name": "Perbaikan situs lengkap",
+          "price": "$1,200 nganti $2,500",
+          "summary": "Perbaikan tingkat template kanggo situs 5 nganti 20 kaca ing WordPress, Shopify, utawa stack React utawa HTML khusus.",
+          "includes": [
+            "Perbaikan kode ing kaca-kaca sing kalebu cakupan",
+            "Tes alur keyboard lan pembaca layar kanggo tugas utama kayata checkout utawa booking",
+            "Log remediasi bertanggal babagan owah-owahan sing ditindakake"
+          ]
+        },
+        {
+          "name": "Pemantauan saben wulan",
+          "price": "$99 nganti $250 saben wulan",
+          "summary": "Pemindaian regresi sawise update plugin, tema, utawa konten, kanthi perbaikan cilik lan log sing terus dianyari.",
+          "includes": [
+            "Pemindaian otomatis berkala",
+            "Perbaikan cilik ing cakupan sing disepakati",
+            "Ringkasan saben wulan babagan masalah anyar lan owah-owahan"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Apa sing daklakoni",
+          "paragraphs": [
+            "Aku kerja saka pemindaian lan tinjauan manual, banjur ndandani masalah ing template lan komponen sing ana ing mburine."
+          ],
+          "items": [
+            "Jalur keyboard, visibilitas fokus, lan urutan fokus",
+            "Jeneng, peran, lan status kanggo pembaca layar",
+            "Kontras warna ing tema terang lan peteng",
+            "Label formulir, pesen kesalahan, lan ukuran target",
+            "Judhul kaca, landmark, lan atribut basa",
+            "Pemeriksaan gerakan, zoom, lan tata letak responsif"
+          ]
+        },
+        {
+          "heading": "Apa sing ora daklakoni",
+          "paragraphs": [
+            "Aku ora ngedol widget overlay aksesibilitas utawa skrip kepatuhan otomatis. Overlay ana ing ndhuwur kaca lan ora ndandani markup dhasar, mula teknologi asistif isih nemoni masalah sing padha."
+          ]
+        },
+        {
+          "heading": "Cara kerjanipun",
+          "steps": [
+            "Tinjauan cekak sawetawis kaca kangge konfirmasi cakupan lan masalah utama.",
+            "Penawaran tinulis ingkang kalebet kaca lan perbaikan.",
+            "Perbaikan, log remediasi kanthi tanggal, lan ringkesan ngagem basa ingkang gampil dipunmangertosi.",
+            "Pemindaian saben wulan opsional sasampunipun babak kapisan rampung."
+          ]
+        },
+        {
+          "heading": "Cakupan lan pemberitahuan hukum",
+          "paragraphs": [
+            "Kula nyedhiyakake audit aksesibilitas teknis lan remediasi kode. Kula sanès pengacara lan mboten maringi saran hukum, perwakilan hukum, utawa pendapat babagan kewajiban panjenengan miturut ADA, Section 508, European Accessibility Act, utawa hukum sanèsipun.",
+            "Kula mboten njamin manawa situs badhe nyukupi saben kriteria sukses WCAG 2.2, lulus alat pemindaian tartamtu, utawa ngindhari keluhan aksesibilitas utawa tuntutan hukum. Alat otomatis lan uji manual saben-saben nemokaken masalah ingkang beda, lan mboten wonten tinjauan ingkang nyakup konten utawa kode pihak katelu ing njaba cakupan ingkang disepakati.",
+            "Perbaikan ditrapake kangge kaca, template, lan komponen ingkang kadhaptar ing penawaran tinulis. Plugin pihak katelu, widget ingkang disematake, panyedhiya pembayaran, lan konten ingkang ditambahake mangke saged uga mbutuhake karya kapisah. Kula badhe nuduhaken punapa kemawon ingkang ditemokake ing njaba cakupan.",
+            "Penugasan diatur dening perjanjian layanan tinulis ingkang kapisah. Panggunaan situs web punika dicakup dening Ketentuan Layanan lan Kebijakan Privasi."
+          ]
+        }
+      ],
+      "closing": "Menawi panjenengan kepengin panemu kapindho babagan situs, criyosaken kula URL lan punapa ingkang dikuwatirake.",
+      "eyebrow": "Remediasi aksesibilitas",
+      "disclaimer": "Karya teknis ing situs panjenengan, sanès saran hukum.",
+      "cta_url": "Kirim URL situs panjenengan",
+      "glance": "Sekilas",
+      "facts": [
+        {
+          "label": "Sasaran",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Rentang umum",
+          "value": "$450 nganti $2,500"
+        },
+        {
+          "label": "Ing pundi",
+          "value": "Saka adoh"
+        }
+      ],
+      "on_this_page": "Ing kaca iki",
+      "side_note": "Saben kerja sama diwenehi penawaran tertulis sawise tinjauan singkat."
+    }
+  },
+  "motion": {
+    "pause": "Ngasoake obahan latar",
+    "play": "Nerusake obahan latar"
   }
 }

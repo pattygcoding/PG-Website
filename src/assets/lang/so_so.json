@@ -37,7 +37,20 @@
     "scripting_library_description": "script-yada otomaatigga ah // 6 luqadood",
     "reclaim_4160_description": "ciyarta kulliyadda, dib loo soo celiyay / C++ iyo WASM",
     "turing_machines": "Mashiinnada Turing",
-    "scripting_library": "Maktabadda script-yada"
+    "scripting_library": "Maktabadda script-yada",
+    "main_navigation": "Navigation-ka ugu muhiimsan",
+    "destination_preview": "Horudhac goobta",
+    "profession": "Injineerka Sare ee Software-ka",
+    "experience": "Khibrad",
+    "services": "Adeegyada",
+    "experience_description": "doorarka, jadwalka, shahaadooyinka",
+    "services_description": "waxa aan kuu dhisi karo oo aan kuu hagaajin karo",
+    "index_label": "Menu",
+    "featured_group": "La soo bandhigay",
+    "directory_by_group": "Koox ahaan",
+    "lock_projects": "Xir muuqaalka mashruuca",
+    "unlock_projects": "Fur muuqaalka mashruuca",
+    "open_page": "Fur bogga"
   },
   "home": {
     "title": "Injineer buuxa oo buuxa | Badeecada & Nidaamyada",
@@ -48,8 +61,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Waqtiga kan waa inay ku qoran tahay 100+ luqado.",
-    "descriptionA": "Senior full-stack engineer waxay ku leedahay 6+ sanoo dhowr ah inay sameeyaan web applications production-ka ah iyo nidaamka ka hor imanaya. Kasta hadda waxay ku jiraan React, Angular, .NET, Node.js, Java, C#, Go, iyo SQL: service boundaries, data models, authentication and access control, iyo deploys iyo tests oo ka wada horeynaya.",
-    "descriptionB": "Misalkan waa construction estimating SaaS oo spreadsheet data u sameeyaa client-ready proposals. Nadiifaha waa mapping inconsistent columns, keeping the calculation rules correct, iyo producing a PDF a contractor can send to a client. Waan sameynayaa inay workflow ka hor imanaya iyo what happens when the numbers are wrong.",
+    "descriptionA": "Injineer full-stack sare oo leh 6+ sano oo khibrad ah oo dhisaya web apps wax soo saar ah iyo nidaamyada ka dambeeya. Waxaan sidoo kale siiyaa adeegyo injineernimo macaamiisha: codsiyo cusub, qalab gudaha, dib u eegis kood, iyo horumarinta helitaanka, SEO, amniga, waxqabadka, iyo gudbinta.",
+    "descriptionB": "Shaqada macaamiisha waxay daboolaysaa alaab cusub, qalab gudaha, iyo nidaamyo jira oo u baahan dib u eegis diiradda leh. Waxaan qaadan karaa dhismaha laga bilaabo qaabka xogta ugu horreeya ilaa gudbinta, ama waxaan maareyn karaa qayb keliya sida API, dib u eegis helitaan, dhibaato waxqabad, ama amniga adkeynta.",
     "portfolio_button": "Bootfooliyadayda",
     "contact_button": "ila soo xidhiidh",
     "about_button": "Aniga igu saabsan",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Shabakad buuxda",
         "available_here": "Runs here",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Websaytka macmiilka"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Tijaabooyinka luqadda",
         "automation": "Qalabka otomaatiga iyo xogta",
         "experience": "Khibradda xirfadeed iyo waxbarasho",
-        "markets": "Suuqyo iyo nidaamyo ganacsi"
+        "markets": "Suuqyo iyo nidaamyo ganacsi",
+        "official_websites": "Websaytyo rasmi ah oo la dhisay"
       },
       "browser_native": "Asal browser / server la'aan",
       "no_results": "Ma jiraan mashruucyo u dhigma",
@@ -177,7 +192,16 @@
           "lens": "Faylka en_us.json wahid waxay ka doorayd herqaarka la soo jeediyay. Soo noqotay English string-ka waxay ma qaban karin in aad tiri 100 fayl ku tiri la doonays."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Hadda",
+      "role": "Injineerka Sare ee Software-ka ee Design Interactive",
+      "focus": "Codsiyada web-ka ee full-stack iyo qalabka gudaha",
+      "based": "Orlando, FL",
+      "focus_label": "Diiradda",
+      "based_label": "Ku yaal"
+    },
+    "business_link": "Ma u baahan tahay websaydh ama hagaajin helitaan? Patty G Technologies"
   },
   "about": {
     "title": "Aniga igu saabsan",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Engine-ka matching-ka limit-order-book oo deterministic iyo replayable. Engine waa pure Ruby oo Rails ma jira; Rails 8 uu sii u diray engine-ka ka hor inta SQLite file-ka ah. Hokkama command-ka la soo dirir write-ahead log marka engine uu aragto, waxayna ugu baahnaya in state cusub ka hor book-ka waa fold ka mid ah, iyo replay la check garaya fingerprints oo marka market uu haystay. Fourteen invariants la qeyb-gelaya marka hore command-ka fuzz suite, covering price-time priority, GTC/IOC/FOK, amends oo queue position ka qeyb-galaya ama ka diiday, iyo self-trade prevention. Browser uu helaya 10 Hz ladder over Action Cable; commands la soo dirinaya HTTP.",
         "title": "Matoorada is-waafajinta PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Websaydhka rasmiga ah ee Shelly Pearl Studio, dukaan hadiyado gacanta lagu sameeyay iyo calaamado ku yaal Simpsonville, South Carolina. Waxaa lagu dhisay Vue 3, TypeScript, iyo Vite; waxay soo bandhigtaa kataloogga dukaanka, waxay naqshadaha ku xirtaa Etsy, waxay foomka webka ku ururisaa codsiyada dalabka gaarka ah, waxayna soo dirtaa bogag la sii diyaariyay oo leh metadata nadiif ah oo loogu talagalay raadinta iyo wadaagga."
       }
-    }
+    },
+    "sort_label": "Kala saar mashaariicda",
+    "view_group": "Muuqaalka mashruuca",
+    "grid_view": "Muuqaalka grid",
+    "list_view": "Muuqaalka liiska",
+    "project_count_one": "mashruuc",
+    "project_count_other": "mashaariic"
   },
   "tiger_programming_language": {
     "title": "Tiger Programming Language"
@@ -422,7 +456,46 @@
     "title": "ila soo xidhiidh",
     "header": "Macluumaadka Xiriirka",
     "email": "contact@pattygcoding.com",
-    "description": "Waan jawaabaya imoileeg iyo mashaariiq LinkedIn. Haddii aad u leedahay lambarka, waan ku wacdo; waan raadinayaa inaan lagu heliyo halkan."
+    "description": "Waan jawaabaya imoileeg iyo mashaariiq LinkedIn. Haddii aad u leedahay lambarka, waan ku wacdo; waan raadinayaa inaan lagu heliyo halkan.",
+    "social_aria": "Xiriiriyada xiriirka bulshada",
+    "eyebrow": "Xiriir",
+    "statement": "Ma haysataa mashruuc, dib u eegis, ama bug adag? Soo dir qoraal ku saabsan waxa aad ka shaqaynayso, waanan kugu soo jawaabi doonaa.",
+    "email_label": "Iimayl",
+    "copy_email": "Koobi iimaylka",
+    "copy_hint": "Waxay ku furtaa macmiilka iimaylkaaga iyadoo ciwaanku buuxsamay.",
+    "based_in_label": "Ku yaal",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Qaabka shaqada",
+    "working_style_value": "Fog ama goobta",
+    "reply_channel_label": "Kanaalka jawaabta",
+    "reply_channel_value": "Iimayl ama LinkedIn",
+    "form": {
+      "title": "Dir su'aal",
+      "text": "Ii sheeg waxa aad dhisayso, waxa u baahan hagaajin, ama waxa aad rabto in la eego. Waxaan kugu jawaabi doonaa iimayl.",
+      "name_label": "Magac",
+      "email_label": "Iimayl",
+      "message_label": "Maxaad ka shaqaynaysaa?",
+      "message_hint": "Ku dar mashruuca, dhibaatada, iyo waqti kasta oo muhiim ah.",
+      "required": "Waa loo baahan yahay",
+      "captcha_label": "Xaqiijin",
+      "submit": "Dir su'aal",
+      "submitting": "Su'aasha waa la dirayaa...",
+      "success_title": "Su'aasha waa la diray",
+      "success_text": "Fariintaada waxay ku jirtaa sanduuqayga iimaylka. Waxaan kugu jawaabi doonaa iimayl.",
+      "send_another": "Dir su'aal kale",
+      "privacy_note": "Fariintaada waxaa loo diraa iimaylkayga iyada oo loo marayo Web3Forms oo leh xaqiijinta hCaptcha, waxaana loo isticmaalaa oo kaliya in lagu jawaabo su'aashaada.",
+      "privacy_link": "Siyaasadda Asturnaanta",
+      "error_name": "Geli magacaaga.",
+      "error_email_required": "Geli ciwaanka iimaylkaaga.",
+      "error_email_invalid": "Geli ciwaan iimayl oo sax ah.",
+      "error_message": "Ku dar fariin gaaban.",
+      "error_captcha": "Dhamaystir hubinta xaqiijinta.",
+      "error_generic": "Weydiinta lama dirin karin. Isku day mar kale, ama si toos ah iimayl ii soo dir.",
+      "error_timeout": "Codsigu wuu ka baxay waqtiga. Hubi xiriirkaaga oo isku day mar kale.",
+      "captcha_fallback": "Haddii hubinta xaqiijintu aanay soo raramin, iimayl"
+    },
+    "footer_aria": "Bogagga mareegta",
+    "footer_tagline": "Injineer Sare Full-Stack · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML aan sax ahayn",
     "empty_input": "Geli JSON, YAML, XML, HTML, TOML, CSV ama TSV si loo hubiyo.",
     "too_large": "Gelida oo aad u weyn (ugu badnaan 1MB waa la ogol yahay).",
-    "fixed_yaml_spacing": "YAML waxay lahayd kala dheerayn/gelis aan sax ahayn laakiin si toos ah ayaa loo hagaajiyay oo loo qaabeeyey.",
+    "fixed_yaml_spacing": "YAML waxay lahayd kala fogaansho/indentation aan sax ahayn, laakiin si otomaatig ah ayaa loo saxay oo loo habeynayay.",
     "loading": "Waa la soo dejinayaa Auto-Linter...",
     "waiting_for_input": "Sugaya gelinta...",
     "load_failed": "Auto-Linter lama soo dejin karin.",
@@ -460,7 +533,22 @@
     "output": "Natiijada:",
     "stop": "Jooji",
     "program_input": "Gelinta barnaamijka",
-    "legacy_repo": "Fiiri hirgelinta Go ee hore"
+    "legacy_repo": "Fiiri hirgelinta Go ee hore",
+    "example_files": "Faylasha tusaalaha",
+    "chart_aria": "Tiger iyo CPython: qayb kasta oo borotokool ah oo la caddeeyay waxay la mid tahay ama ka horraysaa CPython",
+    "eyebrow": "PG / Luqadaha / Tiger",
+    "tagline": "Luqad gaar ah oo leh tarjume Rust, oo loo beddelay WebAssembly si barnaamijyadu ay si toos ah uga shaqeeyaan browser-ka.",
+    "proof_interpreter": "Tarjumaha Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Ururin 44 barnaamij",
+    "source_link": "Eeg koodhka GitHub",
+    "samples_included": "tusaalooyin lagu daray",
+    "preview_note": "Isku day {{sample}} iyo {{count}} kale gudaha goobta tijaabada",
+    "playground_label": "Goobta tijaabada",
+    "playground_title": "Kaga shaqaysii browser-ka",
+    "benchmark_label": "Qiyaasaha waxqabadka",
+    "benchmark_title": "CPython la siman ama ka horreeya.",
+    "benchmark_copy": "Sideed qaybood oo la xaqiijiyay oo ka mid ah hal shaqo oo go'an oo gudaha habka ah. Waqtiga fulinta CPython marka loo qaybiyo waqtiga fulinta Tiger oo kaliya, iyadoo waqtiga isku-dubaridka barnaamij kasta laga saaray labada dhinac."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Nuqul",
-    "copied": "la guuriyay!"
+    "copied": "la guuriyay!",
+    "label": "Ku koobi clipboard-ka",
+    "copied_status": "Waxaa lagu koobiyay clipboard-ka.",
+    "error_status": "Lama koobi karo. Dooro qoraalka oo gacanta ku koobi."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "I soo raac"
+    "text_strip": "I soo raac",
+    "aria_label": "Xiriiriyada warbaahinta bulshada"
   },
   "languages": {
     "title": "Turjumaan Portfolio",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Soo dhawoow",
         "zoom_out": "Soo Dhawayn",
-        "reset": "Dib-u-dejinta Muuqaalka"
+        "reset": "Dib-u-dejinta Muuqaalka",
+        "rotate_left": "U wareeji globe-ka bidix",
+        "rotate_right": "U wareeji globe-ka midig"
       },
       "country_names": {
         "show": "Muuji magacyada dalalka",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Ma jiro taageero luqadeed"
-    }
+    },
+    "search_placeholder": "Raadi luqadaha...",
+    "options_label": "Luqadaha",
+    "choose": "Dooro luqad",
+    "search_label": "Raadi luqadaha",
+    "available_count": "{count} ayaa la heli karaa"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Eeg koodhka isha ee GitHub"
+  },
+  "legal": {
+    "eyebrow": "Sharci",
+    "updated_label": "Markii ugu dambeysay ee la cusboonaysiiyay",
+    "version_label": "Nooca",
+    "nav_label": "Sharci",
+    "questions": "Su'aalo? Iimayl",
+    "privacy": {
+      "link": "Siyaasadda Asturnaanta",
+      "title": "Siyaasadda Asturnaanta",
+      "description": "Sida pattygcoding.com u maareyso macluumaadka marka aad booqanayso mareegta ama aad soo dirto weydiin.",
+      "updated": "24 Diseembar 2026",
+      "intro": "Siyaasadan waxay khuseysaa pattygcoding.com iyo bogagga aan ku maamulo hooskeeda. Waxay sharraxaysaa waxa aan ururiyo, sababta aan u ururiyo, iyo doorashooyinka aad haysato. Ma daboolayso mareegaha dhinac saddexaad ee aan ku xiro.",
+      "sections": [
+        {
+          "heading": "Macluumaadka aan ururiyo",
+          "paragraphs": [
+            "Marka aad soo gudbiso foomka xiriirka, waxaan helaa magaca, ciwaanka iimaylka, iyo fariinta aad bixiso, iyo sidoo kale faahfaahin kasta oo aad ku darso. Foomka waxaa lagu gudbiyaa Web3Forms waxaana lagu xaqiijiyaa hCaptcha.",
+            "Bixiyaha martigelinta iyo adeegyada foomka waxay farsameeyaan xogta farsamada sida ciwaanka IP, nooca browser-ka, iyo waqtiyada si ay u bixiyaan mareegta, uga hortagaan xadgudubka, una ilaaliyaan foomka. Ma maamulo raadraac xayaysiis ah mana iibiyo macluumaad shakhsi ah.",
+            "Mareegtu waxay kaydisaa doorashooyinkaada mawduuca iyo luqadda browser-kaaga. Dejintaas waxay ku sii jirtaa qalabkaaga."
+          ]
+        },
+        {
+          "heading": "Sida aan u isticmaalo macluumaadka",
+          "items": [
+            "Ka jawaabista weydiintaada iyo ka wada hadalka mashruuc suurtagal ah.",
+            "Diyaarinta qiimo-sheegyo, heshiisyo, iyo qaansheegyo marka aan wada shaqeyno.",
+            "Kaydinta diiwaannada loo baahan yahay xisaabinta, cashuurta, iyo waajibaadka sharciga.",
+            "Ilaalinta mareegta iyo foomamka ka hortagga spam, xadgudub, iyo dhacdooyinka amniga."
+          ]
+        },
+        {
+          "heading": "Bixiyeyaasha adeegga",
+          "paragraphs": [
+            "Web3Forms waxay farsameysaa soo gudbinta foomka xiriirka waxayna u gudbisaa iimaylkayga. Siyaasadeeda asturnaanta waxay ku taal https://web3forms.com/privacy.",
+            "hCaptcha waxay bixisaa hubinta xaqiijinta foomka xiriirka. Siyaasadeeda asturnaanta waxay ku taal https://www.hcaptcha.com/privacy.",
+            "GitHub Pages waxay martigelisaa mareegta waxayna laga yaabaa inay kaydiso diiwaannada server-ka caadiga ah. Bayaanka asturnaanta GitHub wuxuu ku yaal https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Bixiyeyaashan waxaa laga yaabaa inay xogta ka farsameeyaan Mareykanka ama dalal kale oo ay ka shaqeeyaan."
+          ]
+        },
+        {
+          "heading": "Kaydinta",
+          "paragraphs": [
+            "Waxaan hayaa fariimaha weydiinta iyo diiwaannada mashruuca inta loo baahan yahay si aan uga jawaabo, u dhammeeyo shaqada, una buuxiyo shuruudaha sharciga ama xisaabinta. Web3Forms iyo hCaptcha waxay xogta ku hayaan siyaasadahooda gaarka ah."
+          ]
+        },
+        {
+          "heading": "Doorashooyinkaada iyo xuquuqdaada",
+          "paragraphs": [
+            "Waxaad i weydiin kartaa inaan galo, saxdo, ama tirtiro macluumaadka gaarka ah ee aad ku soo dirtay foomka xiriirka. Iyadoo ku xiran halka aad ku nooshahay, waxaa laga yaabaa inaad leedahay xuquuq dheeraad ah oo hoos yimaada sharciga ilaalinta xogta ee khuseeya. Iimayl ii soo dir oo waxaan ka jawaabi doonaa sida uu sharcigu u baahan yahay. Haddii aad ku nooshahay Aagga Dhaqaalaha Yurub ama Boqortooyada Midhanteysa, waxaad sidoo kale xaq u leedahay inaad ka caban karto hay'adda ilaalinta xogta ee maxalliga ah."
+          ]
+        },
+        {
+          "heading": "Amniga",
+          "paragraphs": [
+            "Waxaan isticmaalaa tallaabooyin farsamo iyo habaysan oo macquul ah si aan u ilaaliyo macluumaadka, laakiin ma jiro hab gudbin ama kaydin oo si buuxda u ammaan ah. Ha ku soo dirin foomka xiriirka furayaasha sirta ah, lambarada aqoonsiga dowladda, ama lambarada xisaabta maaliyadeed."
+          ]
+        },
+        {
+          "heading": "Carruurta",
+          "paragraphs": [
+            "Shabakaddu waxay u qalantaa dadka waaweyn oo looma jeedin carruurta ka yar 13. Si ula kac ah uma ururiyo macluumaadka gaarka ah ee carruurta."
+          ]
+        },
+        {
+          "heading": "Isbeddelada siyaasaddan",
+          "paragraphs": [
+            "Waxaan cusboonaysiin karaa siyaasaddan marka shabakadda, adeegyada foomka, ama shuruudaha sharcigu isbeddelaan. Taariikhda iyo nooca la cusboonaysiiyay ee xagga sare waxay muujinayaan markii la beddelay."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Shuruudaha Adeegga",
+      "title": "Shuruudaha Adeegga",
+      "description": "Xeerarka isticmaalka pattygcoding.com iyo aasaaska shaqada mashruuca.",
+      "updated": "Diseembar 24, 2026",
+      "intro": "Shuruudahan waxay khuseeyaan pattygcoding.com. Markaad isticmaalayso shabakadda, waxaad ogolaanaysaa shuruudahan. Haddii aadan ogolaan, ha isticmaalin shabakadda.",
+      "sections": [
+        {
+          "heading": "Nuxurka shabakadda",
+          "paragraphs": [
+            "Shabakaddu waxay soo bandhigtaa shaqadayda, adeegyadayda, iyo qoraalladayda farsamada si macluumaad guud ah. Sharaxaadaha mashruuca, daraasadaha kiis, iyo tusaalooyinku ma aha dalab qasab ah, qiimo-sheeg, ama ballanqaad natiijo gaar ah. Magacyada dhinacyada saddexaad, calaamadaha, iyo shabakadaha la xiriira waxay leeyihiin milkiilayaashooda."
+          ]
+        },
+        {
+          "heading": "Heshiisyada mashruuca",
+          "paragraphs": [
+            "Shaqada macmiilka waxaa maamula soo-jeedin qoran ama heshiis qoran oo sheegaya baaxadda, waxyaabaha la gaarsiinayo, jadwalka, kharashka, shuruudaha lacag-bixinta, dib-u-habaynta, iyo lahaanshaha. Haddii soo-jeedintu khilaafdo shuruudahan, soo-jeedintu waxay xukumi doontaa mashruucaas. Shaqadu ma bilaabato ilaa baaxadda iyo lacagta dhigaalka ama lacag-bixinta ugu horreysa la xaqiijiyo."
+          ]
+        },
+        {
+          "heading": "Mas'uuliyadaha macmiilka",
+          "paragraphs": [
+            "Waxaad ogolaanaysaa inaad bixiso macluumaad sax ah, jawaab degdeg ah, gelitaanka xisaabaadka ama nuxurka loo baahan yahay shaqada, iyo qof xiriir ah oo ansixin kara go'aamada. Dib u dhac ku yimaada jawaabta ama gelitaanka waxa uu beddeli karaa jadwalka."
+          ]
+        },
+        {
+          "heading": "Kharashka iyo isbeddelada",
+          "paragraphs": [
+            "Lacagaha, heerarka lacag-bixinta, iyo kharashaad kasta oo soo noqnoqda waxaa lagu sheegay soo-jeedinta. Shaqada ka baxsan baaxadda la isku afgartay waxay u baahan tahay amarka isbeddelka ee qoraal ah ama qiimo cusub ka hor inta aanay bilaaban. Kharashaadka dhinac saddexaad sida hosting, domains, shatiyada, ama adeegyada lacagta leh waxaa loo xisaabiyaa si gooni ah haddii soo-jeedintu si kale u sheegto."
+          ]
+        },
+        {
+          "heading": "Hantida aqooneed",
+          "paragraphs": [
+            "Ka dib lacag-bixin buuxda, waxaad heshaa xuquuqda wax-soo-saarka kama dambaysta ah ee lagu qeexay soo-jeedinta. Waxaan sii hayaa lahaanshaha qalabkayga hore u jiray, maktabadaha koodka, iyo hababka, waxaanan dib u isticmaali karaa aqoonta guud iyo farsamooyinka aan qarsoodi ahayn. Haddii aan si kale qoraal ahaan ugu heshiin, waxaan ku soo bandhigi karaa shaqada dhamayska ah portfolio-kayga oo waxaan ku xiri karaa bogga dadweynaha. Qaybaha open-source iyo kuwa dhinac saddexaad waxay ku sii jiraan shatiyadooda."
+          ]
+        },
+        {
+          "heading": "Qarsoodiga",
+          "paragraphs": [
+            "Waxaan ula dhaqmaa macluumaadka ganacsi ee aan dadweynaha ahayn ee aad wadaagto si qarsoodi ah, waxaanan u isticmaalaa oo kaliya mashruuca. Tani ma daboolayso macluumaadka dadweynaha ah, si madaxbanaan loo sameeyay, ama sharcigu u baahdo in la shaaciyo."
+          ]
+        },
+        {
+          "heading": "Helitaanka bogga iyo isticmaalka la aqbali karo",
+          "paragraphs": [
+            "Waxaan higsanayaa inaan bogga ku hayo mid la heli karo oo sax ah, laakiin ma dammaanad qaadayo helitaan aan kala go' lahayn ama in bog kasta uu ka madax banaan yahay khaladaad. Ha isku dayin inaad jebiso, culays geliso, xog si baaxad leh uga ururiso, ama si xun uga faa'iidaysato bogga ama foomamkiisa."
+          ]
+        },
+        {
+          "heading": "Digniin",
+          "paragraphs": [
+            "Bogga waxaa la bixiyaa sida uu yahay iyo sida loo heli karo, iyada oo aan lahayn dammaanad nooc kasta ah ilaa xadka ugu badan ee sharcigu oggol yahay. Mashruucyada qaar waa tijaabooyin ama prototypes; ma aha adeegyo wax-soo-saar."
+          ]
+        },
+        {
+          "heading": "Xaddidnaanta mas'uuliyadda",
+          "paragraphs": [
+            "Ilaa xadka ugu badan ee sharcigu oggol yahay, ma mas'uul bixiyo waxyeellooyin dadban, ku meel gaar ah, gaar ah, ka dhalanaya, ama ciqaab ah, ama faa'iidooyin lumay, xog, ama fursado ganacsi oo ka yimaada isticmaalka bogga. Shaqada mashruuca ee lacagta leh, xaddidnaanta ku jirta soo-jeedinta la saxeexay ayaa lagu dhaqmaayaa. Waxba kuma jiraan shuruudahan xaddidaya mas'uuliyadda aan sharciga lagu xaddidi karin."
+          ]
+        },
+        {
+          "heading": "Sharciga xukuma",
+          "paragraphs": [
+            "Shuruudahan waxaa xukuma sharciyada Gobolka Florida, Mareykanka, iyada oo aan la tixgelin sharciga khilaafka sharciga. Khilaaf kasta waxaa lagu maareyn doonaa maxkamadaha gobolka ama federaalka ee ku yaal Orange County, Florida, haddii sharciga khuseeya uusan si kale u baahnayn."
+          ]
+        },
+        {
+          "heading": "Isbeddellada shuruudahan",
+          "paragraphs": [
+            "Waan cusboonaysiin karaa shuruudahan marka adeegyadayda ama mareegtaydu isbeddelaan. Taariikhda iyo nooca la cusboonaysiiyay ee sare waxay muujinayaan markii la beddelay. Sii wadida isticmaalka mareegta kadib cusboonaysiin waxay ka dhigan tahay inaad aqbashay shuruudaha la beddelay."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Helitaanka",
+      "title": "Bayaanka Helitaanka",
+      "description": "Sida pattygcoding.com uga shaqeeyo WCAG 2.2 AA iyo sida loo soo sheego caqabad helitaanka.",
+      "updated": "Diseembar 24, 2026",
+      "intro": "Waxaan rabaa in mareegtan ay isticmaali karaan dadka ugu badan ee suurtogalka ah, oo ay ku jiraan isticmaalayaasha kiiboodhka, akhristayaasha shaashadda, weynaynta, iyo dhimista dhaqdhaqaaqa. Bartilmaameedkaygu waa WCAG 2.2 Heerka AA. Bayaankani wuxuu sharraxayaa waxa la hirgeliyay, xaddidaadaha la yaqaan, iyo sida loo soo sheego dhibaato.",
+      "sections": [
+        {
+          "heading": "Xaaladda waafaqsanaanta",
+          "paragraphs": [
+            "Waxaan mareegta ku baarayaa WCAG 2.2 Heerka AA waxaanan hagaajinayaa dhibaatooyinka marka aan helo. Baaritaan buuxa oo madax-bannaan lama dhamaystirin, sidaas darteed wali ma sheeganayo waafaqsanaan buuxda."
+          ]
+        },
+        {
+          "heading": "Waxa la hirgeliyay",
+          "items": [
+            "Cinwaanno macne leh, calaamado qaabdhismeed, iyo kontaroolo sumad leh bog kasta.",
+            "Xiriir boodh, focus kiiboodhka oo muuqda, menu-yo, khariidado, iyo Engineering Atlas oo kiiboodhka lagu maamuli karo.",
+            "Beddelka mawduuca, kontaroolka joojinta dhaqdhaqaaqa, iyo taageerada dhaqdhaqaaqa la dhimay ee asaasyada dhaqdhaqaaqa leh iyo muuqaallada 3D.",
+            "Qoraallo beddel ah iyo aragtiyada liiska ee atlas-ka isdhexgalka leh iyo khariidadda luqadda.",
+            "Sumadaha foomka, khaladaadka la muujiyo meesha, maaraynta focus kiiboodhka, iyo email toos ah oo beddel u ah hubinta xaqiijinta.",
+            "Qaabab jawaab celin leh oo la shaqeeya zoom-ka browser-ka iyo cabbirrada shaashadda mobiilka."
+          ]
+        },
+        {
+          "heading": "Xaddidaadaha la yaqaan",
+          "paragraphs": [
+            "Engineering Atlas iyo Language Globe waa muuqaallo isdhexgal leh. Waxay bixiyaan aragtiyo liis ama qoraallo beddel ah iyo kontaroolo kiiboodhka, laakiin qaar ka mid ah isdhexgalka 3D iyo khariidadda ayaa wali ku adkaan kara isticmaalayaasha qaarkood.",
+            "Qaar ka mid ah demo-yada mashruuca hore iyo tijaabooyinka ayaa laga yaabaa inaysan buuxin shuruud kasta. Waxaan hagaajiyaa dhibaatooyinka la soo sheegay sida ugu dhaqsaha badan ee aan karo.",
+            "Foomka weydiinta wuxuu isticmaalaa hCaptcha, oo ah adeeg hubin oo qolo saddexaad. Haddii hubintu aanay soo raramin ama aadan dhamaystiri karin, email contact@pattygcoding.com si aad si kale iigu soo gaarto.",
+            "Siyaasaddan iyo bogagga kale ee sharciga ah waxaa lagu heli karaa Ingiriisi. Haddii aad u baahan tahay bayaankan luqad kale ama qaab kale, iimayl iigu soo dir."
+          ]
+        },
+        {
+          "heading": "Tijaabinta",
+          "paragraphs": [
+            "Waxaan site-ka ku hubiyaa iskaan axe otomaatig ah oo ku socda bogagga iyo mawduucyada, iyo sidoo kale hubin gacanta ah oo keyboard, dhaq-dhaqaaq la dhimay, zoom, mobile, iyo akhristaha shaashadda. Natiijooyinku waxay hagaan hagaajinta, laakiin hubinta otomaatigga ah ma qabato dhammaan caqabadaha."
+          ]
+        },
+        {
+          "heading": "Jawaab-celin",
+          "paragraphs": [
+            "Ii soo dir email contact@pattygcoding.com adigoo sheegaya bogga, waxa aad isku dayaysay inaad samayso, iyo tignoolajiyada gargaarta ama browser-ka aad isticmaashay. Waxaan higsanayaa inaan ku jawaabo shan maalmood oo shaqo gudahood, waxaanan bixin doonaa beddel la heli karo hawl kasta oo site-ku xannibo."
+          ]
+        },
+        {
+          "heading": "Isbeddelada ku yimaadda bayaanadan",
+          "paragraphs": [
+            "Waxaan cusbooneysiiyaa bayaanadan marka aan beddelo site-ka ama aan dhamaystiro dib-u-eegis cusub. Taariikhda la cusbooneysiiyay iyo nooca ku qoran xagga sare waxay muujinayaan markii uu isbeddelay."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Ka bood nuxurka ugu muhiimsan",
+    "loading_page": "Bogga ayaa soo raraya...",
+    "redirecting": "Waxaa loo wareejinayaa"
+  },
+  "error": {
+    "title": "Khalad baa dhacay",
+    "message": "Bogga lama soo rari karin. Isku day mar kale, ama isticmaal menu-ga navigayshinka si aad u furto bog kale."
+  },
+  "experience": {
+    "title": "Khibrad",
+    "description": "Khibrad shaqo iyo shahaadooyin ee Patrick Goodwin, injineerka sare ee full-stack.",
+    "statement": "Lix sano oo injineernimada full-stack ah oo ku saabsan alaabada SaaS, madalaha caymiska, qalabka waxbarashada, iyo bulshooyinka online-ka. Jadwalka waqtiga iyo shahaadooyinka hoose waxay daboolaan doorarka iyo shahaadooyinka ka dambeeya shaqada."
+  },
+  "services": {
+    "title": "Adeegyada",
+    "description": "Adeegyada horumarinta codsiga, helitaanka, SEO, amniga, waxqabadka, iyo dayactirka ee Patrick Goodwin.",
+    "statement": "Waxaan dhisaa codsiyada web-ka waxaanan ka caawiyaa kooxaha inay hagaajiyaan kuwa ay hadda socodsiiyaan. Taas waxaa ka mid ah helitaanka, SEO, amniga, waxqabadka, iyo shaqada aan quruxda lahayn ee alaabta ka dhigta mid la isku halayn karo.",
+    "closing": "Ma haysaa mashruuc, baaritaan, ama khalad adag? Ii sheeg waxa aad ka shaqaynayso.",
+    "groups": [
+      {
+        "title": "Dhis",
+        "entries": [
+          {
+            "title": "Horumarinta codsiyada full-stack",
+            "text": "Web apps cusub, qalab gudaha ah, iyo badeecooyin SaaS laga bilaabo qaabka xogta ugu horreeya ilaa interface-ka la deploy-gareeyay. React, Angular, TypeScript, .NET, Node.js, Go, iyo Python, oo la doortay si ay ula habboonaadaan shaqada."
+          },
+          {
+            "title": "Injineeriyadda frontend",
+            "text": "Hawl-qabadyo adag, dashboards, foomam, iyo shaashado warbixin ah oo ku jira React ama Angular. Waxaan naqshadeeyaa xaaladaha madhnaanta, loading, iyo khaladaadka la socda dariiqa guusha."
+          },
+          {
+            "title": "Adeegyada backend iyo APIs",
+            "text": "APIs-ka REST iyo streaming, shaqooyinka background, is-dhexgalka, iyo xaqiijinta aqoonsiga. Waxaan qeexaa heshiisyada, qoraa tijaabooyinka, oo aan caddeeyaa xuduudaha."
+          },
+          {
+            "title": "Keydka xogta iyo qaabaynta xogta",
+            "text": "Schemas, queries, migrations, iyo xogta warbixinta ee SQL Server, PostgreSQL, MySQL, iyo SQLite. Waxaan ka shaqeeyaa xayiraadaha iyo indexes-ka ka hor inta xogtu dhibaato noqon."
+          },
+          {
+            "title": "Deployment iyo automation",
+            "text": "Pipelines-ka build iyo release, adeegyada container-ka ah, CI checks, iyo hosting-ka Azure, AWS, Docker, iyo GitHub Pages. Haddii ay toddobaad kasta socoto, waan otomaatigayaa."
+          },
+          {
+            "title": "AI iyo otomaatigaynta hawl-qabadyada",
+            "text": "Kaaliyayaal gudaha ah, hawl-qabadyo dukumenti, iyo shaqooyin batch ah oo isku xira moodooyinka luqadda iyo xogtaada. Prompts, kharashyada, xaddidaadda heerka, iyo dariiqooyinka fallback waxay ahaanayaan kuwo muuqda oo xaddidan."
+          }
+        ]
+      },
+      {
+        "title": "Hagaajinta",
+        "entries": [
+          {
+            "title": "Helitaanka iyo u hoggaansanaanta WCAG",
+            "text": "Audits iyo hagaajinta code-ka oo waafaqsan WCAG 2.2 AA. Dariiqooyinka keyboard-ka, nidaamka focus, magacyada screen reader, kontarastka, cabbirrada bartilmaameedka, dhaqdhaqaaqa la dhimay, iyo qaab-dhismeedka bogga ee ka dambeeya. Waxaad helaysaa natiijooyin luqad fudud ah iyo isbeddelada xallinaya mid kasta."
+          },
+          {
+            "title": "SEO farsamo",
+            "text": "Awoodda crawl-ka, metadata, canonical URLs, xog qaabaysan, sitemaps, xiriirro gudaha ah, iyo cinwaannada bogga. Waxaan sidoo kale hubiyaa hosting-ka iyo xeerarka dib-u-qorista ee go'aamiya waxa matoorada raadinta ay gaari karaan."
+          },
+          {
+            "title": "Dib-u-eegista amniga iyo xoojinta",
+            "text": "Dib-u-eegis ku saabsan xaqiijinta aqoonsiga, ogolaanshaha, maaraynta gelinta, khatarta ku tiirsanaanta, kaydinta sirta, iyo default-yada aan ammaan ahayn. Waxaan natiijooyinka u kala sarreeyaa sida waxa ugu horreeya ee la ka faa'iidaysan karo, waxaanan ku darayaa dariiqa hagaajinta mid kasta."
+          },
+          {
+            "title": "Waxqabadka iyo Core Web Vitals",
+            "text": "Cabbirka bundle-ka, shaqada render-blocking, soo-dejinta sawirada iyo font-ka, cache headers, iyo queries gaabis ah. Waxaan cabbiraa ka hor iyo ka dib si aad u aragto isbeddelka waqtiyada dhabta ah."
+          },
+          {
+            "title": "Casriyaynta nidaamyada hore",
+            "text": "Ka guuritaanka framework-yada iyo runtime-yada duugga ah, casriyaynta framework-yada, iyo beddelidda scripts-ka jajaban ee lagu beddelo qalab ay kooxdaadu dayactiri karto."
+          },
+          {
+            "title": "Tijaabinta iyo otomaatigaynta QA",
+            "text": "Istaraatijiyadda tijaabada, dib u eegista code-ka, iyo daboolka unit iyo end-to-end iyadoo la adeegsanayo Vitest, Playwright, xUnit, iyo qalabka ay stack-kaagu horey u isticmaalo. Hadafku waa in la helo test suite qabta regressions ka hor inta aan la sii deyn."
+          },
+          {
+            "title": "Qorsheynta farsamada iyo dib u eegista code-ka",
+            "text": "Dib u eegis labaad oo ku saabsan architecture-ka, qulqulka xogta, doorashada vendor-ka, qiyaasaha, ama backlog-ga buuxa. Waxaan waydiin su'aalo, waxaan caddeeyaa tradeoffs-ka, waxaanan qoraa qorshe ay kooxdaadu raaci karto."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Adeegyada accessibility-ga",
+      "title": "Hagaajinta accessibility-ga",
+      "description": "Baaritaannada WCAG 2.2 AA iyo hagaajinta accessibility-ga heer code-ka ee websaytyada ganacsiga, oo ka socda Patrick Goodwin.",
+      "intro": "Waxaan websaytyada ku baaraa WCAG 2.2 AA waxaanan ku hagaajiyaa dhibaatooyinka code-ka. Taasi waxay daboolaysaa gelitaanka keyboard-ka, magacyada screen reader-ka, kala horreeyaanta focus-ka, kontarastka, cabbirrada bartilmaameedka, foomamka, iyo qaab-dhismeedka bogga ee ka dambeeya. Kani waa shaqo farsamo oo ku saabsan site-kaaga, ma aha talo sharci.",
+      "engagements_heading": "Hawlaha",
+      "engagements_note": "Hawkasta waxaa lagu qiimeeyaa qoraal ahaan dib u eegis gaaban ka dib. Kala duwanaanshaha caadiga ah:",
+      "engagements": [
+        {
+          "name": "Baaritaan degdeg ah oo accessibility-ga ah iyo hagaajin",
+          "price": "$450 ilaa $850",
+          "summary": "Baaritaan otomaatig ah iyo mid gacanta lagu sameeyo oo templates-kaaga muhiimka ah, iyadoo la hagaajinayo blockers-ka ugu muuqda.",
+          "includes": [
+            "Scan otomaatig ah iyo baaritaan keyboard oo gacanta lagu sameeyo",
+            "Hagaajin kontarastka, alt text-ka, calaamadaha foomamka, iyo keyboard traps-ka",
+            "Qoraal gaaban oo qabyo ah oo bayaan accessibility ah oo loogu talagalay bogagga ku jira baaxadda"
+          ]
+        },
+        {
+          "name": "Hagaajinta buuxda ee site-ka",
+          "price": "$1,200 ilaa $2,500",
+          "summary": "Hagaajin heer template ah oo loogu talagalay websaydh ka kooban 5 ilaa 20 bog oo lagu dhisay WordPress, Shopify, ama React ama HTML stack gaar ah.",
+          "includes": [
+            "Hagaajin koodh ah oo lagu sameeyo bogagga ku jira xadka shaqada",
+            "Tijaabooyin socodka kiiboodhka iyo akhristaha shaashadda ee hawlo muhiim ah sida lacag-bixin ama ballan-qaadasho",
+            "Diiwaan taariikhaysan oo hagaajinta isbeddellada la sameeyay"
+          ]
+        },
+        {
+          "name": "Kormeer bille ah",
+          "price": "$99 ilaa $250 bishii",
+          "summary": "Skanerro dib-u-dhac ah ka dib cusboonaysiinta plugin, theme, ama content, oo ay la socdaan hagaajin yaryar iyo diiwaan socda.",
+          "includes": [
+            "Skaner otomaatig ah oo soo noqnoqda",
+            "Hagaajin yaryar oo ku jira xadka la isku waafaqay",
+            "Soo-koobid bille ah oo ku saabsan arrimaha cusub iyo isbeddellada"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Waxa aan sameeyo",
+          "paragraphs": [
+            "Waxaan ka shaqeeyaa skaner iyo dib-u-eegis gacanta lagu sameeyay, ka dibna waxaan hagaajiyaa arrimaha ku jira templates iyo components-ka ka dambeeya."
+          ],
+          "items": [
+            "Wadooyinka kiiboodhka, muuqashada focus-ka, iyo kala horreeyaanka focus-ka",
+            "Magacyada, doorarka, iyo xaaladaha akhristayaasha shaashadda",
+            "Kala duwanaanshaha midabka ee theme-ka iftiinka iyo mugdiga labadaba",
+            "Calaamadaha foomka, fariimaha khaladaadka, iyo cabbirrada bartilmaameedka",
+            "Cinwaannada bogga, landmarks, iyo sifooyinka luqadda",
+            "Hubinta dhaqdhaqaaqa, zoom-ka, iyo qaabeynta jawaabta leh"
+          ]
+        },
+        {
+          "heading": "Waxa aanan sameyn",
+          "paragraphs": [
+            "Ma iibiyo widgets overlay ah oo accessibility ah ama scripts otomaatig ah oo u hoggaansamaya. Overlays waxay ku dul fadhiyaan bogga mana hagaajiyaan markup-ka hoose, sidaas darteed tignoolajiyada caawinta ayaa wali la kulanta isla dhibaatooyinka."
+          ]
+        },
+        {
+          "heading": "Sida ay u shaqeyso",
+          "steps": [
+            "Dib u eegis gaaban oo dhowr bog ah si loo xaqiijiyo baaxadda iyo arrimaha ugu muhiimsan.",
+            "Qiimo qoraal ah oo ay ku jiraan bogagga iyo hagaajinta.",
+            "Hagaajinta, diiwaan hagaajin oo taariikh leh, iyo soo koobid luqad fudud.",
+            "Baaritaanno bille ah oo ikhtiyaari ah ka dib marka wareegga koowaad dhammaado."
+          ]
+        },
+        {
+          "heading": "Baaxadda iyo ogeysiiska sharciga",
+          "paragraphs": [
+            "Waxaan bixiyaa baaritaan farsamo oo ku saabsan helitaanka iyo hagaajinta koodka. Anigu ma ihi qareen, mana bixiyo talo sharci, matalaad sharci, ama ra'yi ku saabsan waajibaadkaaga ee hoos yimaada ADA, Section 508, European Accessibility Act, ama sharci kale.",
+            "Ma dammaanad qaayo in shabakad buuxin doonto shuruud kasta oo guul WCAG 2.2 ah, ay ka gudbi doonto qalab baaritaan gaar ah, ama ay ka fogaato cabasho helitaan ama dacwo sharci. Qalabka otomaatiga ah iyo baaritaanka gacanta mid kastaa wuxuu qabtaa arrimo kala duwan, dib u eegisna ma daboolo nuxurka ama koodka dhinac saddexaad ee ka baxsan baaxadda la ogolaaday.",
+            "Hagaajintu waxay khuseysaa bogagga, qaababka, iyo qaybaha ku taxan qiimaha qoraalka ah. Plugins-ka dhinac saddexaad, widgets-ka la dhex geliyay, bixiyeyaasha lacag-bixinta, iyo nuxurka hadhow lagu daro waxaa laga yaabaa inay u baahdaan shaqo gooni ah. Waxaan tilmaami doonaa wax kasta oo aan ka helo meel ka baxsan baaxadda.",
+            "Hawlaha waxaa lagu maamulaa heshiis adeeg oo qoraal ah oo gooni ah. Isticmaalka shabakaddan waxaa daboolaya Shuruudaha Adeegga iyo Siyaasadda Arrimaha Gaarka ah."
+          ]
+        }
+      ],
+      "closing": "Haddii aad rabto ra'yi labaad oo ku saabsan shabakad, ii sheeg URL-ka iyo waxa aad ka walaacdo.",
+      "eyebrow": "Hagaajinta helitaanka",
+      "disclaimer": "Shaqo farsamo oo ku saabsan shabakaddaada, ma aha talo sharci.",
+      "cta_url": "Soo dir URL-ka shabakaddaada",
+      "glance": "Dulmar degdeg ah",
+      "facts": [
+        {
+          "label": "Bartilmaameed",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Baaxadda caadiga ah",
+          "value": "$450 ilaa $2,500"
+        },
+        {
+          "label": "Xaggee",
+          "value": "Masaafo"
+        }
+      ],
+      "on_this_page": "Boggan",
+      "side_note": "Hawl kasta waxaa lagu qiimeeyaa qoraal ahaan dib u eegis gaaban ka dib."
+    }
+  },
+  "motion": {
+    "pause": "Jooji dhaqdhaqaaqa gadaasha",
+    "play": "Sii wad dhaqdhaqaaqa gadaasha"
   }
 }

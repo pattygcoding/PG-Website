@@ -37,7 +37,20 @@
     "scripting_library_description": "mga script sa automation // 6 ka pinulongan",
     "reclaim_4160_description": "dula sa kolehiyo, gibawi pag-usab / C++ ug WASM",
     "turing_machines": "Mga Turing Machine",
-    "scripting_library": "Library sa script"
+    "scripting_library": "Library sa script",
+    "main_navigation": "Pangunang nabigasyon",
+    "destination_preview": "Preview sa destinasyon",
+    "profession": "Senior Software Engineer",
+    "experience": "Kasinatian",
+    "services": "Mga serbisyo",
+    "experience_description": "mga tungkulin, timeline, mga sertipikasyon",
+    "services_description": "unsa ang akong matukod ug ayuhon para kanimo",
+    "index_label": "Menu",
+    "featured_group": "Gipasiugda",
+    "directory_by_group": "Sumala sa grupo",
+    "lock_projects": "I-lock ang view sa proyekto",
+    "unlock_projects": "I-unlock ang view sa proyekto",
+    "open_page": "Ablihi ang panid"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Produkto ug Sistema",
@@ -48,8 +61,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Naay 100+ ka pinulongang gamiton niining site.",
-    "descriptionA": "Senior full-stack engineer na may 6+ ka tuig nga kinhangang nagpabuo og production web applications ug mga system sa likod niila. Ang mayor sa akong trabaho mao ang React, Angular, .NET, Node.js, Java, C#, Go, ug SQL: service boundaries, data models, authentication and access control, ug mga deploys ug tests nga nagpalig-on sa pag-operar niila.",
-    "descriptionB": "Usa ka halimbawa mao ang construction estimating SaaS nga nagpalit og data sa spreadsheet sa client-ready proposals. Ang mga suliranon mao ang pag-map og inconsistent columns, pagpalit og calculation rules nga tinuod, ug pagproduce og PDF nga makapadala ang contractor sa client. Ako nagpabuo sa palibot sa workflow nga gi-replace ug unsa ang nahitabo kung ang mga numero mao ang sala.",
+    "descriptionA": "Senior full-stack engineer nga adunay 6+ ka tuig nga kasinatian sa paghimo og production web apps ug sa mga sistema nga naa sa likod niini. Naghatag usab ako og mga serbisyo sa engineering alang sa mga kliyente: bag-ong mga aplikasyon, internal nga mga himan, mga code review, ug mga pagpaayo sa accessibility, SEO, seguridad, performance, ug deployment.",
+    "descriptionB": "Ang trabaho sa kliyente naglangkob sa bag-ong mga produkto, internal nga mga himan, ug mga kasamtangan nga sistema nga nanginahanglan og focused nga pagrepaso. Mahimo nako kuhaon ang usa ka build gikan sa unang data model hangtod sa deployment, o atimanon ang usa ka bahin sama sa API, accessibility review, isyu sa performance, o security hardening pass.",
     "portfolio_button": "Akong Portfolio",
     "contact_button": "Kontaka Ako",
     "about_button": "Mahitungod Kanako",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Kompleto nga website",
         "available_here": "Nag-ugma dinhi",
-        "minecraft_mod": "Mod sa Minecraft"
+        "minecraft_mod": "Mod sa Minecraft",
+        "client_website": "Website sa kliyente"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Mga eksperimento sa pinulongan",
         "automation": "Mga himan sa automation ug data",
         "experience": "Propesyonal ug pang-edukasyon nga kasinatian",
-        "markets": "Mga merkado ug sistema sa negosyo"
+        "markets": "Mga merkado ug sistema sa negosyo",
+        "official_websites": "Mga opisyal nga website nga natukod"
       },
       "browser_native": "Native sa browser / walay server",
       "no_results": "Walay mga proyekto nga katumbas",
@@ -177,7 +192,16 @@
           "lens": "Usa ka en_us.json file ang nag-ugma sa bana nga locale. Ang pagbag-o sa usa ka English string dili kinahanglanon nga pag-edit sa 100 ka file sa kamot."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Sa kasamtangan",
+      "role": "Senior Software Engineer sa Design Interactive",
+      "focus": "Full-stack nga web applications ug internal nga mga tool",
+      "based": "Orlando, FL",
+      "focus_label": "Pokus",
+      "based_label": "Nakabase sa"
+    },
+    "business_link": "Kinahanglan ba og website o pag-ayo sa accessibility? Patty G Technologies"
   },
   "about": {
     "title": "Mahitungod Kanako",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Isa ka deterministic, replayable limit-order-book matching engine. Ang engine pure Ruby walay Rails niini; ang Rails 8 nag-serve niini sa usa ka SQLite file. Ang bawat command na-append sa write-ahead log bago ma-ita sa engine, para ang bawat nakalagay na state sa book usa ka fold lang, ug ang replay na-check sa fingerprints na-record samtang ang market was live. Ang labing-apat na invariants nag-run sa bawat command sa usa ka seeded fuzz suite, covering price-time priority, GTC/IOC/FOK, amends nga nag-keep o nag-lose og queue position, ug self-trade prevention. Ang browser makakuha og 10 Hz ladder sa Action Cable; ang commands nag-ugma sa HTTP.",
         "title": "PIT matching engine"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Ang opisyal nga website sa Shelly Pearl Studio, usa ka tindahan sa handmade nga regalo ug karatula sa Simpsonville, South Carolina. Gitukod gamit ang Vue 3, TypeScript, ug Vite, nagpakita kini sa katalogo sa tindahan, nag-link sa mga disenyo sa Etsy, nagkolekta sa mga hangyo sa custom order pinaagi sa web form, ug naghatag og mga prerendered nga pahina nga adunay limpyo nga metadata para sa pagpangita ug pagpaambit."
       }
-    }
+    },
+    "sort_label": "I-sort ang mga proyekto",
+    "view_group": "Tan-aw sa proyekto",
+    "grid_view": "Tan-aw sa grid",
+    "list_view": "Tan-aw sa lista",
+    "project_count_one": "proyekto",
+    "project_count_other": "mga proyekto"
   },
   "tiger_programming_language": {
     "title": "Pinulongan sa Pagprograma sa Tigre"
@@ -422,7 +456,46 @@
     "title": "Kontaka Ako",
     "header": "Impormasyon sa Kontak",
     "email": "contact@pattygcoding.com",
-    "description": "Nag-answer ako sa email ug mga mensahe sa LinkedIn. Kung naa ka sa akong numero, tawgon ko ka; gusto ko nga dili maipost niini."
+    "description": "Nag-answer ako sa email ug mga mensahe sa LinkedIn. Kung naa ka sa akong numero, tawgon ko ka; gusto ko nga dili maipost niini.",
+    "social_aria": "Mga link sa sosyal nga kontak",
+    "eyebrow": "Kontak",
+    "statement": "Aduna ka ba og proyekto, review, o bug nga lisod ayuhon? Magpadala og nota mahitungod sa imong gibuhat ug mobalik ko kanimo.",
+    "email_label": "Email",
+    "copy_email": "Kopyaha ang email",
+    "copy_hint": "Magbukas sa imong mail client nga adunay nakabutang nga address.",
+    "based_in_label": "Nakabase sa",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Estilo sa pagtrabaho",
+    "working_style_value": "Remote o on-site",
+    "reply_channel_label": "Paagi sa pagtubag",
+    "reply_channel_value": "Email o LinkedIn",
+    "form": {
+      "title": "Magpadala og pangutana",
+      "text": "Isulti kanako unsa ang imong ginatukod, unsa ang kinahanglan ayuhon, o unsa ang gusto nimo nga susihon. Motubag ako pinaagi sa email.",
+      "name_label": "Ngalan",
+      "email_label": "Email",
+      "message_label": "Unsa ang imong ginatrabahoan?",
+      "message_hint": "Iapil ang proyekto, ang problema, ug bisan unsang deadline nga importante.",
+      "required": "Gikinahanglan",
+      "captcha_label": "Beripikasyon",
+      "submit": "Ipadala ang pangutana",
+      "submitting": "Ginapadala ang pangutana...",
+      "success_title": "Napadala na ang pangutana",
+      "success_text": "Naabot na ang imong mensahe sa akong inbox. Motubag ako pinaagi sa email.",
+      "send_another": "Magpadala og laing pangutana",
+      "privacy_note": "Ang imong mensahe ipadala pinaagi sa Web3Forms uban sa hCaptcha nga beripikasyon ngadto sa akong email ug gamiton lamang aron motubag sa imong pangutana.",
+      "privacy_link": "Patakaran sa Privacy",
+      "error_name": "Isulod ang imong ngalan.",
+      "error_email_required": "Isulod ang imong email address.",
+      "error_email_invalid": "Isulod ang balido nga email address.",
+      "error_message": "Pagdugang og mubo nga mensahe.",
+      "error_captcha": "Kompletoha ang check sa verification.",
+      "error_generic": "Wala mapadala ang pangutana. Sulayi pag-usab, o mag-email kanako direkta.",
+      "error_timeout": "Na-time out ang request. Susiha ang imong koneksyon ug sulayi pag-usab.",
+      "captcha_fallback": "Kung dili mo-load ang check sa verification, mag-email"
+    },
+    "footer_aria": "Mga pahina sa site",
+    "footer_tagline": "Senior Full-Stack Engineer · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "Dili balido nga YAML",
     "empty_input": "Pagsulod og JSON, YAML, XML, HTML, TOML, CSV o TSV aron susihon.",
     "too_large": "Dagko kaayo ang input (max 1MB gitugot).",
-    "fixed_yaml_spacing": "Ang YAML adunay dili balido nga gilay-on/indentasyon apan awtomatik nga giayo ug giporma.",
+    "fixed_yaml_spacing": "Ang YAML adunay dili balido nga spacing/indentation apan awtomatiko na nga naayo ug na-format.",
     "loading": "Gina-load ang Auto-Linter...",
     "waiting_for_input": "Naghulat alang sa input...",
     "load_failed": "Dili ma-load ang Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Output:",
     "stop": "Hunong",
     "program_input": "Input sa programa",
-    "legacy_repo": "Tan-awon ang karaan nga Go implementation"
+    "legacy_repo": "Tan-awon ang karaan nga Go implementation",
+    "example_files": "Mga example file",
+    "chart_aria": "Tiger batok CPython: ang matag gi-assert nga protocol section naa sa o labaw pa sa CPython",
+    "eyebrow": "PG / Mga Lengguwahe / Tiger",
+    "tagline": "Usa ka custom nga lengguwahe nga adunay Rust interpreter, gi-compile sa WebAssembly aron ang mga programa modagan dinhi mismo sa browser.",
+    "proof_interpreter": "Interpreter sa Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "44-program nga corpus",
+    "source_link": "Tan-awa ang source sa GitHub",
+    "samples_included": "apil ang mga sample",
+    "preview_note": "Sulayi ang {{sample}} ug {{count}} pa sa playground",
+    "playground_label": "Playground",
+    "playground_title": "Padagana kini sa browser",
+    "benchmark_label": "Mga benchmark",
+    "benchmark_title": "Parehas o labaw pa sa CPython.",
+    "benchmark_copy": "Walo ka gi-assert nga seksyon sa usa ka fixed nga in-process workload. Ang CPython exec time itandi sa Tiger execute-alone time, nga ang compile sa matag programa gikuha gikan sa duha ka kilid."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopyaha",
-    "copied": "Gikopya!"
+    "copied": "Gikopya!",
+    "label": "Kopyaha sa clipboard",
+    "copied_status": "Nakopya sa clipboard.",
+    "error_status": "Dili makopya. Pilia ang teksto ug kopyaha kini nga manwal."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Sunda ko"
+    "text_strip": "Sunda ko",
+    "aria_label": "Mga link sa social media"
   },
   "languages": {
     "title": "Portfolio Translator",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Pag-zoom In",
         "zoom_out": "Pag-zoom Out",
-        "reset": "I-reset ang Panglantaw"
+        "reset": "I-reset ang Panglantaw",
+        "rotate_left": "I-rotate ang globe pakaliwa",
+        "rotate_right": "I-rotate ang globe pakanan"
       },
       "country_names": {
         "show": "Ipakita ang mga ngalan sa nasud",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Walay suporta sa pinulongan"
-    }
+    },
+    "search_placeholder": "Pangitaa ang mga pinulongan...",
+    "options_label": "Mga Pinulongan",
+    "choose": "Pilia ang pinulongan",
+    "search_label": "Pangitaa ang mga pinulongan",
+    "available_count": "{count} nga magamit"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Tan-aw ang source code sa GitHub"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "updated_label": "Katapusang gi-update",
+    "version_label": "Bersyon",
+    "nav_label": "Legal",
+    "questions": "Naa kay pangutana? I-email",
+    "privacy": {
+      "link": "Patakaran sa Privacy",
+      "title": "Patakaran sa Privacy",
+      "description": "Giunsa pagdumala sa pattygcoding.com ang impormasyon sa dihang mag-browse ka sa site o magpadala og pangutana.",
+      "updated": "Disyembre 24, 2026",
+      "intro": "Kini nga palisiya magamit sa pattygcoding.com ug sa mga panid nga akong gidumala ubos niini. Gipasabot niini kung unsa ang akong kolektahon, ngano nga kolektahon kini, ug ang mga pagpili nga naa kanimo. Wala kini maglakip sa mga third-party nga site nga akong gi-link.",
+      "sections": [
+        {
+          "heading": "Impormasyon nga akong kolektahon",
+          "paragraphs": [
+            "Sa dihang isumite nimo ang contact form, madawat nako ang ngalan, email address, ug mensahe nga imong gihatag, lakip ang bisan unsang detalye nga imong gilakip. Ang form ipadala pinaagi sa Web3Forms ug ma-verify pinaagi sa hCaptcha.",
+            "Ang hosting provider ug mga serbisyo sa form magproseso og teknikal nga datos sama sa IP address, tipo sa browser, ug mga timestamp aron ihatag ang site, pugngan ang pag-abuso, ug protektahan ang form. Wala ako magpadagan og mga advertising tracker o magbaligya og personal nga impormasyon.",
+            "Ang site magtipig sa imong mga preference sa tema ug pinulongan sa imong browser. Kadtong mga setting magpabilin sa imong device."
+          ]
+        },
+        {
+          "heading": "Giunsa nako paggamit ang impormasyon",
+          "items": [
+            "Tubagon ang imong pangutana ug hisgutan ang posibleng proyekto.",
+            "Mag-andam og mga quote, kasabutan, ug invoice kung magtrabaho kita nga magkauban.",
+            "Magtipig og mga rekord nga gikinahanglan para sa accounting, buhis, ug mga legal nga obligasyon.",
+            "Protektahan ang site ug mga form gikan sa spam, pag-abuso, ug mga insidente sa seguridad."
+          ]
+        },
+        {
+          "heading": "Mga taghatag og serbisyo",
+          "paragraphs": [
+            "Ang Web3Forms magproseso sa mga submission sa contact form ug ipasa kini sa akong email. Ang iyang privacy policy anaa sa https://web3forms.com/privacy.",
+            "Ang hCaptcha naghatag sa verification check sa contact form. Ang iyang privacy policy anaa sa https://www.hcaptcha.com/privacy.",
+            "Ang GitHub Pages nag-host sa site ug mahimong magtipig og standard nga server logs. Ang privacy statement sa GitHub anaa sa https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Kini nga mga provider mahimong magproseso og datos sa United States o sa ubang mga nasod diin sila nag-operate."
+          ]
+        },
+        {
+          "heading": "Pagtipig",
+          "paragraphs": [
+            "Akong tipigan ang mga mensahe sa pangutana ug mga rekord sa proyekto hangtod sa gikinahanglan aron tubagon, mahuman ang trabaho, ug matuman ang mga legal o accounting nga kinahanglanon. Ang Web3Forms ug hCaptcha magtipig og datos ubos sa ilang kaugalingong mga palisiya."
+          ]
+        },
+        {
+          "heading": "Ang imong mga pagpili ug katungod",
+          "paragraphs": [
+            "Mahimo nimong hangyoon ako nga ma-access, matul-id, o mapapas ang personal nga impormasyon nga imong gipadala pinaagi sa porma sa kontak. Depende sa imong gipuy-an, mahimo kang adunay dugang nga mga katungod ubos sa naaplikar nga balaod sa privacy. I-email ako ug motubag ako sumala sa gikinahanglan sa balaod. Kung naa ka sa European Economic Area o United Kingdom, aduna ka usab katungod nga magreklamo sa imong lokal nga awtoridad sa proteksyon sa datos."
+          ]
+        },
+        {
+          "heading": "Seguridad",
+          "paragraphs": [
+            "Gigamit ko ang makatarunganon nga teknikal ug organisasyonal nga mga lakang aron protektahan ang impormasyon, apan walay paagi sa pagpadala o pagtipig nga hingpit nga luwas. Ayaw ipadala ang mga password, numero sa identipikasyon sa gobyerno, o numero sa pinansyal nga account pinaagi sa porma sa kontak."
+          ]
+        },
+        {
+          "heading": "Mga Bata",
+          "paragraphs": [
+            "Ang site gituyo alang sa mga hamtong ug dili gipunting sa mga bata ubos sa 13. Wala ko intensyonal nga mangolekta og personal nga impormasyon gikan sa mga bata."
+          ]
+        },
+        {
+          "heading": "Mga Pagbag-o sa Kini nga Palisiya",
+          "paragraphs": [
+            "Mahimo kong i-update kini nga palisiya kung mausab ang site, mga serbisyo sa porma, o mga kinahanglanon sa balaod. Ang petsa ug bersyon nga gi-update sa ibabaw nagpakita kung kanus-a kini nausab."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Mga Termino sa Serbisyo",
+      "title": "Mga Termino sa Serbisyo",
+      "description": "Ang mga lagda sa paggamit sa pattygcoding.com ug ang basehan sa trabaho sa proyekto.",
+      "updated": "Disyembre 24, 2026",
+      "intro": "Kini nga mga termino magamit sa pattygcoding.com. Pinaagi sa paggamit sa site, mouyon ka niini nga mga termino. Kung dili ka mouyon, ayaw gamita ang site.",
+      "sections": [
+        {
+          "heading": "Sulod sa Site",
+          "paragraphs": [
+            "Ang site nagpakita sa akong trabaho, mga serbisyo, ug teknikal nga pagsulat alang sa kinatibuk-ang impormasyon. Ang mga paghulagway sa proyekto, mga pagtuon sa kaso, ug mga pananglitan dili usa ka nagbugkos nga tanyag, quote, o saad sa usa ka partikular nga resulta. Ang mga ngalan, logo, ug naka-link nga site sa ikatulo nga partido iya sa ilang mga tag-iya."
+          ]
+        },
+        {
+          "heading": "Mga Pakigsabot sa Proyekto",
+          "paragraphs": [
+            "Ang trabaho sa kliyente gidumala sa sinulat nga proposal o kasabutan nga naglatid sa sakup, mga deliverable, iskedyul, bayad, mga termino sa pagbayad, mga rebisyon, ug pagpanag-iya. Kung ang proposal mosupak niini nga mga termino, ang proposal maoy magkontrol alang nianang proyekto. Dili magsugod ang trabaho hangtod nga makumpirma ang sakup ug ang deposito o unang bayad."
+          ]
+        },
+        {
+          "heading": "Mga Responsibilidad sa Kliyente",
+          "paragraphs": [
+            "Mouyon ka nga maghatag og tukma nga impormasyon, feedback nga sakto sa panahon, access sa mga account o sulod nga gikinahanglan alang sa trabaho, ug usa ka punto sa kontak nga makahimo sa pag-apruba sa mga desisyon. Ang mga paglangan sa feedback o access makapausab sa iskedyul."
+          ]
+        },
+        {
+          "heading": "Mga Bayad ug Pagbag-o",
+          "paragraphs": [
+            "Ang mga bayranan, yugto sa pagbayad, ug bisan unsang balik-balik nga gasto gipahayag sa proposal. Ang trabaho gawas sa gikasabutan nga sakup kinahanglan ug sinulat nga change order o bag-ong quote sa wala pa kini magsugod. Ang mga gasto sa third-party sama sa hosting, domains, licenses, o bayad nga serbisyo ibayad nga lahi gawas kon ang proposal mag-ingon og lain."
+          ]
+        },
+        {
+          "heading": "Intelektwal nga kabtangan",
+          "paragraphs": [
+            "Pagkahuman sa bug-os nga pagbayad, makadawat ka sa mga katungod sa katapusang mga deliverable nga gihulagway sa proposal. Ako magpabilin nga tag-iya sa akong daan nga mga himan, code libraries, ug mga pamaagi, ug mahimo nakong gamiton pag-usab ang kinatibuk-ang kahibalo ug mga teknik nga dili kompidensyal. Gawas kon magkasabot kita sa pagsulat nga lahi, mahimo nakong ipakita ang nahuman nga trabaho sa akong portfolio ug i-link ang publiko nga site. Ang open-source ug third-party nga mga komponent magpabilin ubos sa ilang kaugalingong mga lisensya."
+          ]
+        },
+        {
+          "heading": "Kompidensyalidad",
+          "paragraphs": [
+            "Itratar nako ang non-public nga impormasyon sa negosyo nga imong gihatag isip kompidensyal ug gamiton kini alang lamang sa proyekto. Wala kini maglakip sa impormasyon nga publiko, independenteng gihimo, o gikinahanglan nga ipadayag sa balaod."
+          ]
+        },
+        {
+          "heading": "Pagkaanaa sa site ug madawat nga paggamit",
+          "paragraphs": [
+            "Tuyo nako nga mapadayon ang site nga anaa ug tukma, apan wala ako maggarantiya sa walay pagputol nga pag-access o nga ang tanang pahina walay mga sayop. Ayaw sulayi nga gub-on, sobraan, i-scrape sa dakong sukod, o sayop nga gamiton ang site o ang mga form niini."
+          ]
+        },
+        {
+          "heading": "Disclaimer",
+          "paragraphs": [
+            "Ang site gihatag ingon nga anaa ug ingon nga magamit, nga walay mga garantiya sa bisan unsang matang sa kinatibuk-ang sukod nga gitugotan sa balaod. Ang ubang mga proyekto mga eksperimento o prototype; dili kini mga serbisyo sa produksiyon."
+          ]
+        },
+        {
+          "heading": "Limitasyon sa responsibilidad",
+          "paragraphs": [
+            "Sa kinatibuk-ang sukod nga gitugotan sa balaod, dili ako responsable sa dili direkta, aksidente, espesyal, sangputanan, o punitive nga mga kadaot, o sa nawala nga kita, datos, o mga oportunidad sa negosyo nga gikan sa paggamit sa site. Alang sa bayad nga trabaho sa proyekto, ang mga limitasyon sa gipirmahan nga proposal magamit. Wala sa kini nga mga termino ang maglimit sa responsibilidad nga dili mahimong limitahan ubos sa naaplikar nga balaod."
+          ]
+        },
+        {
+          "heading": "Balaod nga magdumala",
+          "paragraphs": [
+            "Kini nga mga termino gidumala sa mga balaod sa Estado sa Florida, Estados Unidos, nga walay pagtagad sa mga lagda sa conflict of law. Ang bisan unsang panagbangi pagdumalaon sa mga korte sa estado o pederal nga nahimutang sa Orange County, Florida, gawas kon ang naaplikar nga balaod magkinahanglan og lain."
+          ]
+        },
+        {
+          "heading": "Mga pagbag-o sa kini nga mga termino",
+          "paragraphs": [
+            "Mahimo kong i-update kini nga mga termino kon mausab ang akong mga serbisyo o site. Ang petsa ug bersyon sa pag-update sa ibabaw nagpakita kon kanus-a kini nausab. Ang padayon nga paggamit sa site pagkahuman sa pag-update nagpasabot nga gidawat nimo ang girebisang mga termino."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Pagka-access",
+      "title": "Pahayag sa Pagka-access",
+      "description": "Giunsa pagtrabaho sa pattygcoding.com padulong sa WCAG 2.2 AA ug giunsa pag-report og barrier sa pagka-access.",
+      "updated": "Disyembre 24, 2026",
+      "intro": "Gusto nako nga magamit kini nga site sa pinakadaghan nga tawo nga mahimo, lakip ang mga user sa keyboard, screen reader, magnification, ug reduced-motion. Ang akong target mao ang WCAG 2.2 Level AA. Kini nga pahayag naghulagway sa anaa na, sa mga nailhan nga limitasyon, ug sa paagi sa pag-report og problema.",
+      "sections": [
+        {
+          "heading": "Status sa pagsunod",
+          "paragraphs": [
+            "Girepaso nako ang site batok sa WCAG 2.2 Level AA ug giayo ang mga isyu sa dihang makita nako kini. Wala pa mahuman ang usa ka bug-os nga independent nga audit, busa wala pa ko moangkon og bug-os nga pagsunod."
+          ]
+        },
+        {
+          "heading": "Unsa ang anaa na",
+          "items": [
+            "Semantic nga mga heading, landmark, ug mga control nga dunay label sa matag page.",
+            "Usa ka skip link, makita nga keyboard focus, mga menu nga magamit pinaagi sa keyboard, mga mapa, ug ang Engineering Atlas.",
+            "Usa ka theme toggle, usa ka control sa pag-pause sa motion, ug suporta sa reduced-motion para sa animated nga mga background ug 3D nga mga eksena.",
+            "Mga text alternative ug list view para sa interactive nga atlas ug mapa sa pinulongan.",
+            "Mga label sa form, inline nga mga error, pagdumala sa keyboard focus, ug usa ka direkta nga email nga alternatibo sa verification check.",
+            "Mga responsive nga layout nga molihok uban sa browser zoom ug mga gidak-on sa mobile screen."
+          ]
+        },
+        {
+          "heading": "Mga nailhan nga limitasyon",
+          "paragraphs": [
+            "Ang Engineering Atlas ug Language Globe mga interactive nga visual feature. Naghatag sila og list view o text alternative ug keyboard control, apan ang uban nga 3D ug mapa nga interaksyon mahimong lisod pa gihapon para sa uban nga user.",
+            "Ang uban nga mas karaan nga demo sa proyekto ug eksperimento mahimong dili makatagbaw sa matag criterion. Giayo nako ang mga gi-report nga isyu sa pinakadali nga mahimo.",
+            "Ang inquiry form naggamit sa hCaptcha, usa ka third-party nga serbisyo sa verification. Kon dili mo-load ang check o dili nimo kini mahuman, mag-email sa contact@pattygcoding.com aron makontak ko sa laing paagi.",
+            "Kini nga policy ug ang uban pang legal nga page anaa sa Iningles. Kon kinahanglan nimo kini nga pahayag sa laing pinulongan o format, mag-email kanako."
+          ]
+        },
+        {
+          "heading": "Pagsulay",
+          "paragraphs": [
+            "Ako susihon ang site gamit ang automated nga axe scans sa mga panid ug tema, ug manual nga keyboard, reduced-motion, zoom, mobile, ug screen-reader nga mga check. Ang mga resulta maggiya sa mga pag-ayo, apan ang automated nga mga check dili makakuha sa tanang barrier."
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "paragraphs": [
+            "I-email ang contact@pattygcoding.com uban ang panid, kung unsa ang imong gisulayan buhaton, ug ang assistive technology o browser nga imong gigamit. Tumong ko nga motubag sulod sa lima ka adlaw sa trabaho ug magtanyag og accessible nga alternatibo alang sa bisan unsang buluhaton nga gibabagan sa site."
+          ]
+        },
+        {
+          "heading": "Mga pagbag-o sa kini nga pahayag",
+          "paragraphs": [
+            "Ako i-update kini nga pahayag kung magbag-o ako sa site o makompleto ang usa ka bag-ong review. Ang petsa ug bersyon nga gi-update sa taas nagpakita kung kanus-a kini nagbag-o."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Laktaw sa panguna nga sulod",
+    "loading_page": "Nagkarga sa panid...",
+    "redirecting": "Nag-redirect ngadto sa"
+  },
+  "error": {
+    "title": "May nasayop",
+    "message": "Dili makarga ang panid. Sulayi pag-usab, o gamita ang menu sa nabigasyon aron magbukas og laing panid."
+  },
+  "experience": {
+    "title": "Kasinatian",
+    "description": "Propesyonal nga kasinatian ug mga sertipikasyon ni Patrick Goodwin, senior full-stack engineer.",
+    "statement": "Unom ka tuig nga full-stack engineering sa mga produkto sa SaaS, mga plataporma sa insurance, mga himan sa edukasyon, ug mga online community. Ang timeline ug mga kredensyal sa ubos naglangkob sa mga tahas ug mga sertipikasyon nga naa sa likod sa trabaho."
+  },
+  "services": {
+    "title": "Mga Serbisyo",
+    "description": "Mga serbisyo sa pag-develop sa aplikasyon, accessibility, SEO, seguridad, performance, ug maintenance gikan ni Patrick Goodwin.",
+    "statement": "Magtukod ako og mga web application ug motabang sa mga team nga ayuhon ang mga naa na nila nga gipadagan. Lakip niini ang accessibility, SEO, seguridad, performance, ug ang dili kaayo makabibihag nga trabaho nga nagpabilin nga kasaligan ang usa ka produkto.",
+    "closing": "Naa ka ba'y proyekto, audit, o gahi nga bug? Sultihi ako kung unsa ang imong gitrabaho.",
+    "groups": [
+      {
+        "title": "Pagtukod",
+        "entries": [
+          {
+            "title": "Full-stack nga pag-develop sa aplikasyon",
+            "text": "Bag-ong web apps, internal tools, ug SaaS products gikan sa unang data model hangtod sa deployed nga interface. React, Angular, TypeScript, .NET, Node.js, Go, ug Python, pinili aron mohaom sa trabaho."
+          },
+          {
+            "title": "Inhenyeriya sa frontend",
+            "text": "Komplikado nga workflows, dashboards, forms, ug reporting screens sa React o Angular. Gidisenyo nako ang empty, loading, ug error states kauban ang happy path."
+          },
+          {
+            "title": "Mga serbisyo sa backend ug APIs",
+            "text": "REST ug streaming APIs, background jobs, integrations, ug authentication. Ako ang magdepinisyon sa contracts, magsulat sa tests, ug magpabiling klaro ang boundaries."
+          },
+          {
+            "title": "Mga database ug data modeling",
+            "text": "Mga schema, query, migration, ug reporting data sa SQL Server, PostgreSQL, MySQL, ug SQLite. Ako ang mosulbad sa constraints ug indexes antes mahimong problema ang data."
+          },
+          {
+            "title": "Pag-deploy ug automation",
+            "text": "Mga build ug release pipeline, containerized services, CI checks, ug hosting sa Azure, AWS, Docker, ug GitHub Pages. Kung modagan kini kada semana, i-automate nako kini."
+          },
+          {
+            "title": "AI ug automation sa workflow",
+            "text": "Mga internal assistant, document workflow, ug batch job nga nagkonektar sa language models sa imong kaugalingong data. Ang prompts, costs, rate limits, ug fallback paths magpabiling makita ug adunay cap."
+          }
+        ]
+      },
+      {
+        "title": "Pagpauswag",
+        "entries": [
+          {
+            "title": "Accessibility ug pagsunod sa WCAG",
+            "text": "Mga audit ug code fix base sa WCAG 2.2 AA. Keyboard paths, focus order, screen reader names, contrast, target sizes, reduced motion, ug ang page structure sa likod niini. Makakuha ka og mga finding sa yano nga pinulongan kauban ang mga pagbag-o nga mosulbad sa matag usa."
+          },
+          {
+            "title": "Teknikal nga SEO",
+            "text": "Crawlability, metadata, canonical URLs, structured data, sitemaps, internal links, ug page titles. Susihon usab nako ang hosting ug rewrite rules nga magtino kung unsa ang maabot sa mga search engine."
+          },
+          {
+            "title": "Pagrepaso ug pagpalig-on sa seguridad",
+            "text": "Usa ka review sa authentication, authorization, input handling, dependency risk, secret storage, ug unsafe defaults. I-ranggo nako ang mga finding sumala sa unsay una nga ma-exploit ug apil ang fix path alang sa matag usa."
+          },
+          {
+            "title": "Performance ug Core Web Vitals",
+            "text": "Bundle size, render-blocking work, image ug font loading, cache headers, ug hinay nga queries. Sukdon nako antes ug pagkahuman aron makita nimo ang kausaban sa aktwal nga timings."
+          },
+          {
+            "title": "Pag-modernize sa legacy",
+            "text": "Pag-migrate gikan sa mas daan nga frameworks ug runtimes, pag-upgrade sa framework, ug pag-ilis sa mga huyang nga script gamit ang mga tool nga ma-maintain sa imong team."
+          },
+          {
+            "title": "Automation sa testing ug QA",
+            "text": "Estratehiya sa test, code review, unit ug end-to-end coverage gamit ang Vitest, Playwright, xUnit, ug ang mga tool nga ginagamit na sa imong stack. Ang tumong mao ang test suite nga makadetect sa mga regression bago i-release."
+          },
+          {
+            "title": "Teknikal nga pagplano ug code review",
+            "text": "Ikaduhang pagtan-aw sa architecture, data flow, mga pagpili sa vendor, estimates, o usa ka puno nga backlog. Magpangutana ko, ipasabot ang mga tradeoff, ug magsulat og plano nga masunod sa imong team."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Mga serbisyo sa accessibility",
+      "title": "Pag-ayo sa accessibility",
+      "description": "Mga audit sa WCAG 2.2 AA ug code-level nga pag-ayo sa accessibility para sa mga business website, gikan ni Patrick Goodwin.",
+      "intro": "Susihon nako ang mga website batok sa WCAG 2.2 AA ug ayuhon ang mga problema sa code. Sakop niini ang keyboard access, mga ngalan sa screen reader, focus order, contrast, target sizes, forms, ug ang istruktura sa page nga nagpaluyo niini. Teknikal nga trabaho kini sa imong site, dili legal nga tambag.",
+      "engagements_heading": "Mga engagement",
+      "engagements_note": "Ang matag engagement gi-quote sa sinulat pagkahuman sa mubo nga review. Kasagaran nga mga range:",
+      "engagements": [
+        {
+          "name": "Paspas nga accessibility audit ug pag-ayo",
+          "price": "$450 hangtod $850",
+          "summary": "Automated ug manual nga review sa imong core templates, uban ang pag-ayo sa mga pinakakitang blocker.",
+          "includes": [
+            "Automated nga scan ug manual nga keyboard review",
+            "Mga pag-ayo para sa contrast, alt text, form labels, ug keyboard traps",
+            "Mubo nga draft nga accessibility statement para sa mga page nga sakop"
+          ]
+        },
+        {
+          "name": "Bug-os nga pag-ayo sa site",
+          "price": "$1,200 hangtod $2,500",
+          "summary": "Mga pag-ayo sa lebel sa template para sa sityo nga adunay 5 hangtod 20 ka panid sa WordPress, Shopify, o custom nga React o HTML stack.",
+          "includes": [
+            "Mga pag-ayo sa code sa mga panid nga naa sa sakup",
+            "Mga pagsulay sa keyboard ug screen reader flow para sa mga pangunang buluhaton sama sa checkout o booking",
+            "Usa ka petsado nga log sa remediation sa mga pagbag-o nga gihimo"
+          ]
+        },
+        {
+          "name": "Pagmonitor kada bulan",
+          "price": "$99 hangtod $250 kada bulan",
+          "summary": "Mga regression scan pagkahuman sa mga update sa plugin, theme, o content, uban ang gagmay nga pag-ayo ug usa ka padayon nga log.",
+          "includes": [
+            "Balik-balik nga automated scan",
+            "Gagmay nga pag-ayo sulod sa gikasabutan nga sakup",
+            "Usa ka binulan nga summary sa mga bag-ong isyu ug mga pagbag-o"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ang akong ginabuhat",
+          "paragraphs": [
+            "Magtrabaho ako gikan sa usa ka scan ug manual nga review, unya ayuhon ang mga isyu sa mga template ug component nga nagpahinabo niini."
+          ],
+          "items": [
+            "Mga path sa keyboard, visibility sa focus, ug order sa focus",
+            "Mga ngalan, role, ug estado para sa mga screen reader",
+            "Contrast sa kolor sa parehong light ug dark nga theme",
+            "Mga label sa form, mensahe sa error, ug gidak-on sa target",
+            "Mga heading sa panid, landmark, ug attribute sa pinulongan",
+            "Mga pagsusi sa motion, zoom, ug responsive nga layout"
+          ]
+        },
+        {
+          "heading": "Ang wala nako ginabuhat",
+          "paragraphs": [
+            "Wala ko namaligya og accessibility overlay widgets o automated compliance scripts. Ang mga overlay naa sa ibabaw sa panid ug wala mag-ayo sa sukaranan nga markup, mao nga ang assistive technology makasugat gihapon sa parehong mga problema."
+          ]
+        },
+        {
+          "heading": "Giunsa kini paglihok",
+          "steps": [
+            "Usa ka mubo nga pagrepaso sa pipila ka pahina aron makumpirma ang sakup ug ang mga panguna nga isyu.",
+            "Usa ka sinulat nga quote nga naglakip sa mga pahina ug mga pag-ayo.",
+            "Ang mga pag-ayo, usa ka talaan sa pag-ayo nga may petsa, ug usa ka summary sa yano nga pinulongan.",
+            "Opsyonal nga bulanan nga pag-scan human mahuman ang unang hugna."
+          ]
+        },
+        {
+          "heading": "Sakup ug legal nga pahibalo",
+          "paragraphs": [
+            "Naghatag ako og teknikal nga pag-audit sa accessibility ug pag-ayo sa code. Dili ako abogado ug wala ako naghatag og legal nga tambag, legal nga representasyon, o opinyon bahin sa imong mga obligasyon ubos sa ADA, Section 508, European Accessibility Act, o bisan unsang ubang balaod.",
+            "Wala ako maggarantiya nga ang usa ka site makatagbo sa tanang WCAG 2.2 success criterion, makapasar sa usa ka partikular nga scanning tool, o makalikay sa usa ka reklamo sa accessibility o legal nga claim. Ang automated nga mga tool ug manual nga testing lainlain ang mga isyu nga makuha, ug walay review nga naglakip sa content o third-party code nga gawas sa gikasabutan nga sakup.",
+            "Ang mga pag-ayo magamit sa mga pahina, template, ug component nga nakalista sa sinulat nga quote. Ang third-party nga plugin, embedded widget, payment provider, ug content nga idugang sa ulahi mahimong magkinahanglan og bulag nga trabaho. Itudlo ko ang bisan unsang makita nako nga gawas sa sakup.",
+            "Ang mga engagement gidumala sa usa ka bulag nga sinulat nga kasabutan sa serbisyo. Ang paggamit niini nga website sakop sa Mga Termino sa Serbisyo ug Patakaran sa Privacy."
+          ]
+        }
+      ],
+      "closing": "Kung gusto ka og ikaduhang opinyon sa usa ka site, isulti kanako ang URL ug kung unsa ang imong gikabalak-an.",
+      "eyebrow": "Pag-ayo sa accessibility",
+      "disclaimer": "Teknikal nga trabaho sa imong site, dili legal nga tambag.",
+      "cta_url": "Ipadala ang URL sa imong site",
+      "glance": "Sa mubo nga pagtan-aw",
+      "facts": [
+        {
+          "label": "Tumong",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Kasagaran nga range",
+          "value": "$450 hangtod $2,500"
+        },
+        {
+          "label": "Asa",
+          "value": "Remote"
+        }
+      ],
+      "on_this_page": "Niining panid",
+      "side_note": "Ang matag pakigtambayayong hatagan og sinulat nga quote human sa mubo nga pagrepaso."
+    }
+  },
+  "motion": {
+    "pause": "Ihunong ang lihok sa background",
+    "play": "Ipadayon ang lihok sa background"
   }
 }

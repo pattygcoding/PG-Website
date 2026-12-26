@@ -37,7 +37,20 @@
     "scripting_library_description": "scripteanna uathoibritheacha // 6 dteanga",
     "reclaim_4160_description": "cluiche coláiste, gafa ar ais / C++ agus WASM",
     "turing_machines": "Meaisíní Turing",
-    "scripting_library": "Leabharlann scripteanna"
+    "scripting_library": "Leabharlann scripteanna",
+    "main_navigation": "Príomh-nascleanúint",
+    "destination_preview": "Réamhamharc ar an gceann scríbe",
+    "profession": "Innealtóir Bogearraí Sinsearach",
+    "experience": "Taithí",
+    "services": "Seirbhísí",
+    "experience_description": "róil, amlíne, deimhniúcháin",
+    "services_description": "cad is féidir liom a thógáil agus a dheisiú duit",
+    "index_label": "Rogchlár",
+    "featured_group": "Arna roghnú",
+    "directory_by_group": "De réir grúpa",
+    "lock_projects": "Glasáil amharc an tionscadail",
+    "unlock_projects": "Díghlasáil amharc an tionscadail",
+    "open_page": "Oscail an leathanach"
   },
   "home": {
     "title": "Innealtóir Sinsearach Iomlán Cruach | Táirge & Córais",
@@ -48,8 +61,8 @@
       "fourth": "Innealtóir Bogearraíoidh Táirgeachta"
     },
     "footer": "Tá an suíomh seo ar fáil i 100+ teanga.",
-    "descriptionA": "Innealtóir lán-staic sinsearach le 6+ bliain eagair ag tógáil feidhmchláir idirlíne táirgeachta agus na córais atá i gcúl orthu. Is i mo chuid oibre is mó atá ann React, Angular, .NET, Node.js, Java, C#, Go, agus SQL: teorainneacha seirbhíse, maidreanna sonraí, dearbhú agus riarachán feidhme, agus na himeachtaí bhogearraíochta agus na tástálacha a chaithfidh siad ag rith.",
-    "descriptionB": "Sampla amháin is ea SaaS measúnaithe tógála a úsáidtear chun sonraí bhogearraí a athrú i gcomhphróipéaláidí reatha do chlient. Na príosracha is deacra a bhfuil ann: colúin a leathnú nach comhionann, na rialacha comhaid a choinneáil go ceart, agus PDF a chruthú a féadfar a sheoladh go dtí chlient ag comhtháchtóir. Tógaim timpeall an gnóthúcháin a bhfuil á athbheithint agus cad a tharlaíonn nuair a bhíonn na huimhreacha mícheart.",
+    "descriptionA": "Innealtóir sinsearach full-stack le 6+ bliain de thaithí ag tógáil feidhmchlár gréasáin táirgeachta agus na gcóras atá taobh thiar díobh. Soláthraím seirbhísí innealtóireachta do chliaint freisin: feidhmchláir nua, uirlisí inmheánacha, athbhreithnithe cóid, agus feabhsuithe ar inrochtaineacht, SEO, slándáil, feidhmíocht agus imscaradh.",
+    "descriptionB": "Clúdaíonn obair do chliaint táirgí nua, uirlisí inmheánacha agus córais atá ann cheana a bhfuil pas dírithe de dhíth orthu. Is féidir liom tógáil a thabhairt ón gcéad mhúnla sonraí go dtí an t-imscaradh, nó píosa amháin a láimhseáil mar API, athbhreithniú inrochtaineachta, fadhb feidhmíochta nó pas cruaite slándála.",
     "portfolio_button": "Mo Phunann",
     "contact_button": "Déan Teagmháil liom",
     "about_button": "Maidir liomsa",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Suíomh gréasáin iomlán",
         "available_here": "Rítear anseo",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Suíomh Gréasáin an Chliaint"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Turgnaimh teanga",
         "automation": "Uirlisí uathoibrithe agus sonraí",
         "experience": "Taithí ghairmiúil agus oideachais",
-        "markets": "Margairtí agus córais trádála"
+        "markets": "Margairtí agus córais trádála",
+        "official_websites": "Suíomhanna Gréasáin Oifigiúla Tógtha"
       },
       "browser_native": "Dúchasach don bhrabhsálaí / gan freastalaí",
       "no_results": "Níl aon tionscadal meaitseála",
@@ -177,7 +192,16 @@
           "lens": "Is é comhad amháin en_us.json a stiúir gach áitlíocht. Ní ba chóir go mbeadh athrú a dhéanamh ar string Béarla ag mhodhniú 100 comhad láimh."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Faoi Láthair",
+      "role": "Innealtóir Bogearraí Sinsearach ag Design Interactive",
+      "focus": "Feidhmchláir ghréasáin lán-stac agus uirlisí inmheánacha",
+      "based": "Orlando, FL",
+      "focus_label": "Fócas",
+      "based_label": "Lonnaithe i"
+    },
+    "business_link": "An bhfuil suíomh Gréasáin nó deisiú inrochtaineachta uait? Patty G Technologies"
   },
   "about": {
     "title": "Maidir liomsa",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Eangain comhghnáchú leabhar ordú teoranta, athshuíomhach. Is í an eangain Ruby gan fhaois, gan Rails ann; seirbhíonn Rails 8 é trí chomhad SQLite amháin. Cuirtear gach comhord go haiscíos leithscríbe roimh an eangain a fheiceáil, mar sin tá gach stád caite den leabhar amháin fold amháin, agus tá athshuímh curtha in aghaidh fiontrachtaí a níodh agus an marcáil beo. Rithtear ceathair dhéag coinníollacha neamhshinna tar éis gach comhord in suít fuzz seed, áfach príoralacht am-aimsir, GTC/IOC/FOK, athruithe a chaithfidh nó a chaillfidh stád an liosta, agus cosc trádála féin. Fháilíonn an bhrabhsálaí ladder 10 Hz trí Action Cable; téann comhordanna suas trí HTTP.",
         "title": "Inneall meaitseála PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Suíomh Gréasáin oifigiúil Shelly Pearl Studio, siopa bronntanas agus comharthaí déanta de láimh i Simpsonville, Carolina Theas. Tógtha le Vue 3, TypeScript, agus Vite, cuireann sé catalóg an tsiopa i láthair, nascann sé dearaí le Etsy, bailíonn sé iarratais ar ordú saincheaptha trí fhoirm ghréasáin, agus seolann sé leathanaigh réamh-rendeartha le meiteashonraí glana le haghaidh cuardaigh agus roinnte."
       }
-    }
+    },
+    "sort_label": "Sórtáil tionscadail",
+    "view_group": "Amharc tionscadail",
+    "grid_view": "Amharc greille",
+    "list_view": "Amharc liosta",
+    "project_count_one": "tionscadal",
+    "project_count_other": "tionscadail"
   },
   "tiger_programming_language": {
     "title": "Teanga Ríomhchlárúcháin Tíogair"
@@ -422,7 +456,46 @@
     "title": "Déan Teagmháil liom",
     "header": "Eolas Teagmhála",
     "email": "contact@pattygcoding.com",
-    "description": "Freagairim ríomhphost agus mionnuachtaí LinkedIn. Má tá mo uimhir agat, glaochfaidh mé ar ais; is fearr liom a chur amach anseo."
+    "description": "Freagairim ríomhphost agus mionnuachtaí LinkedIn. Má tá mo uimhir agat, glaochfaidh mé ar ais; is fearr liom a chur amach anseo.",
+    "social_aria": "Naisc theagmhála shóisialta",
+    "eyebrow": "Teagmháil",
+    "statement": "An bhfuil tionscadal, léirmheas nó fabht diongbháilte agat? Seol nóta faoin méid a bhfuil tú ag obair air agus rachaidh mé i dteagmháil leat.",
+    "email_label": "Ríomhphost",
+    "copy_email": "Cóipeáil ríomhphost",
+    "copy_hint": "Osclaíonn sé do chliant ríomhphoist leis an seoladh líonta isteach.",
+    "based_in_label": "Lonnaithe i",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Stíl oibre",
+    "working_style_value": "Cianda nó ar an láthair",
+    "reply_channel_label": "Cainéal freagartha",
+    "reply_channel_value": "Ríomhphost nó LinkedIn",
+    "form": {
+      "title": "Seol fiosrúchán",
+      "text": "Inis dom cad atá á thógáil agat, cad is gá a shocrú, nó cad ba mhaith leat a athbhreithniú. Freagróidh mé trí ríomhphost.",
+      "name_label": "Ainm",
+      "email_label": "Ríomhphost",
+      "message_label": "Cad air a bhfuil tú ag obair?",
+      "message_hint": "Cuir an tionscadal, an fhadhb, agus aon spriocdháta atá tábhachtach san áireamh.",
+      "required": "Riachtanach",
+      "captcha_label": "Fíorú",
+      "submit": "Seol fiosrúchán",
+      "submitting": "Ag seoladh fiosrúcháin...",
+      "success_title": "Fiosrúchán seolta",
+      "success_text": "Tá do nóta i mo bhosca isteach. Freagróidh mé trí ríomhphost.",
+      "send_another": "Seol fiosrúchán eile",
+      "privacy_note": "Seoltar do nóta trí Web3Forms le fíorú hCaptcha chuig mo ríomhphost agus ní úsáidtear é ach chun freagra a thabhairt ar do fhiosrúchán.",
+      "privacy_link": "Polasaí Príobháideachais",
+      "error_name": "Cuir isteach d'ainm.",
+      "error_email_required": "Cuir isteach do sheoladh ríomhphoist.",
+      "error_email_invalid": "Cuir isteach seoladh ríomhphoist bailí.",
+      "error_message": "Cuir teachtaireacht ghearr leis.",
+      "error_captcha": "Comhlánaigh an seiceáil fíorúcháin.",
+      "error_generic": "Níorbh fhéidir an fhiosrúchán a sheoladh. Bain triail eile as, nó seol ríomhphost chugam go díreach.",
+      "error_timeout": "Chuaigh an t-iarratas thar am. Seiceáil do nasc agus bain triail eile as.",
+      "captcha_fallback": "Mura lódálann an seiceáil fíorúcháin, seol ríomhphost chuig"
+    },
+    "footer_aria": "Leathanaigh an tsuímh",
+    "footer_tagline": "Innealtóir Sinsearach Full-Stack · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML neamhbhailí",
     "empty_input": "Cuir isteach JSON, YAML, XML, HTML, TOML, CSV nó TSV le seiceáil.",
     "too_large": "Tá an t-ionchur rómhór (1MB ar a mhéad ceadaithe).",
-    "fixed_yaml_spacing": "Bhí spásáil/greannú neamhbhailí ag YAML ach tá sé socraithe go huathoibríoch agus formáidithe.",
+    "fixed_yaml_spacing": "Bhí spásáil/eagrúchán neamhbhailí ag YAML ach tá sé uathcheartaithe agus formáidithe anois.",
     "loading": "Auto-Linter á lódáil...",
     "waiting_for_input": "Ag fanacht le hionchur...",
     "load_failed": "Níorbh fhéidir Auto-Linter a lódáil.",
@@ -460,7 +533,22 @@
     "output": "Aschur:",
     "stop": "Stop",
     "program_input": "Ionchur an chláir",
-    "legacy_repo": "Féach ar an gcur i bhfeidhm sean-Go"
+    "legacy_repo": "Féach ar an gcur i bhfeidhm sean-Go",
+    "example_files": "Comhaid shamplacha",
+    "chart_aria": "Tiger i gcoinne CPython: tá gach rannán prótacail dearbhaithe ag leibhéal CPython nó chun tosaigh air",
+    "eyebrow": "PG / Teangacha / Tiger",
+    "tagline": "Teanga shaincheaptha le léirmhínitheoir Rust, tiomsaithe go WebAssembly ionas go ritheann cláir anseo díreach sa bhrabhsálaí.",
+    "proof_interpreter": "Léirmhínitheoir Rust",
+    "proof_engines": "Beartchód + siúl crann",
+    "proof_corpus": "Corpas 44 clár",
+    "source_link": "Féach ar an bhfoinse ar GitHub",
+    "samples_included": "samplaí san áireamh",
+    "preview_note": "Bain triail as {{sample}} agus {{count}} eile sa chlós súgartha",
+    "playground_label": "Clós súgartha",
+    "playground_title": "Rith sa bhrabhsálaí é",
+    "benchmark_label": "Tagarmharcanna",
+    "benchmark_title": "Ar chomhchéim le CPython nó chun tosaigh air.",
+    "benchmark_copy": "Ocht rannán dearbhaithe d'aon ualach oibre seasta inphróisis amháin. Am feidhmithe CPython thar am feidhmithe Tiger ina aonar, agus am tiomsaithe gach cláir bainte as an dá thaobh."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Cóip",
-    "copied": "Cóipeáladh!"
+    "copied": "Cóipeáladh!",
+    "label": "Cóipeáil chuig an ngearrthaisce",
+    "copied_status": "Cóipeáilte chuig an ngearrthaisce.",
+    "error_status": "Ní féidir cóipeáil. Roghnaigh an téacs agus cóipeáil de láimh é."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Lean mé"
+    "text_strip": "Lean mé",
+    "aria_label": "Naisc meán sóisialta"
   },
   "languages": {
     "title": "Aistritheoir Punann",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Súmáil Isteach",
         "zoom_out": "Súmáil Amach",
-        "reset": "Athshocraigh Amharc"
+        "reset": "Athshocraigh Amharc",
+        "rotate_left": "Rothlaigh an cruinneog ar chlé",
+        "rotate_right": "Rothlaigh an cruinneog ar dheis"
       },
       "country_names": {
         "show": "Taispeáin ainmneacha tíortha",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Gan tacaíocht teanga"
-    }
+    },
+    "search_placeholder": "Cuardaigh teangacha...",
+    "options_label": "Teangacha",
+    "choose": "Roghnaigh teanga",
+    "search_label": "Cuardaigh teangacha",
+    "available_count": "{count} ar fáil"
   },
   "logotext": "PÁDRAIG",
   "repo_button": {
     "label": "Féach ar an gcód foinseach ar GitHub"
+  },
+  "legal": {
+    "eyebrow": "Dlíthiúil",
+    "updated_label": "Nuashonraithe go deireanach",
+    "version_label": "Leagan",
+    "nav_label": "Dlíthiúil",
+    "questions": "Ceisteanna? Seol ríomhphost",
+    "privacy": {
+      "link": "Polasaí Príobháideachais",
+      "title": "Polasaí Príobháideachais",
+      "description": "Conas a láimhseálann pattygcoding.com faisnéis nuair a bhíonn tú ag brabhsáil an tsuímh nó nuair a sheolann tú fiosrúchán.",
+      "updated": "24 Nollaig 2026",
+      "intro": "Baineann an beartas seo le pattygcoding.com agus leis na leathanaigh a reáchtálaim faoi. Míníonn sé cad a bhailím, cén fáth a mbailím é, agus na roghanna atá agat. Ní chlúdaíonn sé suímh tríú páirtí a nascann mé chucu.",
+      "sections": [
+        {
+          "heading": "Faisnéis a bhailím",
+          "paragraphs": [
+            "Nuair a sheolann tú an fhoirm theagmhála, faighim an t-ainm, an seoladh ríomhphoist agus an teachtaireacht a sholáthraíonn tú, mar aon le haon sonraí a chuireann tú san áireamh. Seachadtar an fhoirm trí Web3Forms agus fíoraítear le hCaptcha í.",
+            "Próiseálann an soláthraí óstála agus na seirbhísí foirme sonraí teicniúla ar nós seoladh IP, cineál brabhsálaí agus stampaí ama chun an suíomh a sheachadadh, mí-úsáid a chosc agus an fhoirm a chosaint. Ní reáchtálaim rianaire fógraíochta ná ní dhíolaim faisnéis phearsanta.",
+            "Stórálann an suíomh do roghanna téama agus teanga i do bhrabhsálaí. Fanann na socruithe sin ar do ghléas."
+          ]
+        },
+        {
+          "heading": "Conas a úsáidim faisnéis",
+          "items": [
+            "Freagairt do d'fhiosrúchán agus tionscadal féideartha a phlé.",
+            "Luachana, comhaontuithe agus sonraisc a ullmhú nuair a oibrímid le chéile.",
+            "Taifid a choinneáil atá riachtanach le haghaidh oibleagáidí cuntasaíochta, cánach agus dlí.",
+            "An suíomh agus na foirmeacha a chosaint ar thurscar, mí-úsáid agus teagmhais slándála."
+          ]
+        },
+        {
+          "heading": "Soláthraithe seirbhíse",
+          "paragraphs": [
+            "Próiseálann Web3Forms aighneachtaí ón bhfoirm theagmhála agus seolann sé chuig mo ríomhphost iad. Tá a bheartas príobháideachais ag https://web3forms.com/privacy.",
+            "Soláthraíonn hCaptcha an seiceáil fíoraithe ar an bhfoirm theagmhála. Tá a bheartas príobháideachais ag https://www.hcaptcha.com/privacy.",
+            "Óstálann GitHub Pages an suíomh agus féadfaidh sé logaí freastalaí caighdeánacha a choinneáil. Tá ráiteas príobháideachais GitHub ag https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Féadfaidh na soláthraithe seo sonraí a phróiseáil sna Stáit Aontaithe nó i dtíortha eile ina bhfeidhmíonn siad."
+          ]
+        },
+        {
+          "heading": "Coinneáil",
+          "paragraphs": [
+            "Coinním teachtaireachtaí fiosrúcháin agus taifid tionscadail chomh fada agus is gá chun freagairt, obair a chríochnú agus ceanglais dlí nó cuntasaíochta a chomhlíonadh. Coinníonn Web3Forms agus hCaptcha sonraí faoina mbeartais féin."
+          ]
+        },
+        {
+          "heading": "Do roghanna agus do chearta",
+          "paragraphs": [
+            "Is féidir leat iarraidh orm rochtain a fháil ar an bhfaisnéis phearsanta a sheol tú tríd an bhfoirm teagmhála, í a cheartú nó a scriosadh. Ag brath ar an áit a bhfuil tú i do chónaí, d’fhéadfadh cearta breise a bheith agat faoin dlí príobháideachais is infheidhme. Seol ríomhphost chugam agus freagróidh mé mar a cheanglaíonn an dlí. Má tá tú sa Limistéar Eorpach Eacnamaíoch nó sa Ríocht Aontaithe, tá sé de cheart agat freisin gearán a dhéanamh le d’údarás áitiúil cosanta sonraí."
+          ]
+        },
+        {
+          "heading": "Slándáil",
+          "paragraphs": [
+            "Úsáidim bearta teicniúla agus eagraíochtúla réasúnta chun faisnéis a chosaint, ach níl aon mhodh tarchurtha ná stórála go hiomlán slán. Ná seol pasfhocail, uimhreacha aitheantais rialtais ná uimhreacha cuntais airgeadais tríd an bhfoirm teagmhála."
+          ]
+        },
+        {
+          "heading": "Leanaí",
+          "paragraphs": [
+            "Tá an suíomh beartaithe do dhaoine fásta agus níl sé dírithe ar leanaí faoi 13. Ní bhailím faisnéis phearsanta ó leanaí go feasach."
+          ]
+        },
+        {
+          "heading": "Athruithe ar an mbeartas seo",
+          "paragraphs": [
+            "Féadfaidh mé an beartas seo a nuashonrú nuair a athraíonn an suíomh, seirbhísí na foirme nó ceanglais dlí. Taispeánann an dáta agus an leagan nuashonraithe ag an mbarr cathain a athraíodh é."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Téarmaí Seirbhíse",
+      "title": "Téarmaí Seirbhíse",
+      "description": "Na rialacha maidir le pattygcoding.com a úsáid agus an bunús le haghaidh obair tionscadail.",
+      "updated": "24 Nollaig 2026",
+      "intro": "Baineann na téarmaí seo le pattygcoding.com. Trí úsáid a bhaint as an suíomh, aontaíonn tú leis na téarmaí seo. Mura n-aontaíonn tú, ná húsáid an suíomh.",
+      "sections": [
+        {
+          "heading": "Ábhar an tsuímh",
+          "paragraphs": [
+            "Cuireann an suíomh mo chuid oibre, seirbhísí agus scríbhneoireacht theicniúil i láthair le haghaidh faisnéise ginearálta. Ní tairiscint cheangailteach, luachan ná gealltanas maidir le toradh ar leith iad cur síos ar thionscadail, staidéir cháis ná samplaí. Is leo a n-úinéirí ainmneacha, lógónna agus suíomhanna nasctha tríú páirtithe."
+          ]
+        },
+        {
+          "heading": "Gealltanais tionscadail",
+          "paragraphs": [
+            "Rialaítear obair na gcliant le togra nó comhaontú i scríbhinn a shonraíonn an raon feidhme, na seachadtaí, an sceideal, na táillí, téarmaí íocaíochta, athbhreithnithe agus úinéireacht. Má tá an togra ag teacht salach ar na téarmaí seo, is é an togra a rialaíonn an tionscadal sin. Ní thosaíonn an obair go dtí go ndeimhnítear an raon feidhme agus an éarlais nó an chéad íocaíocht."
+          ]
+        },
+        {
+          "heading": "Freagrachtaí an chliaint",
+          "paragraphs": [
+            "Aontaíonn tú faisnéis chruinn, aiseolas tráthúil, rochtain ar chuntais nó ar ábhar is gá don obair, agus pointe teagmhála a fhéadann cinntí a cheadú a sholáthar. Féadfaidh moilleanna in aiseolas nó i rochtain an sceideal a athrú."
+          ]
+        },
+        {
+          "heading": "Táillí agus athruithe",
+          "paragraphs": [
+            "Luaitear táillí, céimeanna íocaíochta agus aon chostais athfhillteacha sa togra. Teastaíonn ordú athraithe i scríbhinn nó luachan nua le haghaidh oibre lasmuigh den raon feidhme comhaontaithe sula dtosaítear uirthi. Déantar costais tríú páirtí ar nós óstáil, fearainn, ceadúnais nó seirbhísí íoctha a bhilleáil ar leithligh mura ndeir an togra a mhalairt."
+          ]
+        },
+        {
+          "heading": "Maoin intleachtúil",
+          "paragraphs": [
+            "Tar éis íocaíochta iomláine, gheobhaidh tú na cearta chuig na hinseachadtaí deiridh a gcuirtear síos orthu sa togra. Coinním úinéireacht ar mo uirlisí, leabharlanna cóid agus modhanna a bhí ann cheana, agus féadfaidh mé eolas ginearálta agus teicnící neamhrúnda a athúsáid. Mura gcomhaontaímid a mhalairt i scríbhinn, féadfaidh mé an obair chríochnaithe a thaispeáint i mo phunann agus nascadh chuig an suíomh poiblí. Fanann comhpháirteanna foinse oscailte agus tríú páirtí faoina gceadúnais féin."
+          ]
+        },
+        {
+          "heading": "Rúndacht",
+          "paragraphs": [
+            "Caithim le faisnéis ghnó neamhphoiblí a roinneann tú mar fhaisnéis rúnda agus ní úsáidim í ach don tionscadal. Ní chlúdaíonn sé seo faisnéis atá poiblí, a forbraíodh go neamhspleách, nó nach mór a nochtadh de réir dlí."
+          ]
+        },
+        {
+          "heading": "Infhaighteacht an tsuímh agus úsáid inghlactha",
+          "paragraphs": [
+            "Déanaim mo dhícheall an suíomh a choinneáil ar fáil agus cruinn, ach ní thugaim ráthaíocht go mbeidh rochtain gan bhriseadh ann ná go mbeidh gach leathanach saor ó earráidí. Ná déan iarracht an suíomh nó a fhoirmeacha a bhriseadh, a ró-ualú, a scrapeáil ar scála mór, nó a mhí-úsáid."
+          ]
+        },
+        {
+          "heading": "Séanadh",
+          "paragraphs": [
+            "Cuirtear an suíomh ar fáil mar atá sé agus mar atá sé ar fáil, gan aon chineál barántais, sa mhéid is mó a cheadaítear le dlí. Is turgnaimh nó fréamhshamhlacha iad roinnt tionscadal; ní seirbhísí táirgeachta iad."
+          ]
+        },
+        {
+          "heading": "Teorannú dliteanais",
+          "paragraphs": [
+            "Sa mhéid is mó a cheadaítear le dlí, nílim faoi dhliteanas i leith damáistí indíreacha, teagmhasacha, speisialta, iarmhartacha nó pionósacha, ná i leith caillteanas brabúis, sonraí nó deiseanna gnó a thagann as úsáid an tsuímh. Maidir le hobair thionscadail íoctha, tá na teorainneacha sa togra sínithe i bhfeidhm. Ní theorannaíonn aon rud sna téarmaí seo dliteanas nach féidir a theorannú faoin dlí is infheidhme."
+          ]
+        },
+        {
+          "heading": "Dlí rialaithe",
+          "paragraphs": [
+            "Tá na téarmaí seo faoi rialú dhlíthe Stát Florida, Stáit Aontaithe Mheiriceá, gan aird ar rialacha coinbhleachta dlí. Láimhseálfar aon díospóid sna cúirteanna stáit nó feidearálacha atá lonnaithe i gContae Orange, Florida, mura gceanglaíonn an dlí is infheidhme a mhalairt."
+          ]
+        },
+        {
+          "heading": "Athruithe ar na téarmaí seo",
+          "paragraphs": [
+            "Féadfaidh mé na téarmaí seo a nuashonrú nuair a athraíonn mo sheirbhísí nó an suíomh. Taispeánann an dáta agus an leagan nuashonraithe ag an mbarr cathain a athraíodh iad. Ciallaíonn leanúint de úsáid an tsuímh tar éis nuashonraithe go nglacann tú leis na téarmaí athbhreithnithe."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Inrochtaineacht",
+      "title": "Ráiteas Inrochtaineachta",
+      "description": "Conas a oibríonn pattygcoding.com i dtreo WCAG 2.2 AA agus conas bac inrochtaineachta a thuairisciú.",
+      "updated": "24 Nollaig 2026",
+      "intro": "Ba mhaith liom go mbeadh an suíomh seo inúsáidte ag an oiread daoine agus is féidir, lena n-áirítear úsáideoirí méarchláir, léitheoirí scáileáin, formhéadaithe agus gluaiseachta laghdaithe. Is é WCAG 2.2 Level AA mo sprioc. Cuireann an ráiteas seo síos ar a bhfuil i bhfeidhm, ar theorainneacha aitheanta agus ar conas fadhb a thuairisciú.",
+      "sections": [
+        {
+          "heading": "Stádas comhréireachta",
+          "paragraphs": [
+            "Táim ag athbhreithniú an tsuímh i gcoinne WCAG 2.2 Level AA agus ag ceartú saincheisteanna de réir mar a aimsím iad. Níl iniúchadh iomlán neamhspleách críochnaithe fós, mar sin ní mhaím comhréireacht iomlán go fóill."
+          ]
+        },
+        {
+          "heading": "Cad atá i bhfeidhm",
+          "items": [
+            "Ceannteidil shéimeantacha, sainchomharthaí agus rialuithe lipéadaithe ar gach leathanach.",
+            "Nasc scipeála, fócas méarchláir infheicthe, roghchláir, léarscáileanna agus an Engineering Atlas is féidir a oibriú le méarchlár.",
+            "Scoránaí téama, rialtán sos gluaiseachta agus tacaíocht do ghluaiseacht laghdaithe le haghaidh cúlraí beoite agus radhairc 3D.",
+            "Malairtí téacs agus amhairc liosta don atlas idirghníomhach agus don léarscáil teanga.",
+            "Lipéid fhoirme, earráidí inlíne, láimhseáil fócas méarchláir agus malairt ríomhphoist dhíreach in ionad na seiceála fíoraithe.",
+            "Leaganacha amach freagrúla a oibríonn le súmáil bhrabhsálaí agus le méideanna scáileáin shoghluaiste."
+          ]
+        },
+        {
+          "heading": "Teorainneacha aitheanta",
+          "paragraphs": [
+            "Is gnéithe amhairc idirghníomhacha iad Engineering Atlas agus Language Globe. Soláthraíonn siad amhairc liosta nó malairtí téacs agus rialuithe méarchláir, ach d'fhéadfadh roinnt idirghníomhaíochtaí 3D agus léarscáile a bheith deacair fós do roinnt úsáideoirí.",
+            "B'fhéidir nach gcomhlíonfaidh roinnt taispeántas agus turgnamh tionscadail níos sine gach critéar. Ceartaím saincheisteanna a thuairiscítear chomh tapa agus is féidir liom.",
+            "Úsáideann an fhoirm fhiosraithe hCaptcha, seirbhís fíoraithe tríú páirtí. Mura lódálfaidh an seiceáil nó mura féidir leat í a chríochnú, seol ríomhphost chuig contact@pattygcoding.com chun teacht orm ar bhealach eile.",
+            "Tá an polasaí seo agus na leathanaigh dhlíthiúla eile ar fáil i mBéarla. Má theastaíonn an ráiteas seo uait i dteanga nó i bhformáid eile, seol ríomhphost chugam."
+          ]
+        },
+        {
+          "heading": "Tástáil",
+          "paragraphs": [
+            "Seiceálaim an suíomh le scananna uathoibríocha axe ar fud leathanaigh agus téamaí, chomh maith le seiceálacha láimhe ar an méarchlár, gluaiseacht laghdaithe, zúmáil, móibíleach agus léitheoir scáileáin. Treoraíonn na torthaí na ceartúcháin, ach ní ghlacann seiceálacha uathoibríocha gach bac."
+          ]
+        },
+        {
+          "heading": "Aiseolas",
+          "paragraphs": [
+            "Seol ríomhphost chuig contact@pattygcoding.com agus an leathanach, cad a bhí tú ag iarraidh a dhéanamh, agus an teicneolaíocht chúnta nó an brabhsálaí a d'úsáid tú. Tá sé mar aidhm agam freagra a thabhairt laistigh de chúig lá gnó agus cuirfidh mé malairt inrochtana ar fáil d'aon tasc a chuireann an suíomh bac air."
+          ]
+        },
+        {
+          "heading": "Athruithe ar an ráiteas seo",
+          "paragraphs": [
+            "Déanaim an ráiteas seo a nuashonrú nuair a athraím an suíomh nó nuair a chríochnaím athbhreithniú nua. Taispeánann an dáta nuashonraithe agus an leagan ag an mbarr cathain a athraíodh é."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Léim go dtí an príomhábhar",
+    "loading_page": "Leathanach á lódáil...",
+    "redirecting": "Ag atreorú chuig"
+  },
+  "error": {
+    "title": "Chuaigh rud éigin mícheart",
+    "message": "Níorbh fhéidir an leathanach a lódáil. Bain triail as arís, nó úsáid an roghchlár nascleanúna chun leathanach eile a oscailt."
+  },
+  "experience": {
+    "title": "Taithí",
+    "description": "Taithí ghairmiúil agus deimhniúcháin do Patrick Goodwin, innealtóir sinsearach lán-stac.",
+    "statement": "Sé bliana d'innealtóireacht lán-stac thar tháirgí SaaS, ardáin árachais, uirlisí oideachais agus pobail ar líne. Clúdaíonn an amlíne agus na dintiúir thíos na róil agus na deimhniúcháin atá taobh thiar den obair."
+  },
+  "services": {
+    "title": "Seirbhísí",
+    "description": "Seirbhísí forbartha feidhmchlár, inrochtaineachta, SEO, slándála, feidhmíochta agus cothabhála ó Patrick Goodwin.",
+    "statement": "Tógaim feidhmchláir ghréasáin agus cabhraím le foirne na cinn atá á reáchtáil acu cheana féin a shocrú. Áirítear leis sin inrochtaineacht, SEO, slándáil, feidhmíocht agus an obair nach mbíonn mórán aird uirthi a choinníonn táirge iontaofa.",
+    "closing": "An bhfuil tionscadal, iniúchadh nó fabht ceanndána agat? Inis dom cad air a bhfuil tú ag obair.",
+    "groups": [
+      {
+        "title": "Tógáil",
+        "entries": [
+          {
+            "title": "Forbairt feidhmchlár lán-stac",
+            "text": "Aipeanna gréasáin nua, uirlisí inmheánacha, agus táirgí SaaS ón gcéad mhúnla sonraí go dtí an comhéadan imlonnaithe. React, Angular, TypeScript, .NET, Node.js, Go, agus Python, roghnaithe chun freastal ar an obair."
+          },
+          {
+            "title": "Innealtóireacht an chomhéadain",
+            "text": "Sreafaí oibre casta, deais, foirmeacha, agus scáileáin tuairiscithe i React nó Angular. Dearaim na stáit fholamha, luchtaithe, agus earráide mar aon leis an bpríomhchonair."
+          },
+          {
+            "title": "Seirbhísí cúil agus APIanna",
+            "text": "APIanna REST agus sruthaithe, poist chúlra, comhtháthuithe, agus fíordheimhniú. Sainím na conarthaí, scríobhaim na tástálacha, agus coinním na teorainneacha soiléir."
+          },
+          {
+            "title": "Bunachair shonraí agus múnlú sonraí",
+            "text": "Scéimeanna, fiosrúcháin, imirce, agus sonraí tuairiscithe ar SQL Server, PostgreSQL, MySQL, agus SQLite. Oibrím trí shrianta agus innéacsanna sula dtagann na sonraí ina bhfadhb."
+          },
+          {
+            "title": "Imlonniú agus uathoibriú",
+            "text": "Píblínte tógála agus scaoilte, seirbhísí i gcoimeádáin, seiceálacha CI, agus óstáil ar Azure, AWS, Docker, agus GitHub Pages. Má ritheann sé gach seachtain, déanaim uathoibriú air."
+          },
+          {
+            "title": "AI agus uathoibriú sreafaí oibre",
+            "text": "Cúntóirí inmheánacha, sreafaí oibre doiciméad, agus poist bhaisc a nascann múnlaí teanga le do shonraí féin. Fanann leideanna, costais, teorainneacha ráta, agus conairí cúltaca infheicthe agus faoi theorainn."
+          }
+        ]
+      },
+      {
+        "title": "Feabhsú",
+        "entries": [
+          {
+            "title": "Inrochtaineacht agus comhlíonadh WCAG",
+            "text": "Iniúchtaí agus ceartuithe cóid i gcoinne WCAG 2.2 AA. Conairí méarchlár, ord fócais, ainmneacha léitheoirí scáileáin, codarsnacht, méideanna sprice, gluaiseacht laghdaithe, agus struchtúr an leathanaigh taobh thiar díobh. Gheobhaidh tú torthaí i dteanga shimplí mar aon leis na hathruithe a réitíonn gach ceann acu."
+          },
+          {
+            "title": "SEO teicniúil",
+            "text": "Inchreaptha, meiteashonraí, URLanna canónacha, sonraí struchtúrtha, léarscáileanna suímh, naisc inmheánacha, agus teidil leathanach. Seiceálaim freisin na rialacha óstála agus athscríofa a chinneann cad is féidir le hinnill chuardaigh a bhaint amach."
+          },
+          {
+            "title": "Athbhreithniú slándála agus neartú",
+            "text": "Athbhreithniú ar fhíordheimhniú, údarú, láimhseáil ionchur, riosca spleáchais, stóráil rún, agus réamhshocruithe neamhshábháilte. Rangaim na torthaí de réir an méid is féidir a shaothrú ar dtús agus cuirim conair cheartúcháin san áireamh do gach ceann."
+          },
+          {
+            "title": "Feidhmíocht agus Core Web Vitals",
+            "text": "Méid an bhraisle, obair a chuireann bac ar rindreáil, lódáil íomhánna agus cló, ceanntásca taisce, agus fiosrúcháin mhall. Tomhaim roimh agus ina dhiaidh ionas gur féidir leat an t-athrú a fheiceáil in amanna fíora."
+          },
+          {
+            "title": "Nuachóiriú córais oidhreachta",
+            "text": "Aistrithe ó chreataí agus ó thimpeallachtaí rite níos sine, uasghráduithe creataí, agus scripteanna leochaileacha a athsholáthar le huirlisí ar féidir le do fhoireann iad a chothabháil."
+          },
+          {
+            "title": "Uathú tástála agus QA",
+            "text": "Straitéis tástála, athbhreithniú cóid, clúdach aonad agus ó cheann go ceann le Vitest, Playwright, xUnit, agus na huirlisí a úsáideann do stac cheana féin. Is é an sprioc ná sraith tástálacha a aimsíonn aischéimeanna roimh scaoileadh."
+          },
+          {
+            "title": "Pleanáil theicniúil agus athbhreithniú cóid",
+            "text": "Dara léamh ar ailtireacht, ar shreabhadh sonraí, ar roghanna soláthraithe, ar mheastacháin, nó ar bhaclog plódaithe. Cuirim ceisteanna, leagaim amach na comhbhabhtaí, agus scríobhaim plean is féidir le do fhoireann a leanúint."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Seirbhísí inrochtaineachta",
+      "title": "Ceartú inrochtaineachta",
+      "description": "Iniúchtaí WCAG 2.2 AA agus ceartuithe inrochtaineachta ar leibhéal cóid do shuíomhanna gréasáin gnó, ó Patrick Goodwin.",
+      "intro": "Déanaim suíomhanna gréasáin a athbhreithniú i gcoinne WCAG 2.2 AA agus ceartaím na fadhbanna sa chód. Clúdaíonn sé sin rochtain ar an méarchlár, ainmneacha léitheoirí scáileáin, ord fócais, codarsnacht, méideanna sprioc, foirmeacha, agus struchtúr na leathanach taobh thiar díobh. Is obair theicniúil ar do shuíomh é seo, ní comhairle dlí.",
+      "engagements_heading": "Tionscadail",
+      "engagements_note": "Cuirtear luachan i scríbhinn ar gach tionscadal tar éis athbhreithnithe ghearr. Raonta tipiciúla:",
+      "engagements": [
+        {
+          "name": "Iniúchadh tapa inrochtaineachta agus ceartuithe",
+          "price": "$450 go $850",
+          "summary": "Athbhreithniú uathoibríoch agus láimhe ar do phríomhtheimpléid, agus na bacainní is infheicthe ceartaithe.",
+          "includes": [
+            "Scan uathoibríoch móide athbhreithniú láimhe ar an méarchlár",
+            "Ceartuithe do chodarsnacht, téacs malartach, lipéid fhoirmeacha, agus gaistí méarchláir",
+            "Dréacht ghearr ráitis inrochtaineachta do na leathanaigh sa raon feidhme"
+          ]
+        },
+        {
+          "name": "Ceartú iomlán an tsuímh",
+          "price": "$1,200 go $2,500",
+          "summary": "Ceartuithe ar leibhéal teimpléid do shuíomh 5 go 20 leathanach ar WordPress, Shopify, nó ar stac React nó HTML saincheaptha.",
+          "includes": [
+            "Ceartuithe cóid ar fud na leathanach sa raon feidhme",
+            "Tástálacha sreafa méarchlár agus léitheora scáileáin do phríomhthascanna mar sheiceáil amach nó áirithint",
+            "Log dátaithe de na hathruithe a rinneadh"
+          ]
+        },
+        {
+          "name": "Monatóireacht mhíosúil",
+          "price": "$99 go $250 in aghaidh na míosa",
+          "summary": "Scananna aischéimnithe tar éis nuashonruithe breiseán, téama nó ábhair, le mioncheartuithe agus log leanúnach.",
+          "includes": [
+            "Scan uathoibríoch athfhillteach",
+            "Mioncheartuithe laistigh den raon feidhme comhaontaithe",
+            "Achoimre mhíosúil ar shaincheisteanna nua agus ar athruithe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cad a dhéanaim",
+          "paragraphs": [
+            "Oibrím ó scan agus ó athbhreithniú láimhe, ansin ceartaím na saincheisteanna sna teimpléid agus sna comhpháirteanna taobh thiar díobh."
+          ],
+          "items": [
+            "Conairí méarchlár, infheictheacht fócais, agus ord fócais",
+            "Ainmneacha, róil agus stáit do léitheoirí scáileáin",
+            "Codarsnacht datha i dtéamaí solais agus dorcha araon",
+            "Lipéid fhoirmeacha, teachtaireachtaí earráide agus méideanna sprice",
+            "Ceannteidil leathanaigh, sainchomharthaí agus tréithe teanga",
+            "Seiceálacha ar ghluaiseacht, zúmáil agus leagan amach freagrúil"
+          ]
+        },
+        {
+          "heading": "Cad nach ndéanaim",
+          "paragraphs": [
+            "Ní dhíolaim giuirléidí forleaganacha inrochtaineachta ná scripteanna comhlíonta uathoibríocha. Suíonn forleaganacha ar bharr leathanaigh agus ní dheisíonn siad an mharcáil bhunúsach, mar sin bíonn teicneolaíocht chúnta fós ag bualadh leis na fadhbanna céanna."
+          ]
+        },
+        {
+          "heading": "Conas a oibríonn sé",
+          "steps": [
+            "Athbhreithniú gairid ar chúpla leathanach chun an raon feidhme agus na príomhcheisteanna a dheimhniú.",
+            "Luachan scríofa ina mbeidh na leathanaigh agus na ceartúcháin san áireamh.",
+            "Na ceartúcháin, loga feabhais le dátaí, agus achoimre i dteanga shimplí.",
+            "Scananna míosúla roghnacha tar éis an chéad bhabhta a chríochnú."
+          ]
+        },
+        {
+          "heading": "Raon feidhme agus fógra dlíthiúil",
+          "paragraphs": [
+            "Soláthraím iniúchadh teicniúil inrochtaineachta agus feabhsú cóid. Ní dlíodóir mé agus ní sholáthraím comhairle dlí, ionadaíocht dlí, ná tuairim faoi do chuid oibleagáidí faoin ADA, faoi Section 508, faoin European Accessibility Act, nó faoi aon dlí eile.",
+            "Ní thugaim ráthaíocht go gcomhlíonfaidh suíomh gach critéar ratha WCAG 2.2, go dtiocfaidh sé trí uirlis scanála ar leith, nó go seachnóidh sé gearán inrochtaineachta nó éileamh dlí. Aimsíonn uirlisí uathoibríocha agus tástáil láimhe ceisteanna éagsúla faoi seach, agus ní chlúdaíonn aon athbhreithniú ábhar ná cód tríú páirtí lasmuigh den raon feidhme comhaontaithe.",
+            "Baineann na ceartúcháin leis na leathanaigh, na teimpléid agus na comhpháirteanna atá liostaithe sa luachan scríofa. D'fhéadfadh obair ar leith a bheith ag teastáil le haghaidh breiseán tríú páirtí, giuirléidí leabaithe, soláthraithe íocaíochta agus ábhar a chuirtear leis níos déanaí. Déanfaidh mé aon rud a aimsím lasmuigh den raon feidhme a chur in iúl.",
+            "Rialaítear socrúcháin le comhaontú seirbhíse scríofa ar leith. Clúdaítear úsáid an tsuímh seo leis na Téarmaí Seirbhíse agus an Polasaí Príobháideachais."
+          ]
+        }
+      ],
+      "closing": "Más mian leat dara tuairim ar shuíomh, abair liom an URL agus an rud atá ag déanamh imní duit.",
+      "eyebrow": "Feabhsú inrochtaineachta",
+      "disclaimer": "Obair theicniúil ar do shuíomh, ní comhairle dlí.",
+      "cta_url": "Seol URL do shuímh",
+      "glance": "Ar an gcéad fhéachaint",
+      "facts": [
+        {
+          "label": "Sprioc",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Raon tipiciúil",
+          "value": "$450 go $2,500"
+        },
+        {
+          "label": "Cá háit",
+          "value": "Cianda"
+        }
+      ],
+      "on_this_page": "Ar an leathanach seo",
+      "side_note": "Cuirtear luacháil scríofa ar fáil do gach obair tar éis athbhreithniú gairid."
+    }
+  },
+  "motion": {
+    "pause": "Cuir gluaiseacht an chúlra ar sos",
+    "play": "Atosaigh gluaiseacht an chúlra"
   }
 }

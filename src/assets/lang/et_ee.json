@@ -37,7 +37,20 @@
     "scripting_library_description": "automatiseerimise skriptid // 6 keelt",
     "reclaim_4160_description": "ülikoolimäng, tagasi võidetud / C++ ja WASM",
     "turing_machines": "Turingi masinad",
-    "scripting_library": "Skriptide raamatukogu"
+    "scripting_library": "Skriptide raamatukogu",
+    "main_navigation": "Põhinavigatsioon",
+    "destination_preview": "Sihtkoha eelvaade",
+    "profession": "Vanem tarkvaraarendaja",
+    "experience": "Kogemus",
+    "services": "Teenused",
+    "experience_description": "rollid, ajatelg, sertifikaadid",
+    "services_description": "mida saan teile ehitada ja parandada",
+    "index_label": "Menüü",
+    "featured_group": "Esiletõstetud",
+    "directory_by_group": "Rühma järgi",
+    "lock_projects": "Lukusta projekti vaade",
+    "unlock_projects": "Vabasta projekti vaade",
+    "open_page": "Ava leht"
   },
   "home": {
     "title": "Full-Stack'i vaneminsener | Tooted ja süsteemid",
@@ -48,8 +61,8 @@
       "fourth": "Tootmiskeskkonna tarkvara insener"
     },
     "footer": "See sait on saadaval 100+ keeles.",
-    "descriptionA": "Senior täispinni insener, kellel on 6+ aastat kogemust tootmisveebirakenduste ja nende tagamaistvate süsteemide ehitamisel. Suur osa minu tööst on React, Angular, .NET, Node.js, Java, C#, Go ja SQL: teenusepiirid, andmemudelid, autentimine ja juurdepääsu kontroll, ning juurutused ja testid, mis süsteeme käima hoiavad.",
-    "descriptionB": "Üks näide on ehitushindamise SaaS, mis tabandite andmed klientidele valmis pakkumisteks teisendab. Raske osasid on ebakonsistentide veergude ühestamine, arvutusreeglite õigena hoidmine ja PDF-i tootmine, mida ehitaja kliendile saata saab. Ma ehitan selle ümber, mida töövoog asendatakse ja mis toimub, kui arvud on valesti.",
+    "descriptionA": "Vanem full-stack arendaja, kellel on 6+ aastat kogemust tootmiskasutuses veebirakenduste ja nende taustasüsteemide loomisel. Pakun klientidele ka inseneriteenuseid: uued rakendused, sisetööriistad, koodiülevaatused ning parendused ligipääsetavuses, SEO-s, turvalisuses, jõudluses ja juurutamises.",
+    "descriptionB": "Klienditöö hõlmab uusi tooteid, sisetööriistu ja olemasolevaid süsteeme, mis vajavad fokusseeritud ülevaatust. Saan viia lahenduse esimesest andmemudelist kuni juurutamiseni või tegeleda ühe osaga, nagu API, ligipääsetavuse ülevaatus, jõudlusprobleem või turvalisuse kõvendamine.",
     "portfolio_button": "Minu portfell",
     "contact_button": "Võtke minuga ühendust",
     "about_button": "Minu kohta",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Täielik veebisait",
         "available_here": "Käib siin",
-        "minecraft_mod": "Minecraft mod"
+        "minecraft_mod": "Minecraft mod",
+        "client_website": "Kliendi veebisait"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Keelekatsed",
         "automation": "Automatiseerimise ja andmete tööriistad",
         "experience": "Kutsealane ja õppekogemus",
-        "markets": "Turud ja kauplemissüsteemid"
+        "markets": "Turud ja kauplemissüsteemid",
+        "official_websites": "Ehitatud ametlikud veebisaidid"
       },
       "browser_native": "Brauserinatiivne / ilma serverita",
       "no_results": "Sobivaid projekte pole",
@@ -177,7 +192,16 @@
           "lens": "Üks en_us.json fail juhib igat locale-d. Ingliskeelse stringi muutmine ei tohiks tähendada 100 faili käsitsi muudatamist."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Praegu",
+      "role": "Vanem tarkvaraarendaja ettevõttes Design Interactive",
+      "focus": "Full-stack veebirakendused ja sisemised tööriistad",
+      "based": "Orlando, FL",
+      "focus_label": "Fookus",
+      "based_label": "Asukoht"
+    },
+    "business_link": "Kas vajad veebisaiti või ligipääsetavuse parandust? Patty G Technologies"
   },
   "about": {
     "title": "Minu kohta",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Deterministlik, uuesti käivitatav limiitkäskude raamatu ühestamise mootor. Mootor on puhas Ruby, kus pole Rails'i; Rails 8 teenistab selle ühe SQLite faili kaudu. Iga käsk lisatakse kirjutamise ettepaneku logisse enne, kui mootor seda näeb, nii et igal mineviku seisundil raamatul on üks samm kaugusel, ja uuesti käivitamist kontrollitakse sormenjälgede vastu, mis on salvestatud, kui turg oli käimas. Iga käsu järel käivitub neliteist invariantit siidetud fuzz-testides, kattedes hinda-aeg prioriteedi, GTC/IOC/FOK, muudatused, mis säilitavad või kaotavad järjekorra asendi, ja ise-kaubelduse tõrke. Brauser saab 10 Hz hinnatärbi Action Cable kaudu; käsud saadetakse üle HTTP.",
         "title": "PIT sobitamise mootor"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Shelly Pearl Studio ametlik veebisait, käsitsi valmistatud kingituste ja siltide pood Simpsonville'is, Lõuna-Carolinas. Ehitatud Vue 3, TypeScripti ja Vite'iga; esitleb poe kataloogi, linkib disainid Etsy'sse, kogub veebivormi kaudu eritellimuste taotlusi ning edastab eelrenderdatud lehti puhaste metaandmetega otsingu ja jagamise jaoks."
       }
-    }
+    },
+    "sort_label": "Sorteeri projektid",
+    "view_group": "Projektivaade",
+    "grid_view": "Ruudustikvaade",
+    "list_view": "Loendivaade",
+    "project_count_one": "projekt",
+    "project_count_other": "projektid"
   },
   "tiger_programming_language": {
     "title": "Tiigri programmeerimiskeel"
@@ -422,7 +456,46 @@
     "title": "Võtke minuga ühendust",
     "header": "Kontaktandmed",
     "email": "contact@pattygcoding.com",
-    "description": "Vastan e-kirjadele ja LinkedIni sõnumitele. Kui teil on mu number, kutsun tagasi; ei soovi seda siia postitada."
+    "description": "Vastan e-kirjadele ja LinkedIni sõnumitele. Kui teil on mu number, kutsun tagasi; ei soovi seda siia postitada.",
+    "social_aria": "Sotsiaalsed kontaktlingid",
+    "eyebrow": "Kontakt",
+    "statement": "Kas sul on projekt, arvustus või kangekaelne viga? Saada lühike teade, millega tegeled, ja võtan sinuga ühendust.",
+    "email_label": "E-post",
+    "copy_email": "Kopeeri e-post",
+    "copy_hint": "Avab sinu meilikliendi, aadress on juba sisestatud.",
+    "based_in_label": "Asukoht",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Tööstiil",
+    "working_style_value": "Kaugtöö või kohapeal",
+    "reply_channel_label": "Vastuskanal",
+    "reply_channel_value": "E-post või LinkedIn",
+    "form": {
+      "title": "Saada päring",
+      "text": "Kirjelda, mida sa ehitad, mida tuleb parandada või mida soovid üle vaadata. Vastan e-posti teel.",
+      "name_label": "Nimi",
+      "email_label": "E-post",
+      "message_label": "Mille kallal sa töötad?",
+      "message_hint": "Lisa projekt, probleem ja oluline tähtaeg.",
+      "required": "Kohustuslik",
+      "captcha_label": "Verifitseerimine",
+      "submit": "Saada päring",
+      "submitting": "Päringu saatmine...",
+      "success_title": "Päring saadetud",
+      "success_text": "Sinu sõnum on minu postkastis. Vastan e-posti teel.",
+      "send_another": "Saada veel üks päring",
+      "privacy_note": "Sinu sõnum saadetakse Web3Forms kaudu hCaptcha verifitseerimisega minu e-postile ja seda kasutatakse ainult sinu päringule vastamiseks.",
+      "privacy_link": "Privaatsuspoliitika",
+      "error_name": "Sisesta oma nimi.",
+      "error_email_required": "Sisesta oma e-posti aadress.",
+      "error_email_invalid": "Sisesta kehtiv e-posti aadress.",
+      "error_message": "Lisa lühike sõnum.",
+      "error_captcha": "Täida kinnituskontroll.",
+      "error_generic": "Päringut ei saanud saata. Proovi uuesti või saada mulle e-kiri otse.",
+      "error_timeout": "Päring aegus. Kontrolli ühendust ja proovi uuesti.",
+      "captcha_fallback": "Kui kinnituskontroll ei laadi, saada e-kiri"
+    },
+    "footer_aria": "Saidi lehed",
+    "footer_tagline": "Vanem full-stack arendaja · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "Kehtetu YAML",
     "empty_input": "Sisestage JSON, YAML, XML, HTML, TOML, CSV või TSV kontrollimiseks.",
     "too_large": "Sisend on liiga suur (lubatud kuni 1 MB).",
-    "fixed_yaml_spacing": "YAML-is olid tühikud/taanded kehvad, kuid see on automaatselt parandatud ja vormindatud.",
+    "fixed_yaml_spacing": "YAML-is olid kehtetud tühikud/taandus, kuid see on automaatselt parandatud ja vormindatud.",
     "loading": "Auto-Linteri laadimine...",
     "waiting_for_input": "Ootan sisendit...",
     "load_failed": "Auto-Linterit ei õnnestunud laadida.",
@@ -460,7 +533,22 @@
     "output": "Väljund:",
     "stop": "Peata",
     "program_input": "Programmi sisend",
-    "legacy_repo": "Vaata vana Go teostust"
+    "legacy_repo": "Vaata vana Go teostust",
+    "example_files": "Näidisfailid",
+    "chart_aria": "Tiger vs CPython: iga väidetud protokollijaotis on CPythoniga võrdsel tasemel või sellest ees",
+    "eyebrow": "PG / Keeled / Tiger",
+    "tagline": "Kohandatud keel Rusti interpretaatoriga, mis on kompileeritud WebAssemblyks, et programmid töötaksid otse brauseris.",
+    "proof_interpreter": "Rusti interpretaator",
+    "proof_engines": "Baitkood + puuläbimine",
+    "proof_corpus": "44 programmiga korpus",
+    "source_link": "Vaata lähtekoodi GitHubis",
+    "samples_included": "näidised kaasas",
+    "preview_note": "Proovi mänguväljakul {{sample}} ja veel {{count}}",
+    "playground_label": "Mänguväljak",
+    "playground_title": "Käivita see brauseris",
+    "benchmark_label": "Võrdlustestid",
+    "benchmark_title": "CPythoni tasemel või sellest ees.",
+    "benchmark_copy": "Ühe fikseeritud protsessisisesе töökoormuse kaheksa kinnitatud jaotist. CPythoni täitmisaeg jagatud Tigeri üksinda täitmise ajaga, kusjuures iga programmi kompileerimisaeg on mõlemalt poolt eemaldatud."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopeeri",
-    "copied": "Kopeeritud!"
+    "copied": "Kopeeritud!",
+    "label": "Kopeeri lõikelauale",
+    "copied_status": "Kopeeritud lõikelauale.",
+    "error_status": "Kopeerimine ebaõnnestus. Valige tekst ja kopeerige see käsitsi."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Jälgi mind"
+    "text_strip": "Jälgi mind",
+    "aria_label": "Sotsiaalmeedia lingid"
   },
   "languages": {
     "title": "Portfelli tõlkija",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Suumi sisse",
         "zoom_out": "Suumi välja",
-        "reset": "Lähtesta vaade"
+        "reset": "Lähtesta vaade",
+        "rotate_left": "Pööra maakera vasakule",
+        "rotate_right": "Pööra maakera paremale"
       },
       "country_names": {
         "show": "Näita riikide nimesid",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Keele tugi puudub"
-    }
+    },
+    "search_placeholder": "Otsi keeli...",
+    "options_label": "Keeled",
+    "choose": "Valige keel",
+    "search_label": "Otsi keeli",
+    "available_count": "{count} saadaval"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Vaata lähtekoodi GitHubis"
+  },
+  "legal": {
+    "eyebrow": "Õiguslik teave",
+    "updated_label": "Viimati uuendatud",
+    "version_label": "Versioon",
+    "nav_label": "Õiguslik teave",
+    "questions": "Küsimused? E-post",
+    "privacy": {
+      "link": "Privaatsuspoliitika",
+      "title": "Privaatsuspoliitika",
+      "description": "Kuidas pattygcoding.com käsitleb teavet, kui sirvite saiti või saadate päringu.",
+      "updated": "24. detsember 2026",
+      "intro": "See poliitika kehtib pattygcoding.comi ja lehtede kohta, mida ma selle all haldan. See selgitab, mida ma kogun, miks ma seda kogun ja millised valikud teil on. See ei hõlma kolmandate osapoolte saite, millele ma lingin.",
+      "sections": [
+        {
+          "heading": "Kogutav teave",
+          "paragraphs": [
+            "Kui saadate kontaktvormi, saan teie esitatud nime, e-posti aadressi ja sõnumi ning kõik lisatud üksikasjad. Vorm edastatakse Web3Forms kaudu ja kinnitatakse hCaptcha abil.",
+            "Hostinguteenuse pakkuja ja vormiteenused töötlevad tehnilisi andmeid, nagu IP-aadress, brauseri tüüp ja ajatemplid, et saiti kuvada, kuritarvitamist vältida ja vormi kaitsta. Ma ei kasuta reklaamijälgijaid ega müü isikuandmeid.",
+            "Sait salvestab teie teema- ja keeleeelistused brauserisse. Need seaded jäävad teie seadmesse."
+          ]
+        },
+        {
+          "heading": "Kuidas ma teavet kasutan",
+          "items": [
+            "Vastata teie päringule ja arutada võimalikku projekti.",
+            "Koostada hinnapakkumisi, lepinguid ja arveid, kui me koos töötame.",
+            "Säilitada arvestuse, maksude ja juriidiliste kohustustega seotud nõutavaid kirjeid.",
+            "Kaitsta saiti ja vorme rämpsposti, kuritarvitamise ja turvaintsidentide eest."
+          ]
+        },
+        {
+          "heading": "Teenusepakkujad",
+          "paragraphs": [
+            "Web3Forms töötleb kontaktvormi esildisi ja edastab need minu e-posti aadressile. Selle privaatsuspoliitika asub aadressil https://web3forms.com/privacy.",
+            "hCaptcha pakub kontaktvormil kinnituskontrolli. Selle privaatsuspoliitika asub aadressil https://www.hcaptcha.com/privacy.",
+            "GitHub Pages majutab saiti ja võib säilitada tavapäraseid serveriloge. GitHubi privaatsusavaldus asub aadressil https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Need teenusepakkujad võivad töödelda andmeid Ameerika Ühendriikides või teistes riikides, kus nad tegutsevad."
+          ]
+        },
+        {
+          "heading": "Säilitamine",
+          "paragraphs": [
+            "Säilitan päringusõnumeid ja projektikirjeid nii kaua, kui on vaja vastamiseks, töö lõpetamiseks ning juriidiliste või arvestusnõuete täitmiseks. Web3Forms ja hCaptcha säilitavad andmeid oma poliitikate alusel."
+          ]
+        },
+        {
+          "heading": "Teie valikud ja õigused",
+          "paragraphs": [
+            "Võite paluda mul teie kontaktvormi kaudu saadetud isikuandmetele juurdepääsu, neid parandada või kustutada. Sõltuvalt teie elukohast võib teil olla kohaldatavast privaatsusõigusest tulenevaid lisaoigusi. Saatke mulle e-kiri ja vastan vastavalt seadusele. Kui asute Euroopa Majanduspiirkonnas või Ühendkuningriigis, on teil ka õigus esitada kaebus kohalikule andmekaitseasutusele."
+          ]
+        },
+        {
+          "heading": "Turvalisus",
+          "paragraphs": [
+            "Kasutan mõistlikke tehnilisi ja organisatsioonilisi meetmeid teabe kaitsmiseks, kuid ükski edastamis- või salvestusviis ei ole täielikult turvaline. Ärge saatke kontaktvormi kaudu paroole, riiklikke isikutunnistuse numbreid ega finantskontode numbreid."
+          ]
+        },
+        {
+          "heading": "Lapsed",
+          "paragraphs": [
+            "Sait on mõeldud täiskasvanutele ega ole suunatud alla 13-aastastele lastele. Ma ei kogu teadlikult laste isikuandmeid."
+          ]
+        },
+        {
+          "heading": "Selle poliitika muudatused",
+          "paragraphs": [
+            "Võin seda poliitikat uuendada, kui sait, vormiteenused või õigusnõuded muutuvad. Ülaosas olev uuendamise kuupäev ja versioon näitavad, millal see muutus."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Teenusetingimused",
+      "title": "Teenusetingimused",
+      "description": "pattygcoding.com kasutamise reeglid ja projektitöö alused.",
+      "updated": "24. detsember 2026",
+      "intro": "Need tingimused kehtivad saidi pattygcoding.com kohta. Saiti kasutades nõustute nende tingimustega. Kui te ei nõustu, ärge saiti kasutage.",
+      "sections": [
+        {
+          "heading": "Saidi sisu",
+          "paragraphs": [
+            "Sait tutvustab minu töid, teenuseid ja tehnilisi kirjutisi üldise teabena. Projektikirjeldused, juhtumiuuringud ja näited ei ole siduv pakkumus, hinnapakkumine ega konkreetse tulemuse lubadus. Kolmandate osapoolte nimed, logod ja lingitud saidid kuuluvad nende omanikele."
+          ]
+        },
+        {
+          "heading": "Projektitööd",
+          "paragraphs": [
+            "Klienditööd reguleerib kirjalik pakkumus või leping, milles on märgitud tegevusmaht, tulemused, ajakava, tasud, maksetingimused, parandused ja omandiõigus. Kui pakkumus on nende tingimustega vastuolus, kehtib selle projekti puhul pakkumus. Tööd ei alustata enne, kui tegevusmaht ja ettemaks või esimene makse on kinnitatud."
+          ]
+        },
+        {
+          "heading": "Kliendi kohustused",
+          "paragraphs": [
+            "Nõustute esitama täpset teavet, andma õigeaegset tagasisidet, võimaldama juurdepääsu tööks vajalikele kontodele või sisule ning määrama kontaktisiku, kes saab otsuseid kinnitada. Tagasiside või juurdepääsu hilinemine võib ajakava muuta."
+          ]
+        },
+        {
+          "heading": "Tasud ja muudatused",
+          "paragraphs": [
+            "Tasud, makseetapid ja võimalikud korduvkulud on esitatud pakkumises. Kokkulepitud ulatusest väljapoole jääv töö nõuab enne alustamist kirjalikku muudatustellimust või uut hinnapakkumist. Kolmandate osapoolte kulud, nagu majutus, domeenid, litsentsid või tasulised teenused, arvestatakse eraldi, kui pakkumises ei ole sätestatud teisiti."
+          ]
+        },
+        {
+          "heading": "Intellektuaalomand",
+          "paragraphs": [
+            "Pärast täielikku tasumist saate õigused pakkumises kirjeldatud lõplikele tulemustele. Minule jääb omandiõigus minu olemasolevatele tööriistadele, kooditeekidele ja meetoditele ning võin uuesti kasutada üldteadmisi ja mittekonfidentsiaalseid tehnikaid. Kui me ei lepi kirjalikult teisiti kokku, võin valminud tööd oma portfoolios näidata ja avalikule saidile linkida. Avatud lähtekoodiga ja kolmandate osapoolte komponendid jäävad nende endi litsentside alla."
+          ]
+        },
+        {
+          "heading": "Konfidentsiaalsus",
+          "paragraphs": [
+            "Käsitlen teie jagatud mitteavalikku äriteavet konfidentsiaalsena ja kasutan seda ainult projekti jaoks. See ei hõlma teavet, mis on avalik, iseseisvalt välja töötatud või mille avalikustamist nõuab seadus."
+          ]
+        },
+        {
+          "heading": "Saidi kättesaadavus ja lubatud kasutamine",
+          "paragraphs": [
+            "Püüan hoida saiti kättesaadava ja täpsena, kuid ei garanteeri katkematut juurdepääsu ega seda, et iga leht on vigadest vaba. Ärge üritage saiti või selle vorme rikkuda, üle koormata, suures mahus kraapida ega muul viisil väärkasutada."
+          ]
+        },
+        {
+          "heading": "Vastutusest loobumine",
+          "paragraphs": [
+            "Sait on pakutud sellisena, nagu see on, ja nii, nagu see on saadaval, ilma igasuguste garantiideta suurimas seadusega lubatud ulatuses. Mõned projektid on katsetused või prototüübid; need ei ole tootmisteenused."
+          ]
+        },
+        {
+          "heading": "Vastutuse piirang",
+          "paragraphs": [
+            "Suurimas seadusega lubatud ulatuses ei vastuta ma kaudsete, juhuslike, eriliste, tagajärgedest tulenevate ega karistuslike kahjude ega saamata jäänud kasumi, andmete või ärialaste võimaluste eest, mis tulenevad saidi kasutamisest. Tasuliste projektitööde puhul kehtivad allkirjastatud pakkumises sätestatud piirangud. Miski nendes tingimustes ei piira vastutust, mida kohaldatava seaduse kohaselt piirata ei saa."
+          ]
+        },
+        {
+          "heading": "Kohaldatav seadus",
+          "paragraphs": [
+            "Nende tingimuste suhtes kohaldatakse Ameerika Ühendriikide Florida osariigi seadusi, ilma et arvestataks seaduste kollisiooni reegleid. Vaidlused lahendatakse Florida osariigis Orange'i maakonnas asuvates osariigi või föderaalkohtutes, kui kohaldatav seadus ei nõua teisiti."
+          ]
+        },
+        {
+          "heading": "Nende tingimuste muudatused",
+          "paragraphs": [
+            "Võin neid tingimusi uuendada, kui minu teenused või sait muutuvad. Ülaosas olev uuendamise kuupäev ja versioon näitavad, millal muudatus tehti. Selle saidi jätkuv kasutamine pärast uuendust tähendab, et nõustute muudetud tingimustega."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Ligipääsetavus",
+      "title": "Ligipääsetavuse avaldus",
+      "description": "Kuidas pattygcoding.com liigub WCAG 2.2 AA poole ja kuidas teatada ligipääsetavuse takistusest.",
+      "updated": "24. detsember 2026",
+      "intro": "Tahan, et seda saiti saaks kasutada võimalikult palju inimesi, sealhulgas klaviatuuri, ekraanilugeja, suurenduse ja liikumise vähendamise kasutajad. Minu eesmärk on WCAG 2.2 Level AA. See avaldus kirjeldab, mis on olemas, teadaolevaid piiranguid ja kuidas probleemist teavitada.",
+      "sections": [
+        {
+          "heading": "Vastavusstaatus",
+          "paragraphs": [
+            "Vaatan saiti üle WCAG 2.2 Level AA suhtes ja parandan probleeme nende avastamisel. Täielikku sõltumatut auditit ei ole veel tehtud, seega ei väida ma veel täielikku vastavust."
+          ]
+        },
+        {
+          "heading": "Mis on olemas",
+          "items": [
+            "Semantilised pealkirjad, maamärgid ja märgistatud juhtimiselemendid igal lehel.",
+            "Vahelejätmise link, nähtav klaviatuuri fookus, klaviatuuriga juhitavad menüüd, kaardid ja Engineering Atlas.",
+            "Teema lüliti, liikumise peatamise juhtelement ja liikumise vähendamise tugi animeeritud taustadele ja 3D-stseenidele.",
+            "Tekstialternatiivid ja loendivaated interaktiivse atlase ja keelekaardi jaoks.",
+            "Vormi siltid, reasisesed vead, klaviatuuri fookuse haldamine ja otsene e-posti alternatiiv verifitseerimiskontrollile.",
+            "Reageerivad paigutused, mis töötavad brauseri suumimise ja mobiiliekraanide suurustega."
+          ]
+        },
+        {
+          "heading": "Teadaolevad piirangud",
+          "paragraphs": [
+            "Engineering Atlas ja Language Globe on interaktiivsed visuaalsed funktsioonid. Need pakuvad loendivaateid või tekstialternatiive ja klaviatuuri juhtimist, kuid mõned 3D- ja kaardiga seotud interaktsioonid võivad mõnele kasutajale siiski olla keerulised.",
+            "Mõned vanemad projektide demod ja katsetused ei pruugi vastata kõigile kriteeriumidele. Parandan teatatud probleeme nii kiiresti kui võimalik.",
+            "Päringuvorm kasutab hCaptcha teenust, mis on kolmanda osapoole verifitseerimisteenus. Kui kontroll ei laadita või te ei saa seda lõpule viia, saatke e-kiri aadressile contact@pattygcoding.com, et minuni teistmoodi jõuda.",
+            "See poliitika ja muud õiguslikud lehed on saadaval inglise keeles. Kui vajate seda avaldust mõnes teises keeles või vormingus, saatke mulle e-kiri."
+          ]
+        },
+        {
+          "heading": "Testimine",
+          "paragraphs": [
+            "Kontrollin saiti automatiseeritud axe-skaneerimisega üle lehtede ja teemade, lisaks käsitsi klaviatuuri, vähendatud liikumise, suumimise, mobiili ja ekraanilugeja kontrolle. Tulemused suunavad parandusi, kuid automaatsed kontrollid ei taba kõiki barjääre."
+          ]
+        },
+        {
+          "heading": "Tagasiside",
+          "paragraphs": [
+            "Saada e-kiri aadressile contact@pattygcoding.com, lisades lehe, mida sa üritasid teha, ja kasutatud abitehnoloogia või brauseri. Püüan vastata viie tööpäeva jooksul ja pakun ligipääsetavat alternatiivi iga ülesande jaoks, mille sait blokeerib."
+          ]
+        },
+        {
+          "heading": "Muudatused selles avalduses",
+          "paragraphs": [
+            "Uuendan seda avaldust, kui muudan saiti või lõpetan uue ülevaatuse. Ülaosas olev uuendatud kuupäev ja versioon näitavad, millal see muutus."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Liigu põhisisu juurde",
+    "loading_page": "Lehe laadimine...",
+    "redirecting": "Ümbersuunamine:"
+  },
+  "error": {
+    "title": "Midagi läks valesti",
+    "message": "Lehte ei saanud laadida. Proovi uuesti või ava navigeerimismenüü kaudu teine leht."
+  },
+  "experience": {
+    "title": "Kogemus",
+    "description": "Patrick Goodwini, vanem full-stack arendaja, professionaalne kogemus ja sertifikaadid.",
+    "statement": "Kuus aastat full-stack inseneritööd SaaS-toodetes, kindlustusplatvormidel, haridustööriistades ja veebikogukondades. Allpool olev ajatelg ja kvalifikatsioonid hõlmavad rolle ja sertifikaate, mis selle töö taga on."
+  },
+  "services": {
+    "title": "Teenused",
+    "description": "Rakenduste arendus, ligipääsetavus, SEO, turvalisus, jõudlus ja hooldusteenused Patrick Goodwinilt.",
+    "statement": "Ehitan veebirakendusi ja aitan meeskondadel parandada neid, mida nad juba kasutavad. See hõlmab ligipääsetavust, SEO-d, turvalisust, jõudlust ja seda vähem hiilgavat tööd, mis hoiab toote usaldusväärsena.",
+    "closing": "Kas sul on projekt, audit või kangekaelne viga? Räägi, mille kallal töötad.",
+    "groups": [
+      {
+        "title": "Ehita",
+        "entries": [
+          {
+            "title": "Full-stack rakenduste arendus",
+            "text": "Uued veebirakendused, sisevahendid ja SaaS-tooted alates esimesest andmemudelist kuni juurutatud liideseni. React, Angular, TypeScript, .NET, Node.js, Go ja Python valitakse tööle sobivuse järgi."
+          },
+          {
+            "title": "Frontend-inseneeria",
+            "text": "Keerukad töövood, juhtpaneelid, vormid ja aruandlusekraanid Reactis või Angularis. Kujundan koos põhivooga ka tühja, laadimis- ja veaseisundi."
+          },
+          {
+            "title": "Backend-teenused ja API-d",
+            "text": "REST- ja voogedastus-API-d, taustatööd, integratsioonid ja autentimine. Määratlen lepingud, kirjutan testid ja hoian piirid selged."
+          },
+          {
+            "title": "Andmebaasid ja andmemodelleerimine",
+            "text": "Skeemid, päringud, migratsioonid ja aruandlusandmed SQL Serveris, PostgreSQL-is, MySQL-is ja SQLite-is. Töötan piirangud ja indeksid läbi enne, kui andmetest saab probleem."
+          },
+          {
+            "title": "Juurutamine ja automatiseerimine",
+            "text": "Build- ja release-torud, konteineriseeritud teenused, CI-kontrollid ja majutamine Azure'is, AWS-is, Dockeris ja GitHub Pagesis. Kui see töötab igal nädalal, automatiseerin selle."
+          },
+          {
+            "title": "AI ja töövoogude automatiseerimine",
+            "text": "Siseassistendid, dokumenditöövood ja pakktööd, mis ühendavad keelemudelid teie enda andmetega. Viipad, kulud, kiiruspiirangud ja varuteed jäävad nähtavaks ja piiratuks."
+          }
+        ]
+      },
+      {
+        "title": "Täiusta",
+        "entries": [
+          {
+            "title": "Ligipääsetavus ja WCAG-vastavus",
+            "text": "Auditid ja koodiparandused WCAG 2.2 AA järgi. Klaviatuuriteed, fookuse järjekord, ekraanilugeja nimed, kontrast, sihtmärkide suurused, vähendatud liikumine ja nende taga olev lehestruktuur. Saate lihtsas keeles sõnastatud leiud koos muudatustega, mis igaühe lahendavad."
+          },
+          {
+            "title": "Tehniline SEO",
+            "text": "Indekseeritavus, metaandmed, kanoonilised URL-id, struktureeritud andmed, saidikaardid, siselingid ja lehepealkirjad. Kontrollin ka majutust ja ümberkirjutamisreegleid, mis määravad, mida otsingumootorid jõuavad."
+          },
+          {
+            "title": "Turvaülevaade ja tugevdamine",
+            "text": "Ülevaade autentimisest, autoriseerimisest, sisendi käsitlemisest, sõltuvusriskidest, saladuste hoiustamisest ja ebaturvalistest vaikeväärtustest. Järjestan leiud selle järgi, mida saab esimesena ära kasutada, ja lisan igaühele parandustee."
+          },
+          {
+            "title": "Jõudlus ja Core Web Vitals",
+            "text": "Paketi suurus, renderdust blokeeriv töö, piltide ja fontide laadimine, vahemälu päised ja aeglased päringud. Mõõdan enne ja pärast, et näeksite muutust tegelikes ajastustes."
+          },
+          {
+            "title": "Vanemate süsteemide moderniseerimine",
+            "text": "Migreerimine vanematelt raamistelt ja käituskeskkondadelt, raamistike uuendamine ning haprate skriptide asendamine tööriistadega, mida teie meeskond suudab hooldada."
+          },
+          {
+            "title": "Testimise ja kvaliteedikontrolli automatiseerimine",
+            "text": "Testimisstrateegia, koodiülevaatus, ühik- ja otsast-lõpuni katvus Vitest, Playwright, xUnit ja teie tehnoloogiavirnas juba kasutatavate tööriistadega. Eesmärk on testikomplekt, mis püüab regressioonid enne väljalaset kinni."
+          },
+          {
+            "title": "Tehniline planeerimine ja koodiülevaatus",
+            "text": "Teine pilk arhitektuurile, andmevoogudele, tarnijavalikutele, hinnangutele või ülekoormatud töödejärjekorrale. Esitan küsimusi, selgitan kompromisse ja kirjutan plaani, mida teie meeskond saab järgida."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Ligipääsetavusteenused",
+      "title": "Ligipääsetavuse parandamine",
+      "description": "WCAG 2.2 AA auditid ja kooditasemel ligipääsetavuse parandused äriveebisaitidele, Patrick Goodwinilt.",
+      "intro": "Vaatan veebisaidid üle WCAG 2.2 AA suhtes ja parandan probleemid koodis. See hõlmab klaviatuuriga juurdepääsu, ekraanilugeja nimesid, fookuse järjekorda, kontrasti, sihtmärkide suurusi, vorme ja nende taga olevat lehestruktuuri. See on tehniline töö teie saidil, mitte õiguslik nõustamine.",
+      "engagements_heading": "Koostööprojektid",
+      "engagements_note": "Iga koostööprojekt hinnastatakse kirjalikult pärast lühikest ülevaatust. Tüüpilised vahemikud:",
+      "engagements": [
+        {
+          "name": "Kiire ligipääsetavuse audit ja parandused",
+          "price": "$450 to $850",
+          "summary": "Teie põhimallide automatiseeritud ja käsitsi ülevaatus, kus on parandatud kõige nähtavamad takistused.",
+          "includes": [
+            "Automatiseeritud skaneerimine pluss käsitsi klaviatuuriülevaatus",
+            "Parandused kontrastile, alt-tekstile, vormisiltidele ja klaviatuurilõksudele",
+            "Lühike ligipääsetavusavalduse mustand hõlmatud lehtede jaoks"
+          ]
+        },
+        {
+          "name": "Kogu saidi ligipääsetavuse parandamine",
+          "price": "$1,200 to $2,500",
+          "summary": "Mallitasandi parandused 5 kuni 20 leheküljega saidile WordPressis, Shopify's või kohandatud Reacti või HTML-i virnas.",
+          "includes": [
+            "Koodiparandused hõlmatud lehekülgedel",
+            "Klaviatuuri ja ekraanilugeja voogude testid põhiülesannetele, nagu ostu sooritamine või broneerimine",
+            "Kuupäevadega paranduslogi tehtud muudatustest"
+          ]
+        },
+        {
+          "name": "Igakuine seire",
+          "price": "$99 kuni $250 kuus",
+          "summary": "Regressiooniskaneeringud pärast pistikprogrammi, teema või sisu uuendusi, koos väiksemate parandustega ja jooksva logiga.",
+          "includes": [
+            "Korduv automatiseeritud skaneering",
+            "Väiksemad parandused kokkulepitud ulatuses",
+            "Igakuine kokkuvõte uutest probleemidest ja muudatustest"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Mida ma teen",
+          "paragraphs": [
+            "Lähtun skaneeringust ja käsitsi ülevaatusest ning parandan seejärel probleemid nende taga olevates mallides ja komponentides."
+          ],
+          "items": [
+            "Klaviatuuri teekonnad, fookuse nähtavus ja fookuse järjekord",
+            "Nimed, rollid ja olekud ekraanilugejatele",
+            "Värvikontrast nii heledas kui ka tumedas teemas",
+            "Vormi siltid, veateated ja sihtmärkide suurused",
+            "Lehekülje pealkirjad, maamärgid ja keeleatribuudid",
+            "Liikumise, suumimise ja reageeriva paigutuse kontrollid"
+          ]
+        },
+        {
+          "heading": "Mida ma ei tee",
+          "paragraphs": [
+            "Ma ei müü ligipääsetavuse ülekattevidinaid ega automatiseeritud vastavusskripte. Ülekatted asuvad lehekülje peal ega paranda alusmärgistust, mistõttu abitehnoloogia puutub endiselt kokku samade probleemidega."
+          ]
+        },
+        {
+          "heading": "Kuidas see toimib",
+          "steps": [
+            "Lühike ülevaade mõnest lehest, et kinnitada ulatus ja peamised probleemid.",
+            "Kirjalik hinnapakkumus, mis sisaldab lehti ja parandusi.",
+            "Parandused, kuupäevadega paranduslogi ja kokkuvõte lihtsas keeles.",
+            "Valikulised igakuised skaneerimised pärast esimese ringi lõpetamist."
+          ]
+        },
+        {
+          "heading": "Tööde ulatus ja õiguslik teade",
+          "paragraphs": [
+            "Pakun tehnilist ligipääsetavuse auditit ja koodi parandamist. Ma ei ole jurist ega osuta õigusnõustamist, õiguslikku esindamist ega avalda arvamust teie kohustuste kohta ADA, Section 508, European Accessibility Act või mis tahes muu seaduse alusel.",
+            "Ma ei garanteeri, et sait vastab kõigile WCAG 2.2 edukriteeriumidele, läbib konkreetse skaneerimisvahendi kontrolli ega väldi ligipääsetavuse kaebust või õiguslikku nõuet. Automatiseeritud vahendid ja käsitsi testimine tuvastavad erinevaid probleeme ning ükski ülevaade ei hõlma kokkulepitud ulatusest väljapoole jäävat sisu ega kolmandate osapoolte koodi.",
+            "Parandused kehtivad kirjalikus hinnapakkumuses loetletud lehtede, mallide ja komponentide kohta. Kolmandate osapoolte pistikprogrammid, manustatud vidinad, makseteenuse pakkujad ja hiljem lisatud sisu võivad vajada eraldi tööd. Osutan kõigele, mida leian väljaspool kokkulepitud ulatust.",
+            "Töösuhet reguleerib eraldi kirjalik teenusleping. Selle veebisaidi kasutamisele kehtivad teenusetingimused ja privaatsuspoliitika."
+          ]
+        }
+      ],
+      "closing": "Kui soovite saidi kohta teist arvamust, saatke mulle URL ja kirjeldage, mille pärast muretsete.",
+      "eyebrow": "Ligipääsetavuse parandamine",
+      "disclaimer": "Tehniline töö teie saidil, mitte õigusnõustamine.",
+      "cta_url": "Saatke oma saidi URL",
+      "glance": "Ülevaade",
+      "facts": [
+        {
+          "label": "Eesmärk",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Tüüpiline vahemik",
+          "value": "$450 kuni $2,500"
+        },
+        {
+          "label": "Kus",
+          "value": "Kaugtöö"
+        }
+      ],
+      "on_this_page": "Sellel lehel",
+      "side_note": "Iga koostöö hinnastatakse kirjalikult pärast lühikest ülevaatust."
+    }
+  },
+  "motion": {
+    "pause": "Peata tausta liikumine",
+    "play": "Jätka tausta liikumist"
   }
 }

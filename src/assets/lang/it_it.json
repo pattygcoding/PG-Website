@@ -37,7 +37,20 @@
     "scripting_library_description": "script di automazione // 6 linguaggi",
     "reclaim_4160_description": "gioco universitario, recuperato / C++ e WASM",
     "turing_machines": "Macchine di Turing",
-    "scripting_library": "Libreria di script"
+    "scripting_library": "Libreria di script",
+    "main_navigation": "Navigazione principale",
+    "destination_preview": "Anteprima destinazione",
+    "profession": "Ingegnere Software Senior",
+    "experience": "Esperienza",
+    "services": "Servizi",
+    "experience_description": "ruoli, cronologia, certificazioni",
+    "services_description": "cosa posso realizzare e correggere per te",
+    "index_label": "Menu",
+    "featured_group": "In evidenza",
+    "directory_by_group": "Per gruppo",
+    "lock_projects": "Blocca visualizzazione progetto",
+    "unlock_projects": "Sblocca visualizzazione progetto",
+    "open_page": "Apri pagina"
   },
   "home": {
     "title": "Ingegnere full-stack senior | Prodotti e sistemi",
@@ -48,8 +61,8 @@
       "fourth": "Ingegnere software di produzione"
     },
     "footer": "Questo sito è disponibile in 100+ lingue.",
-    "descriptionA": "Ingegnere full-stack senior con 6+ anni di esperienza nella creazione di applicazioni web di produzione e dei sistemi che le supportano. Gran parte del mio lavoro riguarda React, Angular, .NET, Node.js, Java, C#, Go e SQL: confini dei servizi, modelli di dati, autenticazione e controllo degli accessi, e distribuzioni e test che li mantengono in funzione.",
-    "descriptionB": "Un esempio è un SaaS di stima edile che trasforma dati di fogli di calcolo in proposte pronte per il cliente. Le parti difficili sono mappare colonne non coerenti, mantenere corrette le regole di calcolo e produrre un PDF che un appaltatore può inviare a un cliente. Costruisco attorno al flusso di lavoro che viene sostituito e a ciò che accade quando i numeri sono sbagliati.",
+    "descriptionA": "Ingegnere full-stack senior con 6+ anni di esperienza nello sviluppo di applicazioni web di produzione e dei sistemi che le supportano. Offro inoltre servizi di ingegneria ai clienti: nuove applicazioni, strumenti interni, revisioni del codice e miglioramenti in ambito accessibilità, SEO, sicurezza, prestazioni e deployment.",
+    "descriptionB": "Il lavoro per i clienti comprende nuovi prodotti, strumenti interni e sistemi esistenti che richiedono un intervento mirato. Posso seguire una realizzazione dal primo modello dati fino al deployment, oppure occuparmi di un singolo elemento come un'API, una revisione dell'accessibilità, un problema di prestazioni o un intervento di hardening della sicurezza.",
     "portfolio_button": "Il mio portafoglio",
     "contact_button": "Contattami",
     "about_button": "Su di me",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Sito web completo",
         "available_here": "Esegue qui",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Sito web cliente"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Esperimenti linguistici",
         "automation": "Strumenti di automazione e dati",
         "experience": "Esperienza professionale e formativa",
-        "markets": "Mercati e sistemi di trading"
+        "markets": "Mercati e sistemi di trading",
+        "official_websites": "Siti web ufficiali realizzati"
       },
       "browser_native": "Nativo del browser / senza server",
       "no_results": "Nessun progetto corrispondente",
@@ -177,7 +192,16 @@
           "lens": "Un singolo file en_us.json guida ogni locale. Modificare una stringa inglese non dovrebbe significare modificare 100 file a mano."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Attualmente",
+      "role": "Ingegnere Software Senior presso Design Interactive",
+      "focus": "Applicazioni web full-stack e strumenti interni",
+      "based": "Orlando, FL",
+      "focus_label": "Focus",
+      "based_label": "Con sede a"
+    },
+    "business_link": "Hai bisogno di un sito web o di una correzione per l'accessibilità? Patty G Technologies"
   },
   "about": {
     "title": "Su di me",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Un motore di matching per libro ordini a limite deterministico e riproducibile. Il motore è puro Ruby senza Rails; Rails 8 lo espone tramite un singolo file SQLite. Ogni comando viene aggiunto a un write-ahead log prima che il motore lo veda, quindi qualsiasi stato passato del libro è a un fold di distanza, e una riproduzione viene verificata rispetto alle impronte registrate mentre il mercato era attivo. Quattordici invarianti vengono eseguite dopo ogni comando in una suite fuzz con seed, coprendo priorità prezzo-tempo, GTC/IOC/FOK, modifiche che mantengono o perdono la posizione in coda, e prevenzione dell'auto-trading. Il browser riceve una scala a 10 Hz tramite Action Cable; i comandi vengono inviati tramite HTTP.",
         "title": "Motore di accoppiamento PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Il sito web ufficiale di Shelly Pearl Studio, un negozio di regali e insegne fatti a mano a Simpsonville, Carolina del Sud. Realizzato con Vue 3, TypeScript e Vite, presenta il catalogo del negozio, collega i design a Etsy, raccoglie richieste di ordini personalizzati tramite un modulo web e distribuisce pagine prerenderizzate con metadati puliti per la ricerca e la condivisione."
       }
-    }
+    },
+    "sort_label": "Ordina progetti",
+    "view_group": "Vista progetto",
+    "grid_view": "Vista griglia",
+    "list_view": "Vista elenco",
+    "project_count_one": "progetto",
+    "project_count_other": "progetti"
   },
   "tiger_programming_language": {
     "title": "Linguaggio di programmazione Tiger"
@@ -422,7 +456,46 @@
     "title": "Contattami",
     "header": "Informazioni sui contatti",
     "email": "contact@pattygcoding.com",
-    "description": "Rispondo a email e messaggi su LinkedIn. Se hai il mio numero, richiamo; preferisco non pubblicarlo qui."
+    "description": "Rispondo a email e messaggi su LinkedIn. Se hai il mio numero, richiamo; preferisco non pubblicarlo qui.",
+    "social_aria": "Link di contatto social",
+    "eyebrow": "Contatti",
+    "statement": "Hai un progetto, una recensione o un bug ostinato? Invia un messaggio con ciò su cui stai lavorando e ti risponderò.",
+    "email_label": "Email",
+    "copy_email": "Copia email",
+    "copy_hint": "Apre il tuo client di posta con l'indirizzo già compilato.",
+    "based_in_label": "Con sede a",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Stile di lavoro",
+    "working_style_value": "Da remoto o in sede",
+    "reply_channel_label": "Canale di risposta",
+    "reply_channel_value": "Email o LinkedIn",
+    "form": {
+      "title": "Invia una richiesta",
+      "text": "Dimmi cosa stai costruendo, cosa va corretto o cosa vuoi che venga revisionato. Ti risponderò via email.",
+      "name_label": "Nome",
+      "email_label": "Email",
+      "message_label": "Su cosa stai lavorando?",
+      "message_hint": "Includi il progetto, il problema e qualsiasi scadenza rilevante.",
+      "required": "Obbligatorio",
+      "captcha_label": "Verifica",
+      "submit": "Invia richiesta",
+      "submitting": "Invio della richiesta...",
+      "success_title": "Richiesta inviata",
+      "success_text": "Il tuo messaggio è nella mia casella di posta. Ti risponderò via email.",
+      "send_another": "Invia un'altra richiesta",
+      "privacy_note": "Il tuo messaggio viene inviato tramite Web3Forms con verifica hCaptcha alla mia email e utilizzato solo per rispondere alla tua richiesta.",
+      "privacy_link": "Informativa sulla privacy",
+      "error_name": "Inserisci il tuo nome.",
+      "error_email_required": "Inserisci il tuo indirizzo email.",
+      "error_email_invalid": "Inserisci un indirizzo email valido.",
+      "error_message": "Aggiungi un breve messaggio.",
+      "error_captcha": "Completa il controllo di verifica.",
+      "error_generic": "Impossibile inviare la richiesta. Riprova oppure inviami un'email direttamente.",
+      "error_timeout": "La richiesta ha superato il tempo limite. Controlla la connessione e riprova.",
+      "captcha_fallback": "Se il controllo di verifica non si carica, invia un'email a"
+    },
+    "footer_aria": "Pagine del sito",
+    "footer_tagline": "Ingegnere Full-Stack Senior · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML non valido",
     "empty_input": "Inserisci JSON, YAML, XML, HTML, TOML, CSV o TSV da analizzare.",
     "too_large": "Ingresso troppo grande (max 1 MB consentito).",
-    "fixed_yaml_spacing": "YAML presentava spaziatura/rientro non validi ma è stato corretto e formattato automaticamente.",
+    "fixed_yaml_spacing": "Lo YAML presentava spaziature/indentazione non valide, ma è stato corretto automaticamente e formattato.",
     "loading": "Caricamento di Auto-Linter...",
     "waiting_for_input": "In attesa di input...",
     "load_failed": "Impossibile caricare Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Produzione:",
     "stop": "Ferma",
     "program_input": "Input del programma",
-    "legacy_repo": "Vedi l'implementazione Go legacy"
+    "legacy_repo": "Vedi l'implementazione Go legacy",
+    "example_files": "File di esempio",
+    "chart_aria": "Tiger rispetto a CPython: ogni sezione di protocollo dichiarata è pari o superiore a CPython",
+    "eyebrow": "PG / Linguaggi / Tiger",
+    "tagline": "Un linguaggio personalizzato con un interprete Rust, compilato in WebAssembly, così i programmi vengono eseguiti direttamente nel browser.",
+    "proof_interpreter": "Interprete Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Corpus di 44 programmi",
+    "source_link": "Visualizza il codice sorgente su GitHub",
+    "samples_included": "esempi inclusi",
+    "preview_note": "Prova {{sample}} e altri {{count}} nel playground",
+    "playground_label": "Playground",
+    "playground_title": "Eseguilo nel browser",
+    "benchmark_label": "Benchmark",
+    "benchmark_title": "Alla pari o in vantaggio rispetto a CPython.",
+    "benchmark_copy": "Otto sezioni asserite di un unico carico di lavoro fisso in-process. Tempo di esecuzione di CPython rispetto al tempo di esecuzione di Tiger da solo, con la compilazione di ciascun programma rimossa da entrambi i lati."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Copia",
-    "copied": "Copiato!"
+    "copied": "Copiato!",
+    "label": "Copia negli appunti",
+    "copied_status": "Copiato negli appunti.",
+    "error_status": "Impossibile copiare. Seleziona il testo e copialo manualmente."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Seguimi"
+    "text_strip": "Seguimi",
+    "aria_label": "Link ai social media"
   },
   "languages": {
     "title": "Traduttore di portfolio",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Ingrandisci",
         "zoom_out": "Rimpicciolisci",
-        "reset": "Reimposta vista"
+        "reset": "Reimposta vista",
+        "rotate_left": "Ruota il globo a sinistra",
+        "rotate_right": "Ruota il globo a destra"
       },
       "country_names": {
         "show": "Mostra nomi dei paesi",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "Nessun supporto linguistico"
-    }
+    },
+    "search_placeholder": "Cerca lingue...",
+    "options_label": "Lingue",
+    "choose": "Scegli una lingua",
+    "search_label": "Cerca lingue",
+    "available_count": "{count} disponibili"
   },
   "logotext": "PATRIZIO",
   "repo_button": {
     "label": "Visualizza il codice sorgente su GitHub"
+  },
+  "legal": {
+    "eyebrow": "Note legali",
+    "updated_label": "Ultimo aggiornamento",
+    "version_label": "Versione",
+    "nav_label": "Note legali",
+    "questions": "Domande? Email",
+    "privacy": {
+      "link": "Informativa sulla privacy",
+      "title": "Informativa sulla privacy",
+      "description": "Come pattygcoding.com gestisce le informazioni quando navighi nel sito o invii una richiesta.",
+      "updated": "24 dicembre 2026",
+      "intro": "La presente informativa si applica a pattygcoding.com e alle pagine che gestisco al suo interno. Spiega quali dati raccolgo, perché li raccolgo e le scelte di cui disponi. Non copre i siti di terze parti a cui rimando.",
+      "sections": [
+        {
+          "heading": "Informazioni che raccolgo",
+          "paragraphs": [
+            "Quando invii il modulo di contatto, ricevo il nome, l'indirizzo email e il messaggio che fornisci, insieme a eventuali dettagli inclusi. Il modulo viene inviato tramite Web3Forms e verificato con hCaptcha.",
+            "Il provider di hosting e i servizi per i moduli trattano dati tecnici come indirizzo IP, tipo di browser e timestamp per fornire il sito, prevenire abusi e proteggere il modulo. Non utilizzo tracker pubblicitari né vendo informazioni personali.",
+            "Il sito memorizza le preferenze di tema e lingua nel browser. Tali impostazioni restano sul tuo dispositivo."
+          ]
+        },
+        {
+          "heading": "Come utilizzo le informazioni",
+          "items": [
+            "Rispondere alla tua richiesta e discutere un possibile progetto.",
+            "Preparare preventivi, accordi e fatture quando lavoriamo insieme.",
+            "Conservare i registri richiesti per obblighi contabili, fiscali e legali.",
+            "Proteggere il sito e i moduli da spam, abusi e incidenti di sicurezza."
+          ]
+        },
+        {
+          "heading": "Fornitori di servizi",
+          "paragraphs": [
+            "Web3Forms elabora gli invii del modulo di contatto e li inoltra alla mia email. La sua informativa sulla privacy è disponibile all'indirizzo https://web3forms.com/privacy.",
+            "hCaptcha fornisce la verifica sul modulo di contatto. La sua informativa sulla privacy è disponibile all'indirizzo https://www.hcaptcha.com/privacy.",
+            "GitHub Pages ospita il sito e può conservare log standard del server. L'informativa sulla privacy di GitHub è disponibile all'indirizzo https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Tali fornitori possono trattare dati negli Stati Uniti o in altri paesi in cui operano."
+          ]
+        },
+        {
+          "heading": "Conservazione",
+          "paragraphs": [
+            "Conservo i messaggi di richiesta e i registri dei progetti per il tempo necessario a rispondere, completare il lavoro e soddisfare requisiti legali o contabili. Web3Forms e hCaptcha conservano i dati secondo le proprie informative."
+          ]
+        },
+        {
+          "heading": "Le tue scelte e i tuoi diritti",
+          "paragraphs": [
+            "Puoi chiedermi di accedere, correggere o eliminare i dati personali che hai inviato tramite il modulo di contatto. A seconda di dove risiedi, potresti avere diritti aggiuntivi ai sensi della normativa applicabile in materia di privacy. Scrivimi un'email e risponderò come richiesto dalla legge. Se ti trovi nello Spazio economico europeo o nel Regno Unito, hai anche il diritto di presentare un reclamo all'autorità locale per la protezione dei dati."
+          ]
+        },
+        {
+          "heading": "Sicurezza",
+          "paragraphs": [
+            "Utilizzo misure tecniche e organizzative ragionevoli per proteggere le informazioni, ma nessun metodo di trasmissione o archiviazione è completamente sicuro. Non inviare password, numeri di identificazione governativi o numeri di conto finanziario tramite il modulo di contatto."
+          ]
+        },
+        {
+          "heading": "Minori",
+          "paragraphs": [
+            "Il sito è destinato agli adulti e non è rivolto ai minori di 13 anni. Non raccolgo consapevolmente dati personali da minori."
+          ]
+        },
+        {
+          "heading": "Modifiche alla presente informativa",
+          "paragraphs": [
+            "Posso aggiornare la presente informativa quando cambiano il sito, i servizi del modulo o i requisiti legali. La data di aggiornamento e la versione in alto indicano quando è stata modificata."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Termini di servizio",
+      "title": "Termini di servizio",
+      "description": "Le regole per l'utilizzo di pattygcoding.com e le basi per il lavoro sui progetti.",
+      "updated": "24 dicembre 2026",
+      "intro": "I presenti termini si applicano a pattygcoding.com. Utilizzando il sito, accetti i presenti termini. Se non li accetti, non utilizzare il sito.",
+      "sections": [
+        {
+          "heading": "Contenuti del sito",
+          "paragraphs": [
+            "Il sito presenta il mio lavoro, i miei servizi e i miei scritti tecnici a scopo informativo generale. Descrizioni di progetti, casi di studio ed esempi non costituiscono un'offerta vincolante, un preventivo o una promessa di un risultato specifico. Nomi, loghi e siti collegati di terze parti appartengono ai rispettivi proprietari."
+          ]
+        },
+        {
+          "heading": "Incarichi di progetto",
+          "paragraphs": [
+            "Il lavoro per i clienti è disciplinato da una proposta o accordo scritto che indica ambito, deliverable, calendario, compensi, condizioni di pagamento, revisioni e proprietà. In caso di conflitto tra la proposta e i presenti termini, per quel progetto prevale la proposta. Il lavoro non inizia finché non sono confermati l'ambito e l'acconto o il primo pagamento."
+          ]
+        },
+        {
+          "heading": "Responsabilità del cliente",
+          "paragraphs": [
+            "Accetti di fornire informazioni accurate, feedback tempestivi, accesso agli account o ai contenuti necessari per il lavoro e un referente in grado di approvare le decisioni. Ritardi nel feedback o nell'accesso possono modificare il calendario."
+          ]
+        },
+        {
+          "heading": "Compensi e modifiche",
+          "paragraphs": [
+            "Le tariffe, le fasi di pagamento e gli eventuali costi ricorrenti sono indicati nella proposta. Il lavoro al di fuori dell'ambito concordato richiede un ordine di modifica scritto o un nuovo preventivo prima di iniziare. I costi di terze parti come hosting, domini, licenze o servizi a pagamento vengono fatturati separatamente, salvo diversa indicazione nella proposta."
+          ]
+        },
+        {
+          "heading": "Proprietà intellettuale",
+          "paragraphs": [
+            "Dopo il pagamento completo, ricevi i diritti sui risultati finali descritti nella proposta. Mantengo la proprietà dei miei strumenti, librerie di codice e metodi preesistenti e posso riutilizzare conoscenze generali e tecniche non confidenziali. Salvo diverso accordo scritto, posso mostrare il lavoro finito nel mio portfolio e collegarmi al sito pubblico. I componenti open source e di terze parti restano soggetti alle proprie licenze."
+          ]
+        },
+        {
+          "heading": "Riservatezza",
+          "paragraphs": [
+            "Tratto le informazioni aziendali non pubbliche che condividi come riservate e le utilizzo solo per il progetto. Questo non copre le informazioni pubbliche, sviluppate in modo indipendente o la cui divulgazione è richiesta dalla legge."
+          ]
+        },
+        {
+          "heading": "Disponibilità del sito e uso accettabile",
+          "paragraphs": [
+            "Mi impegno a mantenere il sito disponibile e accurato, ma non garantisco un accesso ininterrotto né che ogni pagina sia priva di errori. Non tentare di compromettere, sovraccaricare, eseguire scraping su larga scala o utilizzare in modo improprio il sito o i suoi moduli."
+          ]
+        },
+        {
+          "heading": "Esclusione di garanzie",
+          "paragraphs": [
+            "Il sito è fornito così com'è e come disponibile, senza garanzie di alcun tipo nella misura massima consentita dalla legge. Alcuni progetti sono esperimenti o prototipi; non sono servizi di produzione."
+          ]
+        },
+        {
+          "heading": "Limitazione di responsabilità",
+          "paragraphs": [
+            "Nella misura massima consentita dalla legge, non sono responsabile per danni indiretti, incidentali, speciali, consequenziali o punitivi, né per perdita di profitti, dati o opportunità commerciali derivanti dall'uso del sito. Per i lavori di progetto a pagamento si applicano le limitazioni contenute nella proposta firmata. Nulla in questi termini limita la responsabilità che non può essere limitata ai sensi della legge applicabile."
+          ]
+        },
+        {
+          "heading": "Legge applicabile",
+          "paragraphs": [
+            "Questi termini sono regolati dalle leggi dello Stato della Florida, Stati Uniti, senza riguardo alle norme sul conflitto di leggi. Qualsiasi controversia sarà gestita dai tribunali statali o federali situati nella contea di Orange, Florida, salvo diversa disposizione della legge applicabile."
+          ]
+        },
+        {
+          "heading": "Modifiche a questi termini",
+          "paragraphs": [
+            "Posso aggiornare questi termini quando cambiano i miei servizi o il sito. La data di aggiornamento e la versione in alto indicano quando sono cambiati. L'uso continuato del sito dopo un aggiornamento implica l'accettazione dei termini rivisti."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Accessibilità",
+      "title": "Dichiarazione di accessibilità",
+      "description": "Come pattygcoding.com lavora per WCAG 2.2 AA e come segnalare una barriera di accessibilità.",
+      "updated": "24 dicembre 2026",
+      "intro": "Voglio che questo sito sia utilizzabile dal maggior numero possibile di persone, inclusi utenti da tastiera, lettori di schermo, ingrandimento e movimento ridotto. Il mio obiettivo è WCAG 2.2 Livello AA. Questa dichiarazione descrive ciò che è implementato, i limiti noti e come segnalare un problema.",
+      "sections": [
+        {
+          "heading": "Stato di conformità",
+          "paragraphs": [
+            "Sto verificando il sito rispetto a WCAG 2.2 Livello AA e correggo i problemi man mano che li trovo. Non è stato completato un audit indipendente completo, quindi non dichiaro ancora la piena conformità."
+          ]
+        },
+        {
+          "heading": "Cosa è implementato",
+          "items": [
+            "Intestazioni semantiche, landmark e controlli etichettati in ogni pagina.",
+            "Un link di salto, focus da tastiera visibile, menu, mappe e Engineering Atlas utilizzabili da tastiera.",
+            "Un interruttore di tema, un controllo per mettere in pausa il movimento e supporto per movimento ridotto per sfondi animati e scene 3D.",
+            "Alternative testuali e viste a elenco per l'atlante interattivo e la mappa delle lingue.",
+            "Etichette dei moduli, errori in linea, gestione del focus da tastiera e un'alternativa via email diretta al controllo di verifica.",
+            "Layout responsive che funzionano con lo zoom del browser e le dimensioni degli schermi mobili."
+          ]
+        },
+        {
+          "heading": "Limitazioni note",
+          "paragraphs": [
+            "Engineering Atlas e Language Globe sono funzionalità visive interattive. Offrono viste a elenco o alternative testuali e controlli da tastiera, ma alcune interazioni 3D e con mappe possono comunque risultare difficili per alcuni utenti.",
+            "Alcuni demo e esperimenti di progetti più vecchi potrebbero non soddisfare ogni criterio. Correggo i problemi segnalati il prima possibile.",
+            "Il modulo di richiesta utilizza hCaptcha, un servizio di verifica di terze parti. Se il controllo non si carica o non riesci a completarlo, scrivi a contact@pattygcoding.com per contattarmi in altro modo.",
+            "Questa policy e le altre pagine legali sono disponibili in inglese. Se hai bisogno di questa dichiarazione in un'altra lingua o formato, scrivimi via email."
+          ]
+        },
+        {
+          "heading": "Test",
+          "paragraphs": [
+            "Controllo il sito con scansioni automatizzate axe su pagine e temi, oltre a verifiche manuali con tastiera, movimento ridotto, zoom, dispositivi mobili e screen reader. I risultati guidano le correzioni, ma i controlli automatizzati non intercettano ogni barriera."
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "paragraphs": [
+            "Scrivi a contact@pattygcoding.com indicando la pagina, cosa stavi cercando di fare e la tecnologia assistiva o il browser utilizzati. Mi impegno a rispondere entro cinque giorni lavorativi e offrirò un'alternativa accessibile per qualsiasi attività bloccata dal sito."
+          ]
+        },
+        {
+          "heading": "Modifiche alla presente dichiarazione",
+          "paragraphs": [
+            "Aggiorno questa dichiarazione quando modifico il sito o completo una nuova revisione. La data di aggiornamento e la versione in alto indicano quando è cambiata."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Vai al contenuto principale",
+    "loading_page": "Caricamento pagina...",
+    "redirecting": "Reindirizzamento a"
+  },
+  "error": {
+    "title": "Si è verificato un errore",
+    "message": "Impossibile caricare la pagina. Riprova o usa il menu di navigazione per aprire un'altra pagina."
+  },
+  "experience": {
+    "title": "Esperienza",
+    "description": "Esperienza professionale e certificazioni di Patrick Goodwin, ingegnere full-stack senior.",
+    "statement": "Sei anni di ingegneria full-stack in prodotti SaaS, piattaforme assicurative, strumenti per l'istruzione e community online. La cronologia e le credenziali di seguito illustrano i ruoli e le certificazioni alla base del lavoro."
+  },
+  "services": {
+    "title": "Servizi",
+    "description": "Servizi di sviluppo applicazioni, accessibilità, SEO, sicurezza, prestazioni e manutenzione di Patrick Goodwin.",
+    "statement": "Sviluppo applicazioni web e aiuto i team a correggere quelle già in uso. Questo include accessibilità, SEO, sicurezza, prestazioni e il lavoro meno appariscente che rende un prodotto affidabile.",
+    "closing": "Hai un progetto, un audit o un bug ostinato? Raccontami a cosa stai lavorando.",
+    "groups": [
+      {
+        "title": "Sviluppo",
+        "entries": [
+          {
+            "title": "Sviluppo di applicazioni full-stack",
+            "text": "Nuove web app, strumenti interni e prodotti SaaS dal primo modello dati all'interfaccia in produzione. React, Angular, TypeScript, .NET, Node.js, Go e Python, scelti in base alle esigenze del progetto."
+          },
+          {
+            "title": "Ingegneria frontend",
+            "text": "Flussi di lavoro complessi, dashboard, moduli e schermate di reportistica in React o Angular. Progetto gli stati vuoti, di caricamento e di errore insieme al percorso principale."
+          },
+          {
+            "title": "Servizi backend e API",
+            "text": "API REST e in streaming, job in background, integrazioni e autenticazione. Definisco i contratti, scrivo i test e mantengo chiari i confini."
+          },
+          {
+            "title": "Database e modellazione dei dati",
+            "text": "Schemi, query, migrazioni e dati di reportistica su SQL Server, PostgreSQL, MySQL e SQLite. Analizzo vincoli e indici prima che i dati diventino un problema."
+          },
+          {
+            "title": "Deployment e automazione",
+            "text": "Pipeline di build e rilascio, servizi containerizzati, controlli CI e hosting su Azure, AWS, Docker e GitHub Pages. Se viene eseguito ogni settimana, lo automatizzo."
+          },
+          {
+            "title": "IA e automazione dei flussi di lavoro",
+            "text": "Assistenti interni, flussi di lavoro documentali e job batch che collegano i modelli linguistici ai tuoi dati. Prompt, costi, limiti di frequenza e percorsi di fallback restano visibili e con un tetto massimo."
+          }
+        ]
+      },
+      {
+        "title": "Migliora",
+        "entries": [
+          {
+            "title": "Accessibilità e conformità WCAG",
+            "text": "Audit e correzioni al codice secondo WCAG 2.2 AA. Percorsi da tastiera, ordine del focus, nomi per screen reader, contrasto, dimensioni dei target, movimento ridotto e la struttura della pagina che li sottende. Ricevi risultati in linguaggio semplice con le modifiche che risolvono ciascun punto."
+          },
+          {
+            "title": "SEO tecnico",
+            "text": "Scansionabilità, metadati, URL canonici, dati strutturati, sitemap, link interni e titoli delle pagine. Controllo anche hosting e regole di rewrite che determinano cosa possono raggiungere i motori di ricerca."
+          },
+          {
+            "title": "Revisione e rafforzamento della sicurezza",
+            "text": "Una revisione di autenticazione, autorizzazione, gestione degli input, rischio delle dipendenze, archiviazione dei segreti e impostazioni predefinite non sicure. Ordino i risultati in base a ciò che può essere sfruttato per primo e includo un percorso di correzione per ciascuno."
+          },
+          {
+            "title": "Prestazioni e Core Web Vitals",
+            "text": "Dimensione del bundle, attività che bloccano il rendering, caricamento di immagini e font, header di cache e query lente. Misuro prima e dopo, così puoi vedere il cambiamento in tempi reali."
+          },
+          {
+            "title": "Modernizzazione del legacy",
+            "text": "Migrazioni da framework e runtime più datati, aggiornamenti dei framework e sostituzione di script fragili con strumenti che il tuo team può mantenere."
+          },
+          {
+            "title": "Test e automazione QA",
+            "text": "Strategia di test, code review, copertura unit e end-to-end con Vitest, Playwright, xUnit e gli strumenti già usati dal tuo stack. L'obiettivo è una suite di test che intercetti le regressioni prima del rilascio."
+          },
+          {
+            "title": "Pianificazione tecnica e code review",
+            "text": "Una seconda lettura su architettura, flusso dei dati, scelte di fornitori, stime o un backlog sovraccarico. Pongo domande, illustro i compromessi e scrivo un piano che il tuo team può seguire."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Servizi di accessibilità",
+      "title": "Correzione dell'accessibilità",
+      "description": "Audit WCAG 2.2 AA e correzioni di accessibilità a livello di codice per siti web aziendali, a cura di Patrick Goodwin.",
+      "intro": "Esamino i siti web rispetto a WCAG 2.2 AA e correggo i problemi nel codice. Questo comprende accesso da tastiera, nomi per screen reader, ordine di focus, contrasto, dimensioni dei target, moduli e la struttura della pagina sottostante. Si tratta di lavoro tecnico sul tuo sito, non di consulenza legale.",
+      "engagements_heading": "Incarichi",
+      "engagements_note": "Ogni incarico viene preventivato per iscritto dopo una breve valutazione. Intervalli tipici:",
+      "engagements": [
+        {
+          "name": "Audit rapido di accessibilità e correzioni",
+          "price": "$450 a $850",
+          "summary": "Revisione automatizzata e manuale dei tuoi template principali, con la correzione dei blocchi più visibili.",
+          "includes": [
+            "Scansione automatizzata più revisione manuale da tastiera",
+            "Correzioni per contrasto, testo alternativo, etichette dei moduli e trappole da tastiera",
+            "Una breve bozza di dichiarazione di accessibilità per le pagine incluse nell'ambito"
+          ]
+        },
+        {
+          "name": "Correzione completa del sito",
+          "price": "$1,200 a $2,500",
+          "summary": "Correzioni a livello di template per un sito da 5 a 20 pagine su WordPress, Shopify o uno stack React o HTML personalizzato.",
+          "includes": [
+            "Correzioni al codice nelle pagine incluse nell'ambito",
+            "Test dei flussi da tastiera e screen reader per attività chiave come checkout o prenotazione",
+            "Un registro datato delle correzioni effettuate"
+          ]
+        },
+        {
+          "name": "Monitoraggio mensile",
+          "price": "$99 a $250 al mese",
+          "summary": "Scansioni di regressione dopo aggiornamenti di plugin, tema o contenuti, con piccole correzioni e un registro continuo.",
+          "includes": [
+            "Scansione automatizzata ricorrente",
+            "Piccole correzioni nell'ambito concordato",
+            "Un riepilogo mensile dei nuovi problemi e delle modifiche"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cosa faccio",
+          "paragraphs": [
+            "Parto da una scansione e da una revisione manuale, poi correggo i problemi nei template e nei componenti sottostanti."
+          ],
+          "items": [
+            "Percorsi da tastiera, visibilità del focus e ordine del focus",
+            "Nomi, ruoli e stati per gli screen reader",
+            "Contrasto cromatico nei temi chiaro e scuro",
+            "Etichette dei moduli, messaggi di errore e dimensioni dei target",
+            "Intestazioni di pagina, landmark e attributi di lingua",
+            "Controlli su movimento, zoom e layout responsive"
+          ]
+        },
+        {
+          "heading": "Cosa non faccio",
+          "paragraphs": [
+            "Non vendo widget overlay di accessibilità né script automatizzati di conformità. Gli overlay si sovrappongono alla pagina e non correggono il markup sottostante, quindi le tecnologie assistive incontrano ancora gli stessi problemi."
+          ]
+        },
+        {
+          "heading": "Come funziona",
+          "steps": [
+            "Una breve revisione di alcune pagine per confermare l'ambito e i problemi principali.",
+            "Un preventivo scritto con le pagine e le correzioni incluse.",
+            "Le correzioni, un registro datato degli interventi di remediation e un riepilogo in linguaggio semplice.",
+            "Scansioni mensili opzionali dopo il completamento del primo ciclo."
+          ]
+        },
+        {
+          "heading": "Ambito e avviso legale",
+          "paragraphs": [
+            "Fornisco audit tecnici di accessibilità e remediation del codice. Non sono un avvocato e non fornisco consulenza legale, rappresentanza legale né pareri sui tuoi obblighi ai sensi di ADA, Section 508, European Accessibility Act o qualsiasi altra legge.",
+            "Non garantisco che un sito soddisfi ogni criterio di successo WCAG 2.2, superi uno specifico strumento di scansione o eviti un reclamo per accessibilità o un'azione legale. Gli strumenti automatizzati e i test manuali individuano problemi diversi e nessuna revisione copre contenuti o codice di terze parti al di fuori dell'ambito concordato.",
+            "Le correzioni si applicano alle pagine, ai template e ai componenti elencati nel preventivo scritto. Plugin di terze parti, widget incorporati, fornitori di pagamenti e contenuti aggiunti successivamente potrebbero richiedere interventi separati. Segnalerò qualsiasi elemento trovato al di fuori dell'ambito.",
+            "Gli incarichi sono regolati da un accordo di servizi scritto separato. L'uso di questo sito è disciplinato dai Termini di servizio e dall'Informativa sulla privacy."
+          ]
+        }
+      ],
+      "closing": "Se desideri un secondo parere su un sito, indicami l'URL e cosa ti preoccupa.",
+      "eyebrow": "Remediation dell'accessibilità",
+      "disclaimer": "Lavoro tecnico sul tuo sito, non consulenza legale.",
+      "cta_url": "Invia l'URL del tuo sito",
+      "glance": "In sintesi",
+      "facts": [
+        {
+          "label": "Obiettivo",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Intervallo tipico",
+          "value": "da $450 a $2,500"
+        },
+        {
+          "label": "Dove",
+          "value": "Remoto"
+        }
+      ],
+      "on_this_page": "In questa pagina",
+      "side_note": "Ogni incarico viene quotato per iscritto dopo una breve valutazione."
+    }
+  },
+  "motion": {
+    "pause": "Metti in pausa il movimento di sfondo",
+    "play": "Riprendi il movimento di sfondo"
   }
 }

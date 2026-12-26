@@ -37,7 +37,20 @@
     "scripting_library_description": "scripts awtomatizzati // 6 lingwi",
     "reclaim_4160_description": "logħba tal-kulleġġ, irreġġa' lura / C++ u WASM",
     "turing_machines": "Makkinarju Turing",
-    "scripting_library": "Librerija ta' scripts"
+    "scripting_library": "Librerija ta' scripts",
+    "main_navigation": "Navigazzjoni ewlenija",
+    "destination_preview": "Previżjoni tad-destinazzjoni",
+    "profession": "Inġinier Software Anzjan",
+    "experience": "Esperjenza",
+    "services": "Servizzi",
+    "experience_description": "rwoli, kronoloġija, ċertifikazzjonijiet",
+    "services_description": "dak li nista' nibni u nsewwi għalik",
+    "index_label": "Menu",
+    "featured_group": "Evidenzjati",
+    "directory_by_group": "Skont il-grupp",
+    "lock_projects": "Illokkja l-veduta tal-proġett",
+    "unlock_projects": "Żblokka l-veduta tal-proġett",
+    "open_page": "Iftaħ il-paġna"
   },
   "home": {
     "title": "Inġinier Anzjan Full-Stack | Prodott u Sistemi",
@@ -48,8 +61,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Dan il-website huwa disponibbli f'100+ lingwi.",
-    "descriptionA": "Senior full-stack engineer b'6+ snin ta' esperjenza fil-bnied tal-applikazzjonijiet web fil-produzzjoni u sisitemiet warahom. Ghalixx t-tielet tiegħi huwa f'React, Angular, .NET, Node.js, Java, C#, Go, u SQL: service boundaries, data models, authentication and access control, u l-deploys u tests li jistghu jirrunhom.",
-    "descriptionB": "Xempi huwa construction estimating SaaS li jittrasform data mill-spreadsheet għal proposals mhux għal client. Il-partiji difficili huma mapping inconsistent columns, keeping the calculation rules correct, u producing a PDF li contractor jistgħu jibdew għal client. I build around the workflow being replaced u ma jistghux jirrun meta l-numri huma wrong.",
+    "descriptionA": "Inġinier full-stack anzjan b'aktar minn 6+ snin esperjenza fil-bini ta' applikazzjonijiet web għall-produzzjoni u s-sistemi warajhom. Nipprovdi wkoll servizzi ta' inġinerija lill-klijenti: applikazzjonijiet ġodda, għodod interni, reviżjonijiet tal-kodiċi, u titjib fl-aċċessibilità, SEO, sigurtà, prestazzjoni, u varar.",
+    "descriptionB": "Ix-xogħol mal-klijenti jkopri prodotti ġodda, għodod interni, u sistemi eżistenti li jeħtieġu pass iffukat. Nista' nwettaq bini mill-ewwel mudell tad-data sal-varar, jew nittratta biċċa waħda bħal API, reviżjoni tal-aċċessibilità, problema ta' prestazzjoni, jew pass ta' tisħiħ tas-sigurtà.",
     "portfolio_button": "Portafoll Tiegħi",
     "contact_button": "Ikkuntattjani",
     "about_button": "Dwari",
@@ -64,7 +77,8 @@
         "saas": "SaaS",
         "full_website": "Sit sħiħ",
         "available_here": "Jirrun hawn",
-        "minecraft_mod": "Mod Minecraft"
+        "minecraft_mod": "Mod Minecraft",
+        "client_website": "Sit web tal-klijent"
       }
     },
     "atlas": {
@@ -110,7 +124,8 @@
         "languages": "Esperimenti tal-lingwi",
         "automation": "Għodod tal-awtomazzjoni u tad-dejta",
         "experience": "Esperjenza professjonali u edukattiva",
-        "markets": "Swieq u sistemi ta' kummerċ"
+        "markets": "Swieq u sistemi ta' kummerċ",
+        "official_websites": "Siti web uffiċjali mibnija"
       },
       "browser_native": "Nattiv tal-browser / mingħajr server",
       "no_results": "L-ebda proġett li jaqbel",
@@ -177,7 +192,16 @@
           "lens": "Fail waħd en_us.json jirrappreżenta kull lokalità. Jibda string Inglis ma jistgħux jistabbilixx li jistawwra 100 fail b’idhom."
         }
       }
-    }
+    },
+    "now": {
+      "label": "Bħalissa",
+      "role": "Inġinier Software Anzjan f'Design Interactive",
+      "focus": "Applikazzjonijiet web full-stack u għodod interni",
+      "based": "Orlando, FL",
+      "focus_label": "Fokus",
+      "based_label": "Ibbażat fi"
+    },
+    "business_link": "Għandek bżonn websajt jew tiswija tal-aċċessibilità? Patty G Technologies"
   },
   "about": {
     "title": "Dwari",
@@ -412,8 +436,18 @@
         "link": "https://github.com/pattygcoding/pit-matching-engine",
         "text": "Matching engine ta’ limit-order-book deterministi u riġuġġebil. L-engine huwa Ruby puro ma fihx Rails; Rails 8 jiservi jiet fuq fail SQLite waħd biss. Kull command jitappenda għall-write-ahead log qabel ma jara l-engine, b’hekk kull state tal-book fil-passat huwa waħd fold bniex, u riġuġġjoni tistabbilixxu kontra fingerprints li jirregistraw meta l-market kien attiv. Arba taxx invarianti jirrun wara kull command f’fuzz suite seeded, jikkopru price-time priority, GTC/IOC/FOK, amends li jistabbilixxu jew jixtru queue position, u self-trade prevention. Il-browser jiricevwa 10 Hz ladder fuq Action Cable; commands jitlu fuq HTTP.",
         "title": "Motur ta' match PIT"
+      },
+      "shelly_pearl_studio": {
+        "title": "Shelly Pearl Studio",
+        "text": "Il-websajt uffiċjali ta' Shelly Pearl Studio, ħanut ta' rigali u sinjali magħmula bl-idejn f'Simpsonville, South Carolina. Mibni b'Vue 3, TypeScript, u Vite, jippreżenta l-katalgu tal-ħanut, jorbot id-disinn ma' Etsy, jiġbor talbiet għal ordnijiet personalizzati permezz ta' formola web, u jipprovdi paġni prerendered b'metadata nadifa għat-tfittxija u l-qsim."
       }
-    }
+    },
+    "sort_label": "Issortja l-proġetti",
+    "view_group": "Veduta tal-proġett",
+    "grid_view": "Veduta tal-grilja",
+    "list_view": "Veduta tal-lista",
+    "project_count_one": "proġett",
+    "project_count_other": "proġetti"
   },
   "tiger_programming_language": {
     "title": "Tiger Programming Language"
@@ -422,7 +456,46 @@
     "title": "Ikkuntattjani",
     "header": "Informazzjoni ta' Kuntatt",
     "email": "contact@pattygcoding.com",
-    "description": "Nirrispondi għall-email u messagġi fuq LinkedIn. Jekk għandek il-numru tiegħi, nirritorna tiften; ma nistgħux nieħu li ma jinqabeżx hawn."
+    "description": "Nirrispondi għall-email u messagġi fuq LinkedIn. Jekk għandek il-numru tiegħi, nirritorna tiften; ma nistgħux nieħu li ma jinqabeżx hawn.",
+    "social_aria": "Links ta' kuntatt soċjali",
+    "eyebrow": "Kuntatt",
+    "statement": "Għandek proġett, reviżjoni, jew bug iebes? Ibgħat nota dwar dak li qed taħdem fuqu u nerġa' nikkuntattjak.",
+    "email_label": "Email",
+    "copy_email": "Ikkopja l-email",
+    "copy_hint": "Jiftaħ il-klijent tal-posta tiegħek bl-indirizz diġà mimli.",
+    "based_in_label": "Ibbażat fi",
+    "based_in_value": "Orlando, FL",
+    "working_style_label": "Stil ta' xogħol",
+    "working_style_value": "Remot jew fuq il-post",
+    "reply_channel_label": "Kanal tar-risposta",
+    "reply_channel_value": "Email jew LinkedIn",
+    "form": {
+      "title": "Ibgħat mistoqsija",
+      "text": "Għidli x'qed tibni, x'jeħtieġ tiswija, jew x'tixtieq li jiġi rivedut. Se nwieġeb bl-email.",
+      "name_label": "Isem",
+      "email_label": "Email",
+      "message_label": "Fuq xiex qed taħdem?",
+      "message_hint": "Inkludi l-proġett, il-problema, u kwalunkwe skadenza importanti.",
+      "required": "Meħtieġ",
+      "captcha_label": "Verifika",
+      "submit": "Ibgħat mistoqsija",
+      "submitting": "Qed tintbagħat il-mistoqsija...",
+      "success_title": "Il-mistoqsija ntbagħtet",
+      "success_text": "In-nota tiegħek waslet fl-inbox tiegħi. Se nwieġeb bl-email.",
+      "send_another": "Ibgħat mistoqsija oħra",
+      "privacy_note": "In-nota tiegħek tintbagħat permezz ta' Web3Forms b'verifika hCaptcha lill-email tiegħi u tintuża biss biex inwieġeb il-mistoqsija tiegħek.",
+      "privacy_link": "Politika tal-Privatezza",
+      "error_name": "Daħħal ismek.",
+      "error_email_required": "Daħħal l-indirizz tal-email tiegħek.",
+      "error_email_invalid": "Daħħal indirizz tal-email validu.",
+      "error_message": "Żid messaġġ qasir.",
+      "error_captcha": "Temm il-verifika.",
+      "error_generic": "It-talba ma setgħetx tintbagħat. Erġa' pprova, jew ibgħatli email direttament.",
+      "error_timeout": "It-talba skadiet. Iċċekkja l-konnessjoni tiegħek u erġa' pprova.",
+      "captcha_fallback": "Jekk il-verifika ma titgħabbiex, ibgħat email"
+    },
+    "footer_aria": "Paġni tas-sit",
+    "footer_tagline": "Inġinier Full-Stack Anzjan · Orlando, FL"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -438,7 +511,7 @@
     "invalid_yaml": "YAML invalidu",
     "empty_input": "Daħħal JSON, YAML, XML, HTML, TOML, CSV jew TSV biex tiċċekkja.",
     "too_large": "Input kbir wisq (mass 1MB permess).",
-    "fixed_yaml_spacing": "YAML kellu spazjar/indentazzjoni invalida iżda ġie ffissat u fformattjat awtomatikament.",
+    "fixed_yaml_spacing": "YAML kellu spazjar/indentazzjoni mhux validi iżda ġie awtomatikament irranġat u fformattjat.",
     "loading": "Qed itella' Auto-Linter...",
     "waiting_for_input": "Stennija għall-input...",
     "load_failed": "Ma stahħqx itella' Auto-Linter.",
@@ -460,7 +533,22 @@
     "output": "Output:",
     "stop": "Ieqaf",
     "program_input": "Input tal-programm",
-    "legacy_repo": "Ara l-implementazzjoni Go l-antika"
+    "legacy_repo": "Ara l-implementazzjoni Go l-antika",
+    "example_files": "Fajls ta' eżempju",
+    "chart_aria": "Tiger kontra CPython: kull sezzjoni tal-protokoll iddikjarata hija f'livell ugwali jew aħjar minn CPython",
+    "eyebrow": "PG / Lingwi / Tiger",
+    "tagline": "Lingwa personalizzata b'interpreter Rust, ikkumpilata għal WebAssembly biex il-programmi jaħdmu hawnhekk fil-browser.",
+    "proof_interpreter": "Interpreter Rust",
+    "proof_engines": "Bytecode + tree-walk",
+    "proof_corpus": "Korpus ta' 44 programm",
+    "source_link": "Ara s-sors fuq GitHub",
+    "samples_included": "eżempji inklużi",
+    "preview_note": "Ipprova {{sample}} u {{count}} oħra fil-playground",
+    "playground_label": "Playground",
+    "playground_title": "Esegwiha fil-browser",
+    "benchmark_label": "Benchmarks",
+    "benchmark_title": "F'livell ta' jew ogħla minn CPython.",
+    "benchmark_copy": "Tmien sezzjonijiet iddikjarati ta' xogħol fiss wieħed fil-proċess. Ħin ta' eżekuzzjoni ta' CPython meta mqabbel ma' ħin ta' eżekuzzjoni waħdu ta' Tiger, b'kompilazzjoni ta' kull programm imneħħija miż-żewġ naħat."
   },
   "tab": {
     "title": "Patrick Goodwin",
@@ -468,13 +556,17 @@
   },
   "copy": {
     "text": "Kopja",
-    "copied": "Ikkopjati!"
+    "copied": "Ikkopjati!",
+    "label": "Ikkopja fil-clipboard",
+    "copied_status": "Ikkopjat fil-clipboard.",
+    "error_status": "Impossibbli li tikkopja. Agħżel it-test u kkopjah manwalment."
   },
   "social_media": {
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "youtube": "YouTube",
-    "text_strip": "Segwini"
+    "text_strip": "Segwini",
+    "aria_label": "Links tal-midja soċjali"
   },
   "languages": {
     "title": "Traduttur tal-portafoll",
@@ -524,7 +616,9 @@
       "zoom_controls": {
         "zoom_in": "Zoom In",
         "zoom_out": "Zoom Out",
-        "reset": "Irrisettja View"
+        "reset": "Irrisettja View",
+        "rotate_left": "Dawwar il-globu lejn ix-xellug",
+        "rotate_right": "Dawwar il-globu lejn il-lemin"
       },
       "country_names": {
         "show": "Uri l-ismijiet tal-pajjiżi",
@@ -544,10 +638,404 @@
     },
     "tooltips": {
       "no_language_support": "L-ebda appoġġ lingwistiku"
-    }
+    },
+    "search_placeholder": "Fittex lingwi...",
+    "options_label": "Lingwi",
+    "choose": "Agħżel lingwa",
+    "search_label": "Fittex lingwi",
+    "available_count": "{count} disponibbli"
   },
   "logotext": "PATRICK",
   "repo_button": {
     "label": "Ara l-kodiċi tas-sors fuq GitHub"
+  },
+  "legal": {
+    "eyebrow": "Legali",
+    "updated_label": "Aħħar aġġornament",
+    "version_label": "Verżjoni",
+    "nav_label": "Legali",
+    "questions": "Mistoqsijiet? Ibgħat email",
+    "privacy": {
+      "link": "Politika tal-Privatezza",
+      "title": "Politika tal-Privatezza",
+      "description": "Kif pattygcoding.com tittratta l-informazzjoni meta tiddur fis-sit jew tibgħat mistoqsija.",
+      "updated": "24 ta' Diċembru 2026",
+      "intro": "Din il-politika tapplika għal pattygcoding.com u għall-paġni li nmexxi taħtha. Tispjega x'niġbor, għaliex niġborha, u l-għażliet li għandek. Ma tkoprix siti ta' partijiet terzi li nillinkja għalihom.",
+      "sections": [
+        {
+          "heading": "Informazzjoni li niġbor",
+          "paragraphs": [
+            "Meta tibgħat il-formola ta' kuntatt, nirċievi l-isem, l-indirizz tal-email, u l-messaġġ li tipprovdi, flimkien ma' kwalunkwe dettall li tinkludi. Il-formola tintbagħat permezz ta' Web3Forms u tiġi vverifikata b'hCaptcha.",
+            "Il-fornitur tal-hosting u s-servizzi tal-formoli jipproċessaw data teknika bħall-indirizz IP, it-tip ta' browser, u timestamps biex iwasslu s-sit, jipprevjenu l-abbuż, u jħarsu l-formola. Ma nużax trackers tar-reklamar u ma nbiegħx informazzjoni personali.",
+            "Is-sit jaħżen il-preferenzi tiegħek tat-tema u tal-lingwa fil-browser tiegħek. Dawk is-settings jibqgħu fuq it-tagħmir tiegħek."
+          ]
+        },
+        {
+          "heading": "Kif nuża l-informazzjoni",
+          "items": [
+            "Inwieġeb għall-mistoqsija tiegħek u niddiskuti proġett possibbli.",
+            "Nipprepara kwotazzjonijiet, ftehimiet, u fatturi meta naħdmu flimkien.",
+            "Inżomm rekords meħtieġa għall-kontabilità, it-taxxa, u l-obbligi legali.",
+            "Nipproteġi s-sit u l-formoli minn spam, abbuż, u inċidenti tas-sigurtà."
+          ]
+        },
+        {
+          "heading": "Fornituri tas-servizzi",
+          "paragraphs": [
+            "Web3Forms jipproċessa sottomissjonijiet tal-formola ta' kuntatt u jibgħathom lill-email tiegħi. Il-politika tal-privatezza tiegħu tinsab fuq https://web3forms.com/privacy.",
+            "hCaptcha jipprovdi l-kontroll ta' verifika fuq il-formola ta' kuntatt. Il-politika tal-privatezza tiegħu tinsab fuq https://www.hcaptcha.com/privacy.",
+            "GitHub Pages jospita s-sit u jista' jżomm logs standard tas-server. Id-dikjarazzjoni tal-privatezza ta' GitHub tinsab fuq https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.",
+            "Dawn il-fornituri jistgħu jipproċessaw data fl-Istati Uniti jew f'pajjiżi oħra fejn joperaw."
+          ]
+        },
+        {
+          "heading": "Żamma",
+          "paragraphs": [
+            "Inżomm il-messaġġi tal-mistoqsijiet u r-rekords tal-proġetti sakemm ikun meħtieġ biex inwieġeb, inlesti x-xogħol, u nissodisfa rekwiżiti legali jew tal-kontabilità. Web3Forms u hCaptcha jżommu d-data taħt il-politiki tagħhom stess."
+          ]
+        },
+        {
+          "heading": "L-għażliet u d-drittijiet tiegħek",
+          "paragraphs": [
+            "Tista' titlobni biex naċċessa, nikkoreġi jew inħassar l-informazzjoni personali li bgħatt permezz tal-formola ta' kuntatt. Skont fejn tgħix, jista' jkollok drittijiet addizzjonali skont il-liġi applikabbli dwar il-privatezza. Ibgħatli email u nwieġeb kif meħtieġ mil-liġi. Jekk inti fiż-Żona Ekonomika Ewropea jew ir-Renju Unit, għandek ukoll id-dritt li tilmenta lill-awtorità lokali tal-protezzjoni tad-data."
+          ]
+        },
+        {
+          "heading": "Sigurtà",
+          "paragraphs": [
+            "Nuża miżuri tekniċi u organizzattivi raġonevoli biex nipproteġi l-informazzjoni, iżda l-ebda metodu ta' trasmissjoni jew ħażna mhu kompletament sigur. Tibgħatx kelmiet ta' sigurtà, numri ta' identifikazzjoni tal-gvern jew numri ta' kontijiet finanzjarji permezz tal-formola ta' kuntatt."
+          ]
+        },
+        {
+          "heading": "Tfal",
+          "paragraphs": [
+            "Is-sit huwa maħsub għall-adulti u mhuwiex immirat lejn tfal taħt it-13-il sena. Ma niġborx b'mod konxju informazzjoni personali mingħand tfal."
+          ]
+        },
+        {
+          "heading": "Bidliet f'din il-politika",
+          "paragraphs": [
+            "Nista' naġġorna din il-politika meta jinbidlu s-sit, is-servizzi tal-formola jew ir-rekwiżiti legali. Id-data u l-verżjoni aġġornati fil-parti ta' fuq juru meta nbidlet."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "link": "Termini tas-Servizz",
+      "title": "Termini tas-Servizz",
+      "description": "Ir-regoli għall-użu ta' pattygcoding.com u l-bażi għax-xogħol tal-proġett.",
+      "updated": "24 ta' Diċembru, 2026",
+      "intro": "Dawn it-termini japplikaw għal pattygcoding.com. Billi tuża s-sit, taqbel ma' dawn it-termini. Jekk ma taqbilx, tużax is-sit.",
+      "sections": [
+        {
+          "heading": "Kontenut tas-sit",
+          "paragraphs": [
+            "Is-sit jippreżenta x-xogħol tiegħi, is-servizzi u l-kitba teknika tiegħi għal informazzjoni ġenerali. Deskrizzjonijiet tal-proġetti, studji ta' każijiet u eżempji mhumiex offerta vinkolanti, kwotazzjoni jew wegħda ta' riżultat partikolari. Ismijiet, logos u siti linkjati ta' partijiet terzi jappartjenu lis-sidien tagħhom."
+          ]
+        },
+        {
+          "heading": "Ftehimiet għal proġetti",
+          "paragraphs": [
+            "Ix-xogħol għall-klijent huwa rregolat minn proposta jew ftehim bil-miktub li jiddikjara l-ambitu, il-kunsinni, l-iskeda, il-miżati, it-termini tal-ħlas, ir-reviżjonijiet u s-sjieda. Jekk il-proposta tikkonfliġġi ma' dawn it-termini, il-proposta tikkontrolla għal dak il-proġett. Ix-xogħol ma jibdiex sakemm jiġu kkonfermati l-ambitu u d-depożitu jew l-ewwel ħlas."
+          ]
+        },
+        {
+          "heading": "Responsabbiltajiet tal-klijent",
+          "paragraphs": [
+            "Taqbel li tipprovdi informazzjoni preċiża, feedback f'waqtu, aċċess għal kontijiet jew kontenut meħtieġ għax-xogħol, u punt ta' kuntatt li jista' japprova deċiżjonijiet. Dewmien fil-feedback jew fl-aċċess jista' jbiddel l-iskeda."
+          ]
+        },
+        {
+          "heading": "Miżati u bidliet",
+          "paragraphs": [
+            "Il-miżati, l-istadji tal-ħlas, u kwalunkwe kostijiet rikorrenti huma ddikjarati fil-proposta. Xogħol barra mill-ambitu miftiehem jeħtieġ ordni ta' bidla bil-miktub jew kwotazzjoni ġdida qabel ma jibda. Kostijiet ta' partijiet terzi bħal hosting, dominji, liċenzji, jew servizzi mħallsa huma fatturati separatament sakemm il-proposta ma tgħidx mod ieħor."
+          ]
+        },
+        {
+          "heading": "Proprjetà intellettwali",
+          "paragraphs": [
+            "Wara ħlas sħiħ, inti tirċievi d-drittijiet għall-kunsinni finali deskritti fil-proposta. Jien inżomm is-sjieda tal-għodod, il-libreriji tal-kodiċi, u l-metodi tiegħi li kienu jeżistu qabel, u nista' nerġa' nuża għarfien ġenerali u tekniki mhux kunfidenzjali. Sakemm ma naqblux mod ieħor bil-miktub, nista' nuri x-xogħol lest fil-portafoll tiegħi u ninkludi link għas-sit pubbliku. Komponenti open-source u ta' partijiet terzi jibqgħu taħt il-liċenzji tagħhom stess."
+          ]
+        },
+        {
+          "heading": "Kunfidenzjalità",
+          "paragraphs": [
+            "Jien nittratta informazzjoni tan-negozju mhux pubblika li taqsam miegħi bħala kunfidenzjali u nużaha biss għall-proġett. Dan ma jkoprix informazzjoni li hija pubblika, żviluppata b'mod indipendenti, jew meħtieġa li tiġi żvelata bil-liġi."
+          ]
+        },
+        {
+          "heading": "Disponibilità tas-sit u użu aċċettabbli",
+          "paragraphs": [
+            "Jien nimmira li nżomm is-sit disponibbli u preċiż, iżda ma niggarantixxix aċċess mingħajr interruzzjoni jew li kull paġna hija ħielsa minn żbalji. Tippruvax tkisser, tagħbija żżejjed, tagħmel scraping fuq skala kbira, jew tuża ħażin is-sit jew il-formoli tiegħu."
+          ]
+        },
+        {
+          "heading": "Ċaħda ta' responsabilità",
+          "paragraphs": [
+            "Is-sit huwa pprovdut kif inhu u kif disponibbli, mingħajr garanziji ta' ebda tip sal-akbar estent permess mil-liġi. Xi proġetti huma esperimenti jew prototipi; mhumiex servizzi ta' produzzjoni."
+          ]
+        },
+        {
+          "heading": "Limitazzjoni tar-responsabilità",
+          "paragraphs": [
+            "Sal-akbar estent permess mil-liġi, jien mhux responsabbli għal danni indiretti, inċidentali, speċjali, konsegwenzjali, jew punittivi, jew għal profitti, dejta, jew opportunitajiet tan-negozju mitlufa li jirriżultaw mill-użu tas-sit. Għal xogħol ta' proġett imħallas, japplikaw il-limitazzjonijiet fil-proposta ffirmata. Xejn f'dawn it-termini ma jillimita responsabilità li ma tistax tiġi limitata taħt il-liġi applikabbli."
+          ]
+        },
+        {
+          "heading": "Liġi li tirregola",
+          "paragraphs": [
+            "Dawn it-termini huma rregolati mil-liġijiet tal-Istat ta' Florida, l-Istati Uniti, mingħajr ma jitqiesu r-regoli dwar kunflitt ta' liġijiet. Kwalunkwe tilwima tiġi trattata fil-qrati statali jew federali li jinsabu fil-Kontea ta' Orange, Florida, sakemm il-liġi applikabbli ma titlobx mod ieħor."
+          ]
+        },
+        {
+          "heading": "Bidliet għal dawn it-termini",
+          "paragraphs": [
+            "Nista' naġġorna dawn it-termini meta s-servizzi jew is-sit tiegħi jinbidlu. Id-data u l-verżjoni aġġornati fil-parti ta' fuq juru meta nbidlu. L-użu kontinwu tas-sit wara aġġornament ifisser li taċċetta t-termini riveduti."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "link": "Aċċessibilità",
+      "title": "Dikjarazzjoni ta' Aċċessibilità",
+      "description": "Kif pattygcoding.com qed jaħdem lejn WCAG 2.2 AA u kif tirrapporta ostaklu ta' aċċessibilità.",
+      "updated": "24 ta' Diċembru 2026",
+      "intro": "Irrid li dan is-sit ikun użabbli minn kemm jista' jkun nies, inkluż utenti tat-tastiera, qarrejja tal-iskrin, ingrandiment u moviment imnaqqas. L-għan tiegħi huwa WCAG 2.2 Level AA. Din id-dikjarazzjoni tiddeskrivi x'inhu f'postu, il-limiti magħrufa, u kif tirrapporta problema.",
+      "sections": [
+        {
+          "heading": "Status ta' konformità",
+          "paragraphs": [
+            "Qed nirrevedi s-sit skont WCAG 2.2 Level AA u nsewwi l-problemi hekk kif insibhom. Għad ma sarx awdit indipendenti sħiħ, għalhekk għadni ma niddikjarax konformità sħiħa."
+          ]
+        },
+        {
+          "heading": "X'inhu f'postu",
+          "items": [
+            "Intestaturi semantiċi, punti ta' referenza u kontrolli ttikkettjati f'kull paġna.",
+            "Link ta' qbiż, focus viżibbli tat-tastiera, menus, mapep u l-Engineering Atlas li jistgħu jintużaw bit-tastiera.",
+            "Toggle tat-tema, kontroll biex jitwaqqaf il-moviment, u appoġġ għal moviment imnaqqas għal sfondi animati u xeni 3D.",
+            "Alternattivi testwali u veduti tal-lista għall-atlas interattiv u l-mappa tal-lingwi.",
+            "Tikketti tal-formola, żbalji inline, ġestjoni tal-focus tat-tastiera, u alternattiva diretta bl-email għall-kontroll ta' verifika.",
+            "Layouts responsivi li jaħdmu maż-zoom tal-browser u daqsijiet tal-iskrin mobbli."
+          ]
+        },
+        {
+          "heading": "Limitazzjonijiet magħrufa",
+          "paragraphs": [
+            "L-Engineering Atlas u Language Globe huma karatteristiċi viżwali interattivi. Huma jipprovdu veduti tal-lista jew alternattivi testwali u kontrolli tat-tastiera, iżda xi interazzjonijiet 3D u tal-mapep jistgħu xorta jkunu diffiċli għal xi utenti.",
+            "Xi demos u esperimenti ta' proġetti eqdem jistgħu ma jissodisfawx kull kriterju. Nsewwi l-problemi rrappurtati malajr kemm nista'.",
+            "Il-formola ta' mistoqsijiet tuża hCaptcha, servizz ta' verifika ta' partijiet terzi. Jekk il-kontroll ma jitgħabbix jew ma tistax tlestih, ibgħat email lil contact@pattygcoding.com biex tikkuntattjani b'mezz ieħor.",
+            "Din il-politika u l-paġni legali l-oħra huma disponibbli bl-Ingliż. Jekk għandek bżonn din id-dikjarazzjoni b'lingwa jew format ieħor, ibgħatli email."
+          ]
+        },
+        {
+          "heading": "Ittestjar",
+          "paragraphs": [
+            "Nivverifika s-sit b' scansjonijiet awtomatiċi axe fuq paġni u temi, flimkien ma' kontrolli manwali tat-tastiera, tal-moviment imnaqqas, taż-żomm, tal-mowbajl, u tal-qarrej tal-iskrin. Ir-riżultati jiggwidaw it-tiswijiet, iżda l-kontrolli awtomatiċi ma jaqbdux kull ostaklu."
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "paragraphs": [
+            "Ibgħat email lil contact@pattygcoding.com bil-paġna, x'kont qed tipprova tagħmel, u t-teknoloġija assistiva jew il-browser li użajt. Għandi l-għan li nwieġeb fi żmien ħamest ijiem tax-xogħol u noffri alternattiva aċċessibbli għal kull kompitu li s-sit jimblokka."
+          ]
+        },
+        {
+          "heading": "Bidliet f'din id-dikjarazzjoni",
+          "paragraphs": [
+            "Naġġorna din id-dikjarazzjoni meta nbiddel is-sit jew inlesti reviżjoni ġdida. Id-data u l-verżjoni aġġornati fil-parti ta' fuq juru meta nbidlet."
+          ]
+        }
+      ]
+    }
+  },
+  "common": {
+    "skip_to_content": "Aqbeż għall-kontenut prinċipali",
+    "loading_page": "Qed tittella' l-paġna...",
+    "redirecting": "Qed jiġi ridirettjat għal"
+  },
+  "error": {
+    "title": "Xi ħaġa marret ħażin",
+    "message": "Ma setgħetx tittella' l-paġna. Erġa' pprova, jew uża l-menu tan-navigazzjoni biex tiftaħ paġna oħra."
+  },
+  "experience": {
+    "title": "Esperjenza",
+    "description": "Esperjenza professjonali u ċertifikazzjonijiet għal Patrick Goodwin, inġinier full-stack anzjan.",
+    "statement": "Sitt snin ta' inġinerija full-stack f'prodotti SaaS, pjattaformi tal-assigurazzjoni, għodod edukattivi, u komunitajiet online. Il-kronoloġija u l-kredenzjali hawn taħt ikopru r-rwoli u ċ-ċertifikazzjonijiet wara x-xogħol."
+  },
+  "services": {
+    "title": "Servizzi",
+    "description": "Servizzi ta' żvilupp ta' applikazzjonijiet, aċċessibilità, SEO, sigurtà, prestazzjoni, u manutenzjoni minn Patrick Goodwin.",
+    "statement": "Nibni applikazzjonijiet web u ngħin timijiet isewwu dawk li diġà qed imexxu. Dan jinkludi aċċessibilità, SEO, sigurtà, prestazzjoni, u x-xogħol mhux vistuż li jżomm prodott affidabbli.",
+    "closing": "Għandek proġett, awditjar, jew bug persistenti? Għidli fuq xiex qed taħdem.",
+    "groups": [
+      {
+        "title": "Ibni",
+        "entries": [
+          {
+            "title": "Żvilupp ta' applikazzjonijiet full-stack",
+            "text": "Applikazzjonijiet web ġodda, għodod interni, u prodotti SaaS mill-ewwel mudell tad-data sal-interfaċċa implimentata. React, Angular, TypeScript, .NET, Node.js, Go, u Python, magħżula biex jaqblu max-xogħol."
+          },
+          {
+            "title": "Inġinerija frontend",
+            "text": "Flussi ta' xogħol kumplessi, dashboards, formoli, u skrins ta' rappurtar f'React jew Angular. Niddisinja l-istati vojta, ta' tagħbija, u ta' żball flimkien mal-passaġġ ta' suċċess."
+          },
+          {
+            "title": "Servizzi backend u APIs",
+            "text": "APIs REST u streaming, xogħlijiet fl-isfond, integrazzjonijiet, u awtentikazzjoni. Niddefinixxi l-kuntratti, nikteb it-testijiet, u nżomm il-konfini ċari."
+          },
+          {
+            "title": "Bazijiet tad-data u mudellar tad-data",
+            "text": "Skemi, queries, migrazzjonijiet, u data ta' rappurtar fuq SQL Server, PostgreSQL, MySQL, u SQLite. Naħdem fuq ir-restrizzjonijiet u l-indiċi qabel ma d-data ssir problema."
+          },
+          {
+            "title": "Implimentazzjoni u awtomazzjoni",
+            "text": "Pipelines tal-build u tar-rilaxx, servizzi f'kontainers, kontrolli CI, u hosting fuq Azure, AWS, Docker, u GitHub Pages. Jekk jaħdem kull ġimgħa, nawtomatizzah."
+          },
+          {
+            "title": "AI u awtomazzjoni tal-flussi ta' xogħol",
+            "text": "Assistenti interni, flussi ta' xogħol tad-dokumenti, u xogħlijiet batch li jgħaqqdu mudelli tal-lingwa mad-data tiegħek. Prompts, spejjeż, limiti tar-rata, u passaġġi ta' fallback jibqgħu viżibbli u limitati."
+          }
+        ]
+      },
+      {
+        "title": "Titjib",
+        "entries": [
+          {
+            "title": "Aċċessibilità u konformità ma' WCAG",
+            "text": "Verifiki u tiswijiet tal-kodiċi skont WCAG 2.2 AA. Passaġġi tal-keyboard, ordni tal-focus, ismijiet tal-qarrej tal-iskrin, kuntrast, daqsijiet tal-miri, moviment imnaqqas, u l-istruttura tal-paġna warajhom. Tirċievi sejbiet b'lingwa sempliċi flimkien mal-bidliet li jsolvu kull waħda."
+          },
+          {
+            "title": "SEO tekniku",
+            "text": "Crawlability, metadata, URLs kanoniċi, data strutturata, sitemaps, links interni, u titli tal-paġni. Niċċekkja wkoll il-hosting u r-regoli ta' rewrite li jiddeterminaw x'jistgħu jilħqu l-magni tat-tfittxija."
+          },
+          {
+            "title": "Reviżjoni u tisħiħ tas-sigurtà",
+            "text": "Reviżjoni tal-awtentikazzjoni, awtorizzazzjoni, immaniġġjar tal-input, riskju tad-dipendenzi, ħażna ta' sigrieti, u defaults mhux sikuri. Nordna s-sejbiet skont x'jista' jiġi sfruttat l-ewwel u ninkludi passaġġ ta' tiswija għal kull waħda."
+          },
+          {
+            "title": "Prestazzjoni u Core Web Vitals",
+            "text": "Daqs tal-bundle, xogħol li jimblokka r-render, tagħbija tal-immaġini u tal-fonts, headers tal-cache, u queries bil-mod. Nkejjel qabel u wara biex tara l-bidla f'ħinijiet reali."
+          },
+          {
+            "title": "Modernizzazzjoni ta' sistemi antiki",
+            "text": "Migrazzjonijiet minn frameworks u runtimes eqdem, aġġornamenti ta' frameworks, u sostituzzjoni ta' scripts fragli b'għodda li t-tim tiegħek jista' jżomm."
+          },
+          {
+            "title": "Awtoamazzjoni tal-ittestjar u QA",
+            "text": "Strateġija tat-testing, reviżjoni tal-kodiċi, kopertura unit u end-to-end b'Vitest, Playwright, xUnit, u l-għodda li l-stack tiegħek diġà juża. L-għan huwa suite ta' testijiet li taqbad regressjonijiet qabel ir-rilaxx."
+          },
+          {
+            "title": "Ippjanar tekniku u reviżjoni tal-kodiċi",
+            "text": "Ħarsa oħra fuq l-arkitettura, il-fluss tad-data, l-għażliet tal-fornituri, l-estimi, jew backlog mimli. Nistaqsi mistoqsijiet, nispjega l-kompromessi, u nikteb pjan li t-tim tiegħek jista' jsegwi."
+          }
+        ]
+      }
+    ],
+    "accessibility": {
+      "link": "Servizzi ta' aċċessibilità",
+      "title": "Rimedju tal-aċċessibilità",
+      "description": "Awdi WCAG 2.2 AA u tiswijiet ta' aċċessibilità fil-livell tal-kodiċi għal siti web tan-negozju, minn Patrick Goodwin.",
+      "intro": "Nirrevedi siti web skont WCAG 2.2 AA u nsewwi l-problemi fil-kodiċi. Dan ikopri aċċess tat-tastiera, ismijiet għall-qarrejja tal-iskrin, ordni tal-focus, kuntrast, daqsijiet tal-miri, formoli, u l-istruttura tal-paġna warajhom. Dan huwa xogħol tekniku fuq is-sit tiegħek, mhux parir legali.",
+      "engagements_heading": "Inkarigi",
+      "engagements_note": "Kull inkarigu jiġi kwotat bil-miktub wara reviżjoni qasira. Meded tipiċi:",
+      "engagements": [
+        {
+          "name": "Awdi ta' aċċessibilità malajr u tiswijiet",
+          "price": "$450 sa $850",
+          "summary": "Reviżjoni awtomatizzata u manwali tal-mudelli ewlenin tiegħek, bl-aktar ostakli viżibbli jiġu ffiċċjati.",
+          "includes": [
+            "Skann awtomatizzat flimkien ma' reviżjoni manwali tat-tastiera",
+            "Tiswijiet għall-kuntrast, alt text, tikketti tal-formoli, u nases tat-tastiera",
+            "Abbozz qasir ta' dikjarazzjoni ta' aċċessibilità għall-paġni fil-kamp ta' applikazzjoni"
+          ]
+        },
+        {
+          "name": "Rimedju sħiħ tas-sit",
+          "price": "$1,200 sa $2,500",
+          "summary": "Tiswijiet fil-livell tat-template għal sit ta' 5 sa 20 paġna fuq WordPress, Shopify, jew stack React jew HTML personalizzat.",
+          "includes": [
+            "Tiswijiet tal-kodiċi fil-paġni koperti",
+            "Testijiet tal-fluss tat-tastiera u tal-qarrej tal-iskrin għal kompiti ewlenin bħal checkout jew prenotazzjoni",
+            "Log datat tar-rimedjazzjoni tal-bidliet magħmula"
+          ]
+        },
+        {
+          "name": "Monitoraġġ fix-xahar",
+          "price": "$99 sa $250 fix-xahar",
+          "summary": "Scans tar-regressjoni wara aġġornamenti ta' plugin, tema, jew kontenut, b'tiswijiet żgħar u log kontinwu.",
+          "includes": [
+            "Scan awtomatiku rikorrenti",
+            "Tiswijiet żgħar fl-ambitu miftiehem",
+            "Sommarju fix-xahar ta' problemi u bidliet ġodda"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": "X' nagħmel",
+          "paragraphs": [
+            "Naħdem minn scan u reviżjoni manwali, imbagħad nirranġa l-problemi fit-templates u fil-komponenti warajhom."
+          ],
+          "items": [
+            "Perkorsi tat-tastiera, viżibilità tal-focus, u ordni tal-focus",
+            "Ismijiet, rwoli, u stati għall-qarrejja tal-iskrin",
+            "Kuntrast tal-kulur kemm fit-temi ċari kif ukoll f'dawk skuri",
+            "Tikketti tal-formoli, messaġġi ta' żball, u daqsijiet tal-miri",
+            "Intestaturi tal-paġni, landmarks, u attributi tal-lingwa",
+            "Kontrolli tal-moviment, zoom, u layout responsiv"
+          ]
+        },
+        {
+          "heading": "X' ma nagħmilx",
+          "paragraphs": [
+            "Ma nbigħx widgets overlay tal-aċċessibilità jew scripts awtomatiċi tal-konformità. L-overlays joqogħdu fuq il-paġna u ma jsewwux il-markup ta' taħt, għalhekk it-teknoloġija assistiva xorta tiltaqa' mal-istess problemi."
+          ]
+        },
+        {
+          "heading": "Kif jaħdem",
+          "steps": [
+            "Reviżjoni qasira ta' ftit paġni biex jiġu kkonfermati l-ambitu u l-problemi ewlenin.",
+            "Kwotazzjoni bil-miktub bil-paġni u t-tiswijiet inklużi.",
+            "It-tiswijiet, reġistru ta' rimedjazzjoni bid-data, u sommarju b'lingwaġġ sempliċi.",
+            "Skansijiet ta' kull xahar fakultattivi wara li titlesta l-ewwel fażi."
+          ]
+        },
+        {
+          "heading": "Ambitu u avviż legali",
+          "paragraphs": [
+            "Jien nipprovdi verifika teknika tal-aċċessibilità u rimedjazzjoni tal-kodiċi. M'inix avukat u ma nipprovdix parir legali, rappreżentanza legali, jew opinjoni dwar l-obbligi tiegħek skont l-ADA, Section 508, l-Att Ewropew dwar l-Aċċessibilità, jew xi liġi oħra.",
+            "Ma niggarantix li sit jissodisfa kull kriterju ta' suċċess WCAG 2.2, jgħaddi minn għodda partikolari ta' skanjar, jew jevita ilment dwar l-aċċessibilità jew talba legali. L-għodod awtomatiċi u t-testijiet manwali jaqbdu problemi differenti, u l-ebda reviżjoni ma tkopri kontenut jew kodiċi ta' partijiet terzi barra mill-ambitu miftiehem.",
+            "It-tiswijiet japplikaw għall-paġni, mudelli, u komponenti elenkati fil-kwotazzjoni bil-miktub. Plugins ta' partijiet terzi, widgets inkorporati, fornituri ta' ħlas, u kontenut miżjud aktar tard jistgħu jeħtieġu xogħol separat. Nindika kull ħaġa li nsib barra mill-ambitu.",
+            "L-inkarigi huma rregolati minn ftehim separat bil-miktub għas-servizzi. L-użu ta' dan is-sit web huwa kopert mit-Termini tas-Servizz u l-Politika tal-Privatezza."
+          ]
+        }
+      ],
+      "closing": "Jekk tixtieq opinjoni oħra dwar sit, għidli l-URL u x'qed jinkwetek.",
+      "eyebrow": "Rimedjazzjoni tal-aċċessibilità",
+      "disclaimer": "Xogħol tekniku fuq is-sit tiegħek, mhux parir legali.",
+      "cta_url": "Ibgħat l-URL tas-sit tiegħek",
+      "glance": "B'ħarsa waħda",
+      "facts": [
+        {
+          "label": "Mira",
+          "value": "WCAG 2.2 AA"
+        },
+        {
+          "label": "Firxa tipika",
+          "value": "$450 sa $2,500"
+        },
+        {
+          "label": "Fejn",
+          "value": "Remot"
+        }
+      ],
+      "on_this_page": "F'din il-paġna",
+      "side_note": "Kull impenn jiġi kwotat bil-miktub wara reviżjoni qasira."
+    }
+  },
+  "motion": {
+    "pause": "Waqqaf il-moviment tal-isfond",
+    "play": "Erġa' ibda l-moviment tal-isfond"
   }
 }
