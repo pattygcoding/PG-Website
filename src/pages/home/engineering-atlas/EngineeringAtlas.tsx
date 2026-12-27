@@ -4,6 +4,7 @@ import { useLang } from "@/lang/languageContext";
 import { useProjectCounts } from "@/lang/interpolateCounts";
 import { LangAwareLink } from "@/components/lang-aware-link";
 import links from "@/assets/links/links.json";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import english from "@/assets/lang/en_us.json";
 import { ATLAS_PROJECTS, ATLAS_HUB, ATLAS_SKILL_LABELS, filterAtlasProjects, getConnectedProjects } from "./atlasModel";
 import AtlasUniverse from "./AtlasUniverse";
@@ -109,7 +110,7 @@ export default function EngineeringAtlas() {
 												className={`atlas-node atlas-node--${project.domain}${project.id === ATLAS_HUB ? " atlas-node--hub" : ""}${isSelected ? " is-selected" : ""}${connected.includes(project.id) ? " is-connected" : ""}`}
 												data-project-id={project.id}
 												aria-pressed={isSelected} aria-controls="atlas-inspector" onClick={() => selectProject(project.id)}>
-												<img src={`/assets/images/${portfolioImages[project.image] || portfolioImages.default}`} alt="" draggable="false" loading="lazy" width="36" height="36" />
+												<img src={resolveProjectImage(portfolioImages[project.image] || portfolioImages.default)} alt="" draggable="false" loading="lazy" width="36" height="36" />
 												<span className="atlas-node-title">{entries[project.id].title}</span>
 												<span className="atlas-node-skills">{project.skills.slice(0, 4).map((skill) => labels.skills[skill]).join(" / ")}</span>
 												<span className="atlas-node-indicator" aria-hidden="true"><FiArrowUpRight /></span>
@@ -139,13 +140,13 @@ export default function EngineeringAtlas() {
 					<section ref={inspectorRef} className="atlas-inspector" id="atlas-inspector" aria-label={labels.inspector}>
 						{selected ? <div key={selected.id} className="atlas-inspector-content">
 							<div className="atlas-inspector-head">
-								<img className="atlas-inspector-icon" src={`/assets/images/${portfolioImages[selected.image] || portfolioImages.default}`} alt="" loading="lazy" width="34" height="34" />
+								<img className="atlas-inspector-icon" src={resolveProjectImage(portfolioImages[selected.image] || portfolioImages.default)} alt="" loading="lazy" width="34" height="34" />
 								<div className="atlas-inspector-heading">
 									<div className="atlas-inspector-top"><span>{labels.families[selected.family]}</span></div>
 									<h3 aria-live="polite">{entries[selected.id].title}</h3>
 								</div>
 							</div>
-							<div className="atlas-project-art"><img src={`/assets/images/${portfolioImages[selected.image] || portfolioImages.default}`} alt="" loading="lazy" width="180" height="120" /></div>
+							<div className="atlas-project-art"><img src={resolveProjectImage(portfolioImages[selected.image] || portfolioImages.default)} alt="" loading="lazy" width="180" height="120" /></div>
 							<p className="atlas-summary">{interpolate(labels.stories[selected.id]?.summary || entries[selected.id].text, selected.id)}</p>
 							<div className="atlas-stack">{selected.skills.slice(0, 8).map((skill) => <span key={skill}>{labels.skills[skill]}</span>)}</div>
 							{selected.skills.length > 8 && <details className="atlas-all-skills"><summary>{labels.all_technologies} ({selected.skills.length})</summary><div className="atlas-stack">{selected.skills.slice(8).map((skill) => <span key={skill}>{labels.skills[skill]}</span>)}</div></details>}

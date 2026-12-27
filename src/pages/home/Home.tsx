@@ -9,6 +9,7 @@ import type { CssVariables } from "@/types/css";
 import { LangAwareLink } from "@/components/lang-aware-link";
 import EngineeringAtlas, { AtlasInvitation } from "./engineering-atlas/EngineeringAtlas";
 import { showcaseProjects } from "./showcase";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import "./Home.css";
 import "./HomeShowcase.css";
 
@@ -143,12 +144,12 @@ const Home = () => {
 										{renderProjectLink(leadProject, <>{leadProject.to ? t("home.featured.open_project") : t("home.featured.view_project")}<TbArrowUpRight aria-hidden="true" /></>, "selected-work-go")}
 									</div>
 								</div>
-								{renderProjectLink(leadProject, <img src={`/assets/images/${leadProject.image}`} alt={`${leadProject.data.title} logo`} loading="eager" decoding="async" />, "selected-work-art")}
+								{renderProjectLink(leadProject, <img src={resolveProjectImage(leadProject.image)} alt={`${leadProject.data.title} logo`} loading="eager" decoding="async" />, "selected-work-art")}
 							</article>
 							<div className="selected-work-rows">
 								{rowProjects.map((project) => (
 									renderProjectLink(project, <>
-										<span className="selected-work-icon"><img src={`/assets/images/${project.image}`} alt="" loading="lazy" decoding="async" /></span>
+										<span className="selected-work-icon"><img src={resolveProjectImage(project.image)} alt="" loading="lazy" decoding="async" /></span>
 										<span className="selected-work-row-main"><strong>{project.data.title}</strong><span>{firstSentence(interpolate(project.data.text, project.key))}</span></span>
 										<span className="selected-work-row-meta">{project.badges.join(" / ")}</span>
 										<TbArrowUpRight className="selected-work-row-arrow" aria-hidden="true" />

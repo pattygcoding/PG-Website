@@ -9,6 +9,7 @@ import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import { useProjectCounts } from "@/lang/interpolateCounts";
 import links from "@/assets/links/links.json";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import skills from "@/assets/skills/skills.json";
 import projectsData from "@/assets/projects/projects";
 import { rankedProjectIds } from "@/assets/projects/rankings";
@@ -57,9 +58,7 @@ const Portfolio = () => {
 		other_technologies: ""
 	});
 
-	const resolveImage = (filename: string): string => {
-		return `/assets/images/${filename}`;
-	};
+	const resolveImage = (filename: string): string => resolveProjectImage(filename);
 
 	const updateURL = (updated: { skills?: string[]; view?: string; sort?: string }) => {
 		let search = writeSkillSelection(location.search, updated.skills ?? selectedSkills);

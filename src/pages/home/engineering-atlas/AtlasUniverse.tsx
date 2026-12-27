@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import type { BufferGeometry, Group, LineSegments, Mesh, PerspectiveCamera, Scene, Sprite, WebGLRenderer } from "three";
 import links from "@/assets/links/links.json";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import { ATLAS_CONNECTIONS, ATLAS_FAMILIES, type AtlasProject } from "./atlasModel";
 import "./AtlasUniverse.css";
 
@@ -47,7 +48,7 @@ const projectPosition = (project: AtlasProject): [number, number, number] => {
 };
 
 const portfolioImages = links.portfolio as Record<string, string>;
-const iconFor = (project: AtlasProject) => `/assets/images/${portfolioImages[project.image] || portfolioImages.default}`;
+const iconFor = (project: AtlasProject) => resolveProjectImage(portfolioImages[project.image] || portfolioImages.default);
 
 const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = false, onSelect }: AtlasUniverseProps) => {
 	const wrapRef = useRef<HTMLDivElement>(null);

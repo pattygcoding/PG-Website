@@ -9,6 +9,7 @@ import { useLang } from "@/lang/languageContext";
 import p from "@/assets/projects/projects";
 import s from "@/assets/skills/skills.json";
 import links from "@/assets/links/links.json";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import "./AboutProfile.css";
 
 const portfolioImages = links.portfolio as Record<string, string>;
@@ -63,7 +64,7 @@ const About = () => {
 						<div className="about-work-strip">
 							{featuredWork.map((key) => (
 								<LangAwareLink key={key} to={entries[key].link}>
-									<img src={`/assets/images/${portfolioImages[key]}`} alt="" loading="lazy" />
+									<img src={resolveProjectImage(portfolioImages[key])} alt="" loading="lazy" />
 									<span>{entries[key].title}</span><FiArrowUpRight />
 								</LangAwareLink>
 							))}
