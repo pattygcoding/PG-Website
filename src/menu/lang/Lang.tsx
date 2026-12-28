@@ -195,7 +195,7 @@ const Lang = () => {
 				type="button"
 				className="lang-toggle"
 				onClick={handleToggle}
-				aria-label={`Select language. Current language: ${selectedLanguage.name}`}
+				aria-label={`${selectedLanguage.label} - Select language. Current language: ${selectedLanguage.name}`}
 				aria-expanded={open}
 				aria-controls={open ? "language-options" : undefined}
 			>

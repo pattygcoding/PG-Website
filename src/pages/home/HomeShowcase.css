@@ -156,8 +156,8 @@
 .home-contact a:focus-visible { outline-color: var(--hero-accent); }
 
 @keyframes showcase-enter {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from { transform: translateY(20px); }
+    to { transform: translateY(0); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
