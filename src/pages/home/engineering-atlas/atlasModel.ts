@@ -52,14 +52,14 @@ export const ATLAS_SKILL_LABELS: Record<string, string> = Object.fromEntries(Obj
 const domains: Record<string, string> = {
     connect_four: "experiences", alkalab: "experiences", snake: "experiences", suprememc: "experiences", rustcraft: "experiences",
     chess_engine: "experiences",
-    shelly_pearl_studio: "products", tiger_tailgating_pros: "products", educational_experience: "experiences", professional_experience: "experiences", rubix_cube_solver: "experiences",
+    tesselmapper: "products", shelly_pearl_studio: "products", tiger_tailgating_pros: "products", educational_experience: "experiences", professional_experience: "experiences", rubix_cube_solver: "experiences",
 };
 // Projects without an on-site route fall back to their portfolio entry link.
 const routes: Record<string, string> = { tiger_programming_language: "/tiger" };
 const projectIds: string[] = [...featuredProjects.map(({ id }) => id), ...Object.keys(english.portfolio.entries).filter((id) => !featuredProjects.some((project) => project.id === id))];
 export const ATLAS_HUB = "portfolio_website";
 export const ATLAS_FAMILIES: AtlasFamily[] = [
-    { id: "official_websites", projects: ["takeoff_engine", "shelly_pearl_studio", "tiger_tailgating_pros"] },
+    { id: "official_websites", projects: ["takeoff_engine", "shelly_pearl_studio", "tiger_tailgating_pros", "tesselmapper"] },
     { id: "business", projects: ["inventory_register", "grocery_app", "payrollobol"] },
     { id: "markets", projects: ["pit_matching_engine"] },
     { id: "minecraft", projects: ["suprememc", "minecraft_json_generator", "rustcraft"] },

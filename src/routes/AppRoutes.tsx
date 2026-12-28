@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { SocialMedia } from "@/components/social-media";
 import SiteFooter from "@/components/site-footer";
 import RouteSkeleton from "@/components/route-skeleton/RouteSkeleton";
+import RouteErrorBoundary from "@/components/route-skeleton/RouteErrorBoundary";
 import links from "@/assets/links/links.json";
 import { useLang } from "@/lang/languageContext";
 
@@ -54,7 +55,8 @@ function AppRoutes() {
 
 	return (
 		<div className="s_c" id="main-content" tabIndex={-1} ref={contentRef}>
-			<Suspense fallback={<RouteSkeleton label={t("common.loading_page")} />}>
+			<RouteErrorBoundary key={pathname}>
+				<Suspense fallback={<RouteSkeleton label={t("common.loading_page")} />}>
 				<Routes>
 					<Route path="/" element={<Home />} />
 					<Route path="/about" element={<About />} />
@@ -74,7 +76,8 @@ function AppRoutes() {
 					{htmlAliases.map((page) => <Route key={page} path={`/${page}.html`} element={<Navigate to={`/${page}`} replace />} />)}
 					<Route path="*" element={<Home />} />
 				</Routes>
-			</Suspense>
+				</Suspense>
+			</RouteErrorBoundary>
 			<SiteFooter />
 			<SocialMedia />
 		</div>

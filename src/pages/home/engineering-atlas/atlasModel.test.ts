@@ -22,14 +22,14 @@ test("each project and connection has a unique, valid identity", () => {
 
 test("filters intersect domain and case-insensitive technology search", () => {
     expect(filterAtlasProjects("all", "", entries).map(({ id }) => id).sort()).toEqual(Object.keys(english.portfolio.entries).sort());
-    expect(filterAtlasProjects("products", "  REACT ", entries).map(({ id }) => id)).toEqual(["takeoff_engine", "tiger_tailgating_pros"]);
+    expect(filterAtlasProjects("products", "  REACT ", entries).map(({ id }) => id)).toEqual(["takeoff_engine", "tesselmapper", "tiger_tailgating_pros"]);
     expect(filterAtlasProjects("systems", "react", entries).every(({ domain, skills }) => domain === "systems" && skills.includes("react"))).toBe(true);
     expect(filterAtlasProjects("all", "grocery_app", entries).map(({ id }) => id)).toEqual(["grocery_app"]);
 });
 
 test("connections are bidirectional and stay within intentional project families", () => {
-    expect(getConnectedProjects("takeoff_engine").sort()).toEqual([ATLAS_HUB, "shelly_pearl_studio", "tiger_tailgating_pros"].sort());
-    expect(getConnectedProjects("shelly_pearl_studio").sort()).toEqual([ATLAS_HUB, "takeoff_engine", "tiger_tailgating_pros"].sort());
+    expect(getConnectedProjects("takeoff_engine").sort()).toEqual([ATLAS_HUB, "shelly_pearl_studio", "tiger_tailgating_pros", "tesselmapper"].sort());
+    expect(getConnectedProjects("shelly_pearl_studio").sort()).toEqual([ATLAS_HUB, "takeoff_engine", "tiger_tailgating_pros", "tesselmapper"].sort());
     expect(getConnectedProjects("inventory_register").sort()).toEqual([ATLAS_HUB, "grocery_app", "payrollobol"].sort());
     expect(getConnectedProjects("takeoff_engine")).not.toContain("takeoff_engine");
     expect(getConnectedProjects("unknown")).toEqual([]);
@@ -70,7 +70,7 @@ test("every atlas project has existing artwork, a destination, and English conte
     ATLAS_PROJECTS.forEach((project) => {
         // A project that lives on this site points at its own route (e.g. /formatter).
         expect(portfolioEntries[project.id].link).toMatch(/^(https:\/\/|\/)/);
-        expect(portfolioImages[project.image] || portfolioImages.default).toMatch(/\.(png|svg)$/);
+        expect(portfolioImages[project.image] || portfolioImages.default).toMatch(/\.(png|svg|jpe?g|webp)$/i);
         expect(portfolioEntries[project.id].text).toBeTruthy();
         project.skills.forEach((skill) => expect(atlasSkillLabels[skill] || ATLAS_SKILL_LABELS[skill]).toBeTruthy());
     });

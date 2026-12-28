@@ -1,0 +1,63 @@
+.route-error {
+    width: min(720px, 100%);
+    margin: 0 auto;
+    padding: clamp(56px, 12vw, 132px) clamp(20px, 5vw, 48px);
+    color: var(--text-color);
+}
+
+.route-error h1 {
+    margin: 0 0 12px;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--text-color);
+}
+
+.route-error p {
+    margin: 0;
+    max-width: 46ch;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-color);
+    opacity: 0.78;
+}
+
+.route-error__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.route-error__actions button,
+.route-error__actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.route-error__actions button {
+    border: 0;
+    background: var(--accent-color);
+    color: var(--on-accent);
+}
+
+.route-error__actions a {
+    border: 1px solid color-mix(in srgb, var(--text-color) 22%, transparent);
+    color: var(--text-color);
+}
+
+.route-error__actions button:focus-visible,
+.route-error__actions a:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
