@@ -1,5 +1,4 @@
 import React from "react";
-import { Row, Col } from "react-bootstrap";
 import "./PageTitle.css";
 
 interface PageTitleProps {
@@ -8,14 +7,14 @@ interface PageTitleProps {
 
 const PageTitle = ({ title }: PageTitleProps) => {
 	return (
-		<Row className="mb-3 mt-3 pt-md-3">
-			<Col lg="8">
+		<div className="page-title">
+			<div className="page-title__inner">
 				<h1 className="display-4">
 					{title}
 				</h1>
 				<hr className="t_border text-left" />
-			</Col>
-		</Row>
+			</div>
+		</div>
 	);
 };
 

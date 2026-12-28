@@ -169,12 +169,16 @@
 
 .theme-atmosphere__stars {
     inset: -12%;
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
     animation: atmosphere-orbit 300s linear infinite;
     translate: calc(var(--scene-shift-x) * var(--depth-factor)) calc(var(--scene-shift-y) * var(--depth-factor) + var(--scroll-depth) * var(--scroll-factor));
 }
 
 .theme-atmosphere__stars--far {
     inset: -2%;
+    background-image: url("/assets/images/starfield-far.svg");
     opacity: 0.72;
     animation-duration: 430s;
     --depth-factor: 0.35;
@@ -183,6 +187,7 @@
 
 .theme-atmosphere__stars--mid {
     inset: -12%;
+    background-image: url("/assets/images/starfield-mid.svg");
     opacity: 0.9;
     animation-duration: 290s;
     --depth-factor: 0.75;
@@ -191,6 +196,7 @@
 
 .theme-atmosphere__stars--near {
     inset: -24%;
+    background-image: url("/assets/images/starfield-near.svg");
     opacity: 1;
     animation-duration: 175s;
     --depth-factor: 1.25;
@@ -218,7 +224,7 @@
     opacity: var(--star-opacity);
 }
 
-.theme-atmosphere__star:nth-child(5n) > span {
+.theme-atmosphere__star > span.is-gold {
     background: #f9d8ab;
 }
 
@@ -303,6 +309,12 @@
 .theme-atmosphere[data-resting-theme="dark"] .theme-atmosphere__cloud,
 .theme-atmosphere[data-resting-theme="dark"] .theme-atmosphere__sunlight {
     animation-play-state: paused;
+}
+
+@media (max-width: 800px), (pointer: coarse) {
+    .theme-atmosphere__stars--far { background-image: url("/assets/images/starfield-far-sm.svg"); }
+    .theme-atmosphere__stars--mid { background-image: url("/assets/images/starfield-mid-sm.svg"); }
+    .theme-atmosphere__stars--near { background-image: url("/assets/images/starfield-near-sm.svg"); }
 }
 
 @keyframes atmosphere-twinkle {

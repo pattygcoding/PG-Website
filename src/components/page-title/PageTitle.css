@@ -1,3 +1,13 @@
 .t_border {
     border-color: var(--text-color) !important;
 }
+
+.page-title__inner {
+    max-width: 66.6667%;
+}
+
+@media (max-width: 991px) {
+    .page-title__inner {
+        max-width: 100%;
+    }
+}

@@ -369,7 +369,7 @@ const LinkedSkillsTable = ({ id, header, list, projects, entries = {}, skillName
 					</div>
 				</div>
 
-				<article className="skill-detail" id={panelId} role="tabpanel" aria-labelledby={`${id}-tab-${selected.id}`} aria-live="polite" key={selected.id}>
+				<div className="skill-detail" id={panelId} role="tabpanel" aria-labelledby={`${id}-tab-${selected.id}`} aria-live="polite" key={selected.id}>
 					<header className="skill-detail__header">
 						<span className="skill-detail__eyebrow">{header}</span>
 						<h4>{selected.name}</h4>
@@ -425,7 +425,7 @@ const LinkedSkillsTable = ({ id, header, list, projects, entries = {}, skillName
 							</div>
 						</section>
 					)}
-				</article>
+				</div>
 			</div>
 		</section>
 	);

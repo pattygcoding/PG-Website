@@ -37,7 +37,6 @@ export default function ThemeBackground() {
 
 function AnimatedThemeBackground({ compact }: { compact: boolean }) {
     const atmosphereRef = useRef<HTMLDivElement>(null);
-
     useEffect(() => {
         const atmosphere = atmosphereRef.current;
         if (!atmosphere) return undefined;
@@ -220,9 +219,9 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
                     />
                     {["far", "mid", "near"].map((depth, layer) => (
                         <div className={`theme-atmosphere__stars theme-atmosphere__stars--${depth}`} key={depth}>
-                            {stars.map((style, index) => index % 3 === layer && (!compact || index % 10 < 4) && (
+                            {stars.map((style, index) => index % 3 === layer && index % 17 === 0 && (!compact || index % 10 < 4) && (
                                 <span className="theme-atmosphere__star" style={style} key={index}>
-                                    <span className={index % 17 === 0 ? "is-bright" : undefined} />
+                                    <span className={`is-bright${index % 5 === 0 ? " is-gold" : ""}`} />
                                 </span>
                             ))}
                         </div>

@@ -35,6 +35,8 @@ const CertificationsSection = ({ entries, labels }: CertificationsSectionProps) 
 						<img
 							src={`/assets/images/${entry.image}`}
 							alt={`${entry.title} badge issued by ${entry.issuer}`}
+							width={122}
+							height={122}
 							loading="lazy"
 						/>
 					</div>

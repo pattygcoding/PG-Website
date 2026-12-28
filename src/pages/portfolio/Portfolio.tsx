@@ -1,15 +1,10 @@
-import React, { useState } from "react";
-import {
-	DropdownButton,
-	Dropdown,
-	FormControl
-} from "react-bootstrap";
+import React, { useEffect, useRef, useState } from "react";
 import { TbArrowUpRight, TbCheck, TbFilter, TbLayoutGrid, TbList, TbSearch, TbX } from "react-icons/tb";
 import { Tab } from "@/components/tab";
 import { useLang } from "@/lang/languageContext";
 import { useProjectCounts } from "@/lang/interpolateCounts";
 import links from "@/assets/links/links.json";
-import { resolveProjectImage } from "@/assets/projects/projectImage";
+import { resolveProjectImage, resolveProjectThumb } from "@/assets/projects/projectImage";
 import skills from "@/assets/skills/skills.json";
 import projectsData from "@/assets/projects/projects";
 import { rankedProjectIds } from "@/assets/projects/rankings";
@@ -57,6 +52,24 @@ const Portfolio = () => {
 		frameworks: "",
 		other_technologies: ""
 	});
+	const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+	const dropdownWrapRef = useRef<HTMLDivElement>(null);
+
+	useEffect(() => {
+		if (!openDropdown) return undefined;
+		const onPointerDown = (event: PointerEvent) => {
+			if (!dropdownWrapRef.current?.contains(event.target as Node)) setOpenDropdown(null);
+		};
+		const onKeyDown = (event: KeyboardEvent) => {
+			if (event.key === "Escape") setOpenDropdown(null);
+		};
+		document.addEventListener("pointerdown", onPointerDown);
+		document.addEventListener("keydown", onKeyDown);
+		return () => {
+			document.removeEventListener("pointerdown", onPointerDown);
+			document.removeEventListener("keydown", onKeyDown);
+		};
+	}, [openDropdown]);
 
 	const resolveImage = (filename: string): string => resolveProjectImage(filename);
 
@@ -83,43 +96,60 @@ const Portfolio = () => {
 
 		const selectedCount = skillList.filter((s) => selectedSkills.includes(s.id)).length;
 		const dynamicTitle = selectedCount ? `${title} (${selectedCount})` : title;
+		const isOpen = openDropdown === keyName;
+		const menuId = `dropdown-menu-${keyName}`;
+		const toggleId = `dropdown-${keyName}`;
 
 		return (
-			<DropdownButton
-				key={keyName}
-				id={`dropdown-${keyName}`}
-				title={dynamicTitle}
-				variant="outline-secondary"
-				className="filter-dropdown"
-				autoClose="outside"
-				renderMenuOnMount
-			>
-				<FormControl
-					placeholder={`Search ${title}…`}
-					aria-label={`Search ${title}`}
-					className="dropdown-search"
-					value={searchTerm[keyName]}
-					onChange={(e) =>
-						setSearchTerm((prev) => ({
-							...prev,
-							[keyName]: e.target.value
-						}))
-					}
-				/>
-				<Dropdown.Divider />
-				{filtered.map((skill) => (
-					<Dropdown.Item
-						key={skill.id}
-						active={selectedSkills.includes(skill.id)}
-						as="button"
-						aria-pressed={selectedSkills.includes(skill.id)}
-						onClick={() => handleSkillSelect(skill.id)}
-					>
-						<span>{skill.name}</span>{selectedSkills.includes(skill.id) && <TbCheck />}
-					</Dropdown.Item>
-				))}
-				{filtered.length === 0 && <div className="dropdown-no-results">{t("home.atlas.no_results")}</div>}
-			</DropdownButton>
+			<div className={`filter-dropdown dropdown${isOpen ? " show" : ""}`} key={keyName}>
+				<button
+					type="button"
+					id={toggleId}
+					className={`dropdown-toggle${isOpen ? " show" : ""}`}
+					aria-expanded={isOpen}
+					aria-haspopup="true"
+					aria-controls={menuId}
+					onClick={() => setOpenDropdown(isOpen ? null : keyName)}
+				>
+					{dynamicTitle}
+				</button>
+				{isOpen && (
+					<div className="dropdown-menu show" id={menuId} role="menu" aria-labelledby={toggleId}>
+						<input
+							type="search"
+							placeholder={`Search ${title}…`}
+							aria-label={`Search ${title}`}
+							className="dropdown-search"
+							value={searchTerm[keyName]}
+							autoFocus
+							onChange={(e) =>
+								setSearchTerm((prev) => ({
+									...prev,
+									[keyName]: e.target.value
+								}))
+							}
+						/>
+						<div className="dropdown-divider" role="separator" />
+						{filtered.map((skill) => {
+							const isSelected = selectedSkills.includes(skill.id);
+							return (
+								<button
+									key={skill.id}
+									type="button"
+									role="menuitemcheckbox"
+									aria-checked={isSelected}
+									aria-pressed={isSelected}
+									className={`dropdown-item${isSelected ? " active" : ""}`}
+									onClick={() => handleSkillSelect(skill.id)}
+								>
+									<span>{skill.name}</span>{isSelected && <TbCheck />}
+								</button>
+							);
+						})}
+						{filtered.length === 0 && <div className="dropdown-no-results">{t("home.atlas.no_results")}</div>}
+					</div>
+				)}
+			</div>
 		);
 	};
 
@@ -185,7 +215,7 @@ const Portfolio = () => {
 				<section className="portfolio-browser" aria-label={t("portfolio.title")}>
 					<div className="portfolio-toolbar">
 						<label className="portfolio-search"><TbSearch /><input type="search" value={projectQuery} onChange={(event) => setProjectQuery(event.target.value)} placeholder={t("home.atlas.search")} aria-label={t("home.atlas.search")} /></label>
-						<div className="dropdown-wrap-container">
+						<div className="dropdown-wrap-container" ref={dropdownWrapRef}>
 							{renderDropdown(t("about.technical_skills.header1"), skills.languages, "languages")}
 							{renderDropdown(t("about.technical_skills.header2"), skills.frameworks, "frameworks")}
 							{renderDropdown(t("about.technical_skills.header3"), skills.other_technologies, "other_technologies")}
@@ -220,7 +250,7 @@ const Portfolio = () => {
 								{familyGroups.map((group) => (
 									<section className="portfolio-index-group" key={group.key}>
 										<div className="portfolio-index-head">
-											<h3>{group.label}</h3>
+											<h2>{group.label}</h2>
 											<span>{projectCount(group.keys.length)}</span>
 										</div>
 										{group.keys.map(([key, data]) => {
@@ -235,7 +265,7 @@ const Portfolio = () => {
 													onMouseEnter={() => setSelectedKey(key)}
 													onFocus={() => setSelectedKey(key)}
 												>
-													<span className="portfolio-index-icon"><img src={resolveImage(images[key] || images.default)} alt="" loading="lazy" onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = fallbackImage; }} /></span>
+													<span className="portfolio-index-icon"><img src={resolveProjectThumb(images[key] || images.default)} alt="" loading="lazy" onError={(event) => { if (!event.currentTarget.src.endsWith(images.default)) event.currentTarget.src = fallbackImage; }} /></span>
 													<span className="portfolio-index-main"><strong>{data.title}</strong><span className="portfolio-index-desc">{firstSentence(interpolate(data.text, key))}</span></span>
 													<span className="portfolio-index-tags">{rowTags.join(" ")}{rowExtra}</span>
 													<TbArrowUpRight className="portfolio-index-arrow" aria-hidden="true" />

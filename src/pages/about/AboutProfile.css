@@ -107,3 +107,5 @@
 @media (prefers-reduced-motion: reduce) {
     .about-page *, .about-page *::before { animation: none !important; transition: none !important; }
 }
+/* Keep below-the-fold skill tables and cards out of the first layout pass. */
+.about-section { content-visibility: auto; contain-intrinsic-size: auto 720px; }

@@ -1053,3 +1053,5 @@ section {
         transition: none;
     }
 }
+/* Featured work sits below the hero; skip its layout until it nears the viewport. */
+.featured-work { content-visibility: auto; contain-intrinsic-size: auto 900px; }

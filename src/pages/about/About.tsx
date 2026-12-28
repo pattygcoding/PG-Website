@@ -64,7 +64,7 @@ const About = () => {
 						<div className="about-work-strip">
 							{featuredWork.map((key) => (
 								<LangAwareLink key={key} to={entries[key].link}>
-									<img src={resolveProjectImage(portfolioImages[key])} alt="" loading="lazy" />
+									<img src={resolveProjectImage(portfolioImages[key])} alt="" width={320} height={200} loading="lazy" />
 									<span>{entries[key].title}</span><FiArrowUpRight />
 								</LangAwareLink>
 							))}

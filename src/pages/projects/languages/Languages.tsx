@@ -486,6 +486,32 @@ const RelativeWheelZoom = ({ target }: { target: React.RefObject<HTMLDivElement 
     return null;
 };
 
+/**
+ * Draws the country shapes in small batches after the map mounts. One render of all
+ * 241 countries is a long task on low-end phones; a few batches of 24 keep each
+ * frame short while the globe fills in almost immediately.
+ */
+function ChunkedCountries<T>({ geographies, renderItem }: {
+    geographies: T[];
+    renderItem: (geo: T, index: number) => React.ReactNode;
+}) {
+    const [visible, setVisible] = useState(24);
+
+    useEffect(() => {
+        setVisible(Math.min(24, geographies.length));
+    }, [geographies]);
+
+    useEffect(() => {
+        if (visible >= geographies.length) return undefined;
+        const timer = window.setTimeout(() => {
+            setVisible((count) => Math.min(geographies.length, count + 24));
+        }, 0);
+        return () => window.clearTimeout(timer);
+    }, [visible, geographies.length]);
+
+    return <>{geographies.slice(0, visible).map(renderItem)}</>;
+}
+
 const Languages = () => {
     const { t } = useLang();
     const mapContainerRef = useRef<HTMLDivElement>(null);
@@ -970,7 +996,7 @@ const Languages = () => {
                                                         strokeWidth={0.5}
                                                     >
                                                         {({ geographies, path, projection }) => {
-                                                            const shapes = geographies.map((geo, index) => {
+                                                            const renderShape = (geo: (typeof geographies)[number], index: number) => {
                                                                 const countryISO2 = resolveCountryISO2(geo);
                                                                 const countryName = geo.properties?.NAME || geo.properties?.NAME_EN || geo.properties?.name || geo.properties?.ADMIN;
                                                                 const hasLanguages = Boolean(countryISO2 && countryLanguages[countryISO2] && countryLanguages[countryISO2].length > 0);
@@ -1016,14 +1042,14 @@ const Languages = () => {
                                                                         } as CssVariables}
                                                                     />
                                                                 );
-                                                            });
+                                                            };
                                                             // Names are drawn after every country so they always
                                                             // sit on top of the shapes rather than under a neighbour.
                                                             // MapLabels keeps its own zoom state, so zooming never
                                                             // re-renders the 241 country shapes.
                                                             return (
                                                                 <>
-                                                                    {shapes}
+                                                                    <ChunkedCountries geographies={geographies} renderItem={renderShape} />
                                                                     <MapLabels
                                                                         geographies={geographies}
                                                                         path={path}
