@@ -32,6 +32,8 @@ export default function EngineeringAtlas() {
 	const [view, setView] = useState("map");
 	const [paused, setPaused] = useState(false);
 	const [relatedOpen, setRelatedOpen] = useState(() => !window.matchMedia("(max-width: 800px)").matches);
+	const [atlasReady, setAtlasReady] = useState(false);
+	const atlasRef = useRef<HTMLDivElement>(null);
 	const inspectorRef = useRef<HTMLDivElement>(null);
 	const entries = Object.fromEntries(ATLAS_PROJECTS.map(({ id }) => [id, t(`portfolio.entries.${id}`)]));
 	const titles = Object.fromEntries(Object.entries(entries).map(([id, entry]) => [id, entry.title]));
@@ -48,6 +50,23 @@ export default function EngineeringAtlas() {
 	useEffect(() => {
 		if (inspectorRef.current) inspectorRef.current.scrollTop = 0;
 	}, [currentId]);
+
+	useEffect(() => {
+		if (atlasReady || view !== "map") return undefined;
+		const node = atlasRef.current;
+		if (!node || typeof IntersectionObserver !== "function") {
+			setAtlasReady(true);
+			return undefined;
+		}
+		const observer = new IntersectionObserver((entries) => {
+			if (entries.some((entry) => entry.isIntersecting)) {
+				setAtlasReady(true);
+				observer.disconnect();
+			}
+		});
+		observer.observe(node);
+		return () => observer.disconnect();
+	}, [atlasReady, view]);
 	const connected = selected ? getConnectedProjects(selected.id) : [];
 	const selectProject = (id: string) => setSelectedId(id);
 	const resetFilters = () => { setDomain("all"); setQuery(""); };
@@ -91,15 +110,17 @@ export default function EngineeringAtlas() {
 					<div className="atlas-map-region">
 						{visible.length ? (
 							view === "map" ? (
-								<div className="atlas-board atlas-board--map atlas-board--universe" role="group" aria-label={labels.project_selector}>
-									<AtlasUniverse
-										projects={ATLAS_PROJECTS}
-										visibleIds={visibleIds}
-										selectedId={selected?.id}
-										titles={titles}
-										paused={paused}
-										onSelect={selectProject}
-									/>
+								<div ref={atlasRef} className="atlas-board atlas-board--map atlas-board--universe" role="group" aria-label={labels.project_selector}>
+									{atlasReady && (
+										<AtlasUniverse
+											projects={ATLAS_PROJECTS}
+											visibleIds={visibleIds}
+											selectedId={selected?.id}
+											titles={titles}
+											paused={paused}
+											onSelect={selectProject}
+										/>
+									)}
 								</div>
 							) : (
 								<div className="atlas-board atlas-board--list" role="group" aria-label={labels.project_selector}>
