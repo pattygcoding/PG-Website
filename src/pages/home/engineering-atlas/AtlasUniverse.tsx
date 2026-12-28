@@ -196,6 +196,25 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			let currentSelected = propsRef.current.selectedId ?? null;
 			let isPaused = propsRef.current.paused;
 			let dirty = true;
+			let cachedWidth = Math.max(1, wrap.clientWidth);
+			let cachedHeight = Math.max(1, wrap.clientHeight);
+			let cachedInspectorLeft = 0;
+			let cachedAvoid: { left: number; top: number; right: number; bottom: number } | null = null;
+			const measureLayout = () => {
+				const wrapRect = wrap.getBoundingClientRect();
+				cachedWidth = Math.max(1, wrapRect.width || wrap.clientWidth);
+				cachedHeight = Math.max(1, wrapRect.height || wrap.clientHeight);
+				cachedInspectorLeft = 0;
+				cachedAvoid = null;
+				const inspector = wrap.closest(".atlas-workspace")?.querySelector<HTMLElement>(".atlas-inspector");
+				if (inspector && cachedWidth > 800) {
+					const rect = inspector.getBoundingClientRect();
+					if (rect.width > 0) {
+						cachedInspectorLeft = rect.left - wrapRect.left;
+						cachedAvoid = { left: rect.left - wrapRect.left - 10, top: rect.top - wrapRect.top - 10, right: rect.right - wrapRect.left + 10, bottom: rect.bottom - wrapRect.top + 30 };
+					}
+				}
+			};
 
 			const setLineGeometry = (target: BufferGeometry, edges: typeof ATLAS_CONNECTIONS) => {
 				const coords: number[] = [];
@@ -231,26 +250,20 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			let panWorld = 0;
 			const updateCameraPan = () => {
 				let shiftPx = 0;
-				const inspector = wrap.closest(".atlas-workspace")?.querySelector<HTMLElement>(".atlas-inspector");
-				if (inspector && wrap.clientWidth > 800) {
-					const wrapRect = wrap.getBoundingClientRect();
-					const cardRect = inspector.getBoundingClientRect();
-					if (cardRect.width > 0) {
-						const available = Math.max(240, cardRect.left - wrapRect.left - 16);
-						shiftPx = (wrap.clientWidth - available) / 2;
-					}
+				if (cachedInspectorLeft > 0) {
+					const available = Math.max(240, cachedInspectorLeft - 16);
+					shiftPx = (cachedWidth - available) / 2;
 				}
 				const halfHeight = camera.position.z * Math.tan((camera.fov * Math.PI / 180) / 2);
 				const worldWidth = halfHeight * 2 * camera.aspect;
-				panWorld = (shiftPx / Math.max(1, wrap.clientWidth)) * worldWidth;
+				panWorld = (shiftPx / Math.max(1, cachedWidth)) * worldWidth;
 				camera.lookAt(panWorld, 0, 0);
 				dirty = true;
 			};
 			const resize = () => {
-				const width = Math.max(1, wrap.clientWidth);
-				const height = Math.max(1, wrap.clientHeight);
-				renderer.setSize(width, height, false);
-				camera.aspect = width / height;
+				measureLayout();
+				renderer.setSize(cachedWidth, cachedHeight, false);
+				camera.aspect = cachedWidth / cachedHeight;
 				camera.updateProjectionMatrix();
 				updateCameraPan();
 				dirty = true;
@@ -258,6 +271,8 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			resize();
 			const resizeObserver = typeof ResizeObserver === "function" ? new ResizeObserver(resize) : null;
 			resizeObserver?.observe(wrap);
+			const inspectorElement = wrap.closest(".atlas-workspace")?.querySelector<HTMLElement>(".atlas-inspector");
+			if (inspectorElement) resizeObserver?.observe(inspectorElement);
 
 			const tempVec = new THREE.Vector3();
 			const projectToScreen = (id: string): { x: number; y: number } | null => {
@@ -267,9 +282,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 				tempVec.set(pos[0], pos[1], pos[2]);
 				group.localToWorld(tempVec);
 				tempVec.project(camera);
-				const width = wrap.clientWidth;
-				const height = wrap.clientHeight;
-				return { x: (tempVec.x * 0.5 + 0.5) * width, y: (-tempVec.y * 0.5 + 0.5) * height };
+				return { x: (tempVec.x * 0.5 + 0.5) * cachedWidth, y: (-tempVec.y * 0.5 + 0.5) * cachedHeight };
 			};
 			const screenPositions = new Map<string, { x: number; y: number }>();
 			const labelMetrics = new Map<string, { width: number; height: number }>();
@@ -289,15 +302,9 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			};
 			const updateLabels = () => {
 				screenPositions.clear();
-				const width = wrap.clientWidth;
-				const height = wrap.clientHeight;
-				const inspector = wrap.closest(".atlas-workspace")?.querySelector<HTMLElement>(".atlas-inspector");
-				let avoid: { left: number; top: number; right: number; bottom: number } | null = null;
-				if (inspector && width > 800) {
-					const wrapRect = wrap.getBoundingClientRect();
-					const rect = inspector.getBoundingClientRect();
-					avoid = { left: rect.left - wrapRect.left - 10, top: rect.top - wrapRect.top - 10, right: rect.right - wrapRect.left + 10, bottom: rect.bottom - wrapRect.top + 30 };
-				}
+				const width = cachedWidth;
+				const height = cachedHeight;
+				const avoid = cachedAvoid;
 				const items: { id: string; x: number; y: number; label: HTMLButtonElement; selected: boolean }[] = [];
 				visibleSet.forEach((id) => {
 					const screen = projectToScreen(id);

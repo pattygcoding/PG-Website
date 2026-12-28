@@ -24,7 +24,7 @@ interface CreditEntry {
 const CREDITS: CreditEntry[] = [
 	{
 		id: "galaxy-m101",
-		file: "assets/images/galaxy-m101.jpg",
+		file: "assets/images/galaxy-m101.webp",
 		title: "Pinwheel Galaxy background",
 		credit: "Image: European Space Agency & NASA",
 		acknowledgements: [
@@ -40,7 +40,7 @@ const CREDITS: CreditEntry[] = [
 	},
 	{
 		id: "cirrus-clouds",
-		file: "assets/images/cirrus-clouds.jpg",
+		file: "assets/images/cirrus-clouds.webp",
 		title: "Cirrus cloud texture",
 		credit: 'Photo: "Cirrus clouds2.jpg" by Fir0002',
 		acknowledgements: [],

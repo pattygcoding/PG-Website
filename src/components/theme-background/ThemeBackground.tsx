@@ -195,8 +195,8 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
             <div
                 className="theme-atmosphere__day"
                 style={{
-                    "--cloud-texture": `url("${import.meta.env.BASE_URL}assets/images/cirrus-clouds.jpg")`,
-                    "--beach-texture": `url("${import.meta.env.BASE_URL}assets/images/white_background.jpg")`,
+                    "--cloud-texture": `url("${import.meta.env.BASE_URL}assets/images/cirrus-clouds.webp")`,
+                    "--beach-texture": `url("${import.meta.env.BASE_URL}assets/images/white_background.webp")`,
                 } as CssVariables}
             >
                 <div className="theme-atmosphere__beach" />
@@ -216,7 +216,7 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
                     <div className="theme-atmosphere__core" />
                     <div
                         className="theme-atmosphere__galaxy"
-                        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.jpg")` }}
+                        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}assets/images/galaxy-m101.webp")` }}
                     />
                     {["far", "mid", "near"].map((depth, layer) => (
                         <div className={`theme-atmosphere__stars theme-atmosphere__stars--${depth}`} key={depth}>

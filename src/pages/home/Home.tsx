@@ -88,7 +88,7 @@ const Home = () => {
 								className="home_img"
 								role="img"
 								aria-label={t("name")}
-								style={{ "--home-image": "url('/assets/images/logo.png')" } as CssVariables}
+								style={{ "--home-image": "url('/assets/images/logo.webp')" } as CssVariables}
 							></div>
 							<div className="portrait-corner portrait-corner-top"></div>
 							<div className="portrait-corner portrait-corner-bottom"></div>
