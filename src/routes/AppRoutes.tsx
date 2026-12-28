@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { SocialMedia } from "@/components/social-media";
 import SiteFooter from "@/components/site-footer";
+import RouteSkeleton from "@/components/route-skeleton/RouteSkeleton";
 import links from "@/assets/links/links.json";
 import { useLang } from "@/lang/languageContext";
 
@@ -53,7 +54,7 @@ function AppRoutes() {
 
 	return (
 		<div className="s_c" id="main-content" tabIndex={-1} ref={contentRef}>
-			<Suspense fallback={<div role="status" className="visually-hidden">{t("common.loading_page")}</div>}>
+			<Suspense fallback={<RouteSkeleton label={t("common.loading_page")} />}>
 				<Routes>
 					<Route path="/" element={<Home />} />
 					<Route path="/about" element={<About />} />
