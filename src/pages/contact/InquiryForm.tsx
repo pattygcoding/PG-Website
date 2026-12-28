@@ -271,7 +271,7 @@ const InquiryForm = () => {
 								{!submitting && <TbSend aria-hidden="true" />}
 							</button>
 							<p className="inquiry-privacy">
-								{t("contact.form.privacy_note")} <a href="/privacy">{t("contact.form.privacy_link")}</a>.
+								{t("contact.form.privacy_note")}
 							</p>
 						</div>
 					</form>

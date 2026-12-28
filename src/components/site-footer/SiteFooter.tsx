@@ -33,11 +33,6 @@ const SiteFooter = () => {
 			<div className="site-footer-bottom">
 				<div className="site-footer-meta">
 					<a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
-					<nav className="site-footer-legal" aria-label={t("legal.nav_label")}>
-						<LangAwareLink to="/privacy">{t("legal.privacy.link")}</LangAwareLink>
-						<LangAwareLink to="/terms">{t("legal.terms.link")}</LangAwareLink>
-						<LangAwareLink to="/accessibility">{t("legal.accessibility.link")}</LangAwareLink>
-					</nav>
 					<MotionToggle />
 				</div>
 				<div className="site-footer-socials">

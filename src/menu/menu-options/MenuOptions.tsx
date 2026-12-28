@@ -4,6 +4,7 @@ import { FiArrowUpRight, FiArrowRight, FiPlus, FiMinus, FiImage } from "react-ic
 import { TbLock, TbLockOpen } from "react-icons/tb";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import l from "@/assets/links/links.json";
+import { resolveProjectImage } from "@/assets/projects/projectImage";
 import { LangAwareLink } from "@/components/lang-aware-link";
 import { useLang } from "@/lang/languageContext";
 import { projects } from "../projectCatalog";
@@ -101,7 +102,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 		const imageKey = projectLogoKeys[key];
 		const logoSrc = imageKey ? portfolioImages[imageKey] : undefined;
 		const content = <><span className="atlas-menu__directory-name">
-			{logoSrc ? <img className="atlas-menu__directory-logo" src={`/assets/images/${logoSrc}`} alt="" loading="lazy" decoding="async" /> : <Icon aria-hidden="true" />}
+			{logoSrc ? <img className="atlas-menu__directory-logo" src={resolveProjectImage(logoSrc)} alt="" loading="lazy" decoding="async" /> : <Icon aria-hidden="true" />}
 			<span>{t(`menu.${key}`)}</span>
 		</span><FiArrowUpRight aria-hidden="true" /></>;
 		return external
