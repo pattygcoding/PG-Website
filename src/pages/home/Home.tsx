@@ -65,10 +65,10 @@ const Home = () => {
 									<span>{t("home.about_button")}</span>
 									<FiArrowUpRight aria-hidden="true" />
 								</LangAwareLink>
-								<LangAwareLink to="/contact" className="hero-button">
-									<span>{t("home.contact_button")}</span>
+								<a href="https://www.pattygtechnologies.com" target="_blank" rel="noopener noreferrer" className="hero-button">
+									<span>{t("home.business_button")}</span>
 									<FiArrowUpRight aria-hidden="true" />
-									</LangAwareLink>
+								</a>
 							</div>
 							<Link className="language-link" to="/languages">
 								<FiGlobe aria-hidden="true" />

@@ -46,6 +46,12 @@ const Contact = () => {
 					<div className="page-eyebrow"><span>{t("contact.eyebrow")}</span><span>{t("name")}</span></div>
 					<h1>{t("contact.title")}</h1>
 					<p>{t("contact.statement")}</p>
+					<p className="contact-business">
+						{t("contact.business_prefix")}{" "}
+						<a href="https://www.pattygtechnologies.com" target="_blank" rel="noopener noreferrer">
+							{t("contact.business_link")}<TbArrowUpRight aria-hidden="true" />
+						</a>
+					</p>
 				</header>
 				<section className="contact-channels" aria-label={t("contact.header")}>
 					<div className="contact-panel">
