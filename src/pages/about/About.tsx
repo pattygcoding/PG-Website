@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { FiArrowDown, FiArrowUpRight, FiMapPin } from "react-icons/fi";
 import { useLocation } from "react-router-dom";
 import LangAwareLink from "@/components/lang-aware-link/LangAwareLink";
@@ -26,6 +26,12 @@ const About = () => {
 	const featuredWork = ["takeoff_engine", "tiger_programming_language", "formatter"];
 	const entries = t("portfolio.entries") as Record<string, PortfolioEntry>;
 	const technologies = s.languages.length + s.frameworks.length + s.other_technologies.length;
+	const [toolkitStep, setToolkitStep] = useState(0);
+	useEffect(() => {
+		if (toolkitStep >= 3) return undefined;
+		const timer = window.setTimeout(() => setToolkitStep((step) => step + 1), 0);
+		return () => window.clearTimeout(timer);
+	}, [toolkitStep]);
 	const skillNames = useMemo(() => Object.fromEntries([...s.languages, ...s.frameworks, ...s.other_technologies].map((skill) => [skill.id, skill.name])), []);
 
 	return (
@@ -72,17 +78,19 @@ const About = () => {
 					</AboutSection>
 
 					<AboutSection id="about-toolkit" label="TOOLKIT" title={t("about.technical_skills.title")}>
-						{([["languages", "header1"], ["frameworks", "header2"], ["other_technologies", "header3"]] as Array<[keyof typeof s, string]>).map(([category, headerKey]) => (
-							<LinkedSkillsTable
-								key={category}
-								id={`skills-${category}`}
-								header={t(`about.technical_skills.${headerKey}`)}
-								list={s[category]}
-								projects={p.projects}
-								entries={entries}
-								skillNames={skillNames}
-							/>
-						))}
+						{([["languages", "header1"], ["frameworks", "header2"], ["other_technologies", "header3"]] as Array<[keyof typeof s, string]>)
+							.slice(0, toolkitStep)
+							.map(([category, headerKey]) => (
+								<LinkedSkillsTable
+									key={category}
+									id={`skills-${category}`}
+									header={t(`about.technical_skills.${headerKey}`)}
+									list={s[category]}
+									projects={p.projects}
+									entries={entries}
+									skillNames={skillNames}
+								/>
+							))}
 					</AboutSection>
 				</div>
 				<footer className="about-closing"><span>{t("home.atlas.footer")}</span><LangAwareLink to="/contact">{t("home.atlas.contact")}<FiArrowUpRight /></LangAwareLink></footer>

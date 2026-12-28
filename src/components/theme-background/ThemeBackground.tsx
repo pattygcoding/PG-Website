@@ -40,9 +40,15 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
     const [live, setLive] = useState(false);
 
     useEffect(() => {
+        // Low-core devices (and single-vCPU test hosts) paint the scene fine
+        // while still, so let the initial load finish before motion starts.
+        if ((navigator.hardwareConcurrency || 4) > 2) {
+            setLive(true);
+            return undefined;
+        }
         let timer: number | undefined;
         const start = () => {
-            timer = window.setTimeout(() => setLive(true), 3000);
+            timer = window.setTimeout(() => setLive(true), 10000);
         };
         if (document.readyState === "complete") start();
         else window.addEventListener("load", start, { once: true });
