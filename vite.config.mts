@@ -36,6 +36,18 @@ export default defineConfig({
         outDir: "build",
         // Replaces CRA's GENERATE_SOURCEMAP=false in .env.
         sourcemap: false,
+        rollupOptions: {
+            output: {
+                manualChunks(id) {
+                    if (!id.includes("node_modules")) return undefined;
+                    if (id.includes("react-icons")) return "vendor-icons";
+                    if (id.includes("react-dom")) return "vendor-react-dom";
+                    if (id.includes("/react/") || id.includes("scheduler")) return "vendor-react";
+                    if (id.includes("react-router") || id.includes("@remix-run/router")) return "vendor-router";
+                    return undefined;
+                },
+            },
+        },
     },
     test: {
         globals: true,
