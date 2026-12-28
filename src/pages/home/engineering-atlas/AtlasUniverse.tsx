@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import type { BufferGeometry, Group, LineSegments, Mesh, PerspectiveCamera, Scene, Sprite, WebGLRenderer } from "three";
 import links from "@/assets/links/links.json";
 import { resolveProjectImage } from "@/assets/projects/projectImage";
@@ -55,13 +55,18 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 	const canvasRef = useRef<HTMLCanvasElement>(null);
 	const labelRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 	const engineRef = useRef<EngineState | null>(null);
+	const [staticFallback, setStaticFallback] = useState(false);
 	const propsRef = useRef({ visibleIds, selectedId, paused, onSelect, titles });
 	propsRef.current = { visibleIds, selectedId, paused, onSelect, titles };
 
 	useEffect(() => {
 		const wrap = wrapRef.current;
 		const canvas = canvasRef.current;
-		if (!wrap || !canvas || !webglAvailable()) return;
+		if (!wrap || !canvas) return;
+		if (!webglAvailable()) {
+			setStaticFallback(true);
+			return;
+		}
 		let cancelled = false;
 		let cleanup: (() => void) | undefined;
 		let observer: IntersectionObserver | null = null;
@@ -72,9 +77,16 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			if (cancelled) return;
 			if (!canvas.isConnected) return;
 
-			const renderer: WebGLRenderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power" });
+			let renderer: WebGLRenderer;
+			try {
+				renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: "low-power" });
+			} catch {
+				setStaticFallback(true);
+				return;
+			}
 			if (renderer.getContext()?.isContextLost?.()) {
 				renderer.dispose();
+				setStaticFallback(true);
 				return;
 			}
 			renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -439,6 +451,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 			const onContextLost = (event: Event) => {
 				event.preventDefault();
 				cancelAnimationFrame(animationFrame);
+				setStaticFallback(true);
 			};
 
 			wrap.addEventListener("pointerdown", onPointerDown);
@@ -517,7 +530,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 	const selectedVisible = Boolean(selectedId && visibleIds.includes(selectedId));
 
 	return (
-		<div className="atlas-universe" ref={wrapRef}>
+		<div className={`atlas-universe${staticFallback ? " is-static" : ""}`} ref={wrapRef}>
 			<canvas ref={canvasRef} className="atlas-universe-canvas" aria-hidden="true" />
 			<div className="atlas-universe-labels">
 				{visibleProjects.map((project) => (
@@ -528,7 +541,7 @@ const AtlasUniverse = ({ projects, visibleIds, selectedId, titles, paused = fals
 						className={`atlas-star-label${project.id === selectedId ? " is-selected" : ""}${project.id === "portfolio_website" ? " is-hub" : ""}`}
 						data-project-id={project.id}
 						aria-pressed={project.id === selectedId}
-						style={{ left: `${project.x}%`, top: `${project.y}%` }}
+						style={staticFallback ? undefined : { left: `${project.x}%`, top: `${project.y}%` }}
 						onClick={() => onSelect(project.id)}
 					>
 						<img className="atlas-star-icon" src={iconFor(project)} alt="" width={15} height={15} loading="lazy" decoding="async" />

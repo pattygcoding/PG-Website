@@ -76,3 +76,33 @@
 	.atlas-star-label { display: none; }
 	.atlas-star-label.is-selected { display: block; transform: translate(-50%, 14px); }
 }
+/* No WebGL: the projected star field never starts, so the percentage anchor
+   positions would pile the labels on top of each other. Lay them out as a
+   wrapping list of full-size targets instead. */
+.atlas-universe.is-static {
+	touch-action: auto;
+	cursor: default;
+}
+.atlas-universe.is-static .atlas-universe-canvas { display: none; }
+.atlas-universe.is-static .atlas-universe-labels {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	align-content: flex-start;
+	gap: 2px 12px;
+	padding: 12px 16px;
+	overflow: auto;
+	pointer-events: auto;
+}
+.atlas-universe.is-static .atlas-star-label {
+	position: static;
+	transform: none;
+	min-height: 40px;
+	min-width: 44px;
+	text-shadow: 0 1px 4px rgb(0 0 0 / 95%);
+}
+@media (min-width: 801px) {
+	.atlas-universe.is-static .atlas-universe-labels { padding-right: 372px; }
+}
