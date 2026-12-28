@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { startTransition } from 'react';
 import ReactDOM from "react-dom/client";
 import App from './app/App';
 import { LanguageProvider } from "@/lang/languageContext";
@@ -24,8 +24,10 @@ window.addEventListener("vite:preloadError", (event) => {
 });
 
 const root = ReactDOM.createRoot(document.getElementById("root")!);
-root.render(
-    <LanguageProvider>
-        <App />
-    </LanguageProvider>
-);
+startTransition(() => {
+    root.render(
+        <LanguageProvider>
+            <App />
+        </LanguageProvider>
+    );
+});
