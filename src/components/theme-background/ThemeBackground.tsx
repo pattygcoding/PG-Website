@@ -37,6 +37,20 @@ export default function ThemeBackground() {
 
 function AnimatedThemeBackground({ compact }: { compact: boolean }) {
     const atmosphereRef = useRef<HTMLDivElement>(null);
+    const [live, setLive] = useState(false);
+
+    useEffect(() => {
+        let timer: number | undefined;
+        const start = () => {
+            timer = window.setTimeout(() => setLive(true), 3000);
+        };
+        if (document.readyState === "complete") start();
+        else window.addEventListener("load", start, { once: true });
+        return () => {
+            window.clearTimeout(timer);
+            window.removeEventListener("load", start);
+        };
+    }, []);
     useEffect(() => {
         const atmosphere = atmosphereRef.current;
         if (!atmosphere) return undefined;
@@ -189,7 +203,7 @@ function AnimatedThemeBackground({ compact }: { compact: boolean }) {
     }, []);
 
     return (
-        <div className="theme-atmosphere" aria-hidden="true" ref={atmosphereRef}>
+        <div className={live ? "theme-atmosphere theme-atmosphere--live" : "theme-atmosphere"} aria-hidden="true" ref={atmosphereRef}>
             <div className="theme-atmosphere__night" />
             <div
                 className="theme-atmosphere__day"

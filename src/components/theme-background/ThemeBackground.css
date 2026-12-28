@@ -373,6 +373,18 @@
     .theme-atmosphere[data-resting-theme="dark"] .theme-atmosphere__day { display: none; }
 }
 
+.theme-atmosphere *,
+.theme-atmosphere *::before,
+.theme-atmosphere *::after {
+    animation-play-state: paused;
+}
+
+.theme-atmosphere.theme-atmosphere--live *,
+.theme-atmosphere.theme-atmosphere--live *::before,
+.theme-atmosphere.theme-atmosphere--live *::after {
+    animation-play-state: running;
+}
+
 html[data-motion="paused"] .theme-atmosphere *,
 html[data-motion="paused"] .theme-atmosphere *::before,
 html[data-motion="paused"] .theme-atmosphere *::after {
