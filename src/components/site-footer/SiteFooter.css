@@ -43,3 +43,10 @@
 	.site-footer-meta { align-items: flex-start; }
 	.site-footer-legal { gap: 10px 14px; }
 }
+
+/* Keep the footer out of the first paint while a lazy route is resolving.
+   Otherwise the footer sits below the short route skeleton and jumps down
+   when the real page mounts, which counted as a large layout shift. */
+#main-content:has(.route-skeleton) .site-footer {
+	display: none;
+}
