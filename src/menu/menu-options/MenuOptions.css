@@ -55,6 +55,9 @@
     padding: 18px 8px;
     background: transparent;
     color: var(--menu-ink);
+    /* The projects row is a button, and buttons do not inherit the page font;
+       without this it renders in the platform UI face instead of Geologica. */
+    font: inherit;
     text-align: left;
     text-decoration: none;
     transition: color 180ms ease, background 180ms ease;
