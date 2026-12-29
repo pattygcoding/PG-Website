@@ -22,17 +22,17 @@ My work connects engineering decisions to business outcomes. From a construction
 
 <table>
   <tr>
-    <td width="120"><img src="https://www.takeoffengine.com/favicon.svg" width="90" /></td>
-    <td>
-      <a href="https://takeoffengine.com"><strong>Takeoff Engine</strong></a>: <code>SaaS</code> · <code>Full Website</code><br />
-      Inconsistent spreadsheets in. Construction estimates and client-ready proposals out. A React + Express estimating SaaS built around the contractor's actual workflow, CSV/Excel ingestion, trench and earthwork calculations, labor/markup tracking, and polished PDF/Word proposals.
-    </td>
-  </tr>
-  <tr>
     <td width="120"><img src="https://www.pattygcoding.com/assets/images/tiger.png" width="90" /></td>
     <td>
       <a href="https://www.pattygcoding.com/tiger"><strong>Tiger Programming Language</strong></a>: <code>Available Here</code><br />
       A custom programming language and interpreter built in Rust to explore language runtime design and execution behavior, compiled to WebAssembly and shipped as a real, inspectable product surface instead of a repo-only experiment.
+    </td>
+  </tr>
+  <tr>
+    <td width="120"><img src="https://www.takeoffengine.com/favicon.svg" width="90" /></td>
+    <td>
+      <a href="https://takeoffengine.com"><strong>Takeoff Engine</strong></a>: <code>SaaS</code> · <code>Full Website</code><br />
+      Inconsistent spreadsheets in. Construction estimates and client-ready proposals out. A React + Express estimating SaaS built around the contractor's actual workflow, CSV/Excel ingestion, trench and earthwork calculations, labor/markup tracking, and polished PDF/Word proposals.
     </td>
   </tr>
   <tr>
