@@ -52,6 +52,15 @@
     --card-bg: #f0f0f0;
 }
 
+/* Bootstrap's stylesheet provided this reset globally. Without it every
+   min-height/height adds its padding on top (menu rows 107px instead of
+   72px, header controls uneven), so the border-box default lives here. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 html,
 body {
     height: 100%;
