@@ -36,31 +36,38 @@ My work connects engineering decisions to business outcomes. From a construction
     </td>
   </tr>
   <tr>
+    <td width="120"><img src="https://www.pattygcoding.com/assets/images/shelly_pearl_studio.webp" width="90" /></td>
+    <td>
+      <a href="https://shellypearlstudio.com"><strong>Shelly Pearl Studio</strong></a>: <code>Client Website</code><br />
+      The website for Shelly Pearl Studio, a handmade gift and sign shop in Simpsonville, South Carolina. Built with Vue 3, TypeScript, and Vite, it presents the shop catalog, links designs to Etsy, and collects custom order requests through a web form, with prerendered pages and clean metadata for search and sharing.
+    </td>
+  </tr>
+  <tr>
+    <td width="120"><img src="https://www.pattygcoding.com/assets/images/tesselmapper.svg" width="90" /></td>
+    <td>
+      <a href="https://tesselmapper.com"><strong>TesselMapper</strong></a>: <code>SaaS</code> · <code>Full Website</code><br />
+      A prompt-driven cartography app that turns a description into a custom map. React and TypeScript on GitHub Pages, a NestJS API on Hetzner behind Caddy, Firebase Auth and Firestore for accounts and data, and structured map generation through OpenRouter.
+    </td>
+  </tr>
+  <tr>
     <td width="120"><img src="https://www.pattygcoding.com/assets/images/suprememc.png" width="90" /></td>
     <td>
       <a href="https://arcade.pattygcoding.com/suprememc"><strong>SupremeMC</strong></a>: <code>Minecraft Mod</code><br />
       A Minecraft mod adding custom tools, armor, mobs, blocks, and dimensions, built primarily in Java and Kotlin with support spanning Minecraft versions 1.16 through 26.2.
     </td>
   </tr>
-    <tr>
+  <tr>
+    <td width="120"><img src="https://www.pattygcoding.com/assets/images/rustcraft.svg" width="90" /></td>
+    <td>
+      <a href="https://arcade.pattygcoding.com/rustcraft"><strong>Rustcraft</strong></a>: <code>Available Here</code><br />
+      A Minecraft-style voxel game built in Rust with wgpu and compiled to WebAssembly, so it plays in the browser. Blocky terrain and a voxel world drawn through a modern graphics pipeline, written directly on the Rust toolchain with no game engine underneath.
+    </td>
+  </tr>
+  <tr>
     <td width="120"><img src="https://www.pattygcoding.com/assets/images/logo.png" width="90" /></td>
     <td>
       <a href="https://www.pattygcoding.com"><strong>Patrick Goodwin Portfolio</strong></a>: <code>Full Website</code><br />
       The site you're reading this from, a production-minded React portfolio with a 100+ language translation pipeline, accessible UI patterns, and interactive tools backed by WebAssembly.
-    </td>
-  </tr>
-  <tr>
-    <td width="120"><img src="https://www.pattygcoding.com/assets/images/alkalab.svg" width="90" /></td>
-    <td>
-      <a href="https://arcade.pattygcoding.com/alkalab"><strong>Alkalab</strong></a>: <code>Available Here</code><br />
-      A powder-sand chemistry lab built in Rust and compiled to WebAssembly, sodium detonates in water, carbide fizzes acetylene, and lava fuses sand into glass across 32 materials and 40 declarative reaction rules, with pixels rendered straight out of wasm linear memory and no per-frame copies.
-    </td>
-  </tr>
-  <tr>
-    <td width="120"><img src="https://www.pattygcoding.com/assets/images/snake.svg" width="90" /></td>
-    <td>
-      <a href="https://arcade.pattygcoding.com/snake"><strong>Snake</strong></a>: <code>Available Here</code><br />
-      A polished Snake engine built with Rust and Macroquad, compiled to WebAssembly and rendered through HTML5 Canvas, with deterministic ticks, smooth interpolation, and a focused test suite.
     </td>
   </tr>
 </table>
