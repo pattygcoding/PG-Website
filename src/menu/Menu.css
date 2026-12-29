@@ -1,3 +1,14 @@
+/* Bootstrap's .fixed-top used to pin this bar and the stylesheet was removed
+   during the performance pass, so without this rule the header flows into the
+   page: it leaves a dead band above it, scrolls away, and collides with the
+   open menu overlay. Position has to live here now. */
+.site__header.fixed-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
 .site__header {
     top: 0;
     padding-top: 10px;
@@ -15,6 +26,11 @@
     width: 100%;
     position: relative;
     z-index: var(--z-header-inner);
+    /* d-flex / justify-content-between came from Bootstrap; own the row here. */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
 }
 
 .tech__brand {
