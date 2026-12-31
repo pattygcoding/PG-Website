@@ -568,7 +568,7 @@
   },
   "tigridcraft": {
     "title": "Tigridcraft",
-    "description": "A fork of GridCraft that embeds the Tiger programming language for workbook scripts, with a ribbon tab, script dialog, undoable runs, rollback on error, and a CLI command.",
+    "description": "A fork of GridCraft that embeds Tiger for workbook scripts, with stored scripts, event hooks, undoable runs, interactive Stop, and a CLI command.",
     "lockup_alt": "Tigridcraft",
     "intro": "A fork of GridCraft that uses Tiger for workbook scripts. Scripts run in-process through the same command registry as the ribbon, CLI, and MCP server, offering a readable language for spreadsheet automation.",
     "repo_link": "View Tigridcraft on GitHub",
@@ -622,13 +622,25 @@
       {
         "title": "Headless CLI subcommand",
         "text": "Runs .tg files against a workbook or sample directly from gridcraft-cli tiger."
+      },
+      {
+        "title": "Workbook-stored scripts",
+        "text": "Saves scripts in .xlsx, .xlsm, and GridCraft JSON workbooks with a picker, save with overwrite confirmation, and delete with restore."
+      },
+      {
+        "title": "Event hooks and trust gate",
+        "text": "Runs open and scoped after-edit handlers with an open-time Run or Don't run notice bar for untrusted files from disk."
+      },
+      {
+        "title": "Background runs and Stop",
+        "text": "Runs scripts on a desktop worker thread with cooperative Stop cancellation, leaving the workbook unchanged when stopped."
       }
     ],
     "limits_heading": "Current limits",
     "limits": [
-      "Scripts stay in the app session and are not saved inside workbook files yet.",
-      "There are no on-open or on-edit event hooks yet.",
-      "There is no interactive Stop button yet; runaway loops end when they hit the step cap."
+      "Stored scripts persist in .xlsx, .xlsm, and GridCraft JSON (up to 100 scripts, 256 KiB each); flat exports like CSV, TSV, and HTML drop them.",
+      "Untrusted files disable open and edit hooks until Run is clicked; multi-cell edits pass the top-left cell, and undo/redo never fires hooks.",
+      "Background Stop runs on a desktop worker thread; WebAssembly runs synchronously, and editing during a run rejects stale results."
     ]
   },
   "tab": {
