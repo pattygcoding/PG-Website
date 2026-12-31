@@ -69,7 +69,7 @@ const Tigridcraft = () => {
 						className="tigridcraft-lockup tigridcraft-lockup--light"
 						src="/assets/images/tigridcraft/lockup-light.webp"
 						alt={lockupAlt}
-						width={2200}
+						width={2257}
 						height={512}
 						decoding="async"
 					/>
@@ -77,7 +77,7 @@ const Tigridcraft = () => {
 						className="tigridcraft-lockup tigridcraft-lockup--dark"
 						src="/assets/images/tigridcraft/lockup-dark.webp"
 						alt={lockupAlt}
-						width={2200}
+						width={2257}
 						height={512}
 						decoding="async"
 					/>
