@@ -1,4 +1,4 @@
-# Tigridcraft Assets
+# TigridCraft Assets
 
 Images: `tigridcraft.webp`, `tigridcraft/logo.svg`, `tigridcraft/logo-256.png`,
 `tigridcraft/logo-512.webp`, `tigridcraft/lockup-dark.webp`,
@@ -6,6 +6,6 @@ Images: `tigridcraft.webp`, `tigridcraft/logo.svg`, `tigridcraft/logo-256.png`,
 `tigridcraft/screenshot-dialog.webp`, and `tigridcraft/screenshot-results.webp`.
 
 Credit: Original screenshots, icon, and lockup artwork by Patrick Goodwin for
-the Tigridcraft fork of GridCraft (https://github.com/pattygcoding/tigridcraft).
+the TigridCraft fork of GridCraft (https://github.com/pattygcoding/tigridcraft).
 
 Wordmark typography: Set in Geologica (SIL Open Font License 1.1).
