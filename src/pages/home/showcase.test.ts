@@ -27,6 +27,6 @@ test("every card carries what the home page renders", () => {
 
 test("only the projects with a page of their own open in-app", () => {
 	const inApp = showcaseProjects.filter(({ to }) => to).map(({ key, to }) => `${key} ${to}`);
-	inApp.forEach((entry) => expect(entry).toMatch(/^(formatter \/formatter|biblioteca \/languages|tiger_programming_language \/tiger)$/));
+	inApp.forEach((entry) => expect(entry).toMatch(/^(formatter \/formatter|biblioteca \/languages|tiger_programming_language \/tiger|tigridcraft \/tigridcraft)$/));
 	expect(inApp.length).toBeGreaterThan(0);
 });

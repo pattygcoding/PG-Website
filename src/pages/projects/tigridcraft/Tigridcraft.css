@@ -1,0 +1,416 @@
+.tigridcraft-page {
+	--tc-chrome: #17191d;
+	--tc-panel: #101216;
+	--tc-muted: #9ca3af;
+	--tc-divider: #3b4048;
+	--tc-code-text: #f5f7fa;
+	--copy-icon-color: #d1d5db;
+	--copy-icon-hover: var(--page-accent);
+	--copied-tag-bg: var(--page-accent);
+	--copied-tag-text: var(--on-accent);
+	text-align: left;
+}
+
+[data-theme="light"] .tigridcraft-page {
+	--tc-chrome: #f3f5f7;
+	--tc-panel: #ffffff;
+	--tc-muted: #4b5563;
+	--tc-divider: #cfd4da;
+	--tc-code-text: #17191d;
+	--copy-icon-color: #374151;
+	--copy-icon-hover: var(--page-accent);
+}
+
+.tigridcraft-hero {
+	padding-bottom: 40px;
+	animation: page-arrive 450ms ease both;
+}
+
+.tigridcraft-brand {
+	margin: 0 0 22px;
+	line-height: 1;
+}
+
+.tigridcraft-lockup {
+	width: min(520px, 100%);
+	max-width: 100%;
+	height: auto;
+}
+
+.tigridcraft-lockup--light {
+	display: block;
+}
+
+.tigridcraft-lockup--dark {
+	display: none;
+}
+
+[data-theme="light"] .tigridcraft-lockup--light {
+	display: none;
+}
+
+[data-theme="light"] .tigridcraft-lockup--dark {
+	display: block;
+}
+
+.tigridcraft-lede {
+	max-width: 64ch;
+	margin: 0 0 28px;
+	color: var(--page-muted);
+	font-size: 1.05rem;
+	line-height: 1.7;
+}
+
+.tigridcraft-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 20px;
+}
+
+.tigridcraft-primary {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	min-height: 44px;
+	padding: 0 18px;
+	border: 1px solid var(--page-accent);
+	border-radius: 6px;
+	background: var(--page-accent);
+	color: var(--on-accent);
+	font-family: var(--font-sans);
+	font-size: 0.95rem;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.tigridcraft-primary:hover {
+	background: color-mix(in srgb, var(--page-accent) 84%, var(--text-color));
+	border-color: color-mix(in srgb, var(--page-accent) 84%, var(--text-color));
+	color: var(--on-accent);
+}
+
+.tigridcraft-secondary {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid var(--page-line);
+	border-radius: 6px;
+	background: var(--page-surface);
+	color: var(--text-color);
+	font-family: var(--font-sans);
+	font-size: 0.95rem;
+	font-weight: 500;
+	text-decoration: none;
+	transition: border-color 150ms ease, color 150ms ease;
+}
+
+.tigridcraft-secondary:hover {
+	border-color: var(--page-accent);
+	color: var(--page-accent);
+}
+
+.tigridcraft-tertiary {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 44px;
+	padding: 0 4px;
+	color: var(--page-muted);
+	font-family: var(--font-sans);
+	font-size: 0.95rem;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+	transition: color 150ms ease;
+}
+
+.tigridcraft-tertiary:hover {
+	color: var(--page-accent);
+}
+
+.tigridcraft-actions svg {
+	width: 18px;
+	height: 18px;
+	flex-shrink: 0;
+}
+
+.tigridcraft-section {
+	padding-top: 36px;
+	margin-top: 36px;
+	border-top: 1px solid var(--page-line);
+}
+
+.tigridcraft-section h2 {
+	margin: 0 0 12px;
+	color: var(--text-color);
+	font-family: var(--font-sans);
+	font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.tigridcraft-section-intro {
+	max-width: 64ch;
+	margin: 0 0 24px;
+	color: var(--page-muted);
+	font-size: 1rem;
+	line-height: 1.65;
+}
+
+.tigridcraft-gallery {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 24px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.tigridcraft-shot {
+	min-width: 0;
+}
+
+.tigridcraft-figure {
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.tigridcraft-frame {
+	border: 1px solid var(--page-line);
+	border-radius: 6px;
+	overflow: hidden;
+	background: var(--tc-panel);
+}
+
+.tigridcraft-frame img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.tigridcraft-caption h3 {
+	margin: 0 0 6px;
+	color: var(--text-color);
+	font-family: var(--font-sans);
+	font-size: 1.05rem;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.tigridcraft-caption p {
+	margin: 0;
+	color: var(--page-muted);
+	font-size: 0.95rem;
+	line-height: 1.6;
+}
+
+.tigridcraft-codeblock {
+	border: 1px solid var(--tc-divider);
+	border-radius: 6px;
+	background: var(--tc-panel);
+	color: var(--tc-code-text);
+	overflow: hidden;
+	min-width: 0;
+}
+
+.tigridcraft-cli {
+	margin-top: 18px;
+}
+
+.tigridcraft-code-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	min-height: 48px;
+	padding: 4px 8px 4px 16px;
+	border-bottom: 1px solid var(--tc-divider);
+	background: var(--tc-chrome);
+}
+
+.tigridcraft-code-name {
+	color: var(--tc-code-text);
+	font-family: var(--font-sans);
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+.tigridcraft-code-tools {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.tigridcraft-code-lang {
+	color: var(--tc-muted);
+	font-family: var(--font-sans);
+	font-size: 0.875rem;
+}
+
+.tigridcraft-code-head .copy-icon-wrapper {
+	position: relative;
+	top: auto;
+	right: auto;
+	flex-direction: row-reverse;
+	gap: 8px;
+}
+
+.tigridcraft-code-head .copy-icon-button {
+	min-width: 44px;
+	min-height: 44px;
+	border-radius: 6px;
+}
+
+.tigridcraft-code-head .copied-tag {
+	margin-top: 0;
+	font-family: var(--font-sans);
+	font-size: 0.8rem;
+	font-weight: 600;
+	padding: 4px 8px;
+}
+
+.tigridcraft-code {
+	margin: 0;
+	padding: 18px 20px;
+	overflow-x: auto;
+	background: var(--tc-panel);
+	color: var(--tc-code-text);
+	font-family: var(--font-mono);
+	font-size: 0.92rem;
+	line-height: 1.65;
+	tab-size: 4;
+}
+
+.tigridcraft-code--single {
+	padding: 14px 20px;
+}
+
+.tigridcraft-code code {
+	font-family: inherit;
+	font-size: inherit;
+}
+
+.tigridcraft-code .token-keyword { color: #8debc4; }
+.tigridcraft-code .token-literal,
+.tigridcraft-code .token-number,
+.tigridcraft-code .token-string,
+.tigridcraft-code .token-escape { color: #e0bd74; }
+.tigridcraft-code .token-builtin { color: #c7d6d2; }
+.tigridcraft-code .token-comment { color: #9ca3af; }
+.tigridcraft-code .token-operator { color: #9fb3af; }
+.tigridcraft-code .token-punctuation { color: #b7c6c2; }
+
+[data-theme="light"] .tigridcraft-code .token-keyword { color: #096b57; }
+[data-theme="light"] .tigridcraft-code .token-literal,
+[data-theme="light"] .tigridcraft-code .token-number,
+[data-theme="light"] .tigridcraft-code .token-string,
+[data-theme="light"] .tigridcraft-code .token-escape { color: #8a5a16; }
+[data-theme="light"] .tigridcraft-code .token-builtin { color: #2b4f45; }
+[data-theme="light"] .tigridcraft-code .token-comment { color: #5b6570; }
+[data-theme="light"] .tigridcraft-code .token-operator { color: #36524c; }
+[data-theme="light"] .tigridcraft-code .token-punctuation { color: #383a42; }
+
+.tigridcraft-details {
+	display: grid;
+	grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+	gap: 36px 48px;
+	margin-top: 36px;
+	padding-top: 36px;
+	border-top: 1px solid var(--page-line);
+}
+
+.tigridcraft-details-col {
+	margin-top: 0;
+	padding-top: 0;
+	border-top: 0;
+}
+
+.tigridcraft-adds {
+	margin: 18px 0 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.tigridcraft-adds li {
+	padding-bottom: 18px;
+	border-bottom: 1px solid var(--page-line);
+}
+
+.tigridcraft-adds li:last-child {
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.tigridcraft-adds strong {
+	display: block;
+	margin-bottom: 4px;
+	color: var(--text-color);
+	font-size: 1rem;
+	font-weight: 600;
+}
+
+.tigridcraft-adds p {
+	margin: 0;
+	max-width: 62ch;
+	color: var(--page-muted);
+	font-size: 1rem;
+	line-height: 1.65;
+}
+
+.tigridcraft-limits {
+	margin: 18px 0 0;
+	padding-left: 1.25rem;
+	list-style: disc;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	color: var(--page-muted);
+	font-size: 1rem;
+	line-height: 1.65;
+}
+
+.tigridcraft-limits li {
+	max-width: 56ch;
+}
+
+@media (max-width: 960px) {
+	.tigridcraft-gallery {
+		grid-template-columns: 1fr;
+		gap: 28px;
+	}
+
+	.tigridcraft-details {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+}
+
+@media (max-width: 767px) {
+	.tigridcraft-hero {
+		padding-bottom: 28px;
+	}
+
+	.tigridcraft-section {
+		padding-top: 28px;
+		margin-top: 28px;
+	}
+
+	.tigridcraft-details {
+		padding-top: 28px;
+		margin-top: 28px;
+	}
+
+	.tigridcraft-code {
+		padding: 14px 16px;
+		font-size: 0.875rem;
+	}
+}

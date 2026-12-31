@@ -55,7 +55,7 @@ const domains: Record<string, string> = {
     tesselmapper: "products", shelly_pearl_studio: "products", tiger_tailgating_pros: "products", educational_experience: "experiences", professional_experience: "experiences", rubix_cube_solver: "experiences",
 };
 // Projects without an on-site route fall back to their portfolio entry link.
-const routes: Record<string, string> = { tiger_programming_language: "/tiger" };
+const routes: Record<string, string> = { tiger_programming_language: "/tiger", tigridcraft: "/tigridcraft" };
 const projectIds: string[] = [...featuredProjects.map(({ id }) => id), ...Object.keys(english.portfolio.entries).filter((id) => !featuredProjects.some((project) => project.id === id))];
 export const ATLAS_HUB = "portfolio_website";
 export const ATLAS_FAMILIES: AtlasFamily[] = [
@@ -66,7 +66,7 @@ export const ATLAS_FAMILIES: AtlasFamily[] = [
     { id: "wasm", projects: ["formatter", "alkalab", "chess_engine", "snake", "rubix_cube_solver", "reclaim_4160", "tiger_programming_language"] },
     { id: "libraries", projects: ["scripting_library"] },
     { id: "languages", projects: ["interop", "connect_four", "turing_machine", "rijndael_encryption"] },
-    { id: "automation", projects: ["biblioteca", "python_maps", "pdf_builder", "neovim_config"] },
+    { id: "automation", projects: ["biblioteca", "python_maps", "pdf_builder", "neovim_config", "tigridcraft"] },
     { id: "experience", projects: ["professional_experience", "educational_experience"] },
 ].map((family, index, families) => {
     const angle = -Math.PI / 2 + index * Math.PI * 2 / families.length;

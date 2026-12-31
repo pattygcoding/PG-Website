@@ -14,6 +14,7 @@ const pages = [
 	{ route: "portfolio", title: t.portfolio.title, description: "Projects across SaaS products, programming languages, WebAssembly apps, and developer tools.", image: IMG("logo.png") },
 	{ route: "contact", title: t.contact.title, description: t.contact.description, image: IMG("logo.png") },
 	{ route: "tiger", title: t.tiger.title, description: t.tiger.description, image: IMG("tiger.png") },
+	{ route: "tigridcraft", title: t.tigridcraft.title, description: t.tigridcraft.description, image: IMG("tigridcraft/screenshot-dialog.webp") },
 	{ route: "formatter", title: t.formatter.title, description: t.formatter.description, image: IMG("formatter.png") },
 	{ route: "languages", title: t.languages.title, description: t.languages.description, image: IMG("map.png") },
 	{ route: "credits", title: t.credits.title, description: t.credits.description, image: IMG("logo.png") },

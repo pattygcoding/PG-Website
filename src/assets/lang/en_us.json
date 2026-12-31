@@ -7,6 +7,7 @@
     "projects": "Featured Projects",
     "arcade": "Arcade",
     "tiger": "Tiger - A Custom Programming Language",
+    "tigridcraft": "Tigridcraft",
     "alkalab": "Alkalab",
     "chess_engine": "Chess Engine",
     "rustcraft": "Rustcraft",
@@ -28,6 +29,7 @@
     "portfolio_description": "software catalog // featured works",
     "projects_description": "interactive tools & compilers",
     "tiger_description": "custom compiler & AST visualizer",
+    "tigridcraft_description": "GridCraft fork with Tiger scripting",
     "snake_description": "classic arcade game / WASM",
     "alkalab_description": "chemistry lab simulation / WASM",
     "chess_engine_description": "bitboard engine / WASM & worker",
@@ -438,6 +440,11 @@
         "text": "A custom programming language and interpreter written in Rust, exploring language runtime design, execution behavior, and performance tradeoffs. The original Go interpreter is still available as a legacy implementation. Compiling the interpreter to WebAssembly put it in the portfolio as a live page where programs can be run.",
         "link": "https://www.pattygcoding.com/tiger"
       },
+      "tigridcraft": {
+        "title": "Tigridcraft",
+        "text": "A fork of the Rust spreadsheet GridCraft that embeds the Tiger programming language for workbook scripting. Adds a Tiger ribbon tab, a script dialog with output and error reporting, one undoable step per run with rollback on error, a 1,000,000-step VM cap, and a headless CLI subcommand.",
+        "link": "/tigridcraft"
+      },
       "tiger_tailgating_pros": {
         "title": "Tiger Tailgating Pros Website",
         "text": "A React site built for a tailgating business in Clemson, SC. It lays out the menu and services and gives visitors a way to request a quote.",
@@ -558,6 +565,71 @@
     "benchmark_label": "Benchmarks",
     "benchmark_title": "At or ahead of CPython.",
     "benchmark_copy": "Eight asserted sections of one fixed in-process workload. CPython exec time over Tiger execute-alone time, with each program's compile removed from both sides."
+  },
+  "tigridcraft": {
+    "title": "Tigridcraft",
+    "description": "A fork of GridCraft that embeds the Tiger programming language for workbook scripts, with a ribbon tab, script dialog, undoable runs, rollback on error, and a CLI command.",
+    "lockup_alt": "Tigridcraft",
+    "intro": "A fork of GridCraft that uses Tiger for workbook scripts. Scripts run in-process through the same command registry as the ribbon, CLI, and MCP server, offering a readable language for spreadsheet automation.",
+    "repo_link": "View Tigridcraft on GitHub",
+    "tiger_link": "Try the Tiger language",
+    "upstream_link": "Upstream GridCraft repository",
+    "screenshots_heading": "In the workbook",
+    "screenshots_intro": "The Tiger tab opens a modal editor directly over the open sheet. The sequence below runs a revenue script on sales.csv.",
+    "screenshots": [
+      {
+        "id": "tab",
+        "title": "Tiger ribbon tab",
+        "caption": "Click Run Script on the Tiger ribbon tab (right after Automate) to open the editor while viewing a workbook.",
+        "alt": "Tigridcraft showing sales.csv with the Tiger ribbon tab selected and the Run Script button visible"
+      },
+      {
+        "id": "dialog",
+        "title": "Tiger Script dialog",
+        "caption": "Write or paste code, run with Ctrl+Enter or Cmd+Enter, and inspect printed output or errors in the pane below.",
+        "alt": "The Tiger Script dialog with the sales script in the editor, Close, Clear, and Run buttons, and output showing Rows filled: 12 and Revenue total: 4237.55"
+      },
+      {
+        "id": "results",
+        "title": "Sheet after the run",
+        "caption": "The Revenue column fills with formatted values and the Total row updates to 144 and $4,237.55 as a single undoable step.",
+        "alt": "The sales.csv sheet after running the script, with the Revenue column filled in currency format and a Total row showing 144 and $4,237.55"
+      }
+    ],
+    "sample_heading": "Sample script",
+    "sample_intro": "This script reads unit counts and prices from D2:E13, writes each row total into column F through gridcraft.run, and prints a summary.",
+    "sample_filename": "sales_revenue.tg",
+    "sample_language": "Tiger",
+    "cli_label": "Headless CLI",
+    "adds_heading": "What the fork adds",
+    "adds": [
+      {
+        "title": "Tiger ribbon tab",
+        "text": "Adds a Tiger tab with a Run Script button next to Automate."
+      },
+      {
+        "title": "Tiger Script dialog",
+        "text": "Multi-line code editor with Run (Ctrl+Enter or Cmd+Enter), Clear, and Close controls plus an output and error pane."
+      },
+      {
+        "title": "Atomic undo and rollback",
+        "text": "Every run records one undo step for the whole workbook and rolls back every edit if the script fails."
+      },
+      {
+        "title": "Default 1,000,000-step cap",
+        "text": "The embedded VM stops runaway loops at 1,000,000 steps by default while exposing gridcraft.run, get_cell, get_range, active_sheet, and sheet_names."
+      },
+      {
+        "title": "Headless CLI subcommand",
+        "text": "Runs .tg files against a workbook or sample directly from gridcraft-cli tiger."
+      }
+    ],
+    "limits_heading": "Current limits",
+    "limits": [
+      "Scripts stay in the app session and are not saved inside workbook files yet.",
+      "There are no on-open or on-edit event hooks yet.",
+      "There is no interactive Stop button yet; runaway loops end when they hit the step cap."
+    ]
   },
   "tab": {
     "title": "Patrick Goodwin",

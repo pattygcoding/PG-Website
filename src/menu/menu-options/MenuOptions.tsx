@@ -78,6 +78,7 @@ const MenuOptions = ({ handleToggle, closeMenu }: MenuOptionsProps) => {
 		portfolio_translator: "portfolio_website",
 		scripting_library: "scripting_library",
 		tiger: "tiger_programming_language",
+		tigridcraft: "tigridcraft",
 		alkalab: "alkalab",
 		chess_engine: "chess_engine",
 		reclaim_4160: "reclaim_4160",

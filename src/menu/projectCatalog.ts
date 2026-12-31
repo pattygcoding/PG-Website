@@ -1,7 +1,7 @@
 import type { IconType } from "react-icons";
 import { GiChessKnight, GiConsoleController, GiCube } from "react-icons/gi";
 import { VscTerminal, VscGlobe, VscJson, VscFileCode } from "react-icons/vsc";
-import { TbArrowsLeftRight, TbBox, TbCpu, TbDeviceGamepad2, TbFlask, TbGridDots, TbHammer, TbLock, TbShoppingCart, TbSitemap } from "react-icons/tb";
+import { TbArrowsLeftRight, TbBox, TbCpu, TbDeviceGamepad2, TbFlask, TbGridDots, TbHammer, TbLock, TbShoppingCart, TbSitemap, TbTable } from "react-icons/tb";
 import l from "@/assets/links/links.json";
 
 export interface ProjectCatalogEntry {
@@ -44,4 +44,5 @@ export const projects: ProjectCatalogEntry[] = [
 	{ key: "portfolio_translator", path: l.menu.languages, icon: VscGlobe },
 	{ key: "scripting_library", path: l.scripts.home, icon: VscFileCode, external: true },
 	{ key: "tiger", path: l.menu.tiger, icon: VscTerminal },
+	{ key: "tigridcraft", path: l.menu.tigridcraft, icon: TbTable },
 ];

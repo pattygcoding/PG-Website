@@ -82,7 +82,7 @@ test("uses title case for atlas family labels", () => {
 });
 
 test("search uses translated display labels rather than internal identifiers", () => {
-    expect(filterAtlasProjects("all", "WebAssembly", portfolioEntries, atlasSkillLabels).map(({ id }) => id)).toEqual(["formatter", "portfolio_website", "alkalab", "chess_engine", "rubix_cube_solver", "snake", "reclaim_4160", "rustcraft", "tiger_programming_language"]);
+    expect(filterAtlasProjects("all", "WebAssembly", portfolioEntries, atlasSkillLabels).map(({ id }) => id)).toEqual(["formatter", "portfolio_website", "alkalab", "chess_engine", "rubix_cube_solver", "snake", "reclaim_4160", "rustcraft", "tiger_programming_language", "tigridcraft"]);
     expect(filterAtlasProjects("all", ".NET", portfolioEntries, { ...ATLAS_SKILL_LABELS, ...atlasSkillLabels }).map(({ id }) => id)).toContain("grocery_app");
     expect(filterAtlasProjects("all", "Datenfluss", entries, { pipelines: "Datenfluss" })).toHaveLength(3);
 });
