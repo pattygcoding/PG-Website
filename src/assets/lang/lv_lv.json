@@ -50,7 +50,8 @@
     "directory_by_group": "Pēc grupas",
     "lock_projects": "Bloķēt projekta skatu",
     "unlock_projects": "Atbloķēt projekta skatu",
-    "open_page": "Atvērt lapu"
+    "open_page": "Atvērt lapu",
+    "tigridcraft_description": "GridCraft atzarojums ar Tiger skriptēšanu"
   },
   "home": {
     "title": "Vecākais Full-Stack inženieris | Produkti un sistēmas",
@@ -61,8 +62,8 @@
       "fourth": "Raksturotā programmatūras inženieris"
     },
     "footer": "Šis vietnes ir pieejama 100+ valodās.",
-    "descriptionA": "Vecākais pilnsteka inženieris ar vairāk nekā 7 gadu pieredzi ražošanas tīmekļa lietotņu un to pamatā esošo sistēmu izstrādē. Šajā vietnē ir apkopoti projekti, valodas un rīki, ko veidoju publiski.",
-    "descriptionB": "Darbs ietver front-end saskarnes, API, datu modeļus un ar tiem saistīto izvietošanas procesu. Klientu projektus, kļūdu labojumus, piekļūstamības uzlabošanu un koda pārskatus nodrošina sadaļa Mani pakalpojumi.",
+    "descriptionA": "Vecākais pilna steka inženieris ar vairāk nekā 7 gadu pieredzi ražošanas tīmekļa lietotņu un to pamatsistēmu izstrādē. Šī vietne apkopo projektus, valodas un rīkus, ko veidoju publiski.",
+    "descriptionB": "Darbs aptver front endus, API, datu modeļus un to izvietošanas ceļu. Klientu projektus, kļūdu labojumus, pieejamības darbus un koda pārskatus apstrādā caur Mani pakalpojumi.",
     "portfolio_button": "Mans Portfelis",
     "contact_button": "Sazinieties ar mani",
     "about_button": "Par Mani",
@@ -201,7 +202,7 @@
       "focus_label": "Fokuss",
       "based_label": "Atrodas"
     },
-    "business_link": "Klientu projekti, kļūdu labojumi un koda pārskati: Mani pakalpojumi",
+    "business_link": "Klientu projekti, kļūdu labojumi un koda pārskates: Mani pakalpojumi",
     "business_button": "Mani pakalpojumi"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Mana profesionālā pieredze",
-        "text": "Vairāk par septiņiem gadiem kā profesionālais programmatūras inženieris, dažiņi uz produktu komandām un iekšējiem biznesa platformām. Darbs ietver lietotnes kodu, arhitektūru un piegādes lēmumus; LinkedIn ir pilna darba vēsture.",
+        "text": "Vairāk nekā septiņi gadi kā profesionālam programmatūras inženierim, galvenokārt produktu komandās un iekšējās biznesa platformās. Darbs aptver gan lietotņu kodu, gan arhitektūru un piegādes lēmumus; pilna darba vēsture ir LinkedIn.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio oficiālā vietne — rokdarbu dāvanu un izkārtņu veikals Simpsonville, Dienvidkarolīnā. Izveidota ar Vue 3, TypeScript un Vite; tajā ir veikala katalogs, dizaini saistīti ar Etsy, pielāgotu pasūtījumu pieprasījumi tiek savākti ar tīmekļa veidlapu, un tiek nodrošinātas iepriekš renderētas lapas ar tīriem metadatiem meklēšanai un kopīgošanai."
+      },
+      "tesselmapper": {
+        "text": "Uz promptiem balstīta kartogrāfijas lietotne, kas aprakstu pārvērš pielāgotā kartē. React un TypeScript priekšgals GitHub Pages; NestJS API Hetzner aiz Caddy; Firebase Auth un Firestore kontiem un datiem; strukturēta kartes ģenerēšana caur OpenRouter; Infisical noslēpumiem; Cloudflare DNS, proxy un WAF; Resend transakciju e-pastiem."
+      },
+      "tigridcraft": {
+        "text": "Rust izklājlapas GridCraft atzarojums, kas iegulda Tiger programmēšanas valodu darbgrāmatu skriptēšanai. Pievieno Tiger lenti, skripta dialogu ar izvadi un kļūdu ziņošanu, vienu atceļamu soli katrā palaišanā ar atcelšanu kļūdas gadījumā, 1 000 000 soļu VM ierobežojumu un bezgalvas CLI apakškomandu."
       }
     },
     "sort_label": "Kārtot projektus",
@@ -460,7 +467,7 @@
     "description": "Atbildu uz e-pasta un LinkedIn ziņojumiem. Ja ir mans numurs, atzvanu atpakaļ; vēlos to nepublicēt šeit.",
     "social_aria": "Sociālo kontaktu saites",
     "eyebrow": "Kontakti",
-    "statement": "Vai jums ir jautājums par maniem projektiem, rakstiem vai šo vietni? Nosūtiet ziņu, un es jums atbildēšu.",
+    "statement": "Ir jautājums par maniem projektiem, rakstiem vai šo vietni? Nosūtiet ziņu, un es atbildēšu.",
     "email_label": "E-pasts",
     "copy_email": "Kopēt e-pastu",
     "copy_hint": "Atver jūsu pasta klientu ar aizpildītu adresi.",
@@ -472,10 +479,10 @@
     "reply_channel_value": "E-pasts vai LinkedIn",
     "form": {
       "title": "Nosūtīt vaicājumu",
-      "text": "Pastāstiet, ko vēlaties pajautāt vai pastāstīt. Projektu darbiem izmantojiet Mani pakalpojumi.",
+      "text": "Pastāstiet, ko vēlaties jautāt vai dalīties. Projekta darbiem izmantojiet sadaļu Mani pakalpojumi.",
       "name_label": "Vārds",
       "email_label": "E-pasts",
-      "message_label": "Ko vēlaties pajautāt?",
+      "message_label": "Ko vēlaties jautāt?",
       "message_hint": "Norādiet lapu vai projektu, par kuru jautājat.",
       "required": "Obligāts",
       "captcha_label": "Pārbaude",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Vietnes lapas",
     "footer_tagline": "Vecākais pilna steka inženieris · Orlando, FL",
-    "business_prefix": "Klientu projektu, kļūdu labojumu, piekļūstamības darba vai koda pārskatīšanas gadījumā apmeklējiet",
+    "business_prefix": "Klientu projektiem, kļūdu labojumiem, pieejamības darbiem vai koda pārskatēm apmeklējiet",
     "business_link": "Mani pakalpojumi"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patriks Gudvins",
-    "description": "Seniors pilnsteka inženieris ar 7+ gadu pieredzi SaaS produktu un ražošanas web sistēmu izstrādē."
+    "description": "Vecākais full-stack inženieris ar vairāk nekā 7 gadu pieredzi SaaS produktu un ražošanas tīmekļa sistēmu izstrādē."
   },
   "copy": {
     "text": "Kopēt",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas un Language Globe ir interaktīvas vizuālas funkcijas. Tās nodrošina saraksta skatus vai teksta alternatīvas un tastatūras vadību, taču dažas 3D un kartes mijiedarbības joprojām var būt sarežģītas dažiem lietotājiem.",
             "Daži vecāki projektu demo un eksperimenti var neatbilst visiem kritērijiem. Es laboju ziņotās problēmas pēc iespējas ātrāk.",
-            "Pieprasījumu veidlapa izmanto hCaptcha — trešās puses verifikācijas pakalpojumu. Ja pārbaude netiek ielādēta vai jūs nevarat to pabeigt, rakstiet uz pattygsocials@gmail.com, lai sazinātos ar mani citā veidā.",
+            "Pieteikuma forma izmanto hCaptcha, trešās puses verifikācijas pakalpojumu. Ja pārbaude neielādējas vai to nevar pabeigt, rakstiet uz pattygsocials@gmail.com, lai sazinātos citādi.",
             "Šī politika un pārējās juridiskās lapas ir pieejamas angļu valodā. Ja jums nepieciešams šis paziņojums citā valodā vai formātā, rakstiet man."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Atsauksmes",
           "paragraphs": [
-            "Rakstiet uz pattygsocials@gmail.com, norādot lapu, ko mēģinājāt darīt, un izmantoto palīgtehnoloģiju vai pārlūku. Es cenšos atbildēt piecu darba dienu laikā un piedāvāšu piekļūstamu alternatīvu jebkuram uzdevumam, ko vietne bloķē."
+            "Rakstiet uz pattygsocials@gmail.com, norādot lapu, ko mēģinājāt darīt un izmantoto palīgtehnoloģiju vai pārlūku. Atbildu piecu darba dienu laikā un piedāvāšu pieejamu alternatīvu jebkuram uzdevumam, ko vietne bloķē."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Pieredze",
     "description": "Patrick Goodwin, vecākā pilnsteika inženiera, profesionālā pieredze un sertifikāti.",
-    "statement": "Septiņi gadi pilnsteika inženierijā SaaS produktos, apdrošināšanas platformās, izglītības rīkos un tiešsaistes kopienās. Tālāk redzamā laika līnija un kvalifikācijas aptver lomas un sertifikātus, kas ir šī darba pamatā."
+    "statement": "Septiņi gadi pilna steka inženierijā SaaS produktos, apdrošināšanas platformās, izglītības rīkos un tiešsaistes kopienās. Zemāk esošā laika skala un kvalifikācijas aptver lomas un sertifikātus, kas stāv aiz šī darba."
   },
   "services": {
     "title": "Pakalpojumi",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Izvietošana un automatizācija",
-            "text": "Būvēšanas un izlaišanas plūsmas, konteinerizēti pakalpojumi, CI pārbaudes un mitināšana Azure, AWS, Hetzner, Cloudflare, Caddy, Docker un GitHub Pages. Ja tas darbojas katru nedēļu, es to automatizēju."
+            "text": "Būvēšanas un izlaišanas konveijeri, konteinerizēti pakalpojumi, CI pārbaudes un mitināšana Azure, AWS, Hetzner, Cloudflare, Caddy, Docker un GitHub Pages. Ja tas darbojas katru nedēļu, es to automatizēju."
           },
           {
             "title": "AI un darbplūsmu automatizācija",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Apturēt fona kustību",
     "play": "Atsākt fona kustību"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Pievieno Tiger cilni ar pogu Palaist skriptu blakus Automatizēt.",
+        "title": "Tiger cilne"
+      },
+      {
+        "text": "Daudzrindu koda redaktors ar vadīklām Palaist (Ctrl+Enter vai Cmd+Enter), Notīrīt un Aizvērt, kā arī izvades un kļūdu rūti.",
+        "title": "Tiger skripta dialoglodziņš"
+      },
+      {
+        "text": "Katra palaišana ieraksta vienu atsaukšanas soli visai darbgrāmatai un atceļ visas izmaiņas, ja skripts neizdodas.",
+        "title": "Atomāra atsaukšana un atcelšana"
+      },
+      {
+        "text": "Iegultā VM pēc noklusējuma aptur nekontrolētas cilpas pie 1 000 000 soļiem, vienlaikus piedāvājot gridcraft.run, get_cell, get_range, active_sheet un sheet_names.",
+        "title": "Noklusējuma 1 000 000 soļu ierobežojums"
+      },
+      {
+        "text": "Palaiž .tg failus pret darbgrāmatu vai paraugu tieši no gridcraft-cli tiger.",
+        "title": "CLI apakškomanda bez saskarnes"
+      },
+      {
+        "text": "Saglabā skriptus .xlsx, .xlsm un GridCraft JSON darbgrāmatās ar izvēlētāju, saglabāšanu ar pārrakstīšanas apstiprinājumu un dzēšanu ar atjaunošanu.",
+        "title": "Darbgrāmatā saglabāti skripti"
+      },
+      {
+        "text": "Izpilda atvēršanas un ierobežotus pēc rediģēšanas apstrādātājus ar atvēršanas brīža paziņojuma joslu neuzticamiem failiem no diska: Palaist vai Nepalaist.",
+        "title": "Notikumu āķi un uzticamības kontrole"
+      },
+      {
+        "text": "Izpilda skriptus darbvirsmas darba pavedienā ar kooperatīvu apturēšanas atcelšanu, atstājot darbgrāmatu nemainītu, kad apturēts.",
+        "title": "Fona izpilde un apturēšana"
+      }
+    ],
+    "adds_heading": "Ko pievieno atzarojums",
+    "cli_label": "Bezgalvas CLI",
+    "description": "GridCraft atzarojums, kas iegulda Tiger darbgrāmatu skriptiem, ar saglabātiem skriptiem, notikumu āķiem, atceļamām izpildēm, interaktīvu apturēšanu un CLI komandu.",
+    "intro": "GridCraft atzarojums, kas izmanto Tiger darbgrāmatu skriptiem. Skripti darbojas procesā caur to pašu komandu reģistru kā lente, CLI un MCP serveris, piedāvājot lasāmu valodu izklājlapu automatizācijai.",
+    "limits": [
+      "Saglabātie skripti saglabājas .xlsx, .xlsm un GridCraft JSON formātos (līdz 100 skriptiem, 256 KiB katrs); plakanie eksporti, piemēram, CSV, TSV un HTML, tos atmet.",
+      "Neuzticami faili atslēdz atvēršanas un rediģēšanas āķus, līdz tiek noklikšķināts Palaist; vairāku šūnu rediģēšana nodod augšējo kreiso šūnu, un atsaukšana/atjaunošana nekad neizsauc āķus.",
+      "Fona apturēšana darbojas darbvirsmas darba pavedienā; WebAssembly darbojas sinhroni, un rediģēšana izpildes laikā noraida novecojušus rezultātus."
+    ],
+    "limits_heading": "Pašreizējie ierobežojumi",
+    "repo_link": "Skatīt TigridCraft GitHub",
+    "sample_heading": "Piemēra skripts",
+    "sample_intro": "Šis skripts nolasa vienību skaitus un cenas no D2:E13, ieraksta katras rindas kopsummu kolonnā F, izmantojot gridcraft.run, un izdrukā kopsavilkumu.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft rāda sales.csv ar atlasītu Tiger lentes cilni un redzamu Run Script pogu",
+        "caption": "Noklikšķiniet uz Run Script Tiger lentes cilnē (tieši pēc Automate), lai atvērtu redaktoru, skatot darbgrāmatu.",
+        "title": "Tiger lentes cilne"
+      },
+      {
+        "alt": "Tiger Script dialogs ar sales skriptu redaktorā, Close, Clear un Run pogām, un izvadi, kas rāda Rows filled: 12 un Revenue total: 4237.55",
+        "caption": "Rakstiet vai ielīmējiet kodu, palaidiet ar Ctrl+Enter vai Cmd+Enter un pārbaudiet izdrukāto izvadi vai kļūdas panelī zemāk.",
+        "title": "Tiger Script dialogs"
+      },
+      {
+        "alt": "sales.csv darblapa pēc skripta palaišanas, ar Revenue kolonnu aizpildītu valūtas formātā un Total rindu, kas rāda 144 un $4,237.55",
+        "caption": "Revenue kolonna aizpildās ar formatētām vērtībām, un Total rinda atjauninās uz 144 un $4,237.55 kā vienu atceļamu soli.",
+        "title": "Darblapa pēc palaišanas"
+      }
+    ],
+    "screenshots_heading": "Darbgrāmatā",
+    "screenshots_intro": "Tiger cilne atver modālu redaktoru tieši virs atvērtās lapas. Zemāk redzamā secība palaiž ieņēmumu skriptu uz sales.csv.",
+    "tiger_link": "Izmēģināt Tiger valodu",
+    "upstream_link": "GridCraft augšupējais repozitorijs"
   }
 }

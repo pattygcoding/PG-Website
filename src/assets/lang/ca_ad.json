@@ -50,7 +50,8 @@
     "directory_by_group": "Per grup",
     "lock_projects": "Bloqueja la vista del projecte",
     "unlock_projects": "Desbloqueja la vista del projecte",
-    "open_page": "Obre la pàgina"
+    "open_page": "Obre la pàgina",
+    "tigridcraft_description": "Fork de GridCraft amb scripting de Tiger"
   },
   "home": {
     "title": "Enginyer sènior Full-Stack | Producte i Sistemes",
@@ -61,8 +62,8 @@
       "fourth": "Enginyer de programari en producció"
     },
     "footer": "Aquest lloc web està disponible en 100+ idiomes.",
-    "descriptionA": "Enginyer full-stack sènior amb més de 7 anys d'experiència construint aplicacions web en producció i els sistemes que les sustenten. Aquest lloc web recull els projectes, llenguatges i eines que desenvolupo en públic.",
-    "descriptionB": "La feina abasta interfícies d'usuari, API, models de dades i el recorregut de desplegament associat. Els projectes de clients, les correccions d'errors, la feina d'accessibilitat i les revisions de codi es gestionen a través de «Els meus serveis».",
+    "descriptionA": "Enginyer full-stack sènior amb més de 7 anys d'experiència creant aplicacions web de producció i els sistemes que les sustenten. Aquest lloc recull els projectes, llenguatges i eines que desenvolupo en públic.",
+    "descriptionB": "La feina abasta front ends, API, models de dades i el camí de desplegament al seu voltant. Els projectes de clients, les correccions d'errors, la feina d'accessibilitat i les revisions de codi es gestionen a través de My Services.",
     "portfolio_button": "La meva cartera",
     "contact_button": "Contacta amb mi",
     "about_button": "Sobre mi",
@@ -201,7 +202,7 @@
       "focus_label": "Enfocament",
       "based_label": "Amb seu a"
     },
-    "business_link": "Projectes de clients, correccions d'errors i revisions de codi: Els meus serveis",
+    "business_link": "Projectes de client, correccions d'errors i revisions de codi: Els meus serveis",
     "business_button": "Els meus serveis"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "La meva experiència professional",
-        "text": "Més de set anys com a enginyer de programari professional, principalment en equips de producte i plataformes de negoci internes. El treball va des del codi d'aplicació fins a decisions d'arquitectura i lliurament; LinkedIn té l'historial laboral complet.",
+        "text": "Més de set anys com a enginyer de programari professional, principalment en equips de producte i plataformes empresarials internes. La feina va des del codi d'aplicació fins a decisions d'arquitectura i lliurament; LinkedIn té l'historial laboral complet.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "El lloc web oficial de Shelly Pearl Studio, una botiga de regals i rètols fets a mà a Simpsonville, South Carolina. Construït amb Vue 3, TypeScript i Vite, presenta el catàleg de la botiga, enllaça els dissenys a Etsy, recull sol·licituds de comandes personalitzades mitjançant un formulari web i publica pàgines prerenderitzades amb metadades netes per a la cerca i la compartició."
+      },
+      "tesselmapper": {
+        "text": "Una aplicació de cartografia guiada per prompts que converteix una descripció en un mapa personalitzat. Front end en React i TypeScript a GitHub Pages; API NestJS a Hetzner darrere de Caddy; Firebase Auth i Firestore per a comptes i dades; generació estructurada de mapes mitjançant OpenRouter; Infisical per a secrets; DNS, proxy i WAF de Cloudflare; Resend per a correu transaccional."
+      },
+      "tigridcraft": {
+        "text": "Un fork del full de càlcul en Rust GridCraft que integra el llenguatge de programació Tiger per a scripting de llibres de treball. Afegeix una pestanya de cinta de Tiger, un diàleg d'scripts amb sortida i informe d'errors, un pas desfàble per execució amb reversió en cas d'error, un límit de 1.000.000 de passos de la VM i una subordre CLI sense interfície."
       }
     },
     "sort_label": "Ordenar projectes",
@@ -460,7 +467,7 @@
     "description": "Respon als missatges de correu electrònic i LinkedIn. Si tens el meu número, tornaré la trucada; prefereixo no publicar-ho aquí.",
     "social_aria": "Enllaços de contacte social",
     "eyebrow": "Contacte",
-    "statement": "Tens alguna pregunta sobre els meus projectes, els meus escrits o aquest lloc web? Envia'm una nota i et respondré.",
+    "statement": "Tens alguna pregunta sobre els meus projectes, els meus escrits o aquest lloc? Envia un missatge i et respondré.",
     "email_label": "Correu electrònic",
     "copy_email": "Copiar correu",
     "copy_hint": "Obre el teu client de correu amb l'adreça ja emplenada.",
@@ -472,11 +479,11 @@
     "reply_channel_value": "Correu electrònic o LinkedIn",
     "form": {
       "title": "Envia una consulta",
-      "text": "Digues-me què vols preguntar o compartir. Per a projectes, fes servir Els meus serveis.",
+      "text": "Explica'm què vols preguntar o compartir. Per a projectes, utilitza Els meus serveis.",
       "name_label": "Nom",
       "email_label": "Correu electrònic",
       "message_label": "Què vols preguntar?",
-      "message_hint": "Inclou la pàgina o el projecte sobre el qual preguntes.",
+      "message_hint": "Indica la pàgina o el projecte sobre el qual preguntes.",
       "required": "Obligatori",
       "captcha_label": "Verificació",
       "submit": "Envia la consulta",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Pàgines del lloc",
     "footer_tagline": "Enginyer Full-Stack sènior · Orlando, FL",
-    "business_prefix": "Per a projectes de clients, correccions d'errors, tasques d'accessibilitat o revisions de codi, visita",
+    "business_prefix": "Per a projectes de client, correccions d'errors, treball d'accessibilitat o revisions de codi, visita",
     "business_link": "Els meus serveis"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Enginyer full-stack sénior amb 7+ anys d'experiència construint productes SaaS i sistemes web de producció."
+    "description": "Enginyer full-stack sènior amb més de 7 anys d'experiència construint productes SaaS i sistemes web de producció."
   },
   "copy": {
     "text": "Còpia",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "L'Engineering Atlas i el Language Globe són funcions visuals interactives. Proporcionen vistes de llista o alternatives de text i controls de teclat, però algunes interaccions 3D i de mapa encara poden ser difícils per a alguns usuaris.",
             "Algunes demostracions i experiments de projectes antics poden no complir tots els criteris. Corregeixo els problemes informats tan ràpidament com puc.",
-            "El formulari de consulta utilitza hCaptcha, un servei de verificació de tercers. Si la comprovació no es carrega o no la pots completar, envia un correu a pattygsocials@gmail.com per contactar amb mi d'una altra manera.",
+            "El formulari de consulta utilitza hCaptcha, un servei de verificació de tercers. Si la verificació no es carrega o no la podeu completar, envieu un correu a pattygsocials@gmail.com per contactar-me d'una altra manera.",
             "Aquesta política i les altres pàgines legals estan disponibles en anglès. Si necessites aquesta declaració en un altre idioma o format, envia'm un correu."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Comentaris",
           "paragraphs": [
-            "Envia un correu electrònic a pattygsocials@gmail.com amb la pàgina, què intentaves fer i la tecnologia d'assistència o el navegador que utilitzaves. Procuro respondre en cinc dies feiners i oferiré una alternativa accessible per a qualsevol tasca que el lloc web bloquegi."
+            "Envieu un correu a pattygsocials@gmail.com amb la pàgina, el que intentàveu fer i la tecnologia assistiva o el navegador que vau fer servir. Intento respondre en un termini de cinc dies laborables i oferiré una alternativa accessible per a qualsevol tasca que el lloc bloquegi."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Experiència",
     "description": "Experiència professional i certificacions de Patrick Goodwin, enginyer full-stack sènior.",
-    "statement": "Set anys d'enginyeria full-stack en productes SaaS, plataformes d'assegurances, eines educatives i comunitats en línia. La cronologia i les credencials següents cobreixen els rols i les certificacions que hi ha darrere de la feina."
+    "statement": "Set anys d'enginyeria full-stack en productes SaaS, plataformes d'assegurances, eines educatives i comunitats en línia. La cronologia i les credencials a continuació cobreixen els rols i les certificacions darrere de la feina."
   },
   "services": {
     "title": "Serveis",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Desplegament i automatització",
-            "text": "Pipelines de compilació i publicació, serveis en contenidors, comprovacions de CI i allotjament a Azure, AWS, Hetzner, Cloudflare, Caddy, Docker i GitHub Pages. Si s'executa cada setmana, ho automatitzo."
+            "text": "Pipelines de construcció i publicació, serveis contenidoritzats, comprovacions de CI i allotjament a Azure, AWS, Hetzner, Cloudflare, Caddy, Docker i GitHub Pages. Si s'executa cada setmana, ho automatitzo."
           },
           {
             "title": "IA i automatització de fluxos de treball",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pausa el moviment de fons",
     "play": "Reprèn el moviment de fons"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Afegeix una pestanya Tiger amb un botó Executa script al costat d'Automatitza.",
+        "title": "Pestanya Tiger de la cinta"
+      },
+      {
+        "text": "Editor de codi multilínia amb controls Executa (Ctrl+Enter o Cmd+Enter), Esborra i Tanca, més un panell de sortida i errors.",
+        "title": "Diàleg Tiger Script"
+      },
+      {
+        "text": "Cada execució registra un pas de desfer per a tot el llibre i reverteix totes les edicions si l'script falla.",
+        "title": "Desfer atòmic i reversió"
+      },
+      {
+        "text": "La màquina virtual integrada atura els bucles descontrolats a 1.000.000 de passos per defecte i exposa gridcraft.run, get_cell, get_range, active_sheet i sheet_names.",
+        "title": "Límit per defecte de 1.000.000 de passos"
+      },
+      {
+        "text": "Executa fitxers .tg contra un llibre o una mostra directament des de gridcraft-cli tiger.",
+        "title": "Subcomanda CLI sense interfície"
+      },
+      {
+        "text": "Desa scripts a llibres .xlsx, .xlsm i GridCraft JSON amb un selector, desa amb confirmació de sobreescriptura i elimina amb restauració.",
+        "title": "Scripts emmagatzemats al llibre"
+      },
+      {
+        "text": "Executa gestors d'obertura i d'edició posterior amb àmbit, amb una barra d'avís en obrir per a fitxers no fiables del disc: Executa o No executis.",
+        "title": "Ganxos d'esdeveniments i control de confiança"
+      },
+      {
+        "text": "Executa scripts en un fil de treball d'escriptori amb cancel·lació cooperativa de Stop, deixant el llibre de treball sense canvis quan s'atura.",
+        "title": "Execucions en segon pla i Stop"
+      }
+    ],
+    "adds_heading": "Què afegeix la bifurcació",
+    "cli_label": "CLI sense interfície",
+    "description": "Una bifurcació de GridCraft que incrusta Tiger per a scripts de llibre de treball, amb scripts emmagatzemats, ganxos d'esdeveniments, execucions desfebles, Stop interactiu i una ordre CLI.",
+    "intro": "Una bifurcació de GridCraft que usa Tiger per a scripts de llibre de treball. Els scripts s'executen en procés a través del mateix registre d'ordres que la cinta, la CLI i el servidor MCP, oferint un llenguatge llegible per a l'automatització de fulls de càlcul.",
+    "limits": [
+      "Els scripts emmagatzemats es conserven en .xlsx, .xlsm i GridCraft JSON (fins a 100 scripts, 256 KiB cadascun); les exportacions planes com CSV, TSV i HTML els descarten.",
+      "Els fitxers no fiables desactiven els ganxos d'obertura i edició fins que es fa clic a Executa; les edicions de diverses cel·les passen la cel·la superior esquerra, i desfer/refer mai no dispara ganxos.",
+      "Stop en segon pla s'executa en un fil de treball d'escriptori; WebAssembly s'executa síncronament, i editar durant una execució rebutja resultats obsolets."
+    ],
+    "limits_heading": "Límits actuals",
+    "repo_link": "Veure TigridCraft a GitHub",
+    "sample_heading": "Script d'exemple",
+    "sample_intro": "Aquest script llegeix les quantitats d'unitats i els preus de D2:E13, escriu el total de cada fila a la columna F mitjançant gridcraft.run i imprimeix un resum.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft mostrant sales.csv amb la pestanya de cinta Tiger seleccionada i el botó Executar script visible",
+        "caption": "Fes clic a Executar script a la pestanya de cinta Tiger (just després d'Automatitza) per obrir l'editor mentre visualitzes un llibre de treball.",
+        "title": "Pestanya de cinta Tiger"
+      },
+      {
+        "alt": "El diàleg Tiger Script amb l'script de vendes a l'editor, els botons Tancar, Esborrar i Executar, i la sortida que mostra Files omplertes: 12 i Total d'ingressos: 4237.55",
+        "caption": "Escriu o enganxa codi, executa amb Ctrl+Enter o Cmd+Enter i inspecciona la sortida impresa o els errors al panell inferior.",
+        "title": "Diàleg Tiger Script"
+      },
+      {
+        "alt": "El full sales.csv després d'executar l'script, amb la columna Revenue omplerta en format de moneda i una fila Total que mostra 144 i $4,237.55",
+        "caption": "La columna Revenue s'omple amb valors formatats i la fila Total s'actualitza a 144 i $4,237.55 en un sol pas que es pot desfer.",
+        "title": "Full després de l'execució"
+      }
+    ],
+    "screenshots_heading": "Al llibre de treball",
+    "screenshots_intro": "La pestanya Tiger obre un editor modal directament sobre el full obert. La seqüència següent executa un script d'ingressos sobre sales.csv.",
+    "tiger_link": "Prova el llenguatge Tiger",
+    "upstream_link": "Repositori upstream de GridCraft"
   }
 }

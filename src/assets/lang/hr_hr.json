@@ -50,7 +50,8 @@
     "directory_by_group": "Po grupi",
     "lock_projects": "Zaključaj prikaz projekta",
     "unlock_projects": "Otključaj prikaz projekta",
-    "open_page": "Otvori stranicu"
+    "open_page": "Otvori stranicu",
+    "tigridcraft_description": "Fork GridCrafta s Tiger skriptiranjem"
   },
   "home": {
     "title": "Senior Full-Stack inženjer | Proizvod i sustavi",
@@ -61,8 +62,8 @@
       "fourth": "Softverski inženjer za produkciju"
     },
     "footer": "Ova stranica je dostupna na 100+ jezika.",
-    "descriptionA": "Senior full-stack inženjer s više od 7 godina iskustva u izradi produkcijskih web aplikacija i sustava koji stoje iza njih. Ova stranica okuplja projekte, jezike i alate koje javno gradim.",
-    "descriptionB": "Rad obuhvaća front-endove, API-je, modele podataka i proces implementacije koji ih povezuje. Klijentski projekti, ispravci grešaka, rad na pristupačnosti i pregledi koda obrađuju se kroz Moje usluge.",
+    "descriptionA": "Senior full-stack inženjer s više od 7 godina iskustva u izradi produkcijskih web aplikacija i sustava iza njih. Ova stranica prikuplja projekte, jezike i alate koje gradim javno.",
+    "descriptionB": "Rad obuhvaća front-endove, API-je, podatkovne modele i putanju implementacije oko njih. Klijentski projekti, ispravci grešaka, pristupačnost i pregledi koda rješavaju se kroz Moje usluge.",
     "portfolio_button": "Moj portfelj",
     "contact_button": "Kontaktirajte me",
     "about_button": "O meni",
@@ -201,7 +202,7 @@
       "focus_label": "Fokus",
       "based_label": "Lokacija"
     },
-    "business_link": "Klijentski projekti, ispravci grešaka i pregledi koda: Moje usluge",
+    "business_link": "Klijentski projekti, ispravke grešaka i pregledi koda: Moje usluge",
     "business_button": "Moje usluge"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Moje profesionalno iskustvo",
-        "text": "Više od sedam godina kao profesionalni programer, većina na timovima proizvoda i unutarnjim poslovnim platformama. Posao se kreće od koda aplikacije do arhitekture i odluka o isporuci; LinkedIn ima cijelu povijest posla.",
+        "text": "Više od sedam godina kao profesionalni softverski inženjer, uglavnom u timovima za proizvod i internim poslovnim platformama. Rad se kreće od aplikacijskog koda do arhitekture i odluka o isporuci; LinkedIn ima punu povijest zaposlenja.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Službena web stranica za Shelly Pearl Studio, trgovinu ručno izrađenih darova i natpisa u Simpsonvilleu, Južna Karolina. Izgrađena s Vue 3, TypeScript i Vite, prikazuje katalog trgovine, povezuje dizajne s Etsyjem, prikuplja zahtjeve za prilagođene narudžbe putem web obrasca i isporučuje unaprijed generirane stranice s čistim metapodacima za pretraživanje i dijeljenje."
+      },
+      "tesselmapper": {
+        "text": "Aplikacija za kartografiju vođena upitima koja opis pretvara u prilagođenu kartu. React i TypeScript front-end na GitHub Pages; NestJS API na Hetzneru iza Caddyja; Firebase Auth i Firestore za račune i podatke; strukturirano generiranje karata kroz OpenRouter; Infisical za tajne; Cloudflare DNS, proxy i WAF; Resend za transakcijsku e-poštu."
+      },
+      "tigridcraft": {
+        "text": "Fork Rust proračunske tablice GridCraft koja ugrađuje programski jezik Tiger za skriptiranje radnih knjiga. Dodaje Tiger karticu vrpce, dijalog za skripte s izlazom i izvještavanjem o greškama, jedan korak koji se može poništiti po izvođenju s povratkom na prethodno stanje pri grešci, ograničenje VM-a od 1.000.000 koraka i headless CLI podnaredbu."
       }
     },
     "sort_label": "Poredaj projekte",
@@ -460,22 +467,22 @@
     "description": "Odgovaram na e-pošte i LinkedIn poruke. Ako imate moj broj, nazvat ću vas nazad; radije ga ne objavljujem ovdje.",
     "social_aria": "Linkovi za društveni kontakt",
     "eyebrow": "Kontakt",
-    "statement": "Imate li pitanje o mojim projektima, pisanju ili ovoj stranici? Pošaljite poruku i odgovorit ću vam.",
+    "statement": "Imate pitanje o mojim projektima, tekstovima ili ovoj stranici? Pošaljite poruku i javit ću vam se.",
     "email_label": "E-pošta",
     "copy_email": "Kopiraj e-poštu",
     "copy_hint": "Otvara vaš poštanski klijent s unesenom adresom.",
     "based_in_label": "Lokacija",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Fokus",
-    "working_style_value": "Softversko inženjerstvo i razvojni alati",
+    "working_style_value": "Softversko inženjerstvo i alati za razvoj",
     "reply_channel_label": "Kanal za odgovor",
     "reply_channel_value": "E-pošta ili LinkedIn",
     "form": {
       "title": "Pošaljite upit",
-      "text": "Recite mi što želite pitati ili podijeliti. Za projektni rad koristite Moje usluge.",
+      "text": "Recite mi što želite pitati ili podijeliti. Za projektne poslove koristite Moje usluge.",
       "name_label": "Ime",
       "email_label": "E-pošta",
-      "message_label": "Što želite pitati?",
+      "message_label": "Što biste željeli pitati?",
       "message_hint": "Navedite stranicu ili projekt o kojem pitate.",
       "required": "Obavezno",
       "captcha_label": "Provjera",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Stranice web-mjesta",
     "footer_tagline": "Viši inženjer za full-stack · Orlando, FL",
-    "business_prefix": "Za klijentske projekte, ispravke grešaka, rad na pristupačnosti ili preglede koda posjetite",
+    "business_prefix": "Za klijentske projekte, ispravke grešaka, pristupačnost ili pregled koda, posjetite",
     "business_link": "Moje usluge"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack inženjer s 7+ godina iskustva u izgradnji SaaS proizvoda i produkcijskih web sustava."
+    "description": "Senior full-stack inženjer s više od 7 godina iskustva u izgradnji SaaS proizvoda i produkcijskih web sustava."
   },
   "copy": {
     "text": "Kopirati",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas i Language Globe interaktivne su vizualne značajke. Pružaju prikaze popisa ili tekstualne alternative i kontrole tipkovnice, ali neke 3D interakcije i interakcije s kartama i dalje mogu biti teške za neke korisnike.",
             "Neke starije demonstracije projekata i eksperimenti možda ne zadovoljavaju svaki kriterij. Prijavljene probleme ispravljam što je brže moguće.",
-            "Obrazac za upite koristi hCaptcha, uslugu verifikacije treće strane. Ako se provjera ne učita ili je ne možete dovršiti, pošaljite e-poštu na pattygsocials@gmail.com kako biste me kontaktirali na drugi način.",
+            "Obrazac za upit koristi hCaptcha, uslugu provjere treće strane. Ako se provjera ne učita ili je ne možete dovršiti, pošaljite e-poštu na pattygsocials@gmail.com kako biste me kontaktirali na drugi način.",
             "Ova politika i ostale pravne stranice dostupne su na engleskom. Ako vam je ova izjava potrebna na drugom jeziku ili u drugom formatu, pošaljite mi e-poštu."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Povratne informacije",
           "paragraphs": [
-            "Pošaljite e-poštu na pattygsocials@gmail.com s navedenom stranicom, opisom onoga što ste pokušavali učiniti te podatkom o pomoćnoj tehnologiji ili pregledniku koji ste koristili. Cilj mi je odgovoriti u roku od pet radnih dana i ponudit ću pristupačnu alternativu za svaki zadatak koji stranica blokira."
+            "Pošaljite e-poštu na pattygsocials@gmail.com s nazivom stranice, onim što ste pokušavali učiniti te pomoćnom tehnologijom ili preglednikom koji ste koristili. Cilj mi je odgovoriti u roku od pet radnih dana i ponuditi pristupačnu alternativu za svaki zadatak koji stranica blokira."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Iskustvo",
     "description": "Profesionalno iskustvo i certifikati: Patrick Goodwin, viši full-stack inženjer.",
-    "statement": "Sedam godina full-stack inženjeringa na SaaS proizvodima, platformama za osiguranje, obrazovnim alatima i online zajednicama. Vremenska crta i vjerodajnice u nastavku obuhvaćaju uloge i certifikate koji stoje iza rada."
+    "statement": "Sedam godina full-stack inženjerstva u SaaS proizvodima, osiguravajućim platformama, obrazovnim alatima i online zajednicama. Vremenska crta i vjerodajnice ispod pokrivaju uloge i certifikate iza rada."
   },
   "services": {
     "title": "Usluge",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Implementacija i automatizacija",
-            "text": "Pipelineovi za build i release, kontejnerizirane usluge, CI provjere i hosting na platformama Azure, AWS, Hetzner, Cloudflare, Caddy, Docker i GitHub Pages. Ako se izvodi svaki tjedan, automatiziram ga."
+            "text": "Cjevovodi za izgradnju i objavu, kontejnerizirane usluge, CI provjere i hosting na Azureu, AWS-u, Hetzneru, Cloudflareu, Caddyju, Dockeru i GitHub Pages. Ako se nešto izvodi svaki tjedan, automatiziram to."
           },
           {
             "title": "AI i automatizacija tijekova rada",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pauziraj pozadinsko kretanje",
     "play": "Nastavi pozadinsko kretanje"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Dodaje karticu Tiger s gumbom Pokreni skriptu pored Automatiziraj.",
+        "title": "Kartica Tiger na vrpci"
+      },
+      {
+        "text": "Višeredni uređivač koda s kontrolama Pokreni (Ctrl+Enter ili Cmd+Enter), Očisti i Zatvori te oknom za izlaz i pogreške.",
+        "title": "Dijalog Tiger Script"
+      },
+      {
+        "text": "Svako pokretanje bilježi jedan korak poništavanja za cijelu radnu knjigu i vraća sve izmjene ako skripta ne uspije.",
+        "title": "Atomsko poništavanje i vraćanje"
+      },
+      {
+        "text": "Ugrađeni VM po zadanim postavkama zaustavlja nekontrolirane petlje na 1.000.000 koraka, a izlaže gridcraft.run, get_cell, get_range, active_sheet i sheet_names.",
+        "title": "Zadano ograničenje od 1.000.000 koraka"
+      },
+      {
+        "text": "Pokreće .tg datoteke na radnoj knjizi ili uzorku izravno iz gridcraft-cli tiger.",
+        "title": "Podnaredba bezglavog CLI-ja"
+      },
+      {
+        "text": "Sprema skripte u .xlsx, .xlsm i GridCraft JSON radne knjige s biračem, spremanjem uz potvrdu prepisivanja i brisanjem uz vraćanje.",
+        "title": "Skripte pohranjene u radnoj knjizi"
+      },
+      {
+        "text": "Pokreće otvorene i ograničene obrade nakon uređivanja s trakom obavijesti Pokreni ili Ne pokreći pri otvaranju za nepouzdane datoteke s diska.",
+        "title": "Kuke događaja i provjera pouzdanosti"
+      },
+      {
+        "text": "Pokreće skripte na radnoj niti radne površine s kooperativnim otkazivanjem Stop, ostavljajući radnu knjigu nepromijenjenom pri zaustavljanju.",
+        "title": "Pozadinsko pokretanje i Stop"
+      }
+    ],
+    "adds_heading": "Što fork dodaje",
+    "cli_label": "CLI bez sučelja",
+    "description": "Fork GridCrafta koji ugrađuje Tiger za skripte radne knjige, sa spremljenim skriptama, kukama događaja, poništivim pokretanjima, interaktivnim Stop i naredbom CLI.",
+    "intro": "Fork GridCrafta koji koristi Tiger za skripte radne knjige. Skripte se izvode u procesu kroz isti registar naredbi kao vrpca, CLI i MCP poslužitelj, nudeći čitljiv jezik za automatizaciju proračunskih tablica.",
+    "limits": [
+      "Spremljene skripte ostaju u .xlsx, .xlsm i GridCraft JSON (do 100 skripti, 256 KiB po skripti); ravni izvozi poput CSV, TSV i HTML ih odbacuju.",
+      "Nepouzdane datoteke onemogućuju kuke otvaranja i uređivanja dok se ne klikne Pokreni; uređivanja više ćelija prosljeđuju gornju lijevu ćeliju, a poništavanje/ponavljanje nikad ne pokreće kuke.",
+      "Pozadinski Stop izvodi se na radnoj niti radne površine; WebAssembly se izvodi sinkrono, a uređivanje tijekom pokretanja odbacuje zastarjele rezultate."
+    ],
+    "limits_heading": "Trenutačna ograničenja",
+    "repo_link": "Pogledaj TigridCraft na GitHubu",
+    "sample_heading": "Primjer skripte",
+    "sample_intro": "Ova skripta čita količine i cijene iz D2:E13, upisuje ukupni iznos svakog retka u stupac F putem gridcraft.run i ispisuje sažetak.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft prikazuje sales.csv s odabranom karticom Tiger na vrpci i vidljivim gumbom Run Script",
+        "caption": "Kliknite Run Script na kartici Tiger na vrpci (odmah nakon Automate) da biste otvorili uređivač dok pregledavate radnu knjigu.",
+        "title": "Kartica Tiger na vrpci"
+      },
+      {
+        "alt": "Dijalog Tiger Script sa skriptom sales u uređivaču, gumbima Close, Clear i Run te izlazom koji prikazuje Rows filled: 12 i Revenue total: 4237.55",
+        "caption": "Napišite ili zalijepite kod, pokrenite ga s Ctrl+Enter ili Cmd+Enter i pregledajte ispisani izlaz ili pogreške u donjoj ploči.",
+        "title": "Dijalog Tiger Script"
+      },
+      {
+        "alt": "List sales.csv nakon pokretanja skripte, sa stupcem Revenue popunjenim u formatu valute i redkom Total koji prikazuje 144 i $4,237.55",
+        "caption": "Stupac Revenue popunjava se formatiranim vrijednostima, a redak Total ažurira se na 144 i $4,237.55 kao jedan korak koji se može poništiti.",
+        "title": "List nakon pokretanja"
+      }
+    ],
+    "screenshots_heading": "U radnoj bilježnici",
+    "screenshots_intro": "Kartica Tiger otvara modalni uređivač izravno preko otvorene tablice. Niz ispod pokreće skriptu prihoda na sales.csv.",
+    "tiger_link": "Isprobajte jezik Tiger",
+    "upstream_link": "Izvorni GridCraft repozitorij"
   }
 }

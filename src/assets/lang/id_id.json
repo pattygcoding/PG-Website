@@ -50,7 +50,8 @@
     "directory_by_group": "Per grup",
     "lock_projects": "Kunci tampilan proyek",
     "unlock_projects": "Buka kunci tampilan proyek",
-    "open_page": "Buka halaman"
+    "open_page": "Buka halaman",
+    "tigridcraft_description": "Fork GridCraft dengan skrip Tiger"
   },
   "home": {
     "title": "Insinyur Full-Stack Senior | Produk & Sistem",
@@ -62,7 +63,7 @@
     },
     "footer": "Situs ini tersedia dalam 100+ bahasa.",
     "descriptionA": "Insinyur full-stack senior dengan pengalaman 7+ tahun membangun aplikasi web produksi dan sistem di baliknya. Situs ini mengumpulkan proyek, bahasa, dan alat yang saya bangun secara publik.",
-    "descriptionB": "Pekerjaan ini mencakup front end, API, model data, dan jalur deployment di sekitarnya. Proyek klien, perbaikan bug, pekerjaan aksesibilitas, dan code review ditangani melalui Layanan Saya.",
+    "descriptionB": "Pekerjaan mencakup front end, API, model data, dan jalur deployment di sekitarnya. Proyek klien, perbaikan bug, pekerjaan aksesibilitas, dan tinjauan kode ditangani melalui Layanan Saya.",
     "portfolio_button": "Portofolio saya",
     "contact_button": "Hubungi saya",
     "about_button": "Tentang Saya",
@@ -201,7 +202,7 @@
       "focus_label": "Fokus",
       "based_label": "Berbasis di"
     },
-    "business_link": "Proyek klien, perbaikan bug, dan code review: Layanan Saya",
+    "business_link": "Proyek klien, perbaikan bug, dan tinjauan kode: Layanan Saya",
     "business_button": "Layanan Saya"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Pengalaman Profesional Saya",
-        "text": "Lebih dari tujuh tahun sebagai insinyur perangkat lunak profesional, sebagian besar di tim produk dan platform bisnis internal. Pekerjaan berkisar dari kode aplikasi hingga arsitektur dan keputusan pengiriman; LinkedIn memiliki riwayat pekerjaan lengkap.",
+        "text": "Lebih dari tujuh tahun sebagai insinyur perangkat lunak profesional, sebagian besar di tim produk dan platform bisnis internal. Pekerjaan mencakup kode aplikasi hingga keputusan arsitektur dan pengiriman; LinkedIn memiliki riwayat pekerjaan lengkap.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Situs web resmi Shelly Pearl Studio, toko hadiah dan papan nama buatan tangan di Simpsonville, South Carolina. Dibangun dengan Vue 3, TypeScript, dan Vite, situs ini menampilkan katalog toko, menautkan desain ke Etsy, mengumpulkan permintaan pesanan khusus melalui formulir web, dan mengirimkan halaman yang telah dirender sebelumnya dengan metadata yang bersih untuk pencarian dan berbagi."
+      },
+      "tesselmapper": {
+        "text": "Aplikasi kartografi berbasis prompt yang mengubah deskripsi menjadi peta kustom. Front end React dan TypeScript di GitHub Pages; API NestJS di Hetzner di belakang Caddy; Firebase Auth dan Firestore untuk akun dan data; pembuatan peta terstruktur melalui OpenRouter; Infisical untuk rahasia; DNS, proksi, dan WAF Cloudflare; Resend untuk email transaksional."
+      },
+      "tigridcraft": {
+        "text": "Fork dari spreadsheet GridCraft berbasis Rust yang menyematkan bahasa pemrograman Tiger untuk skrip workbook. Menambahkan tab ribbon Tiger, dialog skrip dengan keluaran dan pelaporan kesalahan, satu langkah yang dapat dibatalkan per eksekusi dengan rollback saat kesalahan, batas VM 1.000.000 langkah, dan subperintah CLI headless."
       }
     },
     "sort_label": "Urutkan proyek",
@@ -472,7 +479,7 @@
     "reply_channel_value": "Email atau LinkedIn",
     "form": {
       "title": "Kirim pertanyaan",
-      "text": "Beri tahu saya apa yang ingin Anda tanyakan atau bagikan. Untuk pekerjaan proyek, gunakan Layanan Saya.",
+      "text": "Ceritakan apa yang ingin Anda tanyakan atau bagikan. Untuk pekerjaan proyek, gunakan Layanan Saya.",
       "name_label": "Nama",
       "email_label": "Email",
       "message_label": "Apa yang ingin Anda tanyakan?",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Insinyur full-stack senior dengan 7+ tahun pengalaman membangun produk SaaS dan sistem web produksi."
+    "description": "Insinyur full-stack senior dengan pengalaman 7+ tahun membangun produk SaaS dan sistem web produksi."
   },
   "copy": {
     "text": "Menyalin",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas dan Language Globe adalah fitur visual interaktif. Keduanya menyediakan tampilan daftar atau alternatif teks dan kontrol keyboard, tetapi beberapa interaksi 3D dan peta mungkin masih sulit bagi sebagian pengguna.",
             "Beberapa demo proyek dan eksperimen lama mungkin tidak memenuhi setiap kriteria. Saya memperbaiki masalah yang dilaporkan secepat mungkin.",
-            "Formulir pertanyaan menggunakan hCaptcha, layanan verifikasi pihak ketiga. Jika pemeriksaan tidak dapat dimuat atau Anda tidak dapat menyelesaikannya, kirim email ke pattygsocials@gmail.com untuk menghubungi saya melalui cara lain.",
+            "Formulir pertanyaan menggunakan hCaptcha, layanan verifikasi pihak ketiga. Jika pemeriksaan tidak dapat dimuat atau Anda tidak dapat menyelesaikannya, kirim email ke pattygsocials@gmail.com untuk menghubungi saya dengan cara lain.",
             "Kebijakan ini dan halaman hukum lainnya tersedia dalam bahasa Inggris. Jika Anda memerlukan pernyataan ini dalam bahasa atau format lain, kirim email kepada saya."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Umpan balik",
           "paragraphs": [
-            "Kirim email ke pattygsocials@gmail.com dengan menyertakan halaman, apa yang ingin Anda lakukan, dan teknologi bantu atau browser yang Anda gunakan. Saya berupaya membalas dalam lima hari kerja dan akan menawarkan alternatif yang dapat diakses untuk tugas apa pun yang terhalang oleh situs."
+            "Kirim email ke pattygsocials@gmail.com dengan halaman, apa yang Anda coba lakukan, dan teknologi bantu atau peramban yang Anda gunakan. Saya berupaya membalas dalam lima hari kerja dan akan menawarkan alternatif yang dapat diakses untuk tugas apa pun yang diblokir situs."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Pengalaman",
     "description": "Pengalaman profesional dan sertifikasi Patrick Goodwin, insinyur full-stack senior.",
-    "statement": "Tujuh tahun rekayasa full-stack di produk SaaS, platform asuransi, alat pendidikan, dan komunitas online. Linimasa dan kredensial di bawah ini mencakup peran dan sertifikasi di balik pekerjaan tersebut."
+    "statement": "Tujuh tahun rekayasa full-stack di produk SaaS, platform asuransi, alat pendidikan, dan komunitas daring. Garis waktu dan kredensial di bawah mencakup peran dan sertifikasi di balik pekerjaan tersebut."
   },
   "services": {
     "title": "Layanan",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Deployment dan otomasi",
-            "text": "Pipeline build dan rilis, layanan dalam kontainer, pemeriksaan CI, dan hosting di Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, dan GitHub Pages. Jika dijalankan setiap minggu, saya mengotomatiskannya."
+            "text": "Pipeline build dan rilis, layanan terkontainerisasi, pemeriksaan CI, dan hosting di Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, dan GitHub Pages. Jika berjalan setiap minggu, saya mengotomatiskannya."
           },
           {
             "title": "AI dan otomasi alur kerja",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Jeda gerakan latar belakang",
     "play": "Lanjutkan gerakan latar belakang"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Menambahkan tab Tiger dengan tombol Jalankan Skrip di sebelah Otomatisasi.",
+        "title": "Tab pita Tiger"
+      },
+      {
+        "text": "Editor kode multi-baris dengan kontrol Jalankan (Ctrl+Enter atau Cmd+Enter), Bersihkan, dan Tutup serta panel keluaran dan kesalahan.",
+        "title": "Dialog Skrip Tiger"
+      },
+      {
+        "text": "Setiap eksekusi mencatat satu langkah undo untuk seluruh buku kerja dan membatalkan semua edit jika skrip gagal.",
+        "title": "Undo atomik dan rollback"
+      },
+      {
+        "text": "VM tertanam menghentikan loop tak terkendali pada 1.000.000 langkah secara default sambil mengekspos gridcraft.run, get_cell, get_range, active_sheet, dan sheet_names.",
+        "title": "Batas default 1.000.000 langkah"
+      },
+      {
+        "text": "Menjalankan file .tg terhadap buku kerja atau sampel langsung dari gridcraft-cli tiger.",
+        "title": "Subperintah CLI tanpa antarmuka"
+      },
+      {
+        "text": "Menyimpan skrip di buku kerja .xlsx, .xlsm, dan JSON GridCraft dengan pemilih, simpan dengan konfirmasi timpa, dan hapus dengan pemulihan.",
+        "title": "Skrip tersimpan di buku kerja"
+      },
+      {
+        "text": "Menjalankan handler terbuka dan terlingkup setelah edit, dengan bilah pemberitahuan Jalankan atau Jangan jalankan saat membuka untuk file tidak tepercaya dari disk.",
+        "title": "Hook peristiwa dan gerbang kepercayaan"
+      },
+      {
+        "text": "Menjalankan skrip pada thread worker desktop dengan pembatalan Stop kooperatif, sehingga workbook tetap tidak berubah saat dihentikan.",
+        "title": "Jalankan latar belakang dan Stop"
+      }
+    ],
+    "adds_heading": "Yang ditambahkan fork ini",
+    "cli_label": "CLI tanpa antarmuka",
+    "description": "Fork GridCraft yang menyematkan Tiger untuk skrip workbook, dengan skrip tersimpan, hook peristiwa, eksekusi yang dapat di-undo, Stop interaktif, dan perintah CLI.",
+    "intro": "Fork GridCraft yang menggunakan Tiger untuk skrip workbook. Skrip berjalan dalam proses melalui registri perintah yang sama dengan ribbon, CLI, dan server MCP, menyediakan bahasa yang mudah dibaca untuk otomasi spreadsheet.",
+    "limits": [
+      "Skrip tersimpan bertahan di .xlsx, .xlsm, dan JSON GridCraft (hingga 100 skrip, 256 KiB per skrip); ekspor datar seperti CSV, TSV, dan HTML menghapusnya.",
+      "File tidak tepercaya menonaktifkan hook buka dan edit sampai Run diklik; edit multi-sel meneruskan sel kiri atas, dan undo/redo tidak pernah memicu hook.",
+      "Stop latar belakang berjalan pada thread worker desktop; WebAssembly berjalan sinkron, dan pengeditan selama eksekusi menolak hasil usang."
+    ],
+    "limits_heading": "Batasan saat ini",
+    "repo_link": "Lihat TigridCraft di GitHub",
+    "sample_heading": "Contoh skrip",
+    "sample_intro": "Skrip ini membaca jumlah unit dan harga dari D2:E13, menulis total setiap baris ke kolom F melalui gridcraft.run, dan mencetak ringkasan.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft menampilkan sales.csv dengan tab pita Tiger dipilih dan tombol Jalankan Skrip terlihat",
+        "caption": "Klik Jalankan Skrip pada tab pita Tiger (tepat setelah Automate) untuk membuka editor saat melihat buku kerja.",
+        "title": "Tab pita Tiger"
+      },
+      {
+        "alt": "Dialog Skrip Tiger dengan skrip sales di editor, tombol Close, Clear, dan Run, serta output yang menampilkan Baris terisi: 12 dan Total pendapatan: 4237.55",
+        "caption": "Tulis atau tempel kode, jalankan dengan Ctrl+Enter atau Cmd+Enter, dan periksa output cetak atau kesalahan di panel bawah.",
+        "title": "Dialog Skrip Tiger"
+      },
+      {
+        "alt": "Lembar sales.csv setelah menjalankan skrip, dengan kolom Revenue terisi dalam format mata uang dan baris Total menampilkan 144 dan $4,237.55",
+        "caption": "Kolom Revenue terisi dengan nilai terformat dan baris Total diperbarui menjadi 144 dan $4,237.55 dalam satu langkah yang dapat dibatalkan.",
+        "title": "Lembar setelah dijalankan"
+      }
+    ],
+    "screenshots_heading": "Di dalam workbook",
+    "screenshots_intro": "Tab Tiger membuka editor modal langsung di atas sheet yang terbuka. Urutan di bawah menjalankan skrip pendapatan pada sales.csv.",
+    "tiger_link": "Coba bahasa Tiger",
+    "upstream_link": "Repositori GridCraft upstream"
   }
 }

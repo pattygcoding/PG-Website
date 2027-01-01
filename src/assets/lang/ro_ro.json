@@ -50,7 +50,8 @@
     "directory_by_group": "După grup",
     "lock_projects": "Blochează vizualizarea proiectului",
     "unlock_projects": "Deblochează vizualizarea proiectului",
-    "open_page": "Deschide pagina"
+    "open_page": "Deschide pagina",
+    "tigridcraft_description": "Fork al GridCraft cu scripting Tiger"
   },
   "home": {
     "title": "Inginer Senior Full-Stack | Produs și sisteme",
@@ -61,8 +62,8 @@
       "fourth": "Inginer Software de Producție"
     },
     "footer": "Acest site este disponibil în 100+ de limbi.",
-    "descriptionA": "Inginer full-stack senior cu peste 7 ani de experiență în construirea de aplicații web de producție și a sistemelor din spatele lor. Acest site adună proiectele, limbajele și instrumentele pe care le construiesc în public.",
-    "descriptionB": "Activitatea cuprinde front-end-uri, API-uri, modele de date și traseul de implementare din jurul acestora. Proiectele clienților, remedierile de erori, lucrările de accesibilitate și recenziile de cod sunt gestionate prin Serviciile mele.",
+    "descriptionA": "Inginer full-stack senior cu peste 7 ani de experiență în construirea de aplicații web de producție și a sistemelor din spatele lor. Acest site reunește proiectele, limbajele și instrumentele pe care le construiesc în public.",
+    "descriptionB": "Lucrarea acoperă interfețe, API-uri, modele de date și calea de deployment din jurul lor. Proiectele pentru clienți, remedierile de bug-uri, lucrările de accesibilitate și revizuirile de cod sunt gestionate prin Serviciile mele.",
     "portfolio_button": "Portofoliul meu",
     "contact_button": "Contactați-mă",
     "about_button": "Despre mine",
@@ -201,7 +202,7 @@
       "focus_label": "Domenii de interes",
       "based_label": "Cu sediul în"
     },
-    "business_link": "Proiecte pentru clienți, remedieri de erori și recenzii de cod: Serviciile mele",
+    "business_link": "Proiecte pentru clienți, remedieri de erori și revizuiri de cod: Serviciile mele",
     "business_button": "Serviciile mele"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Experiența mea profesională",
-        "text": "Peste șapte ani ca inginer software profesional, majoritar în echipe de produse și platforme de afaceri interne. Lucrul variază de la codul aplicației la decizii de arhitectură și livrare; LinkedIn are istoricul complet de joburi.",
+        "text": "Peste șapte ani ca inginer software profesionist, în principal în echipe de produs și platforme interne de business. Lucrarea variază de la cod de aplicație la decizii de arhitectură și livrare; LinkedIn are istoricul complet al joburilor.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Site-ul oficial al Shelly Pearl Studio, un magazin de cadouri și firme handmade în Simpsonville, South Carolina. Construit cu Vue 3, TypeScript și Vite, prezintă catalogul magazinului, leagă designurile de Etsy, colectează cereri de comenzi personalizate printr-un formular web și livrează pagini pre-randate cu metadate curate pentru căutare și partajare."
+      },
+      "tesselmapper": {
+        "text": "O aplicație de cartografie ghidată de prompturi care transformă o descriere într-o hartă personalizată. Front end React și TypeScript pe GitHub Pages; API NestJS pe Hetzner în spatele Caddy; Firebase Auth și Firestore pentru conturi și date; generare structurată de hărți prin OpenRouter; Infisical pentru secrete; Cloudflare DNS, proxy și WAF; Resend pentru e-mail tranzacțional."
+      },
+      "tigridcraft": {
+        "text": "Un fork al foii de calcul Rust GridCraft care încorporează limbajul de programare Tiger pentru scripting de workbook. Adaugă o filă Tiger în ribbon, un dialog de script cu ieșire și raportare de erori, un pas anulabil per rulare cu rollback la eroare, o limită de 1.000.000 de pași pentru VM și o subcomandă CLI headless."
       }
     },
     "sort_label": "Sortează proiectele",
@@ -466,16 +473,16 @@
     "copy_hint": "Deschide clientul tău de email cu adresa completată.",
     "based_in_label": "Cu sediul în",
     "based_in_value": "Orlando, FL",
-    "working_style_label": "Domeniu de interes",
+    "working_style_label": "Focus",
     "working_style_value": "Inginerie software și instrumente pentru dezvoltatori",
     "reply_channel_label": "Canal de răspuns",
     "reply_channel_value": "Email sau LinkedIn",
     "form": {
       "title": "Trimite o solicitare",
-      "text": "Spune-mi ce ai dori să întrebi sau să împărtășești. Pentru proiecte, folosește Serviciile mele.",
+      "text": "Spune-mi ce dorești să întrebi sau să împărtășești. Pentru lucrări de proiect, folosește Serviciile mele.",
       "name_label": "Nume",
       "email_label": "Email",
-      "message_label": "Ce ai dori să întrebi?",
+      "message_label": "Ce dorești să întrebi?",
       "message_hint": "Include pagina sau proiectul despre care întrebi.",
       "required": "Obligatoriu",
       "captcha_label": "Verificare",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Inginer senior full-stack cu 7+ ani de experiență în construirea de produse SaaS și sisteme web de producție."
+    "description": "Inginer full-stack senior cu peste 7 ani de experiență în construirea de produse SaaS și sisteme web de producție."
   },
   "copy": {
     "text": "Copie",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas și Language Globe sunt funcții vizuale interactive. Acestea oferă vizualizări în listă sau alternative textuale și controale pentru tastatură, dar unele interacțiuni 3D și cu harta pot fi încă dificile pentru unii utilizatori.",
             "Unele demo-uri și experimente mai vechi de proiect pot să nu îndeplinească toate criteriile. Remediaz problemele raportate cât de repede pot.",
-            "Formularul de solicitare folosește hCaptcha, un serviciu de verificare al unei terțe părți. Dacă verificarea nu se încarcă sau nu o poți finaliza, trimite un e-mail la pattygsocials@gmail.com pentru a mă contacta în alt mod.",
+            "Formularul de solicitare folosește hCaptcha, un serviciu de verificare furnizat de terți. Dacă verificarea nu se încarcă sau nu o puteți finaliza, trimiteți un e-mail la pattygsocials@gmail.com pentru a mă contacta altfel.",
             "Această politică și celelalte pagini legale sunt disponibile în engleză. Dacă ai nevoie de această declarație într-o altă limbă sau într-un alt format, trimite-mi un e-mail."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Trimite un e-mail la pattygsocials@gmail.com cu pagina, ce încercai să faci și tehnologia asistivă sau browserul folosit. Îmi propun să răspund în cinci zile lucrătoare și voi oferi o alternativă accesibilă pentru orice sarcină pe care site-ul o blochează."
+            "Trimiteți un e-mail la pattygsocials@gmail.com cu pagina, ce încercați să faceți și tehnologia asistivă sau browserul folosit. Îmi propun să răspund în cel mult cinci zile lucrătoare și voi oferi o alternativă accesibilă pentru orice sarcină blocată de site."
           ]
         },
         {
@@ -893,7 +900,7 @@
           },
           {
             "title": "Implementare și automatizare",
-            "text": "Pipeline-uri de build și lansare, servicii containerizate, verificări CI și găzduire pe Azure, AWS, Hetzner, Cloudflare, Caddy, Docker și GitHub Pages. Dacă rulează săptămânal, îl automatizez."
+            "text": "Pipeline-uri de build și release, servicii containerizate, verificări CI și hosting pe Azure, AWS, Hetzner, Cloudflare, Caddy, Docker și GitHub Pages. Dacă rulează în fiecare săptămână, o automatizez."
           },
           {
             "title": "AI și automatizarea fluxurilor de lucru",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Oprește mișcarea de fundal",
     "play": "Reia mișcarea de fundal"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Adaugă o filă Tiger cu un buton Run Script lângă Automate.",
+        "title": "Filă Tiger în panglică"
+      },
+      {
+        "text": "Editor de cod pe mai multe linii cu controale Run (Ctrl+Enter sau Cmd+Enter), Clear și Close, plus un panou de ieșire și erori.",
+        "title": "Dialog Tiger Script"
+      },
+      {
+        "text": "Fiecare rulare înregistrează un pas de anulare pentru întregul registru de lucru și anulează toate modificările dacă scriptul eșuează.",
+        "title": "Anulare atomică și revenire"
+      },
+      {
+        "text": "VM-ul încorporat oprește buclele necontrolate la 1.000.000 de pași implicit, expunând în același timp gridcraft.run, get_cell, get_range, active_sheet și sheet_names.",
+        "title": "Limită implicită de 1.000.000 de pași"
+      },
+      {
+        "text": "Rulează fișiere .tg pe un registru de lucru sau pe un exemplu direct din gridcraft-cli tiger.",
+        "title": "Subcomandă CLI headless"
+      },
+      {
+        "text": "Salvează scripturile în registre de lucru .xlsx, .xlsm și GridCraft JSON, cu selector, salvare cu confirmare de suprascriere și ștergere cu restaurare.",
+        "title": "Scripturi stocate în registru de lucru"
+      },
+      {
+        "text": "Rulează gestionari de deschidere și după editare cu domeniu restrâns, cu o bară de notificare la deschidere (Rulează sau Nu rula) pentru fișierele nesigure de pe disc.",
+        "title": "Hook-uri de eveniment și poartă de încredere"
+      },
+      {
+        "text": "Rulează scripturi pe un fir de execuție worker desktop cu anulare cooperativă la oprire, lăsând registrul de lucru neschimbat când este oprit.",
+        "title": "Rulări în fundal și oprire"
+      }
+    ],
+    "adds_heading": "Ce adaugă fork-ul",
+    "cli_label": "CLI fără interfață",
+    "description": "Un fork GridCraft care încorporează Tiger pentru scripturi de registru de lucru, cu scripturi stocate, hook-uri de eveniment, rulări anulabile, oprire interactivă și o comandă CLI.",
+    "intro": "Un fork GridCraft care folosește Tiger pentru scripturi de registru de lucru. Scripturile rulează în proces prin același registru de comenzi ca panglica, CLI-ul și serverul MCP, oferind un limbaj lizibil pentru automatizarea foilor de calcul.",
+    "limits": [
+      "Scripturile stocate persistă în .xlsx, .xlsm și GridCraft JSON (până la 100 de scripturi, 256 KiB fiecare); exporturile plate precum CSV, TSV și HTML le elimină.",
+      "Fișierele nesigure dezactivează hook-urile de deschidere și editare până la clic pe Rulează; editările pe mai multe celule transmit celula din stânga sus, iar anularea/refacerea nu declanșează niciodată hook-uri.",
+      "Oprirea în fundal rulează pe un fir worker desktop; WebAssembly rulează sincron, iar editarea în timpul unei rulări respinge rezultatele învechite."
+    ],
+    "limits_heading": "Limite actuale",
+    "repo_link": "Vezi TigridCraft pe GitHub",
+    "sample_heading": "Script exemplu",
+    "sample_intro": "Acest script citește cantitățile și prețurile din D2:E13, scrie totalul fiecărui rând în coloana F prin gridcraft.run și afișează un rezumat.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft afișând sales.csv cu fila Tiger din panglică selectată și butonul Run Script vizibil",
+        "caption": "Faceți clic pe Run Script în fila Tiger din panglică (imediat după Automate) pentru a deschide editorul în timp ce vizualizați un registru de lucru.",
+        "title": "Fila Tiger din panglică"
+      },
+      {
+        "alt": "Dialogul Tiger Script cu scriptul de vânzări în editor, butoanele Close, Clear și Run, iar ieșirea afișează Rânduri completate: 12 și Total venituri: 4237.55",
+        "caption": "Scrieți sau lipiți cod, rulați cu Ctrl+Enter sau Cmd+Enter și inspectați ieșirea afișată sau erorile în panoul de mai jos.",
+        "title": "Dialogul Tiger Script"
+      },
+      {
+        "alt": "Foaia sales.csv după rularea scriptului, cu coloana Revenue completată în format valutar și un rând Total care afișează 144 și $4,237.55",
+        "caption": "Coloana Revenue se completează cu valori formatate, iar rândul Total se actualizează la 144 și $4,237.55 într-un singur pas anulabil.",
+        "title": "Foaia după rulare"
+      }
+    ],
+    "screenshots_heading": "În registrul de lucru",
+    "screenshots_intro": "Tabul Tiger deschide un editor modal direct peste foaia deschisă. Secvența de mai jos rulează un script de venituri pe sales.csv.",
+    "tiger_link": "Încearcă limbajul Tiger",
+    "upstream_link": "Depozitul GridCraft upstream"
   }
 }

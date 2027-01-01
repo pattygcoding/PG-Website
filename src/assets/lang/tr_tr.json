@@ -50,7 +50,8 @@
     "directory_by_group": "Gruba göre",
     "lock_projects": "Proje görünümünü kilitle",
     "unlock_projects": "Proje görünümünün kilidini aç",
-    "open_page": "Sayfayı aç"
+    "open_page": "Sayfayı aç",
+    "tigridcraft_description": "Tiger betikleme içeren GridCraft çatalı"
   },
   "home": {
     "title": "Kıdemli Tam Yığın Mühendisi | Ürün ve Sistemler",
@@ -61,8 +62,8 @@
       "fourth": "Üretim Yazılımı Mühendisi"
     },
     "footer": "Bu site 100+ dilde kullanılabilir.",
-    "descriptionA": "7+ yıllık deneyime sahip kıdemli full-stack mühendisi; üretim ortamındaki web uygulamaları ve arkalarındaki sistemleri geliştiriyor. Bu site, herkese açık olarak geliştirdiğim projeleri, dilleri ve araçları bir araya getirir.",
-    "descriptionB": "Çalışmalar ön yüzleri, API'leri, veri modellerini ve bunların etrafındaki dağıtım sürecini kapsar. Müşteri projeleri, hata düzeltmeleri, erişilebilirlik çalışmaları ve kod incelemeleri Hizmetlerim üzerinden yürütülür.",
+    "descriptionA": "Üretim ortamına yönelik web uygulamaları ve bunların arkasındaki sistemleri geliştirmede 7+ yıllık deneyime sahip kıdemli full-stack mühendis. Bu site, herkese açık olarak geliştirdiğim projeleri, dilleri ve araçları bir araya getirir.",
+    "descriptionB": "İş; ön yüzler, API'ler, veri modelleri ve bunların etrafındaki dağıtım yolunu kapsar. Müşteri projeleri, hata düzeltmeleri, erişilebilirlik çalışmaları ve kod incelemeleri Hizmetlerim üzerinden yürütülür.",
     "portfolio_button": "Portföyüm",
     "contact_button": "Bana Ulaşın",
     "about_button": "Hakkımda",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Mesleki Deneyimim",
-        "text": "Çoğunlukla ürün ekiplerinde ve kurumsal iş platformlarında geçen yedi yılı aşkın profesyonel yazılım mühendisliği deneyimi. Çalışma, uygulama kodundan mimari ve teslim kararlarına kadar uzanıyor; tam iş geçmişi LinkedIn'de.",
+        "text": "Profesyonel yazılım mühendisi olarak yedi yılı aşkın süre, çoğunlukla ürün ekiplerinde ve dahili iş platformlarında. İş; uygulama kodundan mimari ve teslimat kararlarına kadar uzanır; LinkedIn'de tam iş geçmişi bulunur.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio'nun resmi web sitesi; Simpsonville, South Carolina'da el yapımı hediye ve tabela dükkânı. Vue 3, TypeScript ve Vite ile geliştirildi; mağaza kataloğunu sunar, tasarımları Etsy'ye bağlar, özel sipariş taleplerini bir web formu üzerinden toplar ve arama ile paylaşım için temiz meta veriler içeren önceden oluşturulmuş sayfaları yayına alır."
+      },
+      "tesselmapper": {
+        "text": "Bir açıklamayı özel haritaya dönüştüren prompt odaklı kartografi uygulaması. GitHub Pages üzerinde React ve TypeScript ön yüzü; Caddy arkasında Hetzner üzerinde NestJS API; hesaplar ve veriler için Firebase Auth ve Firestore; OpenRouter üzerinden yapılandırılmış harita üretimi; gizli bilgiler için Infisical; Cloudflare DNS, proxy ve WAF; işlemsel e-postalar için Resend."
+      },
+      "tigridcraft": {
+        "text": "Çalışma kitabı betikleme için Tiger programlama dilini gömen Rust tabanlı GridCraft elektronik tablosunun bir çatalı. Tiger şerit sekmesi, çıktı ve hata raporlama içeren betik iletişim kutusu, hata durumunda geri alma ile çalıştırma başına tek geri alınabilir adım, 1.000.000 adımlık VM sınırı ve başsız CLI alt komutu ekler."
       }
     },
     "sort_label": "Projeleri sırala",
@@ -460,7 +467,7 @@
     "description": "E-postaya ve LinkedIn mesajlarına yanıt veriyorum. Numaram sizde varsa geri ararım; burada paylaşmamayı tercih ediyorum.",
     "social_aria": "Sosyal iletişim bağlantıları",
     "eyebrow": "İletişim",
-    "statement": "Projelerim, yazılarım veya bu site hakkında bir sorunuz mu var? Kısa bir mesaj bırakın, size dönüş yapayım.",
+    "statement": "Projelerim, yazılarım veya bu site hakkında sorunuz mu var? Bir not gönderin, size geri döneceğim.",
     "email_label": "E-posta",
     "copy_email": "E-postayı kopyala",
     "copy_hint": "Posta istemcinizi adres önceden doldurulmuş olarak açar.",
@@ -472,11 +479,11 @@
     "reply_channel_value": "E-posta veya LinkedIn",
     "form": {
       "title": "Talep gönder",
-      "text": "Sormak veya paylaşmak istediklerinizi yazın. Proje çalışmaları için Hizmetlerim'i kullanın.",
+      "text": "Sormak veya paylaşmak istediğiniz şeyi yazın. Proje çalışması için Hizmetlerim'i kullanın.",
       "name_label": "Ad",
       "email_label": "E-posta",
       "message_label": "Ne sormak istersiniz?",
-      "message_hint": "Sorunuzun ilgili olduğu sayfayı veya projeyi belirtin.",
+      "message_hint": "Sorduğunuz sayfa veya projeyi belirtin.",
       "required": "Zorunlu",
       "captcha_label": "Doğrulama",
       "submit": "Talep gönder",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Site sayfaları",
     "footer_tagline": "Kıdemli Full-Stack Mühendisi · Orlando, FL",
-    "business_prefix": "Müşteri projeleri, hata düzeltmeleri, erişilebilirlik çalışmaları veya kod incelemeleri için ziyaret edin:",
+    "business_prefix": "Müşteri projeleri, hata düzeltmeleri, erişilebilirlik çalışmaları veya kod incelemeleri için ziyaret edin",
     "business_link": "Hizmetlerim"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "SaaS ürünleri ve üretim web sistemleri geliştirmede 7+ yıl deneyimli kıdemli tam yığın mühendisi."
+    "description": "SaaS ürünleri ve üretim web sistemleri geliştirmede 7+ yıllık deneyime sahip kıdemli full-stack mühendis."
   },
   "copy": {
     "text": "Kopyala",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas ve Language Globe etkileşimli görsel özelliklerdir. Liste görünümleri veya metin alternatifleri ve klavye kontrolleri sunarlar, ancak bazı 3D ve harita etkileşimleri bazı kullanıcılar için hâlâ zor olabilir.",
             "Bazı eski proje demoları ve deneyler her ölçütü karşılamayabilir. Bildirilen sorunları mümkün olduğunca hızlı düzeltiyorum.",
-            "Talep formu, üçüncü taraf bir doğrulama hizmeti olan hCaptcha'yı kullanır. Kontrol yüklenmezse veya tamamlayamazsanız, bana başka bir yolla ulaşmak için pattygsocials@gmail.com adresine e-posta gönderin.",
+            "İletişim formu üçüncü taraf doğrulama hizmeti olan hCaptcha kullanır. Doğrulama yüklenmiyorsa veya tamamlayamıyorsanız, bana başka bir yoldan ulaşmak için pattygsocials@gmail.com adresine e-posta gönderin.",
             "Bu politika ve diğer yasal sayfalar İngilizce olarak sunulmaktadır. Bu beyana başka bir dilde veya biçimde ihtiyacınız varsa bana e-posta gönderin."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Geri bildirim",
           "paragraphs": [
-            "Sayfayı, ne yapmaya çalıştığınızı ve kullandığınız yardımcı teknolojiyi veya tarayıcıyı belirterek pattygsocials@gmail.com adresine e-posta gönderin. Beş iş günü içinde yanıt vermeyi hedefliyorum ve sitenin engellediği her görev için erişilebilir bir alternatif sunacağım."
+            "Sayfayı, ne yapmaya çalıştığınızı ve kullandığınız yardımcı teknolojiyi veya tarayıcıyı pattygsocials@gmail.com adresine e-posta ile gönderin. Beş iş günü içinde yanıtlamayı hedefliyorum ve site tarafından engellenen her görev için erişilebilir bir alternatif sunacağım."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Deneyim",
     "description": "Kıdemli full-stack mühendisi Patrick Goodwin'in profesyonel deneyimi ve sertifikaları.",
-    "statement": "SaaS ürünleri, sigorta platformları, eğitim araçları ve çevrimiçi topluluklarda yedi yıllık full-stack mühendisliği. Aşağıdaki zaman çizelgesi ve belgeler, bu çalışmanın arkasındaki rolleri ve sertifikaları kapsar."
+    "statement": "SaaS ürünlerinden sigorta platformlarına, eğitim araçlarından çevrimiçi topluluklara kadar yedi yıllık full-stack mühendislik deneyimi. Aşağıdaki zaman çizelgesi ve kimlik bilgileri, çalışmanın arkasındaki rolleri ve sertifikaları kapsar."
   },
   "services": {
     "title": "Hizmetler",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Dağıtım ve otomasyon",
-            "text": "Derleme ve sürüm işlem hatları, konteynerleştirilmiş hizmetler, CI kontrolleri ve Azure, AWS, Hetzner, Cloudflare, Caddy, Docker ile GitHub Pages üzerinde barındırma. Haftada bir çalışıyorsa otomatikleştiririm."
+            "text": "Derleme ve sürüm hatları, konteynerleştirilmiş hizmetler, CI kontrolleri ve Azure, AWS, Hetzner, Cloudflare, Caddy, Docker ve GitHub Pages üzerinde barındırma. Her hafta çalışıyorsa otomatikleştiririm."
           },
           {
             "title": "Yapay zeka ve iş akışı otomasyonu",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Arka plan hareketini duraklat",
     "play": "Arka plan hareketini sürdür"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Automate sekmesinin yanında Run Script düğmesi içeren bir Tiger sekmesi ekler.",
+        "title": "Tiger şerit sekmesi"
+      },
+      {
+        "text": "Çok satırlı kod düzenleyici; Çalıştır (Ctrl+Enter veya Cmd+Enter), Temizle ve Kapat denetimleri ile bir çıktı ve hata bölmesi içerir.",
+        "title": "Tiger Betik iletişim kutusu"
+      },
+      {
+        "text": "Her çalıştırma tüm çalışma kitabı için tek bir geri alma adımı kaydeder ve betik başarısız olursa tüm düzenlemeleri geri alır.",
+        "title": "Atomik geri alma ve geri sarma"
+      },
+      {
+        "text": "Gömülü VM, varsayılan olarak 1.000.000 adımda sonsuz döngüleri durdurur ve gridcraft.run, get_cell, get_range, active_sheet ve sheet_names işlevlerini sunar.",
+        "title": "Varsayılan 1.000.000 adım sınırı"
+      },
+      {
+        "text": ".tg dosyalarını bir çalışma kitabı veya örnek üzerinde doğrudan gridcraft-cli tiger ile çalıştırır.",
+        "title": "Arayüzsüz CLI alt komutu"
+      },
+      {
+        "text": "Betikleri .xlsx, .xlsm ve GridCraft JSON çalışma kitaplarında; seçici, üzerine yazma onayıyla kaydetme ve geri yüklemeyle silme ile kaydeder.",
+        "title": "Çalışma kitabında saklanan betikler"
+      },
+      {
+        "text": "Diskten gelen güvenilmeyen dosyalar için açılışta Çalıştır veya Çalıştırma bildirim çubuğuyla açık ve kapsamlandırılmış düzenleme sonrası işleyicileri çalıştırır.",
+        "title": "Olay kancaları ve güven geçidi"
+      },
+      {
+        "text": "Masaüstü worker thread üzerinde betikleri, işbirlikçi Durdur iptaliyle çalıştırır; durdurulduğunda çalışma kitabını değiştirmeden bırakır.",
+        "title": "Arka plan çalıştırmaları ve Durdur"
+      }
+    ],
+    "adds_heading": "Fork'un ekledikleri",
+    "cli_label": "Başsız CLI",
+    "description": "GridCraft'ın, çalışma kitabı betikleri için Tiger gömen bir fork'u; saklanan betikler, olay kancaları, geri alınabilir çalıştırmalar, etkileşimli Durdur ve bir CLI komutu içerir.",
+    "intro": "GridCraft'ın çalışma kitabı betikleri için Tiger kullanan bir fork'u. Betikler, şerit, CLI ve MCP sunucusuyla aynı komut kaydı üzerinden süreç içi çalışır ve elektronik tablo otomasyonu için okunabilir bir dil sunar.",
+    "limits": [
+      "Saklanan betikler .xlsx, .xlsm ve GridCraft JSON içinde kalıcıdır (en fazla 100 betik, her biri 256 KiB); CSV, TSV ve HTML gibi düz dışa aktarmalar bunları içermez.",
+      "Güvenilmeyen dosyalar, Çalıştır tıklanana kadar açılış ve düzenleme kancalarını devre dışı bırakır; çok hücreli düzenlemeler sol üst hücreyi iletir ve geri al/yinele hiçbir zaman kancaları tetiklemez.",
+      "Arka plan Durdur masaüstü worker thread üzerinde çalışır; WebAssembly eşzamanlı çalışır ve bir çalıştırma sırasında düzenleme eski sonuçları reddeder."
+    ],
+    "limits_heading": "Mevcut sınırlar",
+    "repo_link": "TigridCraft'ı GitHub'da görüntüle",
+    "sample_heading": "Örnek betik",
+    "sample_intro": "Bu betik D2:E13 aralığından birim sayılarını ve fiyatları okur, her satırın toplamını gridcraft.run aracılığıyla F sütununa yazar ve bir özet yazdırır.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft, Tiger şerit sekmesi seçili ve Betik Çalıştır düğmesi görünür şekilde sales.csv dosyasını gösteriyor",
+        "caption": "Bir çalışma kitabını görüntülerken düzenleyiciyi açmak için Tiger şerit sekmesinde (Otomatikleştir'den hemen sonra) Betik Çalıştır'a tıklayın.",
+        "title": "Tiger şerit sekmesi"
+      },
+      {
+        "alt": "Düzenleyicide sales betiği bulunan Tiger Script iletişim kutusu, Kapat, Temizle ve Çalıştır düğmeleri ve çıktıda Doldurulan satırlar: 12 ve Toplam gelir: 4237.55 görünüyor",
+        "caption": "Kod yazın veya yapıştırın, Ctrl+Enter veya Cmd+Enter ile çalıştırın ve yazdırılan çıktıyı veya hataları aşağıdaki bölmede inceleyin.",
+        "title": "Tiger Script iletişim kutusu"
+      },
+      {
+        "alt": "Betik çalıştırıldıktan sonra sales.csv sayfası; Revenue sütunu para birimi biçiminde doldurulmuş ve 144 ile $4,237.55 gösteren Toplam satırı",
+        "caption": "Revenue sütunu biçimlendirilmiş değerlerle doldurulur ve Toplam satırı 144 ile $4,237.55 değerlerine güncellenir; bu tek bir geri alınabilir adım olarak yapılır.",
+        "title": "Çalıştırma sonrası sayfa"
+      }
+    ],
+    "screenshots_heading": "Çalışma kitabında",
+    "screenshots_intro": "Tiger sekmesi açık sayfanın üzerinde doğrudan bir modal düzenleyici açar. Aşağıdaki sıra sales.csv üzerinde bir gelir betiği çalıştırır.",
+    "tiger_link": "Tiger dilini deneyin",
+    "upstream_link": "Üst akış GridCraft deposu"
   }
 }

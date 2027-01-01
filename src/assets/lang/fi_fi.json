@@ -50,7 +50,8 @@
     "directory_by_group": "Ryhmittäin",
     "lock_projects": "Lukitse projektinäkymä",
     "unlock_projects": "Avaa projektinäkymä",
-    "open_page": "Avaa sivu"
+    "open_page": "Avaa sivu",
+    "tigridcraft_description": "GridCraft-forkki Tiger-skriptauksella"
   },
   "home": {
     "title": "Vanhempi Full-Stack-insinööri | Tuotteet ja järjestelmät",
@@ -61,8 +62,8 @@
       "fourth": "Tuotanto-ohjelmistosuunnittelija"
     },
     "footer": "Tämä sivusto on saatavilla 100+ kielellä.",
-    "descriptionA": "Senior full-stack-kehittäjä, jolla on yli 7 vuoden kokemus tuotantokäyttöön tarkoitettujen verkkosovellusten ja niiden taustajärjestelmien rakentamisesta. Tämä sivusto kokoaa yhteen projektit, kielet ja työkalut, joita rakennan julkisesti.",
-    "descriptionB": "Työ kattaa käyttöliittymät, API:t, tietomallit ja niiden ympärillä olevan julkaisupolun. Asiakasprojektit, virhekorjaukset, saavutettavuustyö ja koodikatselmukset hoidetaan Palveluni-kohdassa.",
+    "descriptionA": "Senior full-stack-kehittäjä, jolla on yli 7 vuoden kokemus tuotantokäytössä olevien verkkosovellusten ja niiden taustajärjestelmien rakentamisesta. Tämä sivusto kokoaa projektit, kielet ja työkalut, joita rakennan julkisesti.",
+    "descriptionB": "Työ kattaa käyttöliittymät, API:t, tietomallit ja niiden ympärillä olevan käyttöönoton. Asiakasprojektit, virhekorjaukset, saavutettavuustyö ja koodikatselmukset hoidetaan Omat palvelut -osion kautta.",
     "portfolio_button": "Oma portfolioni",
     "contact_button": "Ota minuun yhteyttä",
     "about_button": "Tietoja minusta",
@@ -201,7 +202,7 @@
       "focus_label": "Painopiste",
       "based_label": "Sijainti"
     },
-    "business_link": "Asiakasprojektit, virhekorjaukset ja koodikatselmukset: Palveluni",
+    "business_link": "Asiakasprojektit, virhekorjaukset ja koodikatselmoinnit: Palveluni",
     "business_button": "Palveluni"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Ammattikokemukseni",
-        "text": "Seitsemän plus vuotta ammattiohjelmistokehittäjänä, enimmäkseen tuotejoukoissa ja sisäisissä liiketoiminta-alustoissa. Työ ulottuu sovelluskoodista arkkitehtuuri- ja toimituspäätöksiin; LinkedInissä on koko työhistoria.",
+        "text": "Yli seitsemän vuotta ammattimaisena ohjelmistokehittäjänä, pääasiassa tuotetiimeissä ja sisäisillä liiketoiminta-alustoilla. Työ ulottuu sovelluskoodista arkkitehtuuriin ja toimituspäätöksiin; LinkedInissä on koko työhistoria.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studion virallinen verkkosivusto. Shelly Pearl Studio on käsintehtyjen lahjojen ja kylttien kauppa Simpsonvillessä, South Carolinassa. Sivusto on rakennettu teknologioilla Vue 3, TypeScript ja Vite. Se esittelee kaupan luettelon, linkittää mallit Etsyyn, kerää räätälöityjen tilausten pyynnöt verkkolomakkeella ja toimittaa esirenderöidyt sivut siistillä metatiedolla hakua ja jakamista varten."
+      },
+      "tesselmapper": {
+        "text": "Kehoteohjattu karttasovellus, joka muuttaa kuvauksen omaksi kartaksi. React- ja TypeScript-käyttöliittymä GitHub Pagesissa; NestJS-API Hetznerissä Caddyn takana; Firebase Auth ja Firestore käyttäjätileille ja tiedoille; rakenteellinen karttagenerointi OpenRouterin kautta; Infisical salaisuuksille; Cloudflare DNS, proxy ja WAF; Resend transaktiosähköposteille."
+      },
+      "tigridcraft": {
+        "text": "Rust-taulukkolaskentaohjelman GridCraft forkki, joka upottaa Tiger-ohjelmointikielen työkirjaskriptaukseen. Lisää Tiger-nauhavälilehden, skriptidialogin tulosteella ja virheraportoinnilla, yhden kumottavan askeleen per ajo ja rollback virheen sattuessa, 1 000 000 askeleen VM-rajan sekä headless CLI -alikomennon."
       }
     },
     "sort_label": "Lajittele projektit",
@@ -460,7 +467,7 @@
     "description": "Vastaan sähköposteihin ja LinkedIn-viesteihin. Jos sinulla on numeroni, soitan takaisin; en halua julkaista sitä täällä.",
     "social_aria": "Sosiaalisen median yhteyslinkit",
     "eyebrow": "Yhteystiedot",
-    "statement": "Onko sinulla kysyttävää projekteistani, kirjoituksistani tai tästä sivustosta? Lähetä viesti, niin vastaan sinulle.",
+    "statement": "Onko sinulla kysymys projekteistani, kirjoituksistani tai tästä sivustosta? Lähetä viesti, niin palaan asiaan.",
     "email_label": "Sähköposti",
     "copy_email": "Kopioi sähköposti",
     "copy_hint": "Avaa sähköpostiohjelmasi osoite valmiiksi täytettynä.",
@@ -472,11 +479,11 @@
     "reply_channel_value": "Sähköposti tai LinkedIn",
     "form": {
       "title": "Lähetä tiedustelu",
-      "text": "Kerro, mitä haluaisit kysyä tai jakaa. Projektitöitä varten käytä Palveluni -palvelua.",
+      "text": "Kerro, mitä haluat kysyä tai jakaa. Projektityöhön käytä Palveluni.",
       "name_label": "Nimi",
       "email_label": "Sähköposti",
-      "message_label": "Mitä haluaisit kysyä?",
-      "message_hint": "Mainitse sivu tai projekti, jota kysymyksesi koskee.",
+      "message_label": "Mitä haluat kysyä?",
+      "message_hint": "Mainitse sivu tai projekti, josta kysyt.",
       "required": "Pakollinen",
       "captcha_label": "Vahvistus",
       "submit": "Lähetä tiedustelu",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Sivuston sivut",
     "footer_tagline": "Vanhempi full-stack-insinööri · Orlando, FL",
-    "business_prefix": "Asiakasprojekteja, bugikorjauksia, saavutettavuustyötä tai koodikatselmuksia varten käy sivustolla",
+    "business_prefix": "Asiakasprojekteja, virhekorjauksia, saavutettavuustyötä tai koodikatselmointeja varten, katso",
     "business_link": "Palveluni"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack -insinööri, jolla on yli 7 vuoden kokemus SaaS-tuotteiden ja tuotantoverkkojärjestelmien rakentamisesta."
+    "description": "Senior full-stack-kehittäjä, jolla on yli 7 vuoden kokemus SaaS-tuotteiden ja tuotantotason verkkosysteemien rakentamisesta."
   },
   "copy": {
     "text": "Kopioida",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas ja Language Globe ovat interaktiivisia visuaalisia ominaisuuksia. Ne tarjoavat luettelonäkymiä tai tekstivaihtoehtoja ja näppäimistösäätimiä, mutta jotkin 3D- ja karttatoiminnot voivat silti olla vaikeita joillekin käyttäjille.",
             "Jotkin vanhemmat projektidemot ja kokeilut eivät välttämättä täytä kaikkia kriteerejä. Korjaan ilmoitetut ongelmat mahdollisimman nopeasti.",
-            "Yhteydenottolomake käyttää hCaptcha-palvelua, joka on kolmannen osapuolen vahvistuspalvelu. Jos tarkistus ei lataudu tai et voi suorittaa sitä, lähetä sähköpostia osoitteeseen pattygsocials@gmail.com ottaaksesi minuun yhteyttä muulla tavalla.",
+            "Kyselylomake käyttää hCaptcha-palvelua, joka on kolmannen osapuolen vahvistuspalvelu. Jos tarkistus ei lataudu tai et voi suorittaa sitä, lähetä sähköpostia osoitteeseen pattygsocials@gmail.com, niin tavoitat minut toisella tavalla.",
             "Tämä käytäntö ja muut oikeudelliset sivut ovat saatavilla englanniksi. Jos tarvitset tämän selosteen toisella kielellä tai muussa muodossa, lähetä minulle sähköpostia."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Palaute",
           "paragraphs": [
-            "Lähetä sähköpostia osoitteeseen pattygsocials@gmail.com ja kerro sivu, mitä yritit tehdä sekä käyttämäsi avustava teknologia tai selain. Pyrin vastaamaan viiden arkipäivän kuluessa ja tarjoan saavutettavan vaihtoehdon kaikkiin tehtäviin, jotka sivusto estää."
+            "Lähetä sähköpostia osoitteeseen pattygsocials@gmail.com ja kerro sivu, mitä yritit tehdä sekä käyttämäsi apuvälineteknologia tai selain. Pyrin vastaamaan viiden arkipäivän kuluessa ja tarjoan saavutettavan vaihtoehdon kaikille tehtäville, joita sivusto estää."
           ]
         },
         {
@@ -893,7 +900,7 @@
           },
           {
             "title": "Käyttöönotto ja automaatio",
-            "text": "Build- ja release-putket, kontitetut palvelut, CI-tarkistukset ja hosting Azure-, AWS-, Hetzner, Cloudflare, Caddy, Docker- ja GitHub Pages -ympäristöissä. Jos se toistuu viikoittain, automatisoin sen."
+            "text": "Rakennus- ja julkaisuputket, konttisoidut palvelut, CI-tarkistukset sekä isännöinti Azurella, AWS:llä, Hetznerillä, Cloudflarella, Caddylla, Dockerilla ja GitHub Pagesilla. Jos se pyörii joka viikko, automatisoin sen."
           },
           {
             "title": "Tekoäly ja työnkulkujen automatisointi",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pysäytä taustan liike",
     "play": "Jatka taustan liikettä"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Lisää Tiger-välilehden, jossa on Suorita skripti -painike Automate-välilehden vieressä.",
+        "title": "Tiger-ribbon-välilehti"
+      },
+      {
+        "text": "Monirivinen koodieditori, jossa on Suorita (Ctrl+Enter tai Cmd+Enter), Tyhjennä ja Sulje -ohjaimet sekä tuloste- ja virhepaneeli.",
+        "title": "Tiger Script -valintaikkuna"
+      },
+      {
+        "text": "Jokainen suoritus tallentaa yhden peruutusaskeleen koko työkirjalle ja peruuttaa kaikki muokkaukset, jos skripti epäonnistuu.",
+        "title": "Atominen peruutus ja palautus"
+      },
+      {
+        "text": "Sisäänrakennettu VM pysäyttää päättymättömät silmukat oletuksena 1 000 000 askeleessa ja tarjoaa gridcraft.run, get_cell, get_range, active_sheet ja sheet_names.",
+        "title": "Oletusarvoinen 1 000 000 askeleen raja"
+      },
+      {
+        "text": "Suorittaa .tg-tiedostoja työkirjaa tai mallia vasten suoraan gridcraft-cli tiger -komennolla.",
+        "title": "Päättömän CLI-alikomento"
+      },
+      {
+        "text": "Tallentaa skriptejä .xlsx-, .xlsm- ja GridCraft JSON -työkirjoihin valitsimella, tallennuksen ylikirjoitusvahvistuksella ja poiston palautuksella.",
+        "title": "Työkirjaan tallennetut skriptit"
+      },
+      {
+        "text": "Suorittaa avaus- ja rajatut jälkieditointikäsittelijät sekä avausajan Suorita tai Älä suorita -ilmoituspalkin epäluotettaville levyltä avatuille tiedostoille.",
+        "title": "Tapahtumakoukut ja luottamusportti"
+      },
+      {
+        "text": "Suorittaa skriptit työpöytätyöntekijäsäikeellä yhteistyöllisellä pysäytyksen peruutuksella, jättäen työkirjan muuttumattomaksi pysäytettäessä.",
+        "title": "Taustasuoritukset ja pysäytys"
+      }
+    ],
+    "adds_heading": "Mitä fork lisää",
+    "cli_label": "Päättömät CLI",
+    "description": "GridCraft-forkki, joka upottaa Tigerin työkirjaskripteihin, tallennetuilla skripteillä, tapahtumakoukuilla, peruutettavilla suorituksilla, vuorovaikutteisella pysäytyksellä ja CLI-komennolla.",
+    "intro": "GridCraft-forkki, joka käyttää Tigeriä työkirjaskripteihin. Skriptit suoritetaan prosessin sisällä saman komentorekisterin kautta kuin nauha, CLI ja MCP-palvelin, tarjoten luettavan kielen taulukkolaskennan automaatioon.",
+    "limits": [
+      "Tallennetut skriptit säilyvät .xlsx-, .xlsm- ja GridCraft JSON -tiedostoissa (enintään 100 skriptiä, 256 KiB kukin); litteät viennit, kuten CSV, TSV ja HTML, pudottavat ne.",
+      "Epäluotettavat tiedostot poistavat avaus- ja editointikoukut käytöstä, kunnes Suorita klikataan; monisolueditoinnit välittävät vasemman yläsolun, ja peru ja tee uudelleen eivät koskaan laukaise koukkuja.",
+      "Taustan pysäytys suoritetaan työpöytätyöntekijäsäikeellä; WebAssembly suoritetaan synkronisesti, ja editointi suorituksen aikana hylkää vanhentuneet tulokset."
+    ],
+    "limits_heading": "Nykyiset rajoitukset",
+    "repo_link": "Näytä TigridCraft GitHubissa",
+    "sample_heading": "Esimerkkiskripti",
+    "sample_intro": "Tämä skripti lukee yksikkömäärät ja hinnat alueelta D2:E13, kirjoittaa jokaisen rivin kokonaissumman sarakkeeseen F gridcraft.runin avulla ja tulostaa yhteenvedon.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft näyttää sales.csv-tiedoston, Tiger-ribbon-välilehti valittuna ja Run Script -painike näkyvissä",
+        "caption": "Napsauta Run Script -painiketta Tiger-ribbon-välilehdellä (heti Automate-välilehden jälkeen) avataksesi editorin työkirjaa tarkastellessa.",
+        "title": "Tiger-ribbon-välilehti"
+      },
+      {
+        "alt": "Tiger Script -valintaikkuna, jossa editorissa sales-skripti, Close-, Clear- ja Run-painikkeet sekä tuloste, jossa Rows filled: 12 ja Revenue total: 4237.55",
+        "caption": "Kirjoita tai liitä koodi, suorita Ctrl+Enter- tai Cmd+Enter-näppäimillä ja tarkastele tulostetta tai virheitä alla olevassa ruudussa.",
+        "title": "Tiger Script -valintaikkuna"
+      },
+      {
+        "alt": "sales.csv-taulukko skriptin suorituksen jälkeen, Revenue-sarake täytetty valuuttamuodossa ja Total-rivi, jossa 144 ja $4,237.55",
+        "caption": "Revenue-sarake täyttyy muotoilluilla arvoilla ja Total-rivi päivittyy arvoihin 144 ja $4,237.55 yhtenä peruutettavana vaiheena.",
+        "title": "Taulukko suorituksen jälkeen"
+      }
+    ],
+    "screenshots_heading": "Työkirjassa",
+    "screenshots_intro": "Tiger-välilehti avaa modaalisen editorin suoraan avoimen taulukon päälle. Alla oleva sarja ajaa tuottoskriptin tiedostolla sales.csv.",
+    "tiger_link": "Kokeile Tiger-kieltä",
+    "upstream_link": "Ylävirran GridCraft-repositorio"
   }
 }

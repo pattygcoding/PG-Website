@@ -50,7 +50,8 @@
     "directory_by_group": "Ayon sa grupo",
     "lock_projects": "I-lock ang view ng proyekto",
     "unlock_projects": "I-unlock ang view ng proyekto",
-    "open_page": "Buksan ang pahina"
+    "open_page": "Buksan ang pahina",
+    "tigridcraft_description": "Fork ng GridCraft na may Tiger scripting"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Produkto at Sistema",
@@ -61,8 +62,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Ang site na ito ay available sa 100+ wika.",
-    "descriptionA": "Senior full-stack engineer na may 7+ taong karanasan sa paggawa ng production web apps at ng mga sistema sa likod nito. Kinokolekta ng site na ito ang mga project, language, at tool na ginagawa ko sa publiko.",
-    "descriptionB": "Saklaw ng trabaho ang mga front end, API, data model, at deployment path sa paligid ng mga ito. Ang mga proyekto ng kliyente, pag-aayos ng bug, gawain sa accessibility, at code review ay pinangangasiwaan sa pamamagitan ng Aking Mga Serbisyo.",
+    "descriptionA": "Senior full-stack engineer na may 7+ taong karanasan sa paggawa ng production web app at mga sistema sa likod nito. Tinipon ng site na ito ang mga proyekto, wika, at tool na binubuo ko nang pampubliko.",
+    "descriptionB": "Saklaw ng gawain ang front end, API, data model, at deployment path sa paligid nila. Ang client project, bug fix, accessibility work, at code review ay inaasikaso sa pamamagitan ng Aking Mga Serbisyo.",
     "portfolio_button": "Aking Portfolio",
     "contact_button": "Kontakin Ako",
     "about_button": "Tungkol sa Akin",
@@ -201,8 +202,8 @@
       "focus_label": "Pokus",
       "based_label": "Nakabase sa"
     },
-    "business_link": "Mga proyekto ng kliyente, pag-aayos ng bug, at code review: Aking Mga Serbisyo",
-    "business_button": "Aking Mga Serbisyo"
+    "business_link": "Mga proyekto ng kliyente, pag-aayos ng bug, at pagsusuri ng code: Mga Serbisyo Ko",
+    "business_button": "Mga Serbisyo Ko"
   },
   "about": {
     "title": "Tungkol sa Akin",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Aking Propesyonal na Karanasan",
-        "text": "Pitong taon at higit pa bilang isang propesyunal na software engineer, karamihan sa product teams at internal business platforms. Ang trabaho ay nag-aangat mula sa application code hanggang sa architecture at delivery decisions; ang LinkedIn ay may buong job history.",
+        "text": "Mahigit pitong taon bilang propesyonal na software engineer, kadalasan sa product team at internal business platform. Saklaw ng gawain ang application code hanggang architecture at delivery decision; nasa LinkedIn ang buong kasaysayan ng trabaho.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Ang opisyal na website ng Shelly Pearl Studio, isang handmade gift at sign shop sa Simpsonville, South Carolina. Ginawa gamit ang Vue 3, TypeScript, at Vite, ipinapakita nito ang catalog ng shop, nagli-link ng mga disenyo sa Etsy, nangongolekta ng mga custom order request sa pamamagitan ng web form, at naghahatid ng mga prerendered page na may malinis na metadata para sa search at sharing."
+      },
+      "tesselmapper": {
+        "text": "Isang prompt-driven na cartography app na ginagawang custom map ang isang paglalarawan. React at TypeScript front end sa GitHub Pages; NestJS API sa Hetzner sa likod ng Caddy; Firebase Auth at Firestore para sa account at data; structured na pagbuo ng mapa sa pamamagitan ng OpenRouter; Infisical para sa secret; Cloudflare DNS, proxy, at WAF; Resend para sa transactional email."
+      },
+      "tigridcraft": {
+        "text": "Isang fork ng Rust spreadsheet na GridCraft na nag-e-embed ng Tiger programming language para sa workbook scripting. Nagdaragdag ng Tiger ribbon tab, script dialog na may output at error reporting, isang undoable step bawat run na may rollback sa error, 1,000,000-step VM cap, at headless CLI subcommand."
       }
     },
     "sort_label": "I-sort ang mga proyekto",
@@ -460,7 +467,7 @@
     "description": "Sumasagot ako sa mga email at mensahe sa LinkedIn. Kung mayroon ka akong numero, tatawagan kita; hindi ko gustong ipost ito dito.",
     "social_aria": "Mga link sa social contact",
     "eyebrow": "Kontak",
-    "statement": "May tanong ka ba tungkol sa mga project ko, writing, o sa site na ito? Magpadala ng note at sasagutin kita.",
+    "statement": "May tanong ka ba tungkol sa mga proyekto ko, pagsusulat, o site na ito? Magpadala ng mensahe at babalik ako sa iyo.",
     "email_label": "Email",
     "copy_email": "Kopyahin ang email",
     "copy_hint": "Binubuksan ang iyong mail client na may nakalagay nang address.",
@@ -472,11 +479,11 @@
     "reply_channel_value": "Email o LinkedIn",
     "form": {
       "title": "Magpadala ng inquiry",
-      "text": "Sabihin mo kung ano ang gusto mong itanong o ibahagi. Para sa project work, gamitin ang Aking Mga Serbisyo.",
+      "text": "Sabihin mo kung ano ang gusto mong itanong o ibahagi. Para sa gawain sa proyekto, gamitin ang Mga Serbisyo Ko.",
       "name_label": "Pangalan",
       "email_label": "Email",
       "message_label": "Ano ang gusto mong itanong?",
-      "message_hint": "Isama ang page o project na tinutukoy mo.",
+      "message_hint": "Isama ang pahina o proyekto na tinatanong mo.",
       "required": "Kinakailangan",
       "captcha_label": "Beripikasyon",
       "submit": "Ipadala ang inquiry",
@@ -497,8 +504,8 @@
     },
     "footer_aria": "Mga pahina ng site",
     "footer_tagline": "Senior Full-Stack Engineer · Orlando, FL",
-    "business_prefix": "Para sa mga client project, bug fix, accessibility work, o code review, bisitahin ang",
-    "business_link": "Aking Mga Serbisyo"
+    "business_prefix": "Para sa mga proyekto ng kliyente, pag-aayos ng bug, gawain sa accessibility, o pagsusuri ng code, bisitahin ang",
+    "business_link": "Mga Serbisyo Ko"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack engineer na may 7+ taon ng karanasan sa pagbuo ng mga produkto ng SaaS at production web systems."
+    "description": "Senior full-stack engineer na may 7+ taong karanasan sa pagbuo ng SaaS product at production web system."
   },
   "copy": {
     "text": "Kopyahin",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Ang Engineering Atlas at Language Globe ay mga interactive na visual na feature. Nagbibigay sila ng mga list view o text alternative at keyboard control, ngunit maaaring mahirap pa rin para sa ilang user ang ilang 3D at map interaction.",
             "Maaaring hindi matugunan ng ilang mas lumang project demo at experiment ang bawat criterion. Inaayos ko ang mga iniulat na isyu sa lalong mabilis na paraan.",
-            "Gumagamit ang inquiry form ng hCaptcha, isang third-party na verification service. Kung hindi mag-load ang check o hindi mo ito makumpleto, mag-email sa pattygsocials@gmail.com para makontak ako sa ibang paraan.",
+            "Gumagamit ang inquiry form ng hCaptcha, isang third-party na serbisyo ng beripikasyon. Kung hindi maglo-load ang check o hindi mo ito matatapos, mag-email sa pattygsocials@gmail.com para makipag-ugnayan sa akin sa ibang paraan.",
             "Available ang policy na ito at ang iba pang legal na pahina sa Ingles. Kung kailangan mo ang pahayag na ito sa ibang wika o format, mag-email sa akin."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Mag-email sa pattygsocials@gmail.com kasama ang page, ang sinusubukan mong gawin, at ang assistive technology o browser na ginamit mo. Layunin kong tumugon sa loob ng limang business day at mag-aalok ng accessible na alternatibo para sa anumang gawain na hinaharangan ng site."
+            "Mag-email sa pattygsocials@gmail.com kasama ang pahina, ang sinusubukan mong gawin, at ang assistive technology o browser na ginamit mo. Layunin kong sumagot sa loob ng limang araw ng negosyo at magbibigay ng accessible na alternatibo para sa anumang gawain na hinaharang ng site."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Karanasan",
     "description": "Propesyonal na karanasan at mga sertipikasyon ni Patrick Goodwin, senior full-stack engineer.",
-    "statement": "Pitong taon ng full-stack engineering sa mga SaaS product, insurance platform, education tool, at online community. Saklaw ng timeline at mga kredensyal sa ibaba ang mga role at sertipikasyon sa likod ng trabaho."
+    "statement": "Pitong taon ng full-stack engineering sa mga SaaS product, platform ng insurance, tool para sa edukasyon, at online community. Sakop ng timeline at kredensyal sa ibaba ang mga tungkulin at sertipikasyon sa likod ng gawain."
   },
   "services": {
     "title": "Mga Serbisyo",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Pag-deploy at automation",
-            "text": "Mga build at release pipeline, containerized service, CI check, at hosting sa Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, at GitHub Pages. Kung tumatakbo ito linggo-linggo, ina-automate ko ito."
+            "text": "Mga build at release pipeline, containerized service, CI check, at hosting sa Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, at GitHub Pages. Kung tumatakbo ito bawat linggo, ina-automate ko ito."
           },
           {
             "title": "AI at automation ng workflow",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "I-pause ang galaw ng background",
     "play": "Ipagpatuloy ang galaw ng background"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Nagdadagdag ng Tiger tab na may Run Script button sa tabi ng Automate.",
+        "title": "Tab ng ribbon ng Tiger"
+      },
+      {
+        "text": "Multi-line code editor na may Run (Ctrl+Enter o Cmd+Enter), Clear, at Close controls, pati output at error pane.",
+        "title": "Dialog ng Tiger Script"
+      },
+      {
+        "text": "Bawat run ay nagtatala ng isang undo step para sa buong workbook at ibinabalik ang bawat edit kung nabigo ang script.",
+        "title": "Atomic undo at rollback"
+      },
+      {
+        "text": "Ang embedded VM ay pinipigilan ang runaway loops sa 1,000,000 steps bilang default habang inilalantad ang gridcraft.run, get_cell, get_range, active_sheet, at sheet_names.",
+        "title": "Default na 1,000,000-step cap"
+      },
+      {
+        "text": "Nagpapatakbo ng .tg files sa workbook o sample nang direkta mula sa gridcraft-cli tiger.",
+        "title": "Subcommand ng headless CLI"
+      },
+      {
+        "text": "Nagse-save ng scripts sa .xlsx, .xlsm, at GridCraft JSON workbooks na may picker, save na may overwrite confirmation, at delete na may restore.",
+        "title": "Scripts na nakaimbak sa workbook"
+      },
+      {
+        "text": "Nagpapatakbo ng open at scoped after-edit handler na may open-time na Run o Don't run notice bar para sa mga hindi pinagkakatiwalaang file mula sa disk.",
+        "title": "Mga event hook at gate ng tiwala"
+      },
+      {
+        "text": "Nagpapatakbo ng mga script sa desktop worker thread na may cooperative Stop cancellation, na nananatiling hindi nabago ang workbook kapag pinigil.",
+        "title": "Mga background run at Stop"
+      }
+    ],
+    "adds_heading": "Ano ang idinagdag ng fork",
+    "cli_label": "Headless CLI",
+    "description": "Isang fork ng GridCraft na nag-e-embed ng Tiger para sa mga workbook script, na may nakaimbak na mga script, event hook, undoable run, interactive Stop, at isang CLI command.",
+    "intro": "Isang fork ng GridCraft na gumagamit ng Tiger para sa mga workbook script. Tumatakbo ang mga script in-process sa pamamagitan ng parehong command registry tulad ng ribbon, CLI, at MCP server, at nagbibigay ng madaling basahing wika para sa automation ng spreadsheet.",
+    "limits": [
+      "Nananatili ang mga nakaimbak na script sa .xlsx, .xlsm, at GridCraft JSON (hanggang 100 script, 256 KiB bawat isa); tinatanggal ang mga ito ng mga flat export tulad ng CSV, TSV, at HTML.",
+      "Hindi pinapagana ng mga hindi pinagkakatiwalaang file ang open at edit hook hanggang ma-click ang Run; ipinapasa ng multi-cell edit ang top-left cell, at hindi kailanman nagti-trigger ng hook ang undo/redo.",
+      "Tumatakbo ang Background Stop sa desktop worker thread; synchronous ang pagtakbo ng WebAssembly, at tinatanggihan ng pag-e-edit habang tumatakbo ang mga lumang resulta."
+    ],
+    "limits_heading": "Mga kasalukuyang limitasyon",
+    "repo_link": "Tingnan ang TigridCraft sa GitHub",
+    "sample_heading": "Halimbawang script",
+    "sample_intro": "Binabasa ng script na ito ang bilang ng unit at presyo mula sa D2:E13, isinusulat ang kabuuang bawat row sa column F sa pamamagitan ng gridcraft.run, at nagpi-print ng buod.",
+    "screenshots": [
+      {
+        "alt": "Ipinapakita ng TigridCraft ang sales.csv na nakapili ang Tiger ribbon tab at nakikita ang Run Script button",
+        "caption": "I-click ang Run Script sa Tiger ribbon tab (pagkatapos ng Automate) para buksan ang editor habang tinitingnan ang workbook.",
+        "title": "Tiger ribbon tab"
+      },
+      {
+        "alt": "Ang Tiger Script dialog na may sales script sa editor, mga button na Close, Clear, at Run, at output na nagpapakita ng Rows filled: 12 at Revenue total: 4237.55",
+        "caption": "Sumulat o i-paste ang code, patakbuhin gamit ang Ctrl+Enter o Cmd+Enter, at suriin ang naka-print na output o mga error sa pane sa ibaba.",
+        "title": "Tiger Script dialog"
+      },
+      {
+        "alt": "Ang sheet ng sales.csv pagkatapos patakbuhin ang script, na napunan ang Revenue column sa currency format at nagpapakita ang Total row ng 144 at $4,237.55",
+        "caption": "Napupunan ang Revenue column ng mga na-format na value at nag-a-update ang Total row sa 144 at $4,237.55 bilang isang hakbang na maaaring i-undo.",
+        "title": "Sheet pagkatapos ng run"
+      }
+    ],
+    "screenshots_heading": "Sa workbook",
+    "screenshots_intro": "Binubuksan ng Tiger tab ang modal na editor nang direkta sa ibabaw ng bukas na sheet. Ang sequence sa ibaba ay nagpapatakbo ng revenue script sa sales.csv.",
+    "tiger_link": "Subukan ang wikang Tiger",
+    "upstream_link": "Upstream na repositoryo ng GridCraft"
   }
 }

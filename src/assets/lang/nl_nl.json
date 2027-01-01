@@ -50,7 +50,8 @@
     "directory_by_group": "Per groep",
     "lock_projects": "Projectweergave vergrendelen",
     "unlock_projects": "Projectweergave ontgrendelen",
-    "open_page": "Pagina openen"
+    "open_page": "Pagina openen",
+    "tigridcraft_description": "GridCraft-fork met Tiger-scripting"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Producten en systemen",
@@ -61,8 +62,8 @@
       "fourth": "Productie-software-ingenieur"
     },
     "footer": "Deze site is beschikbaar in 100+ talen.",
-    "descriptionA": "Senior full-stack engineer met 7+ jaar ervaring in het bouwen van productiewebapps en de systemen erachter. Deze site verzamelt de projecten, talen en tools die ik in het openbaar bouw.",
-    "descriptionB": "Het werk beslaat front-ends, API's, datamodellen en het deploymenttraject eromheen. Klantprojecten, bugfixes, toegankelijkheidswerk en code reviews worden afgehandeld via Mijn diensten.",
+    "descriptionA": "Senior full-stack engineer met 7+ jaar ervaring in het bouwen van productie-webapps en de systemen erachter. Deze site verzamelt de projecten, talen en tools die ik openbaar bouw.",
+    "descriptionB": "Het werk omvat frontends, API's, datamodellen en het deploymentpad eromheen. Klantprojecten, bugfixes, toegankelijkheidswerk en code reviews worden via Mijn diensten afgehandeld.",
     "portfolio_button": "Mijn portefeuille",
     "contact_button": "Neem contact met mij op",
     "about_button": "Over mij",
@@ -201,7 +202,7 @@
       "focus_label": "Focus",
       "based_label": "Gevestigd in"
     },
-    "business_link": "Klantprojecten, bugfixes en code reviews: Mijn diensten",
+    "business_link": "Klantprojecten, bugfixes en codereviews: Mijn diensten",
     "business_button": "Mijn diensten"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Mijn professionele ervaring",
-        "text": "Zeven jaar en meer als professioneel software-engineer, voornamelijk in productteams en interne bedrijfsplatforms. Het werk loopt van applicatiecode tot architectuur- en leveringsbeslissingen; LinkedIn bevat de volledige werkgeschiedenis.",
+        "text": "Meer dan zeven jaar als professioneel software engineer, voornamelijk in productteams en interne bedrijfsplatformen. Het werk varieert van applicatiecode tot architectuur- en leveringsbeslissingen; LinkedIn heeft de volledige werkgeschiedenis.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "De officiële website voor Shelly Pearl Studio, een winkel in handgemaakte cadeaus en borden in Simpsonville, South Carolina. Gebouwd met Vue 3, TypeScript en Vite, toont de website de winkelcatalogus, koppelt ontwerpen aan Etsy, verzamelt aanvragen voor maatwerk via een webformulier en levert vooraf gerenderde pagina's met schone metadata voor zoeken en delen."
+      },
+      "tesselmapper": {
+        "text": "Een prompt-gestuurde cartografie-app die een beschrijving omzet in een aangepaste kaart. React- en TypeScript-frontend op GitHub Pages; NestJS-API op Hetzner achter Caddy; Firebase Auth en Firestore voor accounts en gegevens; gestructureerde kaartgeneratie via OpenRouter; Infisical voor geheimen; Cloudflare DNS, proxy en WAF; Resend voor transactionele e-mail."
+      },
+      "tigridcraft": {
+        "text": "Een fork van de Rust-spreadsheet GridCraft die de Tiger-programmeertaal insluit voor werkboekscripting. Voegt een Tiger-ribbon-tab, een scriptdialoog met uitvoer en foutrapportage, één ongedaan te maken stap per run met rollback bij fout, een VM-limiet van 1.000.000 stappen en een headless CLI-subcommando toe."
       }
     },
     "sort_label": "Projecten sorteren",
@@ -460,23 +467,23 @@
     "description": "Ik beantwoord e-mail en LinkedIn-berichten. Als je mijn nummer hebt, bel ik terug; ik plaats het liever niet hier.",
     "social_aria": "Sociale contactlinks",
     "eyebrow": "Contact",
-    "statement": "Heb je een vraag over mijn projecten, schrijfwerk of deze site? Stuur een bericht en ik neem contact met je op.",
+    "statement": "Heb je een vraag over mijn projecten, artikelen of deze site? Stuur een bericht en ik reageer.",
     "email_label": "E-mail",
     "copy_email": "E-mailadres kopiëren",
     "copy_hint": "Opent je e-mailclient met het adres ingevuld.",
     "based_in_label": "Gevestigd in",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Focus",
-    "working_style_value": "Software-engineering en ontwikkelaarstools",
+    "working_style_value": "Software engineering en developertools",
     "reply_channel_label": "Antwoordkanaal",
     "reply_channel_value": "E-mail of LinkedIn",
     "form": {
       "title": "Aanvraag versturen",
-      "text": "Vertel me wat je wilt vragen of delen. Voor projectwerk gebruik je Mijn diensten.",
+      "text": "Vertel wat je wilt vragen of delen. Voor projectwerk, gebruik Mijn diensten.",
       "name_label": "Naam",
       "email_label": "E-mail",
       "message_label": "Wat wil je vragen?",
-      "message_hint": "Vermeld de pagina of het project waar je naar vraagt.",
+      "message_hint": "Vermeld de pagina of het project waarover je vraagt.",
       "required": "Verplicht",
       "captcha_label": "Verificatie",
       "submit": "Aanvraag versturen",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Sitepagina's",
     "footer_tagline": "Senior Full-Stack Engineer · Orlando, FL",
-    "business_prefix": "Voor klantprojecten, bugfixes, toegankelijkheidswerk of code reviews, ga naar",
+    "business_prefix": "Voor klantprojecten, bugfixes, toegankelijkheidswerk of codereviews, bezoek",
     "business_link": "Mijn diensten"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goedwin",
-    "description": "Senior full-stack engineer met 7+ jaar ervaring in het bouwen van SaaS-producten en productiewebsystemen."
+    "description": "Senior full-stack engineer met 7+ jaar ervaring met het bouwen van SaaS-producten en productiewebsystemen."
   },
   "copy": {
     "text": "Kopiëren",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "De Engineering Atlas en Language Globe zijn interactieve visuele functies. Ze bieden lijstweergaven of tekstalternatieven en toetsenbordbediening, maar sommige 3D- en kaartinteracties kunnen voor sommige gebruikers nog steeds moeilijk zijn.",
             "Sommige oudere projectdemo's en experimenten voldoen mogelijk niet aan elk criterium. Ik los gemelde problemen zo snel mogelijk op.",
-            "Het aanvraagformulier gebruikt hCaptcha, een verificatiedienst van derden. Als de controle niet laadt of u deze niet kunt voltooien, e-mail dan pattygsocials@gmail.com om mij op een andere manier te bereiken.",
+            "Het aanvraagformulier gebruikt hCaptcha, een verificatieservice van een derde partij. Als de controle niet laadt of je deze niet kunt voltooien, mail dan naar pattygsocials@gmail.com om mij op een andere manier te bereiken.",
             "Dit beleid en de andere juridische pagina's zijn beschikbaar in het Engels. Als u deze verklaring in een andere taal of formaat nodig hebt, e-mail mij dan."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Mail pattygsocials@gmail.com met de pagina, wat u probeerde te doen en de hulptechnologie of browser die u gebruikte. Ik streef ernaar binnen vijf werkdagen te reageren en bied een toegankelijk alternatief voor elke taak die de site blokkeert."
+            "Mail pattygsocials@gmail.com met de pagina, wat je probeerde te doen en de ondersteunende technologie of browser die je gebruikte. Ik streef ernaar binnen vijf werkdagen te antwoorden en bied een toegankelijk alternatief voor elke taak die de site blokkeert."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Ervaring",
     "description": "Professionele ervaring en certificeringen van Patrick Goodwin, senior full-stack engineer.",
-    "statement": "Zeven jaar full-stack engineering bij SaaS-producten, verzekeringsplatforms, onderwijstools en onlinegemeenschappen. De tijdlijn en kwalificaties hieronder tonen de rollen en certificeringen achter het werk."
+    "statement": "Zeven jaar full-stack engineering in SaaS-producten, verzekeringsplatforms, educatieve tools en online communities. De tijdlijn en referenties hieronder behandelen de rollen en certificeringen achter het werk."
   },
   "services": {
     "title": "Diensten",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Deployment en automatisering",
-            "text": "Build- en releasepipelines, gecontaineriseerde services, CI-checks en hosting op Azure, AWS, Hetzner, Cloudflare, Caddy, Docker en GitHub Pages. Als het wekelijks draait, automatiseer ik het."
+            "text": "Build- en release-pipelines, gecontaineriseerde services, CI-checks en hosting op Azure, AWS, Hetzner, Cloudflare, Caddy, Docker en GitHub Pages. Als het elke week draait, automatiseer ik het."
           },
           {
             "title": "AI- en workflowautomatisering",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Achtergrondbeweging pauzeren",
     "play": "Achtergrondbeweging hervatten"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Voegt een Tiger-tabblad toe met een knop Script uitvoeren naast Automatiseren.",
+        "title": "Tiger-linttabblad"
+      },
+      {
+        "text": "Meerregelige code-editor met de knoppen Uitvoeren (Ctrl+Enter of Cmd+Enter), Wissen en Sluiten, plus een uitvoer- en foutvenster.",
+        "title": "Tiger Script-dialoogvenster"
+      },
+      {
+        "text": "Elke uitvoering registreert één ongedaan-stap voor de hele werkmap en draait alle bewerkingen terug als het script mislukt.",
+        "title": "Atomair ongedaan maken en terugdraaien"
+      },
+      {
+        "text": "De ingebouwde VM stopt standaard ongecontroleerde lussen bij 1.000.000 stappen en stelt gridcraft.run, get_cell, get_range, active_sheet en sheet_names beschikbaar.",
+        "title": "Standaardlimiet van 1.000.000 stappen"
+      },
+      {
+        "text": "Voert .tg-bestanden uit op een werkmap of voorbeeld, rechtstreeks vanuit gridcraft-cli tiger.",
+        "title": "Headless CLI-subopdracht"
+      },
+      {
+        "text": "Slaat scripts op in .xlsx-, .xlsm- en GridCraft JSON-werkmappen met een kiezer, opslaan met overschrijfbevestiging en verwijderen met herstel.",
+        "title": "In werkmap opgeslagen scripts"
+      },
+      {
+        "text": "Voert open- en scoped after-edit-handlers uit met een meldingsbalk Run of Don't run bij het openen voor niet-vertrouwde bestanden van schijf.",
+        "title": "Gebeurtenishooks en vertrouwenscontrole"
+      },
+      {
+        "text": "Voert scripts uit op een desktop-workerthread met coöperatieve Stop-annulering, waarbij de werkmap ongewijzigd blijft als gestopt wordt.",
+        "title": "Achtergrondruns en Stop"
+      }
+    ],
+    "adds_heading": "Wat de fork toevoegt",
+    "cli_label": "Headless CLI",
+    "description": "Een fork van GridCraft die Tiger insluit voor werkmapscripts, met opgeslagen scripts, gebeurtenishooks, ongedaan te maken runs, interactieve Stop en een CLI-opdracht.",
+    "intro": "Een fork van GridCraft die Tiger gebruikt voor werkmapscripts. Scripts draaien in-process via hetzelfde opdrachtregister als het lint, de CLI en de MCP-server, en bieden een leesbare taal voor spreadsheetautomatisering.",
+    "limits": [
+      "Opgeslagen scripts blijven behouden in .xlsx, .xlsm en GridCraft JSON (tot 100 scripts, 256 KiB per stuk); platte exports zoals CSV, TSV en HTML bevatten ze niet.",
+      "Niet-vertrouwde bestanden schakelen open- en bewerkingshooks uit tot Run is aangeklikt; bewerkingen over meerdere cellen geven de linkerbovenste cel door, en ongedaan maken/opnieuw uitvoeren activeert nooit hooks.",
+      "Achtergrond-Stop draait op een desktop-workerthread; WebAssembly draait synchroon, en bewerken tijdens een run verwerpt verouderde resultaten."
+    ],
+    "limits_heading": "Huidige beperkingen",
+    "repo_link": "Bekijk TigridCraft op GitHub",
+    "sample_heading": "Voorbeeldscript",
+    "sample_intro": "Dit script leest aantallen en prijzen uit D2:E13, schrijft elk rijtotaal naar kolom F via gridcraft.run en drukt een samenvatting af.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft toont sales.csv met het Tiger-linttabblad geselecteerd en de knop Run Script zichtbaar",
+        "caption": "Klik op Run Script op het Tiger-linttabblad (direct na Automate) om de editor te openen terwijl u een werkmap bekijkt.",
+        "title": "Tiger-linttabblad"
+      },
+      {
+        "alt": "Het Tiger Script-dialoogvenster met het sales-script in de editor, knoppen Close, Clear en Run, en uitvoer met Rows filled: 12 en Revenue total: 4237.55",
+        "caption": "Schrijf of plak code, voer uit met Ctrl+Enter of Cmd+Enter en bekijk afgedrukte uitvoer of fouten in het paneel hieronder.",
+        "title": "Tiger Script-dialoogvenster"
+      },
+      {
+        "alt": "Het sales.csv-werkblad na het uitvoeren van het script, met de Revenue-kolom gevuld in valutaopmaak en een totaalrij met 144 en $4,237.55",
+        "caption": "De Revenue-kolom wordt gevuld met opgemaakte waarden en de totaalrij wordt bijgewerkt naar 144 en $4,237.55 als één stap die ongedaan kan worden gemaakt.",
+        "title": "Werkblad na uitvoering"
+      }
+    ],
+    "screenshots_heading": "In de werkmap",
+    "screenshots_intro": "Het tabblad Tiger opent een modale editor direct over het open blad. De onderstaande reeks voert een omzetscript uit op sales.csv.",
+    "tiger_link": "Probeer de Tiger-taal",
+    "upstream_link": "Upstream GridCraft-repository"
   }
 }

@@ -50,7 +50,8 @@
     "directory_by_group": "Efter grupp",
     "lock_projects": "Lås projektvy",
     "unlock_projects": "Lås upp projektvy",
-    "open_page": "Öppna sida"
+    "open_page": "Öppna sida",
+    "tigridcraft_description": "GridCraft-fork med Tiger-skriptning"
   },
   "home": {
     "title": "Senior full-stack ingenjör | Produkt & System",
@@ -61,8 +62,8 @@
       "fourth": "Produktionsprogramvaruutvecklare"
     },
     "footer": "Den här webbplatsen finns tillgänglig på 100+ språk.",
-    "descriptionA": "Senior fullstack-utvecklare med 7+ års erfarenhet av att bygga produktionsklara webbappar och systemen bakom dem. Den här sidan samlar de projekt, språk och verktyg som jag bygger öppet.",
-    "descriptionB": "Arbetet omfattar frontend, API:er, datamodeller och utrullningsvägen runt dem. Kundprojekt, buggfixar, tillgänglighetsarbete och kodgranskningar hanteras via Mina tjänster.",
+    "descriptionA": "Senior fullstackutvecklare med 7+ års erfarenhet av att bygga produktionswebbappar och systemen bakom dem. Denna webbplats samlar projekten, språken och verktygen jag bygger öppet.",
+    "descriptionB": "Arbetet omfattar frontend, API:er, datamodeller och distributionsvägen runt dem. Klientprojekt, buggfixar, tillgänglighetsarbete och kodgranskningar hanteras via Mina tjänster.",
     "portfolio_button": "Min portfölj",
     "contact_button": "Kontakta mig",
     "about_button": "Om mig",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Min yrkeserfarenhet",
-        "text": "Mer än sju år som professionell mjukvaruutvecklare, främst i produktteam och interna affärsplattformar. Arbetet sträcker sig från applikationskod till arkitektur- och leveransbeslut; LinkedIn har den fullständiga arbetshistoriken.",
+        "text": "Mer än sju år som professionell mjukvaruingenjör, mestadels i produktteam och interna affärsplattformar. Arbetet sträcker sig från applikationskod till arkitektur- och leveransbeslut; LinkedIn har den fullständiga jobbhistoriken.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Den officiella webbplatsen för Shelly Pearl Studio, en butik för handgjorda presenter och skyltar i Simpsonville, South Carolina. Byggd med Vue 3, TypeScript och Vite presenterar den butikens katalog, länkar design till Etsy, samlar in förfrågningar om specialbeställningar via ett webbformulär och levererar förrenderade sidor med ren metadata för sökning och delning."
+      },
+      "tesselmapper": {
+        "text": "En promptstyrd kartografiapp som omvandlar en beskrivning till en anpassad karta. React- och TypeScript-frontend på GitHub Pages; NestJS-API på Hetzner bakom Caddy; Firebase Auth och Firestore för konton och data; strukturerad kartgenerering via OpenRouter; Infisical för hemligheter; Cloudflare DNS, proxy och WAF; Resend för transaktionell e-post."
+      },
+      "tigridcraft": {
+        "text": "En fork av Rust-kalkylbladet GridCraft som bäddar in programmeringsspråket Tiger för arbetsboksskriptning. Lägger till en Tiger-flik i menyfliken, en skriptdialog med utdata och felrapportering, ett ångringsbart steg per körning med återställning vid fel, ett VM-tak på 1 000 000 steg och ett headless CLI-underkommando."
       }
     },
     "sort_label": "Sortera projekt",
@@ -460,23 +467,23 @@
     "description": "Jag svarar på e-post och LinkedIn-meddelanden. Om du har mitt nummer ringer jag tillbaka; jag föredrar att inte publicera det här.",
     "social_aria": "Sociala kontaktlänkar",
     "eyebrow": "Kontakt",
-    "statement": "Har du en fråga om mina projekt, mina texter eller den här sidan? Skicka ett meddelande så återkommer jag.",
+    "statement": "Har du en fråga om mina projekt, skrivande eller denna webbplats? Skicka ett meddelande så återkommer jag.",
     "email_label": "E-post",
     "copy_email": "Kopiera e-post",
     "copy_hint": "Öppnar din e-postklient med adressen ifylld.",
     "based_in_label": "Baserad i",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Fokus",
-    "working_style_value": "Programvaruutveckling och utvecklarverktyg",
+    "working_style_value": "Mjukvaruutveckling och utvecklarverktyg",
     "reply_channel_label": "Svarskanal",
     "reply_channel_value": "E-post eller LinkedIn",
     "form": {
       "title": "Skicka en förfrågan",
-      "text": "Berätta vad du vill fråga eller dela. För projektarbete, använd Mina tjänster.",
+      "text": "Berätta vad du vill fråga om eller dela. För projektarbete, använd Mina tjänster.",
       "name_label": "Namn",
       "email_label": "E-post",
-      "message_label": "Vad vill du fråga?",
-      "message_hint": "Ange vilken sida eller vilket projekt frågan gäller.",
+      "message_label": "Vad vill du fråga om?",
+      "message_hint": "Ange sidan eller projektet du frågar om.",
       "required": "Obligatoriskt",
       "captcha_label": "Verifiering",
       "submit": "Skicka förfrågan",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior fullstack-utvecklare med 7+ års erfarenhet av att bygga SaaS-produkter och produktionswebbsystem."
+    "description": "Senior fullstack-ingenjör med 7+ års erfarenhet av att bygga SaaS-produkter och produktionswebbsystem."
   },
   "copy": {
     "text": "Kopiera",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas och Language Globe är interaktiva visuella funktioner. De erbjuder listvyer eller textalternativ och tangentbordskontroller, men vissa 3D- och kartinteraktioner kan fortfarande vara svåra för vissa användare.",
             "Vissa äldre projektdemonstrationer och experiment uppfyller kanske inte alla kriterier. Jag åtgärdar rapporterade problem så snabbt jag kan.",
-            "Förfrågningsformuläret använder hCaptcha, en verifieringstjänst från tredje part. Om kontrollen inte laddas eller du inte kan slutföra den, skicka e-post till pattygsocials@gmail.com för att nå mig på annat sätt.",
+            "Förfrågningsformuläret använder hCaptcha, en tredjepartsverifieringstjänst. Om kontrollen inte laddas eller du inte kan slutföra den, mejla pattygsocials@gmail.com för att nå mig på annat sätt.",
             "Denna policy och de andra juridiska sidorna finns på engelska. Om du behöver denna redogörelse på ett annat språk eller i ett annat format, skicka e-post till mig."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Mejla pattygsocials@gmail.com med sidan, vad du försökte göra och vilken hjälpmedelsteknik eller webbläsare du använde. Jag strävar efter att svara inom fem arbetsdagar och erbjuder ett tillgängligt alternativ för alla uppgifter som webbplatsen blockerar."
+            "Mejla pattygsocials@gmail.com med sidan, vad du försökte göra och vilken hjälpmedelsteknik eller webbläsare du använde. Jag strävar efter att svara inom fem arbetsdagar och erbjuder ett tillgängligt alternativ för varje uppgift som webbplatsen blockerar."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Erfarenhet",
     "description": "Yrkeserfarenhet och certifieringar för Patrick Goodwin, senior fullstack-utvecklare.",
-    "statement": "Sju års fullstack-utveckling inom SaaS-produkter, försäkringsplattformar, utbildningsverktyg och onlinegemenskaper. Tidslinjen och meriter nedan täcker rollerna och certifieringarna bakom arbetet."
+    "statement": "Sju års fullstackutveckling inom SaaS-produkter, försäkringsplattformar, utbildningsverktyg och onlinegemenskaper. Tidslinjen och meriter nedan täcker rollerna och certifieringarna bakom arbetet."
   },
   "services": {
     "title": "Tjänster",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pausa bakgrundsrörelse",
     "play": "Återuppta bakgrundsrörelse"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Lägger till en Tiger-flik med en Kör skript-knapp bredvid Automatisera.",
+        "title": "Tiger-flik i menyfliken"
+      },
+      {
+        "text": "Fler-radig kodredigerare med kontrollerna Kör (Ctrl+Enter eller Cmd+Enter), Rensa och Stäng samt en utdata- och felruta.",
+        "title": "Tiger-skriptdialog"
+      },
+      {
+        "text": "Varje körning registrerar ett ångra-steg för hela arbetsboken och återställer alla ändringar om skriptet misslyckas.",
+        "title": "Atomär ångra och återställning"
+      },
+      {
+        "text": "Den inbäddade VM:n stoppar oändliga loopar vid 1 000 000 steg som standard och exponerar gridcraft.run, get_cell, get_range, active_sheet och sheet_names.",
+        "title": "Standardgräns på 1 000 000 steg"
+      },
+      {
+        "text": "Kör .tg-filer mot en arbetsbok eller ett exempel direkt från gridcraft-cli tiger.",
+        "title": "CLI-underkommando utan gränssnitt"
+      },
+      {
+        "text": "Sparar skript i .xlsx-, .xlsm- och GridCraft JSON-arbetsböcker med väljare, spara med bekräftelse vid överskrivning och ta bort med återställning.",
+        "title": "Skript lagrade i arbetsbok"
+      },
+      {
+        "text": "Kör öppna och begränsade efterredigeringshanterare med en meddelanderad vid öppning (Kör eller Kör inte) för otillförlitliga filer från disk.",
+        "title": "Händelsehookar och förtroendekontroll"
+      },
+      {
+        "text": "Kör skript på en skrivbordsarbetstråd med kooperativ avbrytning (Stopp), och lämnar arbetsboken oförändrad vid stopp.",
+        "title": "Bakgrundskörningar och Stopp"
+      }
+    ],
+    "adds_heading": "Vad forken tillför",
+    "cli_label": "Headless CLI",
+    "description": "En fork av GridCraft som bäddar in Tiger för arbetsboksskript, med lagrade skript, händelsehookar, ångringsbara körningar, interaktivt Stopp och ett CLI-kommando.",
+    "intro": "En fork av GridCraft som använder Tiger för arbetsboksskript. Skript körs i processen via samma kommandoregister som menyfliken, CLI och MCP-servern, och erbjuder ett läsbart språk för kalkylbladsautomatisering.",
+    "limits": [
+      "Lagrade skript bevaras i .xlsx, .xlsm och GridCraft JSON (upp till 100 skript, 256 KiB vardera); platta exportformat som CSV, TSV och HTML tar bort dem.",
+      "Otillförlitliga filer inaktiverar öppna- och redigeringshookar tills Kör klickas; redigeringar av flera celler skickar vidare den övre vänstra cellen, och ångra/göra om utlöser aldrig hookar.",
+      "Stopp i bakgrunden körs på en skrivbordsarbetstråd; WebAssembly körs synkront, och redigering under en körning avvisar föråldrade resultat."
+    ],
+    "limits_heading": "Aktuella begränsningar",
+    "repo_link": "Visa TigridCraft på GitHub",
+    "sample_heading": "Exempelskript",
+    "sample_intro": "Detta skript läser antal enheter och priser från D2:E13, skriver varje radsumma till kolumn F via gridcraft.run och skriver ut en sammanfattning.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft visar sales.csv med Tiger-fliken i menyfliken vald och knappen Kör skript synlig",
+        "caption": "Klicka på Kör skript på Tiger-fliken i menyfliken (direkt efter Automatisera) för att öppna redigeraren medan du visar en arbetsbok.",
+        "title": "Tiger-fliken i menyfliken"
+      },
+      {
+        "alt": "Dialogrutan Tiger Script med försäljningsskriptet i redigeraren, knapparna Stäng, Rensa och Kör, samt utdata som visar Rader fyllda: 12 och Total intäkt: 4237.55",
+        "caption": "Skriv eller klistra in kod, kör med Ctrl+Enter eller Cmd+Enter och granska utskriven utdata eller fel i rutan nedan.",
+        "title": "Dialogrutan Tiger Script"
+      },
+      {
+        "alt": "Bladet sales.csv efter att skriptet körts, med intäktskolumnen fylld i valutaformat och en totalrad som visar 144 och $4 237,55",
+        "caption": "Intäktskolumnen fylls med formaterade värden och totalraden uppdateras till 144 och $4 237,55 som ett enda ångringsbart steg.",
+        "title": "Bladet efter körningen"
+      }
+    ],
+    "screenshots_heading": "I arbetsboken",
+    "screenshots_intro": "Tiger-fliken öppnar en modalredigerare direkt över det öppna bladet. Sekvensen nedan kör ett intäktsskript på sales.csv.",
+    "tiger_link": "Prova Tiger-språket",
+    "upstream_link": "Uppströms GridCraft-repository"
   }
 }

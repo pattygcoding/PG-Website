@@ -50,7 +50,8 @@
     "directory_by_group": "Efter gruppe",
     "lock_projects": "Lås projektvisning",
     "unlock_projects": "Lås projektvisning op",
-    "open_page": "Åbn side"
+    "open_page": "Åbn side",
+    "tigridcraft_description": "GridCraft-fork med Tiger-scripting"
   },
   "home": {
     "title": "Senior Full-Stack Engineer | Produkt & Systemer",
@@ -61,8 +62,8 @@
       "fourth": "Produktionssoftwareingeniør"
     },
     "footer": "Dette websted er tilgængeligt på 100+ sprog.",
-    "descriptionA": "Senior full-stack-udvikler med 7+ års erfaring med at bygge webapps i produktion og systemerne bag dem. Dette site samler de projekter, sprog og værktøjer, jeg bygger offentligt.",
-    "descriptionB": "Arbejdet spænder fra frontends og API'er til datamodeller og den udrulningsvej, der omgiver dem. Kundeprojekter, fejlretning, tilgængelighedsarbejde og kodegennemgange håndteres via Mine tjenester.",
+    "descriptionA": "Senior full-stack-udvikler med 7+ års erfaring med at bygge produktions-webapps og systemerne bag dem. Dette site samler de projekter, sprog og værktøjer, jeg bygger offentligt.",
+    "descriptionB": "Arbejdet spænder over frontends, API'er, datamodeller og udrulningsstien omkring dem. Klientprojekter, fejlrettelser, tilgængelighedsarbejde og kodegennemgange håndteres via Mine tjenester.",
     "portfolio_button": "Min portefølje",
     "contact_button": "Kontakt mig",
     "about_button": "Om mig",
@@ -201,7 +202,7 @@
       "focus_label": "Fokus",
       "based_label": "Baseret i"
     },
-    "business_link": "Kundeprojekter, fejlretning og kodegennemgange: Mine tjenester",
+    "business_link": "Klientprojekter, fejlrettelser og kodegennemgange: Mine tjenester",
     "business_button": "Mine tjenester"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Min faglige erfaring",
-        "text": "Over syv år som professionel softwareingeniør, primært på produktteams og interne forretningsplatforme. Arbejdet spænder fra applikationskode til arkitektur- og leveringsbeslutninger; LinkedIn har den fulde jobhistorik.",
+        "text": "Syv+ år som professionel softwareingeniør, mest på produktteams og interne forretningsplatforme. Arbejdet spænder fra applikationskode til arkitektur- og leveringsbeslutninger; LinkedIn har den fulde jobhistorik.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Det officielle websted for Shelly Pearl Studio, en butik med håndlavede gaver og skilte i Simpsonville, South Carolina. Bygget med Vue 3, TypeScript og Vite præsenterer det butikkens katalog, linker designs til Etsy, indsamler forespørgsler om specialordrer via en webformular og leverer forudrenderede sider med ren metadata til søgning og deling."
+      },
+      "tesselmapper": {
+        "text": "En prompt-drevet kartografi-app, der omdanner en beskrivelse til et brugerdefineret kort. React- og TypeScript-frontend på GitHub Pages; NestJS-API på Hetzner bag Caddy; Firebase Auth og Firestore til konti og data; struktureret kortgenerering via OpenRouter; Infisical til hemmeligheder; Cloudflare DNS, proxy og WAF; Resend til transaktions-e-mails."
+      },
+      "tigridcraft": {
+        "text": "En fork af Rust-regnearket GridCraft, der indlejrer programmeringssproget Tiger til scripting af arbejdsbøger. Tilføjer en Tiger-ribbon-fane, en scriptdialog med output og fejlrapportering, ét fortrydeligt trin per kørsel med rollback ved fejl, et VM-loft på 1.000.000 trin og en headless CLI-underkommando."
       }
     },
     "sort_label": "Sortér projekter",
@@ -460,7 +467,7 @@
     "description": "Jeg besvarer e-mails og LinkedIn-beskeder. Hvis du har mit nummer, ringer jeg tilbage; jeg foretrækker ikke at lægge det ud her.",
     "social_aria": "Sociale kontaktlinks",
     "eyebrow": "Kontakt",
-    "statement": "Har du et spørgsmål om mine projekter, min skrivning eller dette site? Send en besked, så vender jeg tilbage.",
+    "statement": "Har du et spørgsmål om mine projekter, skriverier eller denne side? Send en besked, så vender jeg tilbage.",
     "email_label": "E-mail",
     "copy_email": "Kopiér e-mail",
     "copy_hint": "Åbner din mailklient med adressen udfyldt.",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Webstedets sider",
     "footer_tagline": "Senior Full-Stack-ingeniør · Orlando, FL",
-    "business_prefix": "For kundeprojekter, fejlrettelser, tilgængelighedsarbejde eller kodegennemgange, besøg",
+    "business_prefix": "For klientprojekter, fejlrettelser, tilgængelighedsarbejde eller kodegennemgange, besøg",
     "business_link": "Mine tjenester"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack-ingeniør med 7+ års erfaring med at bygge SaaS-produkter og web-systemer i produktion."
+    "description": "Senior full-stack-ingeniør med 7+ års erfaring med at bygge SaaS-produkter og produktions-websystemer."
   },
   "copy": {
     "text": "Kopi",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas og Language Globe er interaktive visuelle funktioner. De tilbyder listevisninger eller tekstalternativer og tastaturbetjening, men nogle 3D- og kortinteraktioner kan stadig være vanskelige for nogle brugere.",
             "Nogle ældre projektdemoer og eksperimenter opfylder muligvis ikke alle kriterier. Jeg retter rapporterede problemer så hurtigt, jeg kan.",
-            "Forespørgselsformularen bruger hCaptcha, en tredjeparts verifikationstjeneste. Hvis kontrollen ikke indlæses, eller du ikke kan gennemføre den, kan du sende en e-mail til pattygsocials@gmail.com for at kontakte mig på en anden måde.",
+            "Forespørgselsformularen bruger hCaptcha, en tredjeparts verifikationstjeneste. Hvis tjekket ikke indlæses, eller du ikke kan gennemføre det, kan du e-maile pattygsocials@gmail.com for at nå mig på en anden måde.",
             "Denne politik og de øvrige juridiske sider er tilgængelige på engelsk. Hvis du har brug for denne erklæring på et andet sprog eller i et andet format, kan du sende en e-mail til mig."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Send en e-mail til pattygsocials@gmail.com med siden, hvad du forsøgte at gøre, og hvilket hjælpemiddel eller hvilken browser du brugte. Jeg tilstræber at svare inden for fem hverdage og vil tilbyde et tilgængeligt alternativ til enhver opgave, som sitet blokerer."
+            "Send en e-mail til pattygsocials@gmail.com med siden, hvad du forsøgte at gøre, og den hjælpeteknologi eller browser, du brugte. Jeg bestræber mig på at svare inden for fem arbejdsdage og vil tilbyde et tilgængeligt alternativ for enhver opgave, som siden blokerer."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Erfaring",
     "description": "Professionel erfaring og certificeringer for Patrick Goodwin, senior full-stack-ingeniør.",
-    "statement": "Syv års full-stack-udvikling på tværs af SaaS-produkter, forsikringsplatforme, undervisningsværktøjer og onlinefællesskaber. Tidslinjen og kvalifikationerne nedenfor dækker de roller og certificeringer, der ligger bag arbejdet."
+    "statement": "Syv års full-stack-udvikling på tværs af SaaS-produkter, forsikringsplatforme, uddannelsesværktøjer og onlinefællesskaber. Tidslinjen og legitimationsoplysningerne nedenfor dækker rollerne og certificeringerne bag arbejdet."
   },
   "services": {
     "title": "Ydelser",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Udrulning og automatisering",
-            "text": "Build- og release-pipelines, containeriserede tjenester, CI-kontroller og hosting på Azure, AWS, Hetzner, Cloudflare, Caddy, Docker og GitHub Pages. Hvis det kører hver uge, automatiserer jeg det."
+            "text": "Build- og release-pipelines, containeriserede tjenester, CI-tjek og hosting på Azure, AWS, Hetzner, Cloudflare, Caddy, Docker og GitHub Pages. Hvis det kører hver uge, automatiserer jeg det."
           },
           {
             "title": "AI og automatisering af arbejdsgange",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Sæt baggrundsbevægelse på pause",
     "play": "Genoptag baggrundsbevægelse"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Tilføjer en Tiger-fane med en Kør script-knap ved siden af Automatiser.",
+        "title": "Tiger-ribbonfane"
+      },
+      {
+        "text": "Flerlinjet kodeeditor med Kør (Ctrl+Enter eller Cmd+Enter), Ryd og Luk-kontroller samt et output- og fejlpanel.",
+        "title": "Tiger Script-dialog"
+      },
+      {
+        "text": "Hver kørsel registrerer ét fortrydelsestrin for hele arbejdsbogen og ruller alle redigeringer tilbage, hvis scriptet fejler.",
+        "title": "Atomisk fortrydelse og tilbagerulning"
+      },
+      {
+        "text": "Den indlejrede VM stopper løbske løkker ved 1.000.000 trin som standard, mens den eksponerer gridcraft.run, get_cell, get_range, active_sheet og sheet_names.",
+        "title": "Standardgrænse på 1.000.000 trin"
+      },
+      {
+        "text": "Kører .tg-filer mod en arbejdsbog eller et eksempel direkte fra gridcraft-cli tiger.",
+        "title": "Headless CLI-underkommando"
+      },
+      {
+        "text": "Gemmer scripts i .xlsx-, .xlsm- og GridCraft JSON-arbejdsbøger med en vælger, gem med overskrivningsbekræftelse og slet med gendannelse.",
+        "title": "Scripts gemt i arbejdsbog"
+      },
+      {
+        "text": "Kører åbne og afgrænsede efter-redigeringshandlere med en meddelelseslinje ved åbning med Kør eller Kør ikke for utroværdige filer fra disk.",
+        "title": "Hændelseshooks og tillidskontrol"
+      },
+      {
+        "text": "Kører scripts på en desktop-arbejdertråd med kooperativ Stop-annullering, så arbejdsbogen forbliver uændret ved stop.",
+        "title": "Baggrundskørsler og Stop"
+      }
+    ],
+    "adds_heading": "Hvad denne fork tilføjer",
+    "cli_label": "Headless CLI",
+    "description": "En fork af GridCraft, der indlejrer Tiger til arbejdsbogsscripts, med gemte scripts, hændelseshooks, fortrydelige kørsler, interaktiv Stop og en CLI-kommando.",
+    "intro": "En fork af GridCraft, der bruger Tiger til arbejdsbogsscripts. Scripts kører in-process gennem samme kommandoregister som båndet, CLI'en og MCP-serveren og tilbyder et læsbart sprog til regnearksautomatisering.",
+    "limits": [
+      "Gemte scripts bevares i .xlsx, .xlsm og GridCraft JSON (op til 100 scripts, 256 KiB hver); flade eksporter som CSV, TSV og HTML fjerner dem.",
+      "Utroværdige filer deaktiverer åbnings- og redigeringshooks, indtil Kør klikkes; redigeringer af flere celler sender den øverste venstre celle, og fortryd/gentag udløser aldrig hooks.",
+      "Baggrunds-Stop kører på en desktop-arbejdertråd; WebAssembly kører synkront, og redigering under en kørsel afviser forældede resultater."
+    ],
+    "limits_heading": "Nuværende begrænsninger",
+    "repo_link": "Se TigridCraft på GitHub",
+    "sample_heading": "Eksempelscript",
+    "sample_intro": "Dette script læser enhedsantal og priser fra D2:E13, skriver hver rækketotal ind i kolonne F via gridcraft.run og udskriver et resumé.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft viser sales.csv med Tiger-ribbonfanen valgt og knappen Kør script synlig",
+        "caption": "Klik på Kør script på Tiger-ribbonfanen (lige efter Automate) for at åbne editoren, mens du ser en projektmappe.",
+        "title": "Tiger-ribbonfane"
+      },
+      {
+        "alt": "Tiger Script-dialogen med sales-scriptet i editoren, knapperne Luk, Ryd og Kør samt output, der viser Rækker udfyldt: 12 og Omsætning i alt: 4237.55",
+        "caption": "Skriv eller indsæt kode, kør med Ctrl+Enter eller Cmd+Enter, og gennemse udskrevet output eller fejl i ruden nedenfor.",
+        "title": "Tiger Script-dialog"
+      },
+      {
+        "alt": "sales.csv-arket efter kørsel af scriptet, med Revenue-kolonnen udfyldt i valutaformat og en Total-række, der viser 144 og $4,237.55",
+        "caption": "Revenue-kolonnen udfyldes med formaterede værdier, og Total-rækken opdateres til 144 og $4,237.55 som et enkelt fortrydeligt trin.",
+        "title": "Ark efter kørsel"
+      }
+    ],
+    "screenshots_heading": "I arbejdsbogen",
+    "screenshots_intro": "Fanen Tiger åbner en modal editor direkte over det åbne ark. Sekvensen nedenfor kører et omsætningsscript på sales.csv.",
+    "tiger_link": "Prøv Tiger-sproget",
+    "upstream_link": "Upstream GridCraft-repository"
   }
 }

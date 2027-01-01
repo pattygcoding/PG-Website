@@ -50,7 +50,8 @@
     "directory_by_group": "按分组",
     "lock_projects": "锁定项目视图",
     "unlock_projects": "解锁项目视图",
-    "open_page": "打开页面"
+    "open_page": "打开页面",
+    "tigridcraft_description": "GridCraft 的 Tiger 脚本分支"
   },
   "home": {
     "title": "高级全栈工程师|产品与系统",
@@ -61,8 +62,8 @@
       "fourth": "生产环境软件工程师"
     },
     "footer": "本站支持 100 多种语言。",
-    "descriptionA": "资深全栈工程师，拥有 7 年以上构建生产级 Web 应用及其背后系统的经验。本站汇集了我公开构建的项目、语言和工具。",
-    "descriptionB": "工作涵盖前端、API、数据模型以及围绕它们的部署路径。客户项目、缺陷修复、无障碍工作和代码审查均通过“我的服务”处理。",
+    "descriptionA": "拥有 7 年以上经验的高级全栈工程师，构建生产级 Web 应用及其背后系统。这个网站收集了我公开构建的项目、语言和工具。",
+    "descriptionB": "工作涵盖前端、API、数据模型以及围绕它们的部署路径。客户项目、缺陷修复、无障碍工作和代码审查通过“我的服务”处理。",
     "portfolio_button": "我的投资组合",
     "contact_button": "联系我",
     "about_button": "关于我",
@@ -201,7 +202,7 @@
       "focus_label": "专注领域",
       "based_label": "位于"
     },
-    "business_link": "客户项目、缺陷修复和代码审查：我的服务",
+    "business_link": "客户项目、缺陷修复与代码审查：我的服务",
     "business_button": "我的服务"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "我的职业经历",
-        "text": "七年以上专业软件工程师经验，主要在产品团队和内部业务平台工作。工作范围从应用程序代码到架构和交付决策；LinkedIn 上有完整的工作经历。",
+        "text": "作为专业软件工程师拥有七年以上经验，主要在产品团队和内部业务平台工作。工作范围从应用代码到架构与交付决策；LinkedIn 上有完整的工作经历。",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio 的官方网站，该工作室是位于南卡罗来纳州辛普森维尔的手工礼品和标牌商店。网站使用 Vue 3、TypeScript 和 Vite 构建，展示商店目录，将设计链接到 Etsy，通过网页表单收集定制订单请求，并提供带有简洁元数据的预渲染页面，用于搜索和分享。"
+      },
+      "tesselmapper": {
+        "text": "一个提示词驱动的地图制作应用，可将描述转换为自定义地图。前端使用 React 和 TypeScript，托管在 GitHub Pages；NestJS API 部署在 Hetzner，由 Caddy 代理；Firebase Auth 和 Firestore 用于账户与数据；通过 OpenRouter 进行结构化地图生成；Infisical 用于密钥管理；Cloudflare 提供 DNS、代理和 WAF；Resend 用于事务性邮件。"
+      },
+      "tigridcraft": {
+        "text": "Rust 电子表格 GridCraft 的一个分支，嵌入 Tiger 编程语言用于工作簿脚本。新增 Tiger 功能区选项卡、带输出和错误报告的脚本对话框、每次运行一个可撤销步骤并在出错时回滚、1,000,000 步 VM 上限，以及无头 CLI 子命令。"
       }
     },
     "sort_label": "项目排序",
@@ -460,23 +467,23 @@
     "description": "我会回复电子邮件和 LinkedIn 消息。如果你有我的电话号码，我会回电话；我更倾向于不在此处公开号码。",
     "social_aria": "社交联系链接",
     "eyebrow": "联系",
-    "statement": "对我的项目、文章或本站有疑问？欢迎留言，我会尽快回复。",
+    "statement": "对我的项目、文章或这个网站有疑问？发一条消息，我会回复你。",
     "email_label": "电子邮件",
     "copy_email": "复制电子邮件",
     "copy_hint": "打开邮件客户端并填入该地址。",
     "based_in_label": "位于",
     "based_in_value": "佛罗里达州奥兰多",
-    "working_style_label": "专注领域",
+    "working_style_label": "专注",
     "working_style_value": "软件工程与开发者工具",
     "reply_channel_label": "回复渠道",
     "reply_channel_value": "电子邮件或 LinkedIn",
     "form": {
       "title": "发送咨询",
-      "text": "请告诉我你想询问或分享的内容。项目合作请使用 我的服务。",
+      "text": "告诉我你想问或分享的内容。项目相关工作请使用“我的服务”。",
       "name_label": "姓名",
       "email_label": "电子邮件",
-      "message_label": "你想询问什么？",
-      "message_hint": "请注明你询问的页面或项目。",
+      "message_label": "你想问什么？",
+      "message_hint": "请注明你所询问的页面或项目。",
       "required": "必填",
       "captcha_label": "验证",
       "submit": "发送咨询",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "站点页面",
     "footer_tagline": "高级全栈工程师 · 佛罗里达州奥兰多",
-    "business_prefix": "如需客户项目、缺陷修复、无障碍工作或代码审查，请访问",
+    "business_prefix": "客户项目、缺陷修复、无障碍优化或代码审查，请访问",
     "business_link": "我的服务"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "帕特里克·古德温",
-    "description": "拥有 7 年以上经验的资深全栈工程师，专注于构建 SaaS 产品和生产级 Web 系统。"
+    "description": "拥有 7 年以上经验的高级全栈工程师，构建 SaaS 产品和生产级 Web 系统。"
   },
   "copy": {
     "text": "复制",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas 和 Language Globe 是交互式视觉功能。它们提供列表视图或替代文本以及键盘控制，但某些 3D 和地图交互对部分用户仍可能较难使用。",
             "部分较早的项目演示和实验可能未满足所有标准。我会尽快修复报告的问题。",
-            "咨询表单使用 hCaptcha，这是一项第三方验证服务。如果验证无法加载或您无法完成验证，请发送电子邮件至 pattygsocials@gmail.com 以通过其他方式联系我。",
+            "询问表单使用 hCaptcha，一种第三方验证服务。如果验证无法加载或你无法完成，请发送邮件至 pattygsocials@gmail.com，以其他方式联系我。",
             "本政策及其他法律页面提供英文版本。如果您需要其他语言或格式的本声明，请给我发送电子邮件。"
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "反馈",
           "paragraphs": [
-            "请发送电子邮件至 pattygsocials@gmail.com，说明页面、您尝试执行的操作以及您使用的辅助技术或浏览器。我力争在五个工作日内回复，并为网站阻碍的任何任务提供无障碍替代方案。"
+            "请发送邮件至 pattygsocials@gmail.com，说明页面、你尝试进行的操作，以及所使用的辅助技术或浏览器。我力争在五个工作日内回复，并为网站阻止的任何任务提供无障碍替代方案。"
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "经验",
     "description": "Patrick Goodwin 的专业经验和认证，资深全栈工程师。",
-    "statement": "七年全栈工程经验，涵盖 SaaS 产品、保险平台、教育工具和在线社区。以下时间线和资质涵盖这些工作背后的角色和认证。"
+    "statement": "七年全栈工程经验，涵盖 SaaS 产品、保险平台、教育工具和在线社区。下方的时间线与资质介绍了这些工作的角色与认证。"
   },
   "services": {
     "title": "服务",
@@ -893,7 +900,7 @@
           },
           {
             "title": "部署与自动化",
-            "text": "构建与发布流水线、容器化服务、CI 检查，以及 Azure、AWS、Hetzner、Cloudflare、Caddy、Docker 和 GitHub Pages 上的托管。凡是每周都要运行的工作，我都会自动化。"
+            "text": "构建与发布流水线、容器化服务、CI 检查，以及在 Azure、AWS、Hetzner、Cloudflare、Caddy、Docker 和 GitHub Pages 上的托管。如果每周都要运行，我就自动化它。"
           },
           {
             "title": "AI 与工作流自动化",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "暂停背景动态效果",
     "play": "恢复背景动态效果"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "在“自动化”旁添加 Tiger 选项卡，包含“运行脚本”按钮。",
+        "title": "Tiger 功能区选项卡"
+      },
+      {
+        "text": "多行代码编辑器，带运行（Ctrl+Enter 或 Cmd+Enter）、清除和关闭控件，以及输出和错误面板。",
+        "title": "Tiger 脚本对话框"
+      },
+      {
+        "text": "每次运行都会为整个工作簿记录一个撤销步骤；脚本失败时回滚所有编辑。",
+        "title": "原子撤销与回滚"
+      },
+      {
+        "text": "嵌入式 VM 默认在 1,000,000 步时停止失控循环，并暴露 gridcraft.run、get_cell、get_range、active_sheet 和 sheet_names。",
+        "title": "默认 1,000,000 步上限"
+      },
+      {
+        "text": "可直接通过 gridcraft-cli tiger 运行 .tg 文件，作用于工作簿或示例。",
+        "title": "无头 CLI 子命令"
+      },
+      {
+        "text": "可在 .xlsx、.xlsm 和 GridCraft JSON 工作簿中保存脚本，支持选择器、覆盖确认保存和恢复删除。",
+        "title": "工作簿存储的脚本"
+      },
+      {
+        "text": "运行打开时及作用域内的编辑后处理程序；对于来自磁盘的不受信任文件，打开时显示“运行或不运行”通知栏。",
+        "title": "事件钩子与信任门控"
+      },
+      {
+        "text": "在桌面工作线程上运行脚本，支持协作式停止取消；停止时工作簿保持不变。",
+        "title": "后台运行与停止"
+      }
+    ],
+    "adds_heading": "此分支新增内容",
+    "cli_label": "无头 CLI",
+    "description": "GridCraft 的一个分支，内嵌 Tiger 用于工作簿脚本，支持存储脚本、事件钩子、可撤销运行、交互式停止和 CLI 命令。",
+    "intro": "GridCraft 的一个分支，使用 Tiger 进行工作簿脚本编写。脚本在进程内运行，通过与功能区、CLI 和 MCP 服务器相同的命令注册表执行，为电子表格自动化提供可读语言。",
+    "limits": [
+      "存储的脚本保存在 .xlsx、.xlsm 和 GridCraft JSON 中（最多 100 个脚本，每个 256 KiB）；CSV、TSV 和 HTML 等扁平导出会丢弃它们。",
+      "不受信任的文件在点击“运行”前禁用打开和编辑钩子；多单元格编辑传递左上角单元格，且撤销/重做从不触发钩子。",
+      "后台停止在桌面工作线程上运行；WebAssembly 同步运行，且运行期间编辑会拒绝过期结果。"
+    ],
+    "limits_heading": "当前限制",
+    "repo_link": "在 GitHub 上查看 TigridCraft",
+    "sample_heading": "示例脚本",
+    "sample_intro": "此脚本从 D2:E13 读取数量和单价，通过 gridcraft.run 将每行合计写入 F 列，并打印摘要。",
+    "screenshots": [
+      {
+        "alt": "TigridCraft 显示 sales.csv，已选中 Tiger 功能区选项卡，且运行脚本按钮可见",
+        "caption": "在查看工作簿时，点击 Tiger 功能区选项卡（位于“自动化”之后）上的“运行脚本”以打开编辑器。",
+        "title": "Tiger 功能区选项卡"
+      },
+      {
+        "alt": "编辑器中包含 sales 脚本的 Tiger 脚本对话框，带有关闭、清除和运行按钮，输出显示“已填充行数：12”和“收入合计：4237.55”",
+        "caption": "编写或粘贴代码，使用 Ctrl+Enter 或 Cmd+Enter 运行，并在下方窗格中查看打印输出或错误。",
+        "title": "Tiger 脚本对话框"
+      },
+      {
+        "alt": "运行脚本后的 sales.csv 工作表，收入列以货币格式填充，合计行显示 144 和 $4,237.55",
+        "caption": "收入列填充为带格式的值，合计行更新为 144 和 $4,237.55，作为单个可撤销步骤。",
+        "title": "运行后的工作表"
+      }
+    ],
+    "screenshots_heading": "在工作簿中",
+    "screenshots_intro": "Tiger 选项卡会在打开的工作表上方直接打开模态编辑器。下方序列会在 sales.csv 上运行收入脚本。",
+    "tiger_link": "试用 Tiger 语言",
+    "upstream_link": "上游 GridCraft 仓库"
   }
 }

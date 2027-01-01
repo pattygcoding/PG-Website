@@ -50,7 +50,8 @@
     "directory_by_group": "A rèir buidhne",
     "lock_projects": "Glais sealladh a' phròiseict",
     "unlock_projects": "Dì-ghlais sealladh a' phròiseict",
-    "open_page": "Fosgail duilleag"
+    "open_page": "Fosgail duilleag",
+    "tigridcraft_description": "Fork de GridCraft le scripting Tiger"
   },
   "home": {
     "title": "Àrd Einnseanair Làn-Stack | Bathar & Siostaman",
@@ -61,8 +62,8 @@
       "fourth": "Innealaiche Softbheirg airson Toiseachadh"
     },
     "footer": "Tha an seo faoi ghearr ann an 100+ cànan.",
-    "descriptionA": "Innleadair làn-stac àrd-ìre le 7+ bliadhna de eòlas a' togail aplacaidean lìn cinneasachaidh agus na siostaman air an cùlaibh. Bidh an làrach seo a' cruinneachadh nam pròiseactan, cànanan agus innealan a bhios mi a' togail gu poblach.",
-    "descriptionB": "Tha an obair a’ còmhdach front-endan, APIan, modailean dàta, agus an t-slighe sgaoilidh timcheall orra. Thathar a’ làimhseachadh phròiseactan luchd-dèiligidh, càradh bhugan, obair so-ruigsinneachd, agus lèirmheasan còd tro Na Seirbheisean Agam.",
+    "descriptionA": "Innleadair làn-stac àrd-ìre le 7+ bliadhna de eòlas a' togail aplacaidean-lìn riochdachaidh agus na siostaman air an cùl. Tha an làrach seo a' cruinneachadh nan pròiseactan, nan cànanan, agus nan innealan a thogas mi gu poblach.",
+    "descriptionB": "Tha an obair a' gabhail a-steach taobhan aghaidh, APIs, modailean dàta, agus slighe deployment mun cuairt orra. Tha pròiseactan cliant, càraidhean bugaichean, obair ruigsinneachd, agus ath-sgrùdaidhean còd air an làimhseachadh tro Mo Sheirbheisean.",
     "portfolio_button": "Mo Chùrsa",
     "contact_button": "Cuir fios thugam",
     "about_button": "Mu mo dheidhinn",
@@ -201,8 +202,8 @@
       "focus_label": "Fòcas",
       "based_label": "Stèidhichte ann an"
     },
-    "business_link": "Pròiseactan luchd-dèiligidh, càradh bhugan, agus lèirmheasan còd: Na Seirbheisean Agam",
-    "business_button": "Na Seirbheisean Agam"
+    "business_link": "Pròiseactan cliant, càraidhean bugaichean, agus ath-sgrùdaidhean còd: Mo Sheirbheisean",
+    "business_button": "Mo Sheirbheisean"
   },
   "about": {
     "title": "Mu mo dheidhinn",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "An t-eòlas proifeasanta agam",
-        "text": "Seven-plus years as a professional software engineer, mostly on product teams and internal business platforms. The work ranges from application code to architecture and delivery decisions; LinkedIn has the full job history.",
+        "text": "Barrachd air seachd bliadhna mar innealra-bathair proifeasanta, gu ìre mhòr air sgiobaidhean bathair agus àrd-ùrlaran gnìomhachais inntearnail. Tha an obair a' sìneadh bho chòd aplacaid gu ailtireachd agus co-dhùnaidhean lìbhrigidh; tha an eachdraidh obrach iomlan aig LinkedIn.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "An làrach-lìn oifigeil aig Shelly Pearl Studio, bùth thiodhlacan is shoidhnichean làmh-dhèanta ann an Simpsonville, South Carolina. Air a togail le Vue 3, TypeScript, agus Vite, tha e a’ taisbeanadh catalog na bùtha, a’ ceangal dhealbhaidhean ri Etsy, a’ cruinneachadh iarrtasan airson òrdughan sònraichte tro fhoirm-lìn, agus a’ lìbhrigeadh duilleagan ro-rèidhichte le meata-dàta glan airson rannsachadh agus roinneadh."
+      },
+      "tesselmapper": {
+        "text": "Aplacaid cartagrafaidh stiùirichte le prompt a dh'iompaicheas tuairisgeul ann am mapa gnàthaichte. Taobh aghaidh React agus TypeScript air GitHub Pages; API NestJS air Hetzner air cùl Caddy; Firebase Auth agus Firestore airson cunntasan agus dàta; gineadh mapa structaraichte tro OpenRouter; Infisical airson rùintean; Cloudflare DNS, proxy, agus WAF; Resend airson post-d gnìomhach."
+      },
+      "tigridcraft": {
+        "text": "Fork de shiota-clàir Rust GridCraft a tha a' leabachadh cànan prògramaidh Tiger airson scripting leabhair-obrach. Cuiridh e ris taba ribbon Tiger, còmhradh sgriobt le às-chur agus aithris mearachdan, aon cheum neo-dhèante gach ruith le rollback air mearachd, cap VM de 1,000,000 ceum, agus fo-òrdachadh CLI headless."
       }
     },
     "sort_label": "Seòrsaich pròiseactan",
@@ -460,23 +467,23 @@
     "description": "Freagair meallsuran agus sabaidichean LinkedIn. Ma tha mo nùmbar agad, gheibh tu cuairt fhòn; is toigh leam nach cuir mi e an-seo.",
     "social_aria": "Ceanglaichean conaltraidh sòisealta",
     "eyebrow": "Conaltradh",
-    "statement": "A bheil ceist agad mu na pròiseactan agam, sgrìobhadh, no an làrach seo? Cuir nota agus bheir mi freagairt dhut.",
+    "statement": "A bheil ceist agad mu mo phròiseactan, mo sgrìobhadh, no an làrach seo? Cuir nota thugam agus tillidh mi thugad.",
     "email_label": "Post-d",
     "copy_email": "Dèan lethbhreac den phost-d",
     "copy_hint": "Fosglaidh e an neach-dèiligidh post-d agad leis an t-seòladh air a lìonadh a-steach.",
     "based_in_label": "Stèidhichte ann an",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Fòcas",
-    "working_style_value": "Innleadaireachd bathar-bog agus innealan leasaiche",
+    "working_style_value": "Innleadaireachd bathar-bog agus innealan luchd-leasachaidh",
     "reply_channel_label": "Sianal freagairt",
     "reply_channel_value": "Post-d no LinkedIn",
     "form": {
       "title": "Cuir ceist",
-      "text": "Innis dhomh dè a bhiodh tu airson faighneachd no a roinn. Airson obair phròiseict, cleachd Na Seirbheisean Agam.",
+      "text": "Innis dhomh dè bu mhath leat faighneachd no co-roinn. Airson obair phròiseact, cleachd Mo Sheirbheisean.",
       "name_label": "Ainm",
       "email_label": "Post-d",
-      "message_label": "Dè a bhiodh tu airson faighneachd?",
-      "message_hint": "Cuir a-steach an duilleag no am pròiseact a bheil thu a' faighneachd mu dheidhinn.",
+      "message_label": "Dè bu mhath leat faighneachd?",
+      "message_hint": "Gabh a-steach an duilleag no am pròiseact a tha thu a' faighneachd mu dheidhinn.",
       "required": "Riatanach",
       "captcha_label": "Dearbhadh",
       "submit": "Cuir ceist",
@@ -497,8 +504,8 @@
     },
     "footer_aria": "Duilleagan na làraich",
     "footer_tagline": "Innealanair Full-Stack Àrd-ìre · Orlando, FL",
-    "business_prefix": "Airson pròiseactan teachdaiche, càradh bhugan, obair ruigsinneachd, no lèirmheasan còd, tadhail air",
-    "business_link": "Na Seirbheisean Agam"
+    "business_prefix": "Airson pròiseactan cliant, càraidhean bugaichean, obair ruigsinneachd, no ath-sgrùdaidhean còd, tadhail air",
+    "business_link": "Mo Sheirbheisean"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Pàdraig Goodwin",
-    "description": "Senior full-stack engineer with 7+ years of experience building SaaS products and production web systems."
+    "description": "Innealra-bathair làn-stac àrd-ìre le barrachd air 7 bliadhna de eòlas a' togail bathar SaaS agus siostaman lìn riochdachaidh."
   },
   "copy": {
     "text": "Dèan lethbhreac",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Tha an Engineering Atlas agus an Language Globe nan feartan lèirsinneach eadar-ghnìomhach. Bidh iad a' tabhann seallaidhean liosta no roghainnean teacsa agus smachdan meur-chlàr, ach dh'fhaodadh cuid de eadar-obrachaidhean 3D agus mapa fhathast a bhith duilich do chuid de luchd-cleachdaidh.",
             "Dh'fhaodadh cuid de sheann deamothan pròiseict agus deuchainnean gun a bhith a' coinneachadh ris gach slat-tomhais. Bidh mi a' ceartachadh chùisean a chaidh an aithris cho luath 's as urrainn dhomh.",
-            "Tha am foirm ceiste a' cleachdadh hCaptcha, seirbheis dearbhaidh bho threas phàrtaidh. Mura luchdaich an sgrùdadh no mura h-urrainn dhut a chrìochnachadh, cuir post-d gu pattygsocials@gmail.com gus mo ruighinn ann an dòigh eile.",
+            "Tha am foirm ceasnachaidh a' cleachdadh hCaptcha, seirbheis dearbhaidh treas-phàrtaidh. Mura luchdaich an dearbhadh no mura urrainn dhut a choileanadh, cuir post-d gu pattygsocials@gmail.com gus faighinn thugam ann an dòigh eile.",
             "Tha am poileasaidh seo agus na duilleagan laghail eile rim faighinn sa Bheurla. Ma tha feum agad air an aithris seo ann an cànan no cruth eile, cuir post-d thugam."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Fios-air-ais",
           "paragraphs": [
-            "Cuir post-d gu pattygsocials@gmail.com leis an duilleag, dè bha thu a’ feuchainn ri dhèanamh, agus an teicneòlas cuideachaidh no am brabhsair a chleachd thu. Tha mi ag amas air freagairt taobh a-staigh còig làithean gnìomhachais agus bheir mi seachad roghainn ruigsinneach airson gnìomh sam bith a chuireas an làrach bacadh air."
+            "Cuir post-d gu pattygsocials@gmail.com leis an duilleag, na bha thu a' feuchainn ri dhèanamh, agus an teicneòlas cuideachaidh no brabhsair a chleachd thu. Tha mi ag amas freagairt taobh a-staigh còig làithean obrach agus bheir mi seachad roghainn ruigsinneach eile airson gach gnìomh a bhios an làrach a' bacadh."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Eòlas",
     "description": "Eòlas proifeasanta agus teisteanasan airson Patrick Goodwin, àrd-innleadair full-stack.",
-    "statement": "Seachd bliadhna de innleadaireachd full-stack thar bathar SaaS, àrd-ùrlaran àrachais, innealan foghlaim, agus coimhearsnachdan air-loidhne. Tha an clàr-ama agus na teisteanasan gu h-ìosal a’ còmhdach nan dreuchdan agus nan teisteanasan a tha air cùl na h-obrach."
+    "statement": "Seachd bliadhna de dh'innleadaireachd làn-stac thar bathar SaaS, àrd-ùrlaran àrachais, innealan foghlaim, agus coimhearsnachdan air-loidhne. Tha an loidhne-ama agus na teisteanasan gu h-ìosal a' còmhdach nan dreuchdan agus nan teisteanasan air cùl na h-obrach."
   },
   "services": {
     "title": "Seirbheisean",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Cur air bhog agus fèin-ghluasad",
-            "text": "Pìoban togail is sgaoilidh, seirbheisean ann an soithichean, sgrùdaidhean CI, agus òstaireachd air Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, agus GitHub Pages. Ma bhios e a' ruith gach seachdain, bidh mi ga fhèin-ghluasad."
+            "text": "Pìob-loidhnichean togail agus sgaoilidh, seirbheisean coimeasgaichte, sgrùdaidhean CI, agus aoigheachd air Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, agus GitHub Pages. Ma ruith e gach seachdain, bidh mi ga fèin-ghluasad."
           },
           {
             "title": "AI agus fèin-ghluasad sruthan-obrach",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Cuir stad air gluasad a' chùlaibh",
     "play": "Ath-thòisich gluasad a' chùlaibh"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Cuiridh e taba Tiger le putan Ruith Sgriobt ri taobh fèin-ghluasad.",
+        "title": "Taba ribein Tiger"
+      },
+      {
+        "text": "Deasaiche còd ioma-loidhne le smachdan Ruith (Ctrl+Enter no Cmd+Enter), Falamhaich, agus Dùin a bharrachd air panail às-chur is mearachd.",
+        "title": "Còmhradh Sgriobt Tiger"
+      },
+      {
+        "text": "Clàraich gach ruith aon cheum neo-dhèanamh airson an leabhair-obrach gu lèir agus cuiridh e air ais gach deasachadh ma dh'fhàilligeas an sgriobt.",
+        "title": "Neo-dhèanamh atamach agus tilgeadh air ais"
+      },
+      {
+        "text": "Stad an VM leabaichte lùban ruith às aig 1,000,000 ceum gu bunaiteach fhad 's a tha e a' nochdadh gridcraft.run, get_cell, get_range, active_sheet, agus sheet_names.",
+        "title": "Cuingealachadh bunaiteach 1,000,000 ceum"
+      },
+      {
+        "text": "Ruithidh e faidhlichean .tg an aghaidh leabhair-obrach no sampall dìreach o gridcraft-cli tiger.",
+        "title": "Fo-àithne CLI gun cheann"
+      },
+      {
+        "text": "Sàbhailidh e sgriobtaichean ann an leabhraichean-obrach .xlsx, .xlsm, agus GridCraft JSON le taghadair, sàbhaladh le dearbhadh tar-sgrìobhaidh, agus sguabadh às le ath-shuidheachadh.",
+        "title": "Sgriobtaichean stòraichte ann an leabhar-obrach"
+      },
+      {
+        "text": "Ruithidh e làimhseachaidhean fosgailte agus sgòpaichte às dèidh deasachaidh le bàr fiosachaidh 'Ruith no Na ruith' aig àm fosglaidh airson faidhlichean neo-earbsach bhon diosg.",
+        "title": "Cròcan tachartais agus geata earbsa"
+      },
+      {
+        "text": "Ruithidh e sgriobtaichean air snàithlean obraiche deasg le sgur co-obraiche Stad, a' fàgail an leabhair-obrach gun atharrachadh nuair a stadadh.",
+        "title": "Ruithidhean cùlaibh agus Stad"
+      }
+    ],
+    "adds_heading": "Na chuireas an fork ris",
+    "cli_label": "CLI gun cheann",
+    "description": "Fork de GridCraft a tha a' leabachadh Tiger airson sgriobtaichean leabhair-obrach, le sgriobtaichean stòrte, cròcan tachartais, ruithidhean a ghabhas neo-dhèanamh, Stad eadar-ghnìomhach, agus àithne CLI.",
+    "intro": "Fork de GridCraft a tha a' cleachdadh Tiger airson sgriobtaichean leabhair-obrach. Ruithidh sgriobtaichean san phròiseas tro an aon chlàr-àithne ris an ribean, CLI, agus frithealaiche MCP, a' tabhann cànan so-leughaidh airson fèin-ghluasad clàir-sgaoilidh.",
+    "limits": [
+      "Mairidh sgriobtaichean stòrte ann an .xlsx, .xlsm, agus GridCraft JSON (suas gu 100 sgriobtaichean, 256 KiB an urra); leig às iad às-phortachaidhean rèidh mar CSV, TSV, agus HTML.",
+      "Cuiridh faidhlichean neo-earbsach à comas cròcan fosglaidh agus deasachaidh gus an cliogar Ruith; thèid an cealla as àirde air chlì a chur seachad airson deasachaidhean ioma-chealla, agus cha bhuaile neo-dhèanamh no ath-dhèanamh cròcan a-riamh.",
+      "Ruithidh Stad cùlaibh air snàithlean obraiche deasg; ruithidh WebAssembly gu sioncronach, agus diùltar toraidhean seanaireach nuair a dheasaichear rè ruith."
+    ],
+    "limits_heading": "Crìochan làithreach",
+    "repo_link": "Seall TigridCraft air GitHub",
+    "sample_heading": "Sgriobt eisimpleir",
+    "sample_intro": "Tha an sgriobt seo a' leughadh cunntasan aonadan agus prìsean bho D2:E13, a' sgrìobhadh iomlan gach ràigh a-steach do cholbh F tro gridcraft.run, agus a' clò-bhualadh geàrr-chunntas.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft a' sealltainn sales.csv le taba ribean Tiger air a thaghadh agus putan Run Script ri fhaicinn",
+        "caption": "Briog air Run Script air taba ribean Tiger (dìreach às dèidh Automate) gus an deasaiche fhosgladh fhad 's a tha thu a' coimhead air leabhar-obrach.",
+        "title": "Taba ribean Tiger"
+      },
+      {
+        "alt": "An còmhradh Tiger Script leis an sgriobt reic san deasaiche, putanan Close, Clear, agus Run, agus às-chur a' sealltainn Rows filled: 12 agus Revenue total: 4237.55",
+        "caption": "Sgrìobh no cuir a-steach còd, ruith le Ctrl+Enter no Cmd+Enter, agus sgrùd às-chur clò-bhuailte no mearachdan san phanail gu h-ìosal.",
+        "title": "Còmhradh Tiger Script"
+      },
+      {
+        "alt": "Duilleag sales.csv às dèidh ruith an sgriobt, leis a' cholbh Revenue air a lìonadh ann an cruth airgead agus ràigh Total a' sealltainn 144 agus $4,237.55",
+        "caption": "Tha a' cholbh Revenue a' lìonadh le luachan cruthaichte agus tha ràigh Total ag ùrachadh gu 144 agus $4,237.55 mar aon cheum a ghabhas neo-dhèanamh.",
+        "title": "Duilleag às dèidh an ruith"
+      }
+    ],
+    "screenshots_heading": "Anns an leabhar-obrach",
+    "screenshots_intro": "Fosglaidh taba Tiger deasaiche modal dìreach os cionn na bileig fhosgailte. Ruithidh an t-sreath gu h-ìosal sgriobt teachd-a-steach air sales.csv.",
+    "tiger_link": "Feuch an cànan Tiger",
+    "upstream_link": "Stòr-dàta GridCraft àrd-sruth"
   }
 }

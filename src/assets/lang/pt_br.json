@@ -50,7 +50,8 @@
     "directory_by_group": "Por grupo",
     "lock_projects": "Bloquear visualização do projeto",
     "unlock_projects": "Desbloquear visualização do projeto",
-    "open_page": "Abrir página"
+    "open_page": "Abrir página",
+    "tigridcraft_description": "Fork do GridCraft com scripting em Tiger"
   },
   "home": {
     "title": "Engenheiro Full Stack Sênior | Produto e Sistemas",
@@ -61,8 +62,8 @@
       "fourth": "Engenheiro de Software de Produção"
     },
     "footer": "Este site está disponível em mais de 100 idiomas.",
-    "descriptionA": "Engenheiro full-stack sênior com mais de 7 anos de experiência construindo aplicativos web de produção e os sistemas por trás deles. Este site reúne os projetos, linguagens e ferramentas que desenvolvo publicamente.",
-    "descriptionB": "O trabalho abrange front ends, APIs, modelos de dados e o caminho de implantação ao redor deles. Projetos de clientes, correções de bugs, trabalho de acessibilidade e revisões de código são tratados por meio de Meus Serviços.",
+    "descriptionA": "Engenheiro full-stack sênior com mais de 7 anos de experiência construindo aplicativos web em produção e os sistemas por trás deles. Este site reúne os projetos, linguagens e ferramentas que construo em público.",
+    "descriptionB": "O trabalho abrange front ends, APIs, modelos de dados e o caminho de implantação ao redor deles. Projetos para clientes, correções de bugs, trabalho de acessibilidade e revisões de código são tratados em Meus Serviços.",
     "portfolio_button": "Meu portfólio",
     "contact_button": "Entre em contato comigo",
     "about_button": "Sobre mim",
@@ -201,7 +202,7 @@
       "focus_label": "Foco",
       "based_label": "Baseado em"
     },
-    "business_link": "Projetos de clientes, correções de bugs e revisões de código: Meus Serviços",
+    "business_link": "Projetos de clientes, correção de bugs e revisão de código: Meus Serviços",
     "business_button": "Meus Serviços"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Minha Experiência Profissional",
-        "text": "Mais de sete anos como engenheiro de software profissional, principalmente em equipes de produto e plataformas de negócios internas. O trabalho varia de código de aplicação a decisões de arquitetura e entrega; o LinkedIn tem o histórico completo de empregos.",
+        "text": "Mais de sete anos como engenheiro de software profissional, principalmente em equipes de produto e plataformas internas de negócios. O trabalho vai de código de aplicação a decisões de arquitetura e entrega; o LinkedIn tem o histórico completo de empregos.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "O site oficial do Shelly Pearl Studio, uma loja de presentes e letreiros artesanais em Simpsonville, Carolina do Sul. Desenvolvido com Vue 3, TypeScript e Vite, apresenta o catálogo da loja, vincula designs ao Etsy, coleta solicitações de pedidos personalizados por meio de um formulário web e entrega páginas pré-renderizadas com metadados limpos para busca e compartilhamento."
+      },
+      "tesselmapper": {
+        "text": "Um app de cartografia orientado por prompts que transforma uma descrição em um mapa personalizado. Front-end em React e TypeScript no GitHub Pages; API NestJS na Hetzner atrás do Caddy; Firebase Auth e Firestore para contas e dados; geração estruturada de mapas via OpenRouter; Infisical para segredos; Cloudflare DNS, proxy e WAF; Resend para e-mail transacional."
+      },
+      "tigridcraft": {
+        "text": "Um fork da planilha em Rust GridCraft que incorpora a linguagem de programação Tiger para scripting de workbooks. Adiciona uma aba Tiger na faixa de opções, uma caixa de diálogo de script com saída e relatório de erros, uma etapa desfazível por execução com reversão em caso de erro, um limite de 1.000.000 de passos da VM e um subcomando headless da CLI."
       }
     },
     "sort_label": "Ordenar projetos",
@@ -460,7 +467,7 @@
     "description": "Respondo e-mails e mensagens do LinkedIn. Se você tiver meu número, retorno a ligação; prefiro não publicá-lo aqui.",
     "social_aria": "Links de contato social",
     "eyebrow": "Contato",
-    "statement": "Tem alguma dúvida sobre meus projetos, meus textos ou este site? Envie uma mensagem que eu respondo.",
+    "statement": "Tem uma pergunta sobre meus projetos, escritos ou este site? Envie uma mensagem e eu responderei.",
     "email_label": "E-mail",
     "copy_email": "Copiar e-mail",
     "copy_hint": "Abre seu cliente de e-mail com o endereço preenchido.",
@@ -472,7 +479,7 @@
     "reply_channel_value": "E-mail ou LinkedIn",
     "form": {
       "title": "Enviar uma solicitação",
-      "text": "Me conte o que você gostaria de perguntar ou compartilhar. Para trabalhos de projeto, use Meus Serviços.",
+      "text": "Diga-me o que você gostaria de perguntar ou compartilhar. Para trabalho em projetos, use Meus Serviços.",
       "name_label": "Nome",
       "email_label": "E-mail",
       "message_label": "O que você gostaria de perguntar?",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Páginas do site",
     "footer_tagline": "Engenheiro Full-Stack Sênior · Orlando, FL",
-    "business_prefix": "Para projetos de clientes, correções de bugs, trabalho de acessibilidade ou revisões de código, visite",
+    "business_prefix": "Para projetos de clientes, correção de bugs, trabalho de acessibilidade ou revisão de código, visite",
     "business_link": "Meus Serviços"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Engenheiro full-stack sênior com mais de 7 anos de experiência na construção de produtos SaaS e sistemas web de produção."
+    "description": "Engenheiro full-stack sênior com mais de 7 anos de experiência na construção de produtos SaaS e sistemas web em produção."
   },
   "copy": {
     "text": "Cópia",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "O Engineering Atlas e o Language Globe são recursos visuais interativos. Eles oferecem visualizações em lista ou alternativas em texto e controles de teclado, mas algumas interações 3D e de mapa ainda podem ser difíceis para alguns usuários.",
             "Algumas demos e experimentos de projetos mais antigos podem não atender a todos os critérios. Corrijo os problemas relatados o mais rápido que posso.",
-            "O formulário de contato usa hCaptcha, um serviço de verificação de terceiros. Se a verificação não carregar ou você não conseguir concluí-la, envie um e-mail para pattygsocials@gmail.com para falar comigo de outra forma.",
+            "O formulário de consulta usa hCaptcha, um serviço de verificação de terceiros. Se a verificação não carregar ou você não conseguir concluí-la, envie um e-mail para pattygsocials@gmail.com para entrar em contato comigo de outra forma.",
             "Esta política e as outras páginas legais estão disponíveis em inglês. Se você precisar desta declaração em outro idioma ou formato, envie-me um e-mail."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Envie um e-mail para pattygsocials@gmail.com com a página, o que você estava tentando fazer e a tecnologia assistiva ou o navegador que usou. Pretendo responder em até cinco dias úteis e oferecerei uma alternativa acessível para qualquer tarefa que o site bloquear."
+            "Envie um e-mail para pattygsocials@gmail.com com a página, o que você estava tentando fazer e a tecnologia assistiva ou o navegador usado. Pretendo responder em até cinco dias úteis e oferecerei uma alternativa acessível para qualquer tarefa que o site bloqueie."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Experiência",
     "description": "Experiência profissional e certificações de Patrick Goodwin, engenheiro full-stack sênior.",
-    "statement": "Sete anos de engenharia full-stack em produtos SaaS, plataformas de seguros, ferramentas educacionais e comunidades online. A linha do tempo e as credenciais abaixo cobrem os cargos e as certificações por trás do trabalho."
+    "statement": "Sete anos de engenharia full-stack em produtos SaaS, plataformas de seguros, ferramentas educacionais e comunidades online. A linha do tempo e as credenciais abaixo cobrem as funções e certificações por trás do trabalho."
   },
   "services": {
     "title": "Serviços",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Implantação e automação",
-            "text": "Pipelines de build e release, serviços em contêineres, verificações de CI e hospedagem em Azure, AWS, Hetzner, Cloudflare, Caddy, Docker e GitHub Pages. Se roda toda semana, eu automatizo."
+            "text": "Pipelines de build e release, serviços containerizados, verificações de CI e hospedagem na Azure, AWS, Hetzner, Cloudflare, Caddy, Docker e GitHub Pages. Se roda toda semana, eu automatizo."
           },
           {
             "title": "IA e automação de fluxos de trabalho",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pausar movimento de fundo",
     "play": "Retomar movimento de fundo"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Adiciona uma guia Tiger com um botão Executar Script ao lado de Automatizar.",
+        "title": "Guia Tiger na faixa de opções"
+      },
+      {
+        "text": "Editor de código multilinha com controles Executar (Ctrl+Enter ou Cmd+Enter), Limpar e Fechar, além de um painel de saída e erros.",
+        "title": "Caixa de diálogo Tiger Script"
+      },
+      {
+        "text": "Cada execução registra uma etapa de desfazer para toda a pasta de trabalho e reverte todas as edições se o script falhar.",
+        "title": "Desfazer atômico e reversão"
+      },
+      {
+        "text": "A VM incorporada interrompe loops descontrolados em 1.000.000 passos por padrão, expondo gridcraft.run, get_cell, get_range, active_sheet e sheet_names.",
+        "title": "Limite padrão de 1.000.000 passos"
+      },
+      {
+        "text": "Executa arquivos .tg em uma pasta de trabalho ou amostra diretamente a partir de gridcraft-cli tiger.",
+        "title": "Subcomando CLI sem interface gráfica"
+      },
+      {
+        "text": "Salva scripts em pastas de trabalho .xlsx, .xlsm e GridCraft JSON com um seletor, salvamento com confirmação de sobrescrita e exclusão com restauração.",
+        "title": "Scripts armazenados na pasta de trabalho"
+      },
+      {
+        "text": "Executa manipuladores de abertura e de pós-edição com escopo, com uma barra de aviso na abertura para Executar ou Não executar em arquivos não confiáveis do disco.",
+        "title": "Ganchos de eventos e controle de confiança"
+      },
+      {
+        "text": "Executa scripts em uma thread de trabalho da área de trabalho com cancelamento cooperativo ao parar, deixando a pasta de trabalho inalterada quando interrompido.",
+        "title": "Execuções em segundo plano e Parar"
+      }
+    ],
+    "adds_heading": "O que o fork adiciona",
+    "cli_label": "CLI sem interface gráfica",
+    "description": "Um fork do GridCraft que incorpora o Tiger para scripts de pasta de trabalho, com scripts armazenados, ganchos de eventos, execuções desfazíveis, parada interativa e um comando de CLI.",
+    "intro": "Um fork do GridCraft que usa o Tiger para scripts de pasta de trabalho. Os scripts são executados no processo por meio do mesmo registro de comandos da faixa de opções, da CLI e do servidor MCP, oferecendo uma linguagem legível para automação de planilhas.",
+    "limits": [
+      "Scripts armazenados persistem em .xlsx, .xlsm e JSON do GridCraft (até 100 scripts, 256 KiB cada); exportações simples como CSV, TSV e HTML os descartam.",
+      "Arquivos não confiáveis desativam ganchos de abertura e edição até que Executar seja clicado; edições em várias células usam a célula superior esquerda, e desfazer/refazer nunca dispara ganchos.",
+      "A parada em segundo plano roda em uma thread de trabalho da área de trabalho; o WebAssembly roda de forma síncrona, e editar durante uma execução rejeita resultados obsoletos."
+    ],
+    "limits_heading": "Limites atuais",
+    "repo_link": "Ver TigridCraft no GitHub",
+    "sample_heading": "Script de exemplo",
+    "sample_intro": "Este script lê quantidades e preços de D2:E13, escreve o total de cada linha na coluna F usando gridcraft.run e imprime um resumo.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft mostrando sales.csv com a aba Tiger selecionada e o botão Executar script visível",
+        "caption": "Clique em Executar script na aba Tiger (logo após Automatizar) para abrir o editor enquanto visualiza uma pasta de trabalho.",
+        "title": "Aba Tiger"
+      },
+      {
+        "alt": "A caixa de diálogo Tiger Script com o script de vendas no editor, botões Fechar, Limpar e Executar, e saída mostrando Linhas preenchidas: 12 e Total de receita: 4237.55",
+        "caption": "Escreva ou cole código, execute com Ctrl+Enter ou Cmd+Enter e inspecione a saída impressa ou erros no painel abaixo.",
+        "title": "Caixa de diálogo Tiger Script"
+      },
+      {
+        "alt": "A planilha sales.csv após executar o script, com a coluna Receita preenchida no formato de moeda e uma linha Total mostrando 144 e $4,237.55",
+        "caption": "A coluna Receita é preenchida com valores formatados e a linha Total é atualizada para 144 e $4,237.55 como uma única etapa que pode ser desfeita.",
+        "title": "Planilha após a execução"
+      }
+    ],
+    "screenshots_heading": "Na planilha",
+    "screenshots_intro": "A aba Tiger abre um editor modal diretamente sobre a planilha aberta. A sequência abaixo executa um script de receita em sales.csv.",
+    "tiger_link": "Experimente a linguagem Tiger",
+    "upstream_link": "Repositório upstream do GridCraft"
   }
 }

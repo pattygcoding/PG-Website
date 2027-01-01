@@ -50,7 +50,8 @@
     "directory_by_group": "依群組",
     "lock_projects": "鎖定專案檢視",
     "unlock_projects": "解除鎖定專案檢視",
-    "open_page": "開啟頁面"
+    "open_page": "開啟頁面",
+    "tigridcraft_description": "GridCraft 的 Tiger 腳本分支"
   },
   "home": {
     "title": "高級全端工程師|產品與系統",
@@ -61,8 +62,8 @@
       "fourth": "正式環境軟體工程師"
     },
     "footer": "本網站提供 100 多種語言版本。",
-    "descriptionA": "資深全端工程師，擁有 7 年以上打造正式上線網頁應用程式及其背後系統的經驗。這個網站彙整了我公開建置的專案、程式語言與工具。",
-    "descriptionB": "工作涵蓋前端、API、資料模型，以及圍繞這些項目的部署流程。客戶專案、錯誤修正、無障礙相關工作與程式碼審查，皆透過「我的服務」處理。",
+    "descriptionA": "資深全端工程師，擁有 7 年以上打造正式環境網頁應用程式與其背後系統的經驗。本網站蒐集我公開打造的專案、語言與工具。",
+    "descriptionB": "工作範圍涵蓋前端、API、資料模型，以及周邊的部署流程。客戶專案、錯誤修復、無障礙工作與程式碼審查則透過我的服務處理。",
     "portfolio_button": "我的投資組合",
     "contact_button": "聯絡我",
     "about_button": "關於我",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "我的職業經歷",
-        "text": "擁有七年以上專業軟體工程師經驗，主要任職於產品團隊與內部業務平台。工作範圍從應用程式程式碼到架構與交付決策；LinkedIn 上有完整的任職紀錄。",
+        "text": "擔任專業軟體工程師七年以上，主要在產品團隊與內部業務平台工作。工作範圍從應用程式程式碼到架構與交付決策；完整工作經歷請見 LinkedIn。",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio 的官方網站，該工作室是位於南卡羅來納州 Simpsonville 的手作禮品與招牌商店。網站以 Vue 3、TypeScript 和 Vite 打造，展示商店目錄、將設計連結至 Etsy、透過網頁表單收集客製訂單需求，並提供預先渲染的頁面與簡潔的中繼資料，以利搜尋與分享。"
+      },
+      "tesselmapper": {
+        "text": "一款由提示驅動的地圖製作應用程式，可將描述轉換為自訂地圖。前端使用 React 與 TypeScript，部署於 GitHub Pages；NestJS API 部署於 Hetzner，並由 Caddy 反向代理；Firebase Auth 與 Firestore 用於帳號與資料；透過 OpenRouter 進行結構化地圖生成；Infisical 管理密鑰；Cloudflare 提供 DNS、代理與 WAF；Resend 處理交易式電子郵件。"
+      },
+      "tigridcraft": {
+        "text": "Rust 試算表 GridCraft 的分支版本，內嵌 Tiger 程式語言以支援活頁簿腳本。新增 Tiger 功能區標籤、含輸出與錯誤報告的腳本對話框、每次執行一個可復原步驟並在錯誤時回復、1,000,000 步的 VM 上限，以及無頭 CLI 子命令。"
       }
     },
     "sort_label": "專案排序",
@@ -460,7 +467,7 @@
     "description": "我會回覆電子郵件和 LinkedIn 訊息。如果你有我的電話號碼，我會回電；我傾向不把號碼公布在這裡。",
     "social_aria": "社群聯絡連結",
     "eyebrow": "聯絡",
-    "statement": "對我的專案、文章或這個網站有疑問嗎？歡迎留言，我會盡快回覆你。",
+    "statement": "對我的專案、文章或本網站有疑問嗎？寄封訊息給我，我會回覆您。",
     "email_label": "電子郵件",
     "copy_email": "複製電子郵件",
     "copy_hint": "開啟您的郵件用戶端並填入地址。",
@@ -472,11 +479,11 @@
     "reply_channel_value": "電子郵件或 LinkedIn",
     "form": {
       "title": "送出詢問",
-      "text": "請告訴我你想詢問或分享的內容。若是專案合作，請使用 我的服務。",
+      "text": "告訴我您想詢問或分享的內容。專案工作請使用「我的服務」。",
       "name_label": "姓名",
       "email_label": "電子郵件",
-      "message_label": "你想詢問什麼？",
-      "message_hint": "請附上你詢問的頁面或專案。",
+      "message_label": "您想詢問什麼？",
+      "message_hint": "請包含您詢問的頁面或專案。",
       "required": "必填",
       "captcha_label": "驗證",
       "submit": "送出詢問",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "網站頁面",
     "footer_tagline": "資深全端工程師 · 佛羅里達州奧蘭多",
-    "business_prefix": "若需要客戶專案、錯誤修正、無障礙相關工作或程式碼審查，請前往",
+    "business_prefix": "若需客戶專案、錯誤修正、無障礙改善或程式碼審查，請前往",
     "business_link": "我的服務"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "帕特里克·古德溫",
-    "description": "資深全端工程師，擁有 7 年以上建構 SaaS 產品與正式環境網頁系統的經驗。"
+    "description": "資深全端工程師，擁有 7 年以上打造 SaaS 產品與正式環境網頁系統的經驗。"
   },
   "copy": {
     "text": "複製",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas 與 Language Globe 是互動式視覺功能。它們提供清單檢視或文字替代方案及鍵盤控制，但部分 3D 與地圖互動對某些使用者而言仍可能較難操作。",
             "部分較舊的專案示範與實驗可能未符合每項準則。我會盡快修正回報的問題。",
-            "詢問表單使用 hCaptcha，這是第三方驗證服務。如果驗證無法載入或您無法完成驗證，請寄信至 pattygsocials@gmail.com，以便透過其他方式聯絡我。",
+            "詢問表單使用 hCaptcha 這項第三方驗證服務。如果驗證無法載入或無法完成，請寄信至 pattygsocials@gmail.com，以其他方式聯絡我。",
             "本政策與其他法律頁面僅提供英文版。如果您需要以其他語言或格式取得本聲明，請寄信給我。"
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "意見回饋",
           "paragraphs": [
-            "請寄信至 pattygsocials@gmail.com，並提供頁面、您嘗試執行的操作，以及您使用的輔助技術或瀏覽器。我會盡量在五個工作天內回覆，並會為網站阻礙的任何任務提供無障礙替代方案。"
+            "請寄信至 pattygsocials@gmail.com，並附上頁面、您嘗試進行的操作，以及使用的輔助技術或瀏覽器。我會在五個工作天內回覆，並為網站阻擋的任何任務提供無障礙替代方案。"
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "經歷",
     "description": "Patrick Goodwin（資深全端工程師）的專業經歷與認證。",
-    "statement": "七年全端工程經驗，涵蓋 SaaS 產品、保險平台、教育工具與線上社群。下方時間軸與證照涵蓋這些工作背後的職務與認證。"
+    "statement": "七年全端工程經驗，橫跨 SaaS 產品、保險平台、教育工具與線上社群。下方時間軸與證照涵蓋支撐這些工作的角色與認證。"
   },
   "services": {
     "title": "服務",
@@ -893,7 +900,7 @@
           },
           {
             "title": "部署與自動化",
-            "text": "建置與發佈管線、容器化服務、CI 檢查，以及 Azure、AWS、Hetzner、Cloudflare、Caddy、Docker 與 GitHub Pages 上的託管。只要每週都會執行，我就會將其自動化。"
+            "text": "建置與發行管線、容器化服務、CI 檢查，以及在 Azure、AWS、Hetzner、Cloudflare、Caddy、Docker 與 GitHub Pages 上的託管。如果每週都會執行，我就會自動化它。"
           },
           {
             "title": "AI 與工作流程自動化",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "暫停背景動態",
     "play": "恢復背景動態"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "在 Automate 旁新增 Tiger 分頁，包含 Run Script 按鈕。",
+        "title": "Tiger 功能區分頁"
+      },
+      {
+        "text": "多行程式碼編輯器，提供「執行」（Ctrl+Enter 或 Cmd+Enter）、「清除」與「關閉」控制項，以及輸出與錯誤窗格。",
+        "title": "Tiger 腳本對話方塊"
+      },
+      {
+        "text": "每次執行會為整個活頁簿記錄一個復原步驟，並在腳本失敗時復原所有編輯。",
+        "title": "不可分割的復原與回復"
+      },
+      {
+        "text": "內嵌 VM 預設在 1,000,000 步時停止失控迴圈，並公開 gridcraft.run、get_cell、get_range、active_sheet 與 sheet_names。",
+        "title": "預設 1,000,000 步上限"
+      },
+      {
+        "text": "可直接使用 gridcraft-cli tiger 對活頁簿或範例執行 .tg 檔案。",
+        "title": "無介面 CLI 子命令"
+      },
+      {
+        "text": "可將腳本儲存在 .xlsx、.xlsm 與 GridCraft JSON 活頁簿中，提供選擇器、覆寫確認儲存，以及刪除與還原。",
+        "title": "活頁簿儲存的腳本"
+      },
+      {
+        "text": "執行開啟與範圍限定的編輯後處理器；對於來自磁碟的不受信任檔案，開啟時會顯示「執行」或「不執行」通知列。",
+        "title": "事件掛鉤與信任閘門"
+      },
+      {
+        "text": "在桌面工作執行緒執行腳本，支援協作式 Stop 取消；停止時活頁簿維持不變。",
+        "title": "背景執行與 Stop"
+      }
+    ],
+    "adds_heading": "此分支新增內容",
+    "cli_label": "無介面 CLI",
+    "description": "GridCraft 的分支版本，內嵌 Tiger 以執行活頁簿腳本，具備儲存的腳本、事件掛鉤、可復原執行、互動式 Stop 與 CLI 指令。",
+    "intro": "使用 Tiger 執行活頁簿腳本的 GridCraft 分支。腳本在處理程序內執行，透過與功能區、CLI 和 MCP 伺服器相同的命令登錄，提供可讀的試算表自動化語言。",
+    "limits": [
+      "儲存的腳本會保留在 .xlsx、.xlsm 與 GridCraft JSON 中（最多 100 個腳本，每個 256 KiB）；CSV、TSV、HTML 等平面匯出會捨棄它們。",
+      "不受信任的檔案會停用開啟與編輯掛鉤，直到按一下「執行」；多儲存格編輯會傳遞左上角儲存格，且復原/重做不會觸發掛鉤。",
+      "背景 Stop 執行於桌面工作執行緒；WebAssembly 同步執行，且執行期間編輯會拒絕過期結果。"
+    ],
+    "limits_heading": "目前限制",
+    "repo_link": "在 GitHub 上檢視 TigridCraft",
+    "sample_heading": "範例指令碼",
+    "sample_intro": "此指令碼從 D2:E13 讀取單位數量與價格，透過 gridcraft.run 將每列總計寫入 F 欄，並列印摘要。",
+    "screenshots": [
+      {
+        "alt": "TigridCraft 顯示 sales.csv，已選取 Tiger 功能區索引標籤，且執行指令碼按鈕可見",
+        "caption": "在 Tiger 功能區索引標籤上按一下執行指令碼（緊接在自動化之後），即可在檢視活頁簿時開啟編輯器。",
+        "title": "Tiger 功能區索引標籤"
+      },
+      {
+        "alt": "Tiger 指令碼對話方塊，編輯器中為銷售指令碼，包含關閉、清除與執行按鈕，輸出顯示已填入列數：12 與營收總計：4237.55",
+        "caption": "撰寫或貼上程式碼，使用 Ctrl+Enter 或 Cmd+Enter 執行，並在下方窗格檢查列印輸出或錯誤。",
+        "title": "Tiger 指令碼對話方塊"
+      },
+      {
+        "alt": "執行指令碼後的 sales.csv 工作表，營收欄以貨幣格式填入，總計列顯示 144 與 $4,237.55",
+        "caption": "營收欄填入格式化值，總計列更新為 144 與 $4,237.55，作為單一可復原步驟。",
+        "title": "執行後的工作表"
+      }
+    ],
+    "screenshots_heading": "在工作簿中",
+    "screenshots_intro": "Tiger 分頁會在開啟的工作表上方直接開啟強制回應編輯器。下方序列會在 sales.csv 上執行營收腳本。",
+    "tiger_link": "試用 Tiger 語言",
+    "upstream_link": "上游 GridCraft 儲存庫"
   }
 }

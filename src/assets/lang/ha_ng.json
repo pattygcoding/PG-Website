@@ -50,7 +50,8 @@
     "directory_by_group": "Ta rukuni",
     "lock_projects": "Kulle duban aikin",
     "unlock_projects": "Buɗe duban aikin",
-    "open_page": "Buɗe shafi"
+    "open_page": "Buɗe shafi",
+    "tigridcraft_description": "Fork na GridCraft tare da Tiger scripting"
   },
   "home": {
     "title": "Babban Injiniya Cikakkun Tari | Samfura & Tsarin",
@@ -61,8 +62,8 @@
       "fourth": "Muhandisi Software Production"
     },
     "footer": "Wannan site yana da 100+ harshe.",
-    "descriptionA": "Babban injiniyan full-stack mai shekaru 7+ na gogewa wajen gina manhajojin yanar gizo na samarwa da tsarin da ke bayansu. Wannan shafi yana tattara ayyukan, harsuna, da kayan aikin da nake ginawa a fili.",
-    "descriptionB": "Aikin ya ƙunshi fuskokin gaba, APIs, samfuran bayanai, da hanyar turawa da ke kewaye da su. Ana gudanar da ayyukan abokan ciniki, gyara kurakurai, aikin samun dama, da bitar lambar ta hanyar Ayyukana.",
+    "descriptionA": "Babban injiniyan full-stack mai shekaru 7+ na gogewa wajen gina aikace-aikacen yanar gizo na samarwa da tsarin da ke bayansu. Wannan shafin ya tattara ayyukan, harsuna, da kayan aikin da nake gina a bainar jama'a.",
+    "descriptionB": "Aikin ya shafi front ends, APIs, data models, da hanyar deployment a kewayensu. Ayyukan abokin ciniki, gyaran kuskure, aikin accessibility, da bitar code ana gudanar da su ta My Services.",
     "portfolio_button": "Fayil nawa",
     "contact_button": "Tuntube Ni",
     "about_button": "Akai na",
@@ -201,7 +202,7 @@
       "focus_label": "Mayar da hankali",
       "based_label": "Yana a"
     },
-    "business_link": "Ayyukan abokan ciniki, gyara kurakurai, da bitar lambar: Ayyukana",
+    "business_link": "Ayyukan abokin ciniki, gyaran kurakurai, da bitar code: Ayyukana",
     "business_button": "Ayyukana"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Kwarewar Ƙwararru ta",
-        "text": "Shekaru bakwai da yawan a yi aiki a cikin software engineer professional, yawan cikin teams product da platforms business na ƙasa. Aiki ta faru daga code application zuwa architecture da decisions delivery; LinkedIn na da job history complete.",
+        "text": "Shekaru bakwai da ƙari a matsayin injiniyan software na ƙwararru, galibi a ƙungiyoyin samfur da dandamalin kasuwanci na ciki. Aikin ya shafi daga code na application zuwa architecture da shawarar isarwa; LinkedIn yana da cikakken tarihin aiki.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Gidan yanar gizo na hukuma na Shelly Pearl Studio, shagon kyaututtuka da alamomi na hannu a Simpsonville, South Carolina. An gina shi da Vue 3, TypeScript, da Vite; yana nuna katalogin shagon, yana haɗa ƙira zuwa Etsy, yana karɓar buƙatun oda na musamman ta hanyar fom na yanar gizo, kuma yana aika shafukan da aka riga aka yi su tare da tsaftataccen metadata don bincike da rabawa."
+      },
+      "tesselmapper": {
+        "text": "App na cartography da prompt ke tafiyar da shi wanda ke mayar da bayani zuwa taswira ta musamman. React da TypeScript front end a GitHub Pages; NestJS API a Hetzner a bayan Caddy; Firebase Auth da Firestore don accounts da data; samar da taswira mai tsari ta OpenRouter; Infisical don secrets; Cloudflare DNS, proxy, da WAF; Resend don transactional email."
+      },
+      "tigridcraft": {
+        "text": "Fork na spreadsheet na Rust GridCraft wanda ke ɗauke da yaren shirye-shiryen Tiger don scripting na workbook. Yana ƙara tab ɗin Tiger ribbon, dialog ɗin script tare da output da rahoton kuskure, mataki ɗaya da za a iya undo a kowane run tare da rollback idan akwai kuskure, iyakar VM ta matakai 1,000,000, da subcommand na headless CLI."
       }
     },
     "sort_label": "Tsara ayyuka",
@@ -460,23 +467,23 @@
     "description": "Ina yi tambayoyi a imel da LinkedIn. Ka na shigarwa lambar wani, zan tafi; na soni ba a bayyana shi a nan ba.",
     "social_aria": "Hanyoyin tuntuɓar zamantakewa",
     "eyebrow": "Tuntuɓa",
-    "statement": "Akwai tambaya game da ayyukana, rubuce-rubucena, ko wannan shafi? Aiko sako kuma zan amsa.",
+    "statement": "Kana da tambaya game da ayyukana, rubuce-rubucena, ko wannan shafin? Aika saƙo kuma zan amsa maka.",
     "email_label": "Imel",
     "copy_email": "Kwafi imel",
     "copy_hint": "Yana buɗe manhajar imel ɗinka tare da adireshin da aka cika.",
     "based_in_label": "Yana a",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Mayar da hankali",
-    "working_style_value": "Injiniyan software da kayan aikin masu haɓakawa",
+    "working_style_value": "Injiniyan software da kayan aikin masu haɓaka",
     "reply_channel_label": "Hanyar amsawa",
     "reply_channel_value": "Imel ko LinkedIn",
     "form": {
       "title": "Aika tambaya",
-      "text": "Faɗa mini abin da kuke so ku tambaya ko ku raba. Don aikin ayyuka, yi amfani da Ayyukana.",
+      "text": "Faɗa mini abin da kake so ka tambaya ko ka raba. Don aikin aiki, yi amfani da Ayyukana.",
       "name_label": "Suna",
       "email_label": "Imel",
-      "message_label": "Me kuke so ku tambaya?",
-      "message_hint": "Haɗa da shafin ko aikin da kuke tambaya game da shi.",
+      "message_label": "Me kake so ka tambaya?",
+      "message_hint": "Haɗa shafin ko aikin da kake tambaya a kai.",
       "required": "Ana buƙata",
       "captcha_label": "Tabbatarwa",
       "submit": "Aika tambaya",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Shafukan yanar gizo",
     "footer_tagline": "Babban Injiniyan Full-Stack · Orlando, FL",
-    "business_prefix": "Don ayyukan abokan ciniki, gyaran kurakurai, aikin samun dama, ko bitar lamba, ziyarci",
+    "business_prefix": "Don ayyukan abokin ciniki, gyaran kurakurai, aikin samun dama, ko bitar code, ziyarci",
     "business_link": "Ayyukana"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Engineer mai kyauta full-stack da shekaru 7+ da mahimmanci a ƙara SaaS products da web systems production."
+    "description": "Injiniyan full-stack na senior tare da shekaru 7+ na ƙwarewa wajen gina samfuran SaaS da tsarin yanar gizo na production."
   },
   "copy": {
     "text": "Kwafi",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas da Language Globe abubuwa ne na gani masu hulɗa. Suna ba da kallon jeri ko madadin rubutu da sarrafawar madannai, amma wasu hulɗar 3D da taswira na iya zama da wahala ga wasu masu amfani.",
             "Wasu tsofaffin demos na ayyuka da gwaje-gwaje na iya rashin cika kowane ma'auni. Ina gyara matsalolin da aka bayar da rahoto da sauri kamar yadda zan iya.",
-            "Fom ɗin tambaya yana amfani da hCaptcha, sabis ɗin tabbatarwa na ɓangare na uku. Idan binciken bai loda ba ko ba za ka iya kammala shi ba, yi imel zuwa pattygsocials@gmail.com don isa gare ni ta wata hanya.",
+            "Fom ɗin tambaya yana amfani da hCaptcha, sabis na tabbatarwa na ɓangare na uku. Idan dubawar ba ta loda ko ba za ka iya kammala ta ba, aika imel zuwa pattygsocials@gmail.com don samun ni ta wata hanya.",
             "Wannan manufar da sauran shafukan doka suna samuwa cikin Turanci. Idan kana buƙatar wannan bayanin a wani harshe ko tsari, yi mini imel."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Ra'ayi",
           "paragraphs": [
-            "Aika imel zuwa pattygsocials@gmail.com tare da shafin, abin da kake ƙoƙarin yi, da fasahar taimako ko burauza da ka yi amfani da ita. Ina neman amsa cikin kwanaki biyar na aiki kuma zan ba da madadin da ake iya amfani da shi ga duk wani aiki da shafin ya hana."
+            "Aika imel zuwa pattygsocials@gmail.com tare da shafin, abin da kake ƙoƙarin yi, da fasahar taimako ko burauzar da ka yi amfani da ita. Ina ƙoƙarin amsawa cikin kwanaki biyar na aiki kuma zan ba da madadin mai sauƙin amfani ga kowane aiki da shafin ya toshe."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Kwarewa",
     "description": "Kwarewar sana'a da takaddun shaida na Patrick Goodwin, babban injiniyan full-stack.",
-    "statement": "Shekaru bakwai na injiniyan full-stack a cikin kayayyakin SaaS, dandamalin inshora, kayan aikin ilimi, da al'ummomin kan layi. Jadawalin lokaci da shaidun da ke ƙasa sun haɗa da matsayi da takaddun shaida da ke bayan aikin."
+    "statement": "Shekaru bakwai na injiniyan full-stack a samfuran SaaS, dandamalin inshora, kayan aikin ilimi, da al'ummomin kan layi. Jadawalin lokaci da takardun shaida a ƙasa sun rufe matsayi da takaddun shaida a bayan aikin."
   },
   "services": {
     "title": "Ayyuka",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Turawa da sarrafa kansa",
-            "text": "Hanyoyin ginawa da saki, ayyukan kwantena, binciken CI, da hosting a Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, da GitHub Pages. Idan yana gudana kowane mako, ina sarrafa shi kansa."
+            "text": "Pipelines na build da release, ayyukan containerized, CI checks, da hosting a Azure, AWS, Hetzner, Cloudflare, Caddy, Docker, da GitHub Pages. Idan yana gudana kowane mako, ina sarrafa shi ta atomatik."
           },
           {
             "title": "AI da sarrafa kansa na hanyoyin aiki",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Dakatar da motsin baya",
     "play": "Sake kunna motsin baya"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Yana ƙara tab ɗin Tiger tare da maɓallin Run Script kusa da Automate.",
+        "title": "Tab ɗin ribbon na Tiger"
+      },
+      {
+        "text": "Editan code mai layuka da yawa tare da maɓallan Run (Ctrl+Enter ko Cmd+Enter), Clear, da Close, da kuma pane na fitarwa da kuskure.",
+        "title": "Tattaunawar Tiger Script"
+      },
+      {
+        "text": "Kowane gudu yana adana matakin undo ɗaya don littafin aiki gaba ɗaya kuma yana mayar da kowane gyara idan script ɗin ya kasa.",
+        "title": "Undo da mayarwa na atomic"
+      },
+      {
+        "text": "VM ɗin da aka haɗa yana dakatar da loops masu gudu ba tare da iyaka ba a 1,000,000 steps ta hanyar tsoho yayin da yake bayyana gridcraft.run, get_cell, get_range, active_sheet, da sheet_names.",
+        "title": "Iyakar tsoho ta 1,000,000-step"
+      },
+      {
+        "text": "Yana gudanar da fayilolin .tg akan littafin aiki ko samfur kai tsaye daga gridcraft-cli tiger.",
+        "title": "Subcommand ɗin CLI mara fuska"
+      },
+      {
+        "text": "Yana adana scripts a cikin littafan aiki na .xlsx, .xlsm, da GridCraft JSON tare da zaɓi, adana tare da tabbatar da overwrite, da share tare da mayarwa.",
+        "title": "Scripts da aka adana a littafin aiki"
+      },
+      {
+        "text": "Yana gudanar da handlers na buɗewa da na bayan-gyara masu iyaka, tare da sandar sanarwa ta Run ko Don't run a lokacin buɗewa don fayiloli marasa amincewa daga disk.",
+        "title": "Hooks na abubuwan da suka faru da ƙofar amincewa"
+      },
+      {
+        "text": "Yana gudanar da scripts a kan thread na ma'aikacin desktop tare da soke Stop mai haɗin gwiwa, yana barin workbook ba tare da canji ba idan an tsayar.",
+        "title": "Gudanarwa a bango da Stop"
+      }
+    ],
+    "adds_heading": "Abin da fork ɗin ya ƙara",
+    "cli_label": "CLI maras fuska",
+    "description": "Fork na GridCraft da ke ɗauke da Tiger don scripts na workbook, tare da scripts da aka adana, hooks na abubuwan da suka faru, gudanarwa da za a iya soke, Stop mai hulɗa, da umarnin CLI.",
+    "intro": "Fork na GridCraft da ke amfani da Tiger don scripts na workbook. Scripts suna gudana a cikin tsari ta hanyar rejista ɗaya na umarni kamar ribbon, CLI, da MCP server, suna ba da harshen da za a iya karantawa don sarrafawar spreadsheet.",
+    "limits": [
+      "Scripts da aka adana suna ci gaba a cikin .xlsx, .xlsm, da GridCraft JSON (har zuwa scripts 100, 256 KiB kowanne); fitarwa masu faɗi kamar CSV, TSV, da HTML suna watsar da su.",
+      "Fayiloli marasa amincewa suna kashe hooks na buɗewa da gyara har sai an danna Run; gyaran sel da yawa suna mika sel na saman-hagu, kuma undo/redo ba ya kunna hooks.",
+      "Stop na bango yana gudana a kan thread na ma'aikacin desktop; WebAssembly yana gudana a lokaci guda, kuma gyara a lokacin gudanarwa yana ƙin sakamako marasa sabo."
+    ],
+    "limits_heading": "Iyakoki na yanzu",
+    "repo_link": "Duba TigridCraft a GitHub",
+    "sample_heading": "Misalin rubutu",
+    "sample_intro": "Wannan rubutun yana karanta adadin raka'a da farashi daga D2:E13, yana rubuta jimlar kowace layi a cikin ginshiƙi F ta hanyar gridcraft.run, kuma yana buga taƙaitawa.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft yana nuna sales.csv tare da zaɓaɓɓen shafin Tiger ribbon da maɓallin Gudanar da Rubutu a bayyane",
+        "caption": "Danna Gudanar da Rubutu a shafin Tiger ribbon (daidai bayan Automate) don buɗe edita yayin kallon littafin aiki.",
+        "title": "Shafin Tiger ribbon"
+      },
+      {
+        "alt": "Tattaunawar Tiger Script tare da rubutun sales a cikin edita, maɓallan Rufe, Share, da Gudanar, da fitarwa da ke nuna Layuka da aka cika: 12 da Jimlar kuɗin shiga: 4237.55",
+        "caption": "Rubuta ko liƙa code, gudanar da shi da Ctrl+Enter ko Cmd+Enter, kuma duba fitarwa da aka buga ko kurakurai a cikin panel ɗin da ke ƙasa.",
+        "title": "Tattaunawar Tiger Script"
+      },
+      {
+        "alt": "Shafin sales.csv bayan gudanar da rubutun, tare da ginshiƙin kuɗin shiga cike a tsarin kuɗi da layin jimla da ke nuna 144 da $4,237.55",
+        "caption": "Ginshiƙin kuɗin shiga yana cika da ƙimomin da aka tsara kuma layin jimla yana sabuntawa zuwa 144 da $4,237.55 a matsayin mataki ɗaya da za a iya soke.",
+        "title": "Shafi bayan gudanarwa"
+      }
+    ],
+    "screenshots_heading": "A cikin littafin aiki",
+    "screenshots_intro": "Tab ɗin Tiger yana buɗe editan modal kai tsaye a kan sheet ɗin da aka buɗe. Jerin da ke ƙasa yana gudanar da script na kudin shiga a kan sales.csv.",
+    "tiger_link": "Gwada harshen Tiger",
+    "upstream_link": "Ma'ajiyar GridCraft ta upstream"
   }
 }

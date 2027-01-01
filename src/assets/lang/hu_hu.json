@@ -50,7 +50,8 @@
     "directory_by_group": "Csoport szerint",
     "lock_projects": "Projektnézet zárolása",
     "unlock_projects": "Projektnézet feloldása",
-    "open_page": "Oldal megnyitása"
+    "open_page": "Oldal megnyitása",
+    "tigridcraft_description": "GridCraft fork Tiger szkripteléssel"
   },
   "home": {
     "title": "Senior Full Stack mérnök | Termékek és rendszerek",
@@ -61,8 +62,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Ez az oldal 100-nál több nyelven érhető el.",
-    "descriptionA": "Senior full-stack mérnök 7+ év tapasztalattal produkciós webalkalmazások és a mögöttük lévő rendszerek építésében. Ez az oldal azokat a projekteket, nyelveket és eszközöket gyűjti össze, amelyeket nyilvánosan építek.",
-    "descriptionB": "A munka frontendekre, API-kra, adatmodellekre és az ezeket körülvevő telepítési folyamatra terjed ki. Az ügyfélprojekteket, hibajavításokat, akadálymentesítési munkát és kódellenőrzéseket a Szolgáltatásaimon keresztül intézem.",
+    "descriptionA": "Senior full-stack fejlesztő 7+ év tapasztalattal éles webalkalmazások és a mögöttük álló rendszerek fejlesztésében. Ez az oldal összegyűjti a nyilvánosan fejlesztett projektjeimet, nyelveimet és eszközeimet.",
+    "descriptionB": "A munka front endeket, API-kat, adatmodelleket és a körülöttük lévő telepítési utat öleli fel. Ügyfélprojekteket, hibajavításokat, akadálymentesítési munkát és kódellenőrzéseket a Szolgáltatásokon keresztül kezelek.",
     "portfolio_button": "Saját portfólió",
     "contact_button": "Lépjen kapcsolatba velem",
     "about_button": "Rólam",
@@ -201,7 +202,7 @@
       "focus_label": "Fókusz",
       "based_label": "Székhely"
     },
-    "business_link": "Ügyfélprojektek, hibajavítások és kódellenőrzések: Szolgáltatásaim",
+    "business_link": "Ügyfélprojektek, hibajavítások és kódfelülvizsgálatok: Szolgáltatásaim",
     "business_button": "Szolgáltatásaim"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Szakmai tapasztalatom",
-        "text": "Héttöbb év szakmai szoftverfejlesztőként, főleg termékcsapatokon és belső üzleti platformokon. A munka alkalmazáskódtól az architektúra és a kiszállítási döntésekig terjed; a LinkedIn tartalmazza a teljes munkatörténetet.",
+        "text": "Több mint hét éve dolgozom professzionális szoftvermérnökként, főként termékcsapatokban és belső üzleti platformokon. A munka az alkalmazáskódtól az architektúráig és a szállítási döntésekig terjed; a teljes munkatörténet a LinkedInen található.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "A Shelly Pearl Studio hivatalos weboldala; a Simpsonville-ben (South Carolina) működő kézműves ajándék- és táblaüzleté. Vue 3, TypeScript és Vite technológiával készült: bemutatja az üzlet katalógusát, a termékterveket Etsy-re kapcsolja, webes űrlapon keresztül gyűjti az egyedi rendelési igényeket, valamint előre renderelt oldalakat szolgál ki tiszta metaadatokkal a kereséshez és a megosztáshoz."
+      },
+      "tesselmapper": {
+        "text": "Leírásból egyedi térképet készítő, promptvezérelt kartográfiai alkalmazás. React és TypeScript front end a GitHub Pages-en; NestJS API a Hetzneren, Caddy mögött; Firebase Auth és Firestore fiókokhoz és adatokhoz; strukturált térképgenerálás OpenRouteren keresztül; Infisical a titkokhoz; Cloudflare DNS, proxy és WAF; Resend tranzakciós e-mailekhez."
+      },
+      "tigridcraft": {
+        "text": "A Rust-alapú GridCraft táblázatkezelő forkja, amely beágyazza a Tiger programozási nyelvet a munkafüzet-szkripteléshez. Hozzáad egy Tiger menüszalag-fület, egy kimenettel és hibajelentéssel rendelkező szkriptablakot, futásonként egy visszavonható lépést hibánál visszagörgetéssel, 1 000 000 lépéses VM-korlátot és egy headless CLI alparancsot."
       }
     },
     "sort_label": "Projektek rendezése",
@@ -460,7 +467,7 @@
     "description": "Válaszolok az e-mailekre és LinkedIn üzenetekre. Ha rendelkezik számommal, visszahívok; nem szeretném ide megtenni.",
     "social_aria": "Közösségi kapcsolati linkek",
     "eyebrow": "Kapcsolat",
-    "statement": "Kérdésed van a projektjeimmel, írásaimmal vagy ezzel az oldallal kapcsolatban? Küldj egy üzenetet, és válaszolok.",
+    "statement": "Kérdésed van a projektjeimről, az írásaimról vagy az oldalról? Küldj üzenetet, és válaszolok.",
     "email_label": "E-mail",
     "copy_email": "E-mail másolása",
     "copy_hint": "Megnyitja a levelezőprogramot az e-mail-címmel kitöltve.",
@@ -472,7 +479,7 @@
     "reply_channel_value": "E-mail vagy LinkedIn",
     "form": {
       "title": "Megkeresés küldése",
-      "text": "Írd meg, mit szeretnél kérdezni vagy megosztani. Projektmunkához használd a Szolgáltatásaim-t.",
+      "text": "Mondd el, mit szeretnél kérdezni vagy megosztani. Projektmunkához használd a Szolgáltatásaim oldalt.",
       "name_label": "Név",
       "email_label": "E-mail",
       "message_label": "Mit szeretnél kérdezni?",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Webhely oldalai",
     "footer_tagline": "Senior Full-Stack mérnök · Orlando, FL",
-    "business_prefix": "Ügyfélprojektekhez, hibajavításokhoz, akadálymentesítési munkákhoz vagy kódellenőrzésekhez látogass el",
+    "business_prefix": "Ügyfélprojektekhez, hibajavításhoz, akadálymentesítési munkához vagy kódfelülvizsgálathoz látogass el ide:",
     "business_link": "Szolgáltatásaim"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior full-stack mérnök 7+ év tapasztalattal SaaS termékek és éles webrendszerek fejlesztésében."
+    "description": "Senior full-stack mérnök, 7+ év tapasztalattal SaaS-termékek és éles webes rendszerek fejlesztésében."
   },
   "copy": {
     "text": "Másolat",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Az Engineering Atlas és a Language Globe interaktív vizuális funkciók. Listanézeteket vagy szöveges alternatívákat és billentyűzetes vezérlést biztosítanak, de bizonyos 3D-s és térképes interakciók egyes felhasználók számára továbbra is nehézek lehetnek.",
             "Egyes régebbi projektbemutatók és kísérletek nem feltétlenül felelnek meg minden kritériumnak. A bejelentett problémákat a lehető leggyorsabban javítom.",
-            "Az érdeklődési űrlap a hCaptcha harmadik féltől származó ellenőrző szolgáltatást használja. Ha az ellenőrzés nem töltődik be, vagy nem tudja befejezni, írjon a pattygsocials@gmail.com címre, hogy más módon elérjen.",
+            "A megkeresési űrlap hCaptcha-t használ, egy harmadik féltől származó ellenőrző szolgáltatást. Ha az ellenőrzés nem töltődik be, vagy nem tudja kitölteni, írjon a pattygsocials@gmail.com címre, hogy más módon elérjen.",
             "Ez a szabályzat és a többi jogi oldal angolul érhető el. Ha erre a nyilatkozatra más nyelven vagy formátumban van szüksége, írjon nekem e-mailt."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Visszajelzés",
           "paragraphs": [
-            "Írjon e-mailt a pattygsocials@gmail.com címre az oldallal, azzal, hogy mit próbált megtenni, valamint azzal, hogy milyen segítő technológiát vagy böngészőt használt. Célom, hogy öt munkanapon belül válaszoljak, és hozzáférhető alternatívát kínálok minden olyan feladathoz, amelyet a webhely akadályoz."
+            "Írjon a pattygsocials@gmail.com címre az oldallal, azzal, amit tenni próbált, valamint a használt kisegítő technológiával vagy böngészővel. Célom, hogy öt munkanapon belül válaszoljak, és minden olyan feladathoz, amelyet az oldal blokkol, akadálymentes alternatívát ajánlok."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Tapasztalat",
     "description": "Patrick Goodwin, vezető full-stack mérnök szakmai tapasztalata és tanúsítványai.",
-    "statement": "Hét év full-stack mérnöki munka SaaS-termékek, biztosítási platformok, oktatási eszközök és online közösségek területén. Az alábbi idővonal és képesítések fedik le a munka mögötti szerepeket és tanúsítványokat."
+    "statement": "Hét év full-stack fejlesztés SaaS-termékek, biztosítási platformok, oktatási eszközök és online közösségek területén. Az alábbi idővonal és minősítések bemutatják a munka mögötti szerepeket és tanúsítványokat."
   },
   "services": {
     "title": "Szolgáltatások",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Telepítés és automatizálás",
-            "text": "Build- és kiadási pipeline-ok, konténerizált szolgáltatások, CI-ellenőrzések és tárhely Azure-on, AWS-en, Hetzner, Cloudflare, Caddy, Dockerben és GitHub Pagesen. Ha hetente fut, automatizálom."
+            "text": "Build és release pipeline-ok, konténerizált szolgáltatások, CI-ellenőrzések, valamint hosting Azure-on, AWS-en, Hetzneren, Cloudflare-en, Caddy-n, Dockeren és GitHub Pages-en. Ha hetente fut, automatizálom."
           },
           {
             "title": "AI és munkafolyamat-automatizálás",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Háttérmozgás szüneteltetése",
     "play": "Háttérmozgás folytatása"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Hozzáad egy Tiger fület egy Szkript futtatása gombbal az Automatizálás mellett.",
+        "title": "Tiger szalagfül"
+      },
+      {
+        "text": "Többsoros kódszerkesztő Futtatás (Ctrl+Enter vagy Cmd+Enter), Törlés és Bezárás vezérlőkkel, valamint kimeneti és hibapanellel.",
+        "title": "Tiger szkript párbeszédablak"
+      },
+      {
+        "text": "Minden futtatás egy visszavonási lépést rögzít a teljes munkafüzetben, és visszaállítja az összes szerkesztést, ha a szkript meghiúsul.",
+        "title": "Atomikus visszavonás és visszaállítás"
+      },
+      {
+        "text": "A beágyazott VM alapértelmezés szerint 1 000 000 lépésnél leállítja a végtelen ciklusokat, miközben elérhetővé teszi a gridcraft.run, get_cell, get_range, active_sheet és sheet_names elemeket.",
+        "title": "Alapértelmezett 1 000 000 lépéses korlát"
+      },
+      {
+        "text": "A .tg fájlokat munkafüzet vagy minta alapján futtatja közvetlenül a gridcraft-cli tiger segítségével.",
+        "title": "Grafikus felület nélküli CLI-alparancs"
+      },
+      {
+        "text": "Szkripteket ment .xlsx, .xlsm és GridCraft JSON munkafüzetekbe: választóval, mentéskor felülírás-megerősítéssel, törléskor pedig visszaállítási lehetőséggel.",
+        "title": "Munkafüzetben tárolt szkriptek"
+      },
+      {
+        "text": "Megnyitáskor és szerkesztés utáni, hatókörhöz kötött kezelőket futtat; nem megbízható lemezes fájloknál megnyitáskori „Futtatás vagy Ne futtasd” értesítősávval.",
+        "title": "Eseményhookok és megbízhatósági kapu"
+      },
+      {
+        "text": "Szkripteket futtat asztali munkaszálon kooperatív Leállítás megszakítással, leállításkor a munkafüzet változatlan marad.",
+        "title": "Háttérfuttatás és Leállítás"
+      }
+    ],
+    "adds_heading": "Mit ad hozzá a fork",
+    "cli_label": "Fej nélküli CLI",
+    "description": "A GridCraft forkja, amely Tiger-t ágyaz be munkafüzet-szkriptekhez, tárolt szkriptekkel, eseményhookokkal, visszavonható futtatásokkal, interaktív Leállítással és egy CLI-paranccsal.",
+    "intro": "A GridCraft forkja, amely Tiger-t használ munkafüzet-szkriptekhez. A szkriptek folyamaton belül futnak a szalag, a CLI és az MCP-kiszolgáló azonos parancsregiszterén keresztül, olvasható nyelvet kínálva a táblázatkezelő automatizáláshoz.",
+    "limits": [
+      "A tárolt szkriptek megmaradnak .xlsx, .xlsm és GridCraft JSON formátumban (legfeljebb 100 szkript, egyenként 256 KiB); a lapos exportok, például CSV, TSV és HTML eldobják őket.",
+      "A nem megbízható fájlok letiltják a megnyitási és szerkesztési hookokat, amíg a Futtatás gombra nem kattintanak; a többcellás szerkesztések a bal felső cellát adják át, a visszavonás és újra végrehajtás pedig soha nem indít hookokat.",
+      "A háttérbeli Leállítás asztali munkaszálon fut; a WebAssembly szinkron módon fut, és futás közbeni szerkesztés elutasítja az elavult eredményeket."
+    ],
+    "limits_heading": "Jelenlegi korlátok",
+    "repo_link": "TigridCraft megtekintése a GitHubon",
+    "sample_heading": "Példaszkript",
+    "sample_intro": "Ez a szkript a D2:E13 tartományból olvassa a mennyiségeket és árakat, a gridcraft.run segítségével minden sor összegét az F oszlopba írja, és összefoglalót nyomtat.",
+    "screenshots": [
+      {
+        "alt": "A TigridCraft a sales.csv fájlt mutatja, a Tiger menüszalagfül kiválasztva és a Szkript futtatása gomb látható",
+        "caption": "Kattintson a Szkript futtatása gombra a Tiger menüszalagfülön (közvetlenül az Automatizálás után), hogy megnyissa a szerkesztőt egy munkafüzet megtekintése közben.",
+        "title": "Tiger menüszalagfül"
+      },
+      {
+        "alt": "A Tiger Script párbeszédablak a sales szkripttel a szerkesztőben, Bezárás, Törlés és Futtatás gombokkal, valamint kimenettel, amely a következőket mutatja: Kitöltött sorok: 12 és Bevétel összesen: 4237.55",
+        "caption": "Írjon vagy illesszen be kódot, futtassa a Ctrl+Enter vagy Cmd+Enter billentyűkombinációval, és tekintse meg a nyomtatott kimenetet vagy a hibákat az alábbi panelben.",
+        "title": "Tiger Script párbeszédablak"
+      },
+      {
+        "alt": "A sales.csv munkalap a szkript futtatása után, a Bevétel oszlop pénznemformátumban kitöltve, és egy Összesen sor, amely 144 és $4,237.55 értéket mutat",
+        "caption": "A Bevétel oszlop formázott értékekkel töltődik fel, és az Összesen sor 144 és $4,237.55 értékre frissül egyetlen visszavonható lépésként.",
+        "title": "Munkalap a futtatás után"
+      }
+    ],
+    "screenshots_heading": "A munkafüzetben",
+    "screenshots_intro": "A Tiger fül közvetlenül a nyitott munkalap fölött nyit meg egy modális szerkesztőt. Az alábbi sorozat egy bevételi szkriptet futtat a sales.csv fájlon.",
+    "tiger_link": "Próbáld ki a Tiger nyelvet",
+    "upstream_link": "Eredeti GridCraft tároló"
   }
 }

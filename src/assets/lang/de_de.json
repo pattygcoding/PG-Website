@@ -50,7 +50,8 @@
     "directory_by_group": "Nach Gruppe",
     "lock_projects": "Projektansicht sperren",
     "unlock_projects": "Projektansicht entsperren",
-    "open_page": "Seite öffnen"
+    "open_page": "Seite öffnen",
+    "tigridcraft_description": "GridCraft-Fork mit Tiger-Skripting"
   },
   "home": {
     "title": "Leitender Full-Stack-Ingenieur | Produkt & Systeme",
@@ -61,8 +62,8 @@
       "fourth": "Softwareentwickler für Produktion"
     },
     "footer": "Diese Website ist in über 100 Sprachen verfügbar.",
-    "descriptionA": "Senior-Full-Stack-Entwickler mit über 7 Jahren Erfahrung in der Entwicklung produktiver Web-Apps und der dahinterliegenden Systeme. Diese Website sammelt die Projekte, Sprachen und Tools, die ich öffentlich entwickle.",
-    "descriptionB": "Die Arbeit umfasst Frontends, APIs, Datenmodelle und den Deployment-Prozess drumherum. Kundenprojekte, Bugfixes, Arbeiten zur Barrierefreiheit und Code-Reviews werden über Meine Leistungen abgewickelt.",
+    "descriptionA": "Senior Full-Stack-Entwickler mit über 7 Jahren Erfahrung beim Erstellen produktiver Webanwendungen und der Systeme dahinter. Diese Website sammelt die Projekte, Sprachen und Werkzeuge, die ich öffentlich entwickle.",
+    "descriptionB": "Die Arbeit umfasst Frontends, APIs, Datenmodelle und den dazugehörigen Deployment-Pfad. Kundenprojekte, Bugfixes, Barrierefreiheitsarbeit und Code-Reviews werden über Meine Leistungen abgewickelt.",
     "portfolio_button": "Mein Portfolio",
     "contact_button": "Kontaktieren Sie mich",
     "about_button": "Über mich",
@@ -201,8 +202,8 @@
       "focus_label": "Fokus",
       "based_label": "Ansässig in"
     },
-    "business_link": "Kundenprojekte, Bugfixes und Code-Reviews: Meine Leistungen",
-    "business_button": "Meine Leistungen"
+    "business_link": "Kundenprojekte, Fehlerbehebungen und Code-Reviews: Meine Dienstleistungen",
+    "business_button": "Meine Dienstleistungen"
   },
   "about": {
     "title": "Über mich",
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Meine Berufserfahrung",
-        "text": "Mehr als sieben Jahre als professioneller Softwareentwickler, hauptsächlich in Produktteams und auf internen Geschäftsplattformen. Die Arbeit reicht von Anwendungscode bis hin zu Architektur- und Bereitstellungsentscheidungen; LinkedIn enthält die vollständige Berufserfahrung.",
+        "text": "Mehr als sieben Jahre als professioneller Softwareentwickler, überwiegend in Produktteams und auf internen Geschäftsplattformen. Die Arbeit reicht von Anwendungscode bis zu Architektur- und Lieferentscheidungen; auf LinkedIn finden Sie den vollständigen beruflichen Werdegang.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Die offizielle Website von Shelly Pearl Studio, einem Laden für handgefertigte Geschenke und Schilder in Simpsonville, South Carolina. Erstellt mit Vue 3, TypeScript und Vite, präsentiert sie den Shop-Katalog, verlinkt Designs mit Etsy, sammelt Anfragen für Sonderanfertigungen über ein Webformular und liefert vorgerenderte Seiten mit sauberen Metadaten für Suche und Teilen."
+      },
+      "tesselmapper": {
+        "text": "Eine prompt-gesteuerte Kartografie-App, die eine Beschreibung in eine individuelle Karte verwandelt. React- und TypeScript-Frontend auf GitHub Pages; NestJS-API auf Hetzner hinter Caddy; Firebase Auth und Firestore für Konten und Daten; strukturierte Kartengenerierung über OpenRouter; Infisical für Secrets; Cloudflare DNS, Proxy und WAF; Resend für transaktionale E-Mails."
+      },
+      "tigridcraft": {
+        "text": "Ein Fork der Rust-Tabellenkalkulation GridCraft, der die Programmiersprache Tiger für Workbook-Skripting einbettet. Fügt einen Tiger-Ribbon-Tab, einen Skriptdialog mit Ausgabe und Fehlerberichterstattung, einen rückgängig machbaren Schritt pro Ausführung mit Rollback bei Fehler, ein VM-Limit von 1.000.000 Schritten und einen headless CLI-Unterbefehl hinzu."
       }
     },
     "sort_label": "Projekte sortieren",
@@ -460,23 +467,23 @@
     "description": "Ich antworte auf E-Mails und LinkedIn-Nachrichten. Wenn Sie meine Nummer haben, rufe ich zurück; ich bevorzuge es, sie nicht hier zu veröffentlichen.",
     "social_aria": "Kontaktlinks zu sozialen Netzwerken",
     "eyebrow": "Kontakt",
-    "statement": "Haben Sie eine Frage zu meinen Projekten, meinen Texten oder dieser Website? Schreiben Sie mir, und ich melde mich bei Ihnen.",
+    "statement": "Haben Sie eine Frage zu meinen Projekten, Texten oder dieser Website? Senden Sie eine Nachricht, und ich melde mich bei Ihnen.",
     "email_label": "E-Mail",
     "copy_email": "E-Mail kopieren",
     "copy_hint": "Öffnet Ihr E-Mail-Programm mit der eingetragenen Adresse.",
     "based_in_label": "Ansässig in",
     "based_in_value": "Orlando, FL",
-    "working_style_label": "Fokus",
+    "working_style_label": "Schwerpunkt",
     "working_style_value": "Softwareentwicklung und Entwicklertools",
     "reply_channel_label": "Antwortkanal",
     "reply_channel_value": "E-Mail oder LinkedIn",
     "form": {
       "title": "Anfrage senden",
-      "text": "Teilen Sie mir mit, was Sie fragen oder mitteilen möchten. Für Projektanfragen nutzen Sie bitte Meine Leistungen.",
+      "text": "Sagen Sie mir, was Sie fragen oder teilen möchten. Für Projektarbeit nutzen Sie Meine Dienstleistungen.",
       "name_label": "Name",
       "email_label": "E-Mail",
       "message_label": "Was möchten Sie fragen?",
-      "message_hint": "Bitte nennen Sie die Seite oder das Projekt, um das es geht.",
+      "message_hint": "Geben Sie die Seite oder das Projekt an, um das es geht.",
       "required": "Erforderlich",
       "captcha_label": "Verifizierung",
       "submit": "Anfrage senden",
@@ -497,8 +504,8 @@
     },
     "footer_aria": "Seiten der Website",
     "footer_tagline": "Senior Full-Stack-Entwickler · Orlando, FL",
-    "business_prefix": "Für Kundenprojekte, Fehlerbehebungen, Barrierefreiheit oder Code-Reviews besuchen Sie",
-    "business_link": "Meine Leistungen"
+    "business_prefix": "Für Kundenprojekte, Fehlerbehebungen, Barrierefreiheitsarbeit oder Code-Reviews besuchen Sie",
+    "business_link": "Meine Dienstleistungen"
   },
   "formatter": {
     "title": "Auto-Linter",
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Senior Full-Stack-Engineer mit mehr als 7 Jahren Erfahrung bei der Entwicklung von SaaS-Produkten und produktiven Websystemen."
+    "description": "Senior Full-Stack-Entwickler mit mehr als 7 Jahren Erfahrung beim Aufbau von SaaS-Produkten und produktiven Websystemen."
   },
   "copy": {
     "text": "Kopie",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Der Engineering Atlas und Language Globe sind interaktive visuelle Funktionen. Sie bieten Listenansichten oder Textalternativen und Tastatursteuerungen, aber einige 3D- und Karteninteraktionen können für manche Nutzer weiterhin schwierig sein.",
             "Einige ältere Projektdemos und Experimente erfüllen möglicherweise nicht jedes Kriterium. Gemeldete Probleme behebe ich so schnell wie möglich.",
-            "Das Anfrageformular verwendet hCaptcha, einen Verifizierungsdienst eines Drittanbieters. Wenn die Prüfung nicht geladen wird oder Sie sie nicht abschließen können, senden Sie eine E-Mail an pattygsocials@gmail.com, um mich auf anderem Weg zu erreichen.",
+            "Das Anfrageformular verwendet hCaptcha, einen Drittanbieter-Verifizierungsdienst. Wenn die Prüfung nicht lädt oder Sie sie nicht abschließen können, senden Sie eine E-Mail an pattygsocials@gmail.com, um mich auf anderem Weg zu erreichen.",
             "Diese Richtlinie und die anderen rechtlichen Seiten sind auf Englisch verfügbar. Wenn Sie diese Erklärung in einer anderen Sprache oder einem anderen Format benötigen, senden Sie mir eine E-Mail."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Feedback",
           "paragraphs": [
-            "Schreiben Sie an pattygsocials@gmail.com mit der Seite, Ihrem Vorhaben und der verwendeten assistiven Technologie oder dem Browser. Ich bemühe mich um eine Antwort innerhalb von fünf Werktagen und biete eine barrierefreie Alternative für jede Aufgabe an, die die Website blockiert."
+            "Senden Sie eine E-Mail an pattygsocials@gmail.com mit der Seite, was Sie tun wollten, und der von Ihnen verwendeten Hilfstechnologie oder dem Browser. Ich antworte in der Regel innerhalb von fünf Werktagen und biete für jede Aufgabe, die die Website blockiert, eine barrierefreie Alternative an."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Erfahrung",
     "description": "Berufserfahrung und Zertifizierungen von Patrick Goodwin, Senior Full-Stack-Entwickler.",
-    "statement": "Sieben Jahre Full-Stack-Entwicklung in SaaS-Produkten, Versicherungsplattformen, Bildungstools und Online-Communities. Die Zeitleiste und Nachweise unten zeigen die Rollen und Zertifizierungen hinter der Arbeit."
+    "statement": "Sieben Jahre Full-Stack-Entwicklung in SaaS-Produkten, Versicherungsplattformen, Bildungstools und Online-Communities. Die Zeitlinie und Nachweise unten decken die Rollen und Zertifizierungen hinter der Arbeit ab."
   },
   "services": {
     "title": "Leistungen",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Deployment und Automatisierung",
-            "text": "Build- und Release-Pipelines, containerisierte Services, CI-Prüfungen und Hosting auf Azure, AWS, Hetzner, Cloudflare, Caddy, Docker und GitHub Pages. Wenn es jede Woche läuft, automatisiere ich es."
+            "text": "Build- und Release-Pipelines, containerisierte Dienste, CI-Checks und Hosting auf Azure, AWS, Hetzner, Cloudflare, Caddy, Docker und GitHub Pages. Wenn etwas jede Woche läuft, automatisiere ich es."
           },
           {
             "title": "KI- und Workflow-Automatisierung",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Hintergrundbewegung pausieren",
     "play": "Hintergrundbewegung fortsetzen"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Fügt eine Tiger-Registerkarte mit einer Schaltfläche „Skript ausführen“ neben Automatisieren hinzu.",
+        "title": "Tiger-Registerkarte"
+      },
+      {
+        "text": "Mehrzeiliger Code-Editor mit Steuerelementen für Ausführen (Strg+Eingabe oder Cmd+Eingabe), Leeren und Schließen sowie einem Ausgabe- und Fehlerbereich.",
+        "title": "Tiger-Skriptdialog"
+      },
+      {
+        "text": "Jeder Lauf erstellt einen Rückgängig-Schritt für die gesamte Arbeitsmappe und setzt bei einem Skriptfehler alle Bearbeitungen zurück.",
+        "title": "Atomares Rückgängigmachen und Zurücksetzen"
+      },
+      {
+        "text": "Die eingebettete VM stoppt standardmäßig ausufernde Schleifen bei 1.000.000 Schritten und stellt gridcraft.run, get_cell, get_range, active_sheet und sheet_names bereit.",
+        "title": "Standard-Obergrenze von 1.000.000 Schritten"
+      },
+      {
+        "text": "Führt .tg-Dateien direkt mit gridcraft-cli tiger gegen eine Arbeitsmappe oder ein Beispiel aus.",
+        "title": "Headless-CLI-Unterbefehl"
+      },
+      {
+        "text": "Speichert Skripte in .xlsx-, .xlsm- und GridCraft-JSON-Arbeitsmappen mit Auswahl, Speichern mit Überschreibbestätigung und Löschen mit Wiederherstellung.",
+        "title": "In Arbeitsmappen gespeicherte Skripte"
+      },
+      {
+        "text": "Führt offene und bereichsbezogene Handler nach der Bearbeitung aus, mit einer Leiste beim Öffnen („Run“ oder „Don't run“) für nicht vertrauenswürdige Dateien von der Festplatte.",
+        "title": "Ereignis-Hooks und Vertrauensprüfung"
+      },
+      {
+        "text": "Führt Skripte auf einem Desktop-Worker-Thread mit kooperativem Stop-Abbruch aus und lässt die Arbeitsmappe beim Stoppen unverändert.",
+        "title": "Hintergrundläufe und Stop"
+      }
+    ],
+    "adds_heading": "Was der Fork hinzufügt",
+    "cli_label": "Headless-CLI",
+    "description": "Ein Fork von GridCraft, der Tiger für Arbeitsmappenskripte einbettet, mit gespeicherten Skripten, Ereignis-Hooks, rückgängig machbaren Läufen, interaktivem Stop und einem CLI-Befehl.",
+    "intro": "Ein Fork von GridCraft, der Tiger für Arbeitsmappenskripte verwendet. Skripte laufen im Prozess über dieselbe Befehlsregistrierung wie Menüband, CLI und MCP-Server und bieten eine lesbare Sprache für Tabellenkalkulationsautomatisierung.",
+    "limits": [
+      "Gespeicherte Skripte bleiben in .xlsx, .xlsm und GridCraft JSON erhalten (bis zu 100 Skripte, je 256 KiB); flache Exporte wie CSV, TSV und HTML verwerfen sie.",
+      "Nicht vertrauenswürdige Dateien deaktivieren Öffnen- und Bearbeitungs-Hooks, bis „Run“ geklickt wird; Mehrzellenbearbeitungen übergeben die obere linke Zelle, und Rückgängig/Wiederholen löst nie Hooks aus.",
+      "Hintergrund-Stop läuft auf einem Desktop-Worker-Thread; WebAssembly läuft synchron, und Bearbeitungen während eines Laufs verwerfen veraltete Ergebnisse."
+    ],
+    "limits_heading": "Aktuelle Einschränkungen",
+    "repo_link": "TigridCraft auf GitHub ansehen",
+    "sample_heading": "Beispielskript",
+    "sample_intro": "Dieses Skript liest Stückzahlen und Preise aus D2:E13, schreibt jede Zeilensumme über gridcraft.run in Spalte F und gibt eine Zusammenfassung aus.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft zeigt sales.csv mit ausgewählter Tiger-Registerkarte und sichtbarer Schaltfläche „Skript ausführen“",
+        "caption": "Klicken Sie auf der Tiger-Registerkarte (direkt nach Automatisieren) auf „Skript ausführen“, um den Editor bei geöffneter Arbeitsmappe zu öffnen.",
+        "title": "Tiger-Registerkarte"
+      },
+      {
+        "alt": "Der Tiger-Skript-Dialog mit dem Verkaufsskript im Editor, Schaltflächen Schließen, Löschen und Ausführen sowie Ausgabe mit „Zeilen gefüllt: 12“ und „Umsatz gesamt: 4237.55“",
+        "caption": "Schreiben oder fügen Sie Code ein, führen Sie ihn mit Strg+Enter oder Cmd+Enter aus und prüfen Sie Ausgabe oder Fehler im Bereich darunter.",
+        "title": "Tiger-Skript-Dialog"
+      },
+      {
+        "alt": "Das sales.csv-Arbeitsblatt nach Ausführung des Skripts, mit gefüllter Umsatzspalte im Währungsformat und einer Summenzeile mit 144 und $4,237.55",
+        "caption": "Die Umsatzspalte füllt sich mit formatierten Werten, und die Summenzeile aktualisiert sich auf 144 und $4,237.55 als ein einzelner rückgängig machbarer Schritt.",
+        "title": "Arbeitsblatt nach der Ausführung"
+      }
+    ],
+    "screenshots_heading": "In der Arbeitsmappe",
+    "screenshots_intro": "Die Tiger-Registerkarte öffnet einen modalen Editor direkt über dem geöffneten Blatt. Die folgende Sequenz führt ein Umsatzskript auf sales.csv aus.",
+    "tiger_link": "Tiger-Sprache ausprobieren",
+    "upstream_link": "Upstream-GridCraft-Repository"
   }
 }

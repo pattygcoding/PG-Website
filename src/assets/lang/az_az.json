@@ -50,7 +50,8 @@
     "directory_by_group": "Qrupa görə",
     "lock_projects": "Layihə görünüşünü kilidlə",
     "unlock_projects": "Layihə görünüşünün kilidini aç",
-    "open_page": "Səhifəni aç"
+    "open_page": "Səhifəni aç",
+    "tigridcraft_description": "Tiger skriptləşdirməsi olan GridCraft fork-u"
   },
   "home": {
     "title": "Baş Tam Stack Mühəndisi | Məhsul və Sistemlər",
@@ -61,8 +62,8 @@
       "fourth": "İstehsal Proqram Mühəndisi"
     },
     "footer": "Bu sayt 100+ dildə mövcuddur.",
-    "descriptionA": "7+ illik təcrübəsi olan senior full-stack mühəndis, istehsal məqsədli veb tətbiqlər və onların arxasındakı sistemlər qurur. Bu sayt açıq şəkildə qurduğum layihələri, dilləri və alətləri toplayır.",
-    "descriptionB": "İşlər front-end-lər, API-lər, məlumat modelləri və onların ətrafındakı yerləşdirmə yolunu əhatə edir. Müştəri layihələri, xəta düzəlişləri, əlçatanlıq işləri və kod baxışları Xidmətlərim vasitəsilə həyata keçirilir.",
+    "descriptionA": "7+ illik təcrübə ilə production veb tətbiqləri və onların arxasındakı sistemləri quran senior full-stack mühəndis. Bu sayt açıq şəkildə qurduğum layihələri, dilləri və alətləri toplayır.",
+    "descriptionB": "İş front-end-ləri, API-ləri, data modellərini və onların ətrafındakı deploy yollarını əhatə edir. Müştəri layihələri, bug düzəlişləri, əlçatanlıq işləri və kod nəzərdən keçirmələri Xidmətlərim vasitəsilə həyata keçirilir.",
     "portfolio_button": "Mənim Portfolio",
     "contact_button": "Mənimlə əlaqə saxlayın",
     "about_button": "Haqqımda",
@@ -201,7 +202,7 @@
       "focus_label": "Fokus",
       "based_label": "Yerləşdiyi yer"
     },
-    "business_link": "Müştəri layihələri, xəta düzəlişləri və kod baxışları: Xidmətlərim",
+    "business_link": "Müştəri layihələri, xəta düzəlişləri və kod nəzərdən keçirilməsi: Xidmətlərim",
     "business_button": "Xidmətlərim"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Mənim Peşəkar Təcrübəm",
-        "text": "Yeddi ildən artıq pesəqar təxminə muhandisi kimi iş təcrübəsi, əsasən məhsul komandaları və daxili biznes platformalarında. İş tətbiqi kodundan arxitektura və təlimat qərarlarına qədər uzanır; LinkedIn-də tam iş tarixi var.",
+        "text": "Peşəkar proqram mühəndisi kimi yeddi ildən çox təcrübə, əsasən məhsul komandalarında və daxili biznes platformalarında. İş tətbiq kodundan arxitektura və çatdırılma qərarlarına qədər uzanır; tam iş tarixçəsi LinkedIn-dədir.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio-nun rəsmi veb-saytı — Simpsonville, Cənubi Karolinada yerləşən əl işi hədiyyələr və lövhələr mağazası. Vue 3, TypeScript və Vite ilə qurulub; mağaza kataloqunu təqdim edir, dizaynları Etsy ilə əlaqələndirir, fərdi sifariş sorğularını veb-forma vasitəsilə toplayır və axtarış və paylaşma üçün təmiz metadata ilə əvvəlcədən render edilmiş səhifələri yayımlayır."
+      },
+      "tesselmapper": {
+        "text": "Təsviri xüsusi xəritəyə çevirən prompt əsaslı kartografiya tətbiqi. GitHub Pages-də React və TypeScript front-end; Caddy arxasında Hetzner-də NestJS API; hesablar və data üçün Firebase Auth və Firestore; OpenRouter vasitəsilə strukturlaşdırılmış xəritə generasiyası; gizli dəyərlər üçün Infisical; Cloudflare DNS, proxy və WAF; əməliyyat e-poçtları üçün Resend."
+      },
+      "tigridcraft": {
+        "text": "İş dəftəri skriptləşdirməsi üçün Tiger proqramlaşdırma dilini daxil edən Rust cədvəli GridCraft-ın fork-u. Tiger ribbon tab-ı, çıxış və xəta hesabatı olan skript dialoqu, xəta zamanı geri qaytarma ilə hər işə salmada bir geri qaytarıla bilən addım, 1,000,000 addımlıq VM limiti və headless CLI alt əmri əlavə edir."
       }
     },
     "sort_label": "Layihələri sırala",
@@ -460,22 +467,22 @@
     "description": "E-poçt və LinkedIn mesajlarına cavab verəm. Nömrəmə sahibsə, geri zəng edəcəm; burada paylaşmaq istəmirəm.",
     "social_aria": "Sosial əlaqə linkləri",
     "eyebrow": "Əlaqə",
-    "statement": "Layihələrim, yazılarım və ya bu saytla bağlı sualınız var? Qeyd göndərin, sizə cavab verim.",
+    "statement": "Layihələrim, yazılarım və ya bu sayt haqqında sualınız var? Qeyd göndərin, sizə cavab verəcəyəm.",
     "email_label": "E-poçt",
     "copy_email": "E-poçtu kopyala",
     "copy_hint": "Ünvanı doldurulmuş şəkildə poçt müştərinizi açır.",
     "based_in_label": "Yerləşdiyi yer",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Fokus",
-    "working_style_value": "Proqram mühəndisliyi və tərtibatçı alətləri",
+    "working_style_value": "Proqram mühəndisliyi və proqramçı alətləri",
     "reply_channel_label": "Cavab kanalı",
     "reply_channel_value": "E-poçt və ya LinkedIn",
     "form": {
       "title": "Sorğu göndərin",
-      "text": "Nə soruşmaq və ya paylaşmaq istədiyinizi yazın. Layihə işləri üçün Xidmətlərim-dən istifadə edin.",
+      "text": "Soruşmaq və ya paylaşmaq istədiyinizi yazın. Layihə işləri üçün Xidmətlərim bölməsindən istifadə edin.",
       "name_label": "Ad",
       "email_label": "E-poçt",
-      "message_label": "Nə soruşmaq istərdiniz?",
+      "message_label": "Nə soruşmaq istəyirsiniz?",
       "message_hint": "Soruşduğunuz səhifəni və ya layihəni qeyd edin.",
       "required": "Məcburi",
       "captcha_label": "Doğrulama",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Sayt səhifələri",
     "footer_tagline": "Senior Full-Stack Mühəndisi · Orlando, FL",
-    "business_prefix": "Müştəri layihələri, xəta düzəlişləri, əlçatanlıq işləri və ya kod baxışları üçün daxil olun:",
+    "business_prefix": "Müştəri layihələri, xəta düzəlişləri, əlçatanlıq işləri və ya kod nəzərdən keçirilməsi üçün ziyarət edin",
     "business_link": "Xidmətlərim"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrik Qudvin",
-    "description": "7+ illik təcrübəli senior full-stack mühəndis, SaaS məhsulları və istehsal veb sistemləri qurmaqda."
+    "description": "SaaS məhsulları və production web sistemləri quran 7+ illik təcrübəli senior full-stack mühəndis."
   },
   "copy": {
     "text": "Kopyalayın",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas və Language Globe interaktiv vizual funksiyalardır. Onlar siyahı görünüşləri və ya mətn alternativləri və klaviatura idarəetmələri təqdim edir, lakin bəzi 3D və xəritə qarşılıqlı əlaqələri bəzi istifadəçilər üçün hələ də çətin ola bilər.",
             "Bəzi köhnə layihə demoları və təcrübələri hər meyara cavab verməyə bilər. Bildirilən problemləri mümkün qədər tez düzəldirəm.",
-            "Sorğu formu üçüncü tərəf doğrulama xidməti olan hCaptcha-dan istifadə edir. Yoxlama yüklənmirsə və ya onu tamamlaya bilmirsinizsə, mənimlə başqa yolla əlaqə saxlamaq üçün pattygsocials@gmail.com ünvanına e-poçt göndərin.",
+            "Sorğu forması üçüncü tərəf yoxlama xidməti olan hCaptcha istifadə edir. Yoxlama yüklənmirsə və ya onu tamamlaya bilmirsinizsə, başqa yolla əlaqə saxlamaq üçün pattygsocials@gmail.com ünvanına e-poçt göndərin.",
             "Bu siyasət və digər hüquqi səhifələr ingilis dilində mövcuddur. Bu bəyanatı başqa dildə və ya formatda lazımdırsa, mənə e-poçt göndərin."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Rəy",
           "paragraphs": [
-            "Səhifəni, nə etməyə çalışdığınızı və istifadə etdiyiniz köməkçi texnologiyanı və ya brauzeri qeyd edərək pattygsocials@gmail.com ünvanına e-poçt göndərin. Beş iş günü ərzində cavab verməyə çalışıram və saytın mane olduğu hər hansı tapşırıq üçün əlçatan alternativ təklif edəcəyəm."
+            "Səhifəni, nə etməyə çalışdığınızı və istifadə etdiyiniz köməkçi texnologiya və ya brauzeri qeyd edərək pattygsocials@gmail.com ünvanına e-poçt göndərin. Beş iş günü ərzində cavab verməyə çalışacağam və saytın blokladığı hər hansı tapşırıq üçün əlçatan alternativ təklif edəcəyəm."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Təcrübə",
     "description": "Patrick Goodwin, senior full-stack mühəndisinin peşəkar təcrübəsi və sertifikatları.",
-    "statement": "SaaS məhsulları, sığorta platformaları, təhsil alətləri və onlayn icmalar üzrə yeddi illik full-stack mühəndisliyi təcrübəsi. Aşağıdakı xronologiya və etimadnamələr bu işin arxasındakı vəzifələri və sertifikatları əhatə edir."
+    "statement": "SaaS məhsulları, sığorta platformaları, təhsil alətləri və onlayn icmalar üzrə yeddi illik full-stack mühəndislik təcrübəsi. Aşağıdakı zaman cədvəli və etimadnamələr işin arxasındakı rolları və sertifikatları əhatə edir."
   },
   "services": {
     "title": "Xidmətlər",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Yerləşdirmə və avtomatlaşdırma",
-            "text": "Build və release pipeline-ları, konteynerləşdirilmiş xidmətlər, CI yoxlamaları və Azure, AWS, Hetzner, Cloudflare, Caddy, Docker və GitHub Pages üzərində hostinq. Hər həftə işləyirsə, onu avtomatlaşdırıram."
+            "text": "Build və release pipeline-ları, konteynerləşdirilmiş xidmətlər, CI yoxlamaları və Azure, AWS, Hetzner, Cloudflare, Caddy, Docker və GitHub Pages üzərində hosting. Hər həftə işləyirsə, avtomatlaşdırıram."
           },
           {
             "title": "Süni intellekt və iş axını avtomatlaşdırması",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Fon hərəkətini dayandır",
     "play": "Fon hərəkətini davam etdir"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Avtomatlaşdırma yanında Skripti icra et düyməsi olan Tiger nişanı əlavə edir.",
+        "title": "Tiger lenti nişanı"
+      },
+      {
+        "text": "Çoxsətirli kod redaktoru: İcra et (Ctrl+Enter və ya Cmd+Enter), Təmizlə və Bağla idarələri, həmçinin çıxış və xəta paneli.",
+        "title": "Tiger skript dialoqu"
+      },
+      {
+        "text": "Hər icra bütün iş dəftəri üçün bir geri qaytarma addımı qeyd edir və skript uğursuz olarsa bütün redaktələri geri qaytarır.",
+        "title": "Atomik geri qaytarma və geri dönüş"
+      },
+      {
+        "text": "Daxili VM susmaya görə 1,000,000 addımda nəzarətdən çıxmış dövrləri dayandırır və gridcraft.run, get_cell, get_range, active_sheet və sheet_names funksiyalarını təqdim edir.",
+        "title": "Susmaya görə 1,000,000 addım həddi"
+      },
+      {
+        "text": "İş dəftəri və ya nümunə üzərində .tg fayllarını birbaşa gridcraft-cli tiger ilə icra edir.",
+        "title": "Başsız CLI alt əmri"
+      },
+      {
+        "text": "Skriptləri .xlsx, .xlsm və GridCraft JSON iş dəftərlərində saxlayır: seçici, üzərinə yazma təsdiqi ilə saxlama və bərpa ilə silmə.",
+        "title": "İş dəftərində saxlanan skriptlər"
+      },
+      {
+        "text": "Açıq və əhatəli redaktədən sonra işləyiciləri işə salır; diskdən gələn etibarsız fayllar üçün açılış zamanı İşə sal və ya İşə salma bildiriş paneli göstərir.",
+        "title": "Hadisə kancaları və etibar qapısı"
+      },
+      {
+        "text": "Skriptləri masaüstü işçi axınında kooperativ Stop ləğvi ilə işə salır; dayandırıldıqda iş dəftəri dəyişməz qalır.",
+        "title": "Arxa plan işləmələri və Stop"
+      }
+    ],
+    "adds_heading": "Fork nə əlavə edir",
+    "cli_label": "Başsız CLI",
+    "description": "GridCraft fork-u, iş dəftəri skriptləri üçün Tiger-i daxil edir; saxlanılmış skriptlər, hadisə kancaları, geri qaytarıla bilən işləmələr, interaktiv Stop və CLI əmri ilə.",
+    "intro": "GridCraft fork-u, iş dəftəri skriptləri üçün Tiger-dən istifadə edir. Skriptlər lent, CLI və MCP server ilə eyni əmr reyestrindən prosesdaxili işləyir və cədvəl avtomatlaşdırması üçün oxunaqlı dil təqdim edir.",
+    "limits": [
+      "Saxlanılmış skriptlər .xlsx, .xlsm və GridCraft JSON-da qalır (hər biri ən çox 100 skript, 256 KiB); CSV, TSV və HTML kimi düz ixraclar onları atır.",
+      "Etibarsız fayllar İşə sal kliklənənə qədər açılış və redaktə kancalarını söndürür; çoxhüceyrəli redaktələr yuxarı sol hüceyrəni ötürür və geri qaytarma/təkrarlama heç vaxt kancaları işə salmır.",
+      "Arxa plan Stop-u masaüstü işçi axınında işləyir; WebAssembly sinxron işləyir və işləmə zamanı redaktə köhnə nəticələri rədd edir."
+    ],
+    "limits_heading": "Cari məhdudiyyətlər",
+    "repo_link": "TigridCraft-u GitHub-da bax",
+    "sample_heading": "Nümunə skript",
+    "sample_intro": "Bu skript vahid saylarını və qiymətləri D2:E13-dən oxuyur, hər sətrin cəmini gridcraft.run vasitəsilə F sütununa yazır və xülasə çap edir.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft sales.csv faylını göstərir; Tiger ribbon tab seçilib və Run Script düyməsi görünür",
+        "caption": "İş kitabına baxarkən redaktoru açmaq üçün Tiger ribbon tab-da (Automate-dən dərhal sonra) Run Script düyməsinə klikləyin.",
+        "title": "Tiger ribbon tabı"
+      },
+      {
+        "alt": "Redaktorda sales skripti olan Tiger Script dialoqu, Close, Clear və Run düymələri, həmçinin çıxışda Rows filled: 12 və Revenue total: 4237.55 göstərilir",
+        "caption": "Kodu yazın və ya yapışdırın, Ctrl+Enter və ya Cmd+Enter ilə işə salın, çap olunmuş çıxışı və ya xətaları aşağıdakı paneldə yoxlayın.",
+        "title": "Tiger Script dialoqu"
+      },
+      {
+        "alt": "Skript işə salındıqdan sonra sales.csv vərəqi; Revenue sütunu valyuta formatında doldurulub və 144 və $4,237.55 göstərən Total sətri var",
+        "caption": "Revenue sütunu formatlanmış dəyərlərlə doldurulur və Total sətri 144 və $4,237.55 dəyərlərinə yenilənir; bütün bunlar tək geri qaytarıla bilən addımdır.",
+        "title": "İşə salındıqdan sonra vərəq"
+      }
+    ],
+    "screenshots_heading": "İş kitabında",
+    "screenshots_intro": "Tiger nişanı açıq vərəqin üzərində birbaşa modal redaktor açır. Aşağıdakı ardıcıllıq sales.csv faylında gəlir skriptini icra edir.",
+    "tiger_link": "Tiger dilini sına",
+    "upstream_link": "Yuxarı axın GridCraft repozitoriyası"
   }
 }

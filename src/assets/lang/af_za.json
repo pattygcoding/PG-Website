@@ -50,7 +50,8 @@
     "directory_by_group": "Per groep",
     "lock_projects": "Vergrendel projekaansig",
     "unlock_projects": "Ontgrendel projekaansig",
-    "open_page": "Maak bladsy oop"
+    "open_page": "Maak bladsy oop",
+    "tigridcraft_description": "GridCraft-vurk met Tiger-skriptering"
   },
   "home": {
     "title": "Senior Full-Stack Ingenieur | Produk & Stelsels",
@@ -61,8 +62,8 @@
       "fourth": "Produksiesoftware-ingenieur"
     },
     "footer": "Hierdie webwerf is beskikbaar in 100+ tale.",
-    "descriptionA": "Senior volstap-ingenieur met 7+ jaar ervaring in die bou van produksie-webtoepassings en die stelsels daaronder. Hierdie webwerf versamel die projekte, tale en gereedskap wat ek in die openbaar bou.",
-    "descriptionB": "Die werk strek oor front-ends, API's, datamodelle en die ontplooiingspad daaromheen. Kliëntprojekte, foutoplossings, toeganklikheidswerk en kode-oorsigte word deur My Dienste hanteer.",
+    "descriptionA": "Senior volstapel-ingenieur met 7+ jaar ondervinding in die bou van produksie-webtoepassings en die stelsels agter hulle. Hierdie webwerf versamel die projekte, tale en hulpmiddels wat ek in die openbaar bou.",
+    "descriptionB": "Die werk strek oor voorkante, API's, datamodelle en die ontplooiingspad daaromheen. Kliëntprojekte, foutoplossings, toeganklikheidswerk en kode-oorsigte word deur My Dienste hanteer.",
     "portfolio_button": "My Portefeulje",
     "contact_button": "Kontak My",
     "about_button": "Oor My",
@@ -201,7 +202,7 @@
       "focus_label": "Fokus",
       "based_label": "Gevestig in"
     },
-    "business_link": "Kliëntprojekte, foutoplossings en kode-oorsigte: My Dienste",
+    "business_link": "Kliëntprojekte, foutoplossings en kodehersienings: My Dienste",
     "business_button": "My Dienste"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "My professionele ervaring",
-        "text": "Sewe-plus jaar as 'n professionele sagtewering ingenieur, meestal op produkspanne en interne sake platforms. Die werk strek van toepassing kode na argitektuur en leweringsbesluite; LinkedIn het die volledige werkgeskiedenis.",
+        "text": "Meer as sewe jaar as professionele sagteware-ingenieur, meestal in produkspanne en interne besigheidsplatforms. Die werk strek van toepassingskode tot argitektuur- en afleweringsbesluite; LinkedIn het die volledige werkgeskiedenis.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Die amptelike webwerf vir Shelly Pearl Studio, 'n handgemaakte geskenk- en tekenswinkel in Simpsonville, South Carolina. Gebou met Vue 3, TypeScript en Vite, dit bied die winkelkatalogus aan, skakel ontwerpe aan Etsy, versamel pasgemaakte bestellingsversoeke deur 'n webvorm, en lewer vooraf gerenderde bladsye met skoon metadata vir soektog en deling."
+      },
+      "tesselmapper": {
+        "text": "'n Prompt-gedrewe kartografie-app wat 'n beskrywing in 'n pasgemaakte kaart verander. React- en TypeScript-voorkant op GitHub Pages; NestJS-API op Hetzner agter Caddy; Firebase Auth en Firestore vir rekeninge en data; gestruktureerde kaartgenerering deur OpenRouter; Infisical vir geheime; Cloudflare DNS, proxy en WAF; Resend vir transaksionele e-pos."
+      },
+      "tigridcraft": {
+        "text": "'n Vurk van die Rust-sigblad GridCraft wat die Tiger-programmeertaal vir werkboekskriptering inbed. Voeg 'n Tiger-lint-oortjie, 'n skripdialoog met uitset- en foutrapportering, een ontdoenerbare stap per lopie met terugrol by fout, 'n 1 000 000-stap VM-limiet en 'n koplose CLI-subopdrag by."
       }
     },
     "sort_label": "Sorteer projekte",
@@ -460,14 +467,14 @@
     "description": "Ek beantwoord e-pos- en LinkedIn-boodskappe. As jy my nommer het, sal ek terugbel; ek verkies om dit nie hier te plaas nie.",
     "social_aria": "Sosiale kontakskakels",
     "eyebrow": "Kontak",
-    "statement": "Het jy 'n vraag oor my projekte, skryfwerk of hierdie webwerf? Stuur 'n boodskap en ek sal terugkom.",
+    "statement": "Het jy 'n vraag oor my projekte, skryfwerk of hierdie webwerf? Stuur 'n nota en ek sal jou terugvoer gee.",
     "email_label": "E-pos",
     "copy_email": "Kopieer e-pos",
     "copy_hint": "Maak jou e-poskliënt oop met die adres ingevul.",
     "based_in_label": "Gevestig in",
     "based_in_value": "Orlando, FL",
     "working_style_label": "Fokus",
-    "working_style_value": "Sagteware-ingenieurswese en ontwikkelaargereedskap",
+    "working_style_value": "Sagteware-ingenieurswese en ontwikkelaarshulpmiddels",
     "reply_channel_label": "Antwoordkanaal",
     "reply_channel_value": "E-pos of LinkedIn",
     "form": {
@@ -476,7 +483,7 @@
       "name_label": "Naam",
       "email_label": "E-pos",
       "message_label": "Wat wil jy vra?",
-      "message_hint": "Sluit die bladsy of projek in waaroor jy vra.",
+      "message_hint": "Noem die bladsy of projek waaroor jy vra.",
       "required": "Verpligtend",
       "captcha_label": "Verifikasie",
       "submit": "Stuur navraag",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Webwerfbladsye",
     "footer_tagline": "Senior Full-Stack-ingenieur · Orlando, FL",
-    "business_prefix": "Vir kliëntprojekte, foutregstellings, toeganklikheidswerk of kode-oorsigte, besoek",
+    "business_prefix": "Vir kliëntprojekte, foutoplossings, toeganklikheidswerk of kodehersienings, besoek",
     "business_link": "My Dienste"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrick Goodwin",
-    "description": "Seniore full-stack-ingenieur met 7+ jaar ervaring in die ontwikkeling van SaaS-produkte en produksie-webstelsels."
+    "description": "Senior volstapel-ingenieur met meer as 7 jaar ondervinding in die bou van SaaS-produkte en produksie-webstelsels."
   },
   "copy": {
     "text": "Kopieer",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Die Engineering Atlas en Language Globe is interaktiewe visuele funksies. Hulle bied lysaansigte of teksalternatiewe en sleutelbordbeheer, maar sommige 3D- en kaartinteraksies kan steeds vir sommige gebruikers moeilik wees.",
             "Sommige ouer projekdemonstrasies en eksperimente voldoen moontlik nie aan elke kriterium nie. Ek regstel aangemelde probleme so vinnig as wat ek kan.",
-            "Die navraagvorm gebruik hCaptcha, 'n derdeparty-verifikasiediens. As die kontrole nie laai nie of jy kan dit nie voltooi nie, stuur 'n e-pos na pattygsocials@gmail.com om my op 'n ander manier te bereik.",
+            "Die navraagvorm gebruik hCaptcha, 'n derdeparty-verifikasiediens. As die kontrole nie laai nie of jy dit nie kan voltooi nie, stuur 'n e-pos aan pattygsocials@gmail.com om my op 'n ander manier te bereik.",
             "Hierdie beleid en die ander regsbladsye is in Engels beskikbaar. As jy hierdie verklaring in 'n ander taal of formaat nodig het, stuur vir my 'n e-pos."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Terugvoer",
           "paragraphs": [
-            "E-pos pattygsocials@gmail.com met die bladsy, wat jy probeer doen het, en die hulptegnologie of blaaier wat jy gebruik het. Ek streef daarna om binne vyf werksdae te antwoord en sal 'n toeganklike alternatief bied vir enige taak wat die webwerf blokkeer."
+            "Stuur 'n e-pos aan pattygsocials@gmail.com met die bladsy, wat jy probeer doen het, en die hulptegnologie of blaaier wat jy gebruik het. Ek streef daarna om binne vyf werksdae te antwoord en sal 'n toeganklike alternatief bied vir enige taak wat die webwerf blokkeer."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Ervaring",
     "description": "Professionele ervaring en sertifiserings vir Patrick Goodwin, senior volle-stapel-ingenieur.",
-    "statement": "Sewe jaar se volle-stapel-ingenieurswese oor SaaS-produkte, versekeringsplatforms, onderwyshulpmiddels en aanlyn gemeenskappe. Die tydlyn en geloofsbriewe hieronder dek die rolle en sertifiserings agter die werk."
+    "statement": "Sewe jaar volstapel-ingenieurswese oor SaaS-produkte, versekeringsplatforms, opvoedkundige hulpmiddels en aanlyn gemeenskappe. Die tydlyn en geloofsbriewe hieronder dek die rolle en sertifiserings agter die werk."
   },
   "services": {
     "title": "Dienste",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Ontplooiing en outomatisering",
-            "text": "Bou- en vrystellingspyplyne, gekontaineriseerde dienste, CI-kontroles en hosting op Azure, AWS, Hetzner, Cloudflare, Caddy, Docker en GitHub Pages. As dit elke week loop, outomatiseer ek dit."
+            "text": "Bou- en vrystellingspyplyne, gehouderde dienste, CI-kontroles en hosting op Azure, AWS, Hetzner, Cloudflare, Caddy, Docker en GitHub Pages. As dit elke week loop, outomatiseer ek dit."
           },
           {
             "title": "KI en werkvloei-outomatisering",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Pouseer agtergrondbeweging",
     "play": "Hervat agtergrondbeweging"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Voeg 'n Tiger-oortjie by met 'n Run Script-knoppie langs Automate.",
+        "title": "Tiger-lint-oortjie"
+      },
+      {
+        "text": "Meerlyn-kode-redigeerder met Voer uit (Ctrl+Enter of Cmd+Enter), Maak skoon en Sluit as beheer, plus 'n uitvoer- en foutpaneel.",
+        "title": "Tiger Script-dialoog"
+      },
+      {
+        "text": "Elke uitvoering registreer een ongedaanmaak-stap vir die hele werkboek en rol alle wysigings terug as die skrip misluk.",
+        "title": "Atomiese ongedaanmaak en terugrol"
+      },
+      {
+        "text": "Die ingebedde VM stop onbeheerde lusse by 1,000,000 stappe by verstek terwyl dit gridcraft.run, get_cell, get_range, active_sheet en sheet_names blootstel.",
+        "title": "Verstek 1,000,000-stap-limiet"
+      },
+      {
+        "text": "Voer .tg-lêers teen 'n werkboek of voorbeeld direk vanuit gridcraft-cli tiger uit.",
+        "title": "Koplose CLI-subopdrag"
+      },
+      {
+        "text": "Stoor skripte in .xlsx-, .xlsm- en GridCraft JSON-werkboeke met 'n kieser, stoor met oorskryfbevestiging, en verwyder met herstel.",
+        "title": "In werkboek gestoorde skripte"
+      },
+      {
+        "text": "Voer oop- en beperkte na-bewerk-handelaars uit, met 'n oop-tyd-kennisgewingbalk (Voer uit of Moenie uitvoer nie) vir onbetroubare lêers vanaf skyf.",
+        "title": "Gebeurtenishake en vertrouenshek"
+      },
+      {
+        "text": "Voer skripte op 'n werkskerm-werkerdraad uit met koöperatiewe Stop-kansellasie, en laat die werkboek onveranderd wanneer gestop.",
+        "title": "Agtergrond-uitvoerings en Stop"
+      }
+    ],
+    "adds_heading": "Wat die vurk byvoeg",
+    "cli_label": "Koplose CLI",
+    "description": "'n Vurk van GridCraft wat Tiger vir werkboekskripte inbed, met gestoorde skripte, gebeurtenishake, ongedaanmaakbare uitvoerings, interaktiewe Stop en 'n CLI-opdrag.",
+    "intro": "'n Vurk van GridCraft wat Tiger vir werkboekskripte gebruik. Skripte loop in-proses deur dieselfde opdragregister as die lint, CLI en MCP-bediener, en bied 'n leesbare taal vir sigblad-automatisering.",
+    "limits": [
+      "Gestoorde skripte bly in .xlsx, .xlsm en GridCraft JSON (tot 100 skripte, 256 KiB elk); plat uitvoere soos CSV, TSV en HTML verloor hulle.",
+      "Onbetroubare lêers deaktiveer oop- en bewerk-hake totdat Voer uit geklik word; multi-sel-bewerkings gee die boonste linker sel deur, en ongedaanmaak/herdoen vuur nooit hake af nie.",
+      "Agtergrond-Stop loop op 'n werkskerm-werkerdraad; WebAssembly loop sinchronies, en bewerking tydens 'n uitvoering verwerp verouderde resultate."
+    ],
+    "limits_heading": "Huidige beperkings",
+    "repo_link": "Bekyk TigridCraft op GitHub",
+    "sample_heading": "Voorbeeldskrip",
+    "sample_intro": "Hierdie skrip lees eenheidstelle en pryse van D2:E13, skryf elke ry se totaal in kolom F deur gridcraft.run, en druk 'n opsomming.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft wat sales.csv vertoon met die Tiger-lint-oortjie geselekteer en die Voer skrip uit-knoppie sigbaar",
+        "caption": "Klik Voer skrip uit op die Tiger-lint-oortjie (net na Automatiseer) om die redigeerder te open terwyl jy 'n werkboek bekyk.",
+        "title": "Tiger-lint-oortjie"
+      },
+      {
+        "alt": "Die Tiger Skrip-dialoog met die verkope-skrip in die redigeerder, Sluit-, Maak skoon- en Voer uit-knoppies, en uitset wat Rye gevul: 12 en Omset-totaal: 4237.55 wys",
+        "caption": "Skryf of plak kode, voer uit met Ctrl+Enter of Cmd+Enter, en inspekteer gedrukte uitset of foute in die paneel hieronder.",
+        "title": "Tiger Skrip-dialoog"
+      },
+      {
+        "alt": "Die sales.csv-werkblad nadat die skrip uitgevoer is, met die Omset-kolom in geldeenheidformaat gevul en 'n Totaal-ry wat 144 en $4,237.55 wys",
+        "caption": "Die Omset-kolom vul met geformateerde waardes en die Totaal-ry werk by tot 144 en $4,237.55 as 'n enkele ongedaanmaakbare stap.",
+        "title": "Werkblad ná die uitvoering"
+      }
+    ],
+    "screenshots_heading": "In die werkboek",
+    "screenshots_intro": "Die Tiger-oortjie open 'n modale redigeerder direk oor die oop blad. Die volgorde hieronder voer 'n inkomsteskrip op sales.csv uit.",
+    "tiger_link": "Probeer die Tiger-taal",
+    "upstream_link": "Stroomop GridCraft-bewaarplek"
   }
 }

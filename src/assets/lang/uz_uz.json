@@ -50,7 +50,8 @@
     "directory_by_group": "Guruh bo‘yicha",
     "lock_projects": "Loyiha ko‘rinishini qulflash",
     "unlock_projects": "Loyiha ko‘rinishini qulfdan chiqarish",
-    "open_page": "Sahifani ochish"
+    "open_page": "Sahifani ochish",
+    "tigridcraft_description": "Tiger skriptlash qo'shilgan GridCraft fork"
   },
   "home": {
     "title": "Katta to'liq stack muhandisi | Mahsulot va tizimlar",
@@ -61,8 +62,8 @@
       "fourth": "Production Software Engineer"
     },
     "footer": "Ushbu sayt 100+ tilda mavjud.",
-    "descriptionA": "7+ yillik tajribaga ega senior full-stack muhandis, ishlab chiqarish veb-ilovalari va ularning asosidagi tizimlarni yarataman. Bu sayt ochiq ravishda yaratgan loyihalarim, tillarim va vositalarimni jamlaydi.",
-    "descriptionB": "Ish front-endlar, APIlar, ma’lumot modellari va ular atrofidagi joylashtirish yo‘lini qamrab oladi. Mijozlar loyihalari, xatolarni tuzatish, foydalanish imkoniyati bo‘yicha ishlar va kod ko‘rib chiqishlari Xizmatlarim orqali amalga oshiriladi.",
+    "descriptionA": "Production veb-ilovalar va ular ortidagi tizimlarni yaratishda 7+ yillik tajribaga ega senior full-stack muhandis. Ushbu sayt ommaga ochiq quradigan loyihalar, tillar va vositalarni to‘playdi.",
+    "descriptionB": "Ish front-end, API, ma'lumot modellari va ular atrofidagi deploy yo'lini qamrab oladi. Mijoz loyihalari, xatolarni tuzatish, accessibility ishlari va kod review Mening xizmatlarim bo'limi orqali bajariladi.",
     "portfolio_button": "Mening portfelim",
     "contact_button": "Men bilan bog'laning",
     "about_button": "Men haqimda",
@@ -201,7 +202,7 @@
       "focus_label": "Asosiy yo‘nalish",
       "based_label": "Joylashgan"
     },
-    "business_link": "Mijozlar loyihalari, xatolarni tuzatish va kod ko‘rib chiqishlari: Xizmatlarim",
+    "business_link": "Mijoz loyihalari, xatolarni tuzatish va kod ko‘rib chiqish: Xizmatlarim",
     "business_button": "Xizmatlarim"
   },
   "about": {
@@ -350,7 +351,7 @@
       },
       "professional_experience": {
         "title": "Mening professional tajribam",
-        "text": "Seven-plus years as a professional software engineer, mostly on product teams and internal business platforms. The work ranges from application code to architecture and delivery decisions; LinkedIn has the full job history.",
+        "text": "Professional dasturiy ta'minot muhandisi sifatida 7+ yil tajriba, asosan mahsulot jamoalari va ichki biznes platformalarida. Ish ilova kodidan arxitektura va yetkazib berish qarorlarigacha qamrab oladi; to'liq ish tarixi LinkedIn'da.",
         "link": "https://www.linkedin.com/in/patrickgoodwin7"
       },
       "portfolio_website": {
@@ -441,6 +442,12 @@
       "shelly_pearl_studio": {
         "title": "Shelly Pearl Studio",
         "text": "Shelly Pearl Studio (Simpsonville, Janubiy Karolina shahridagi qo‘lda yasalgan sovg‘alar va tabelalar do‘koni)ning rasmiy veb-sayti. Vue 3, TypeScript va Vite yordamida qurilgan; do‘kon katalogini taqdim etadi, dizaynlarni Etsy bilan bog‘laydi, veb-forma orqali maxsus buyurtma so‘rovlarini yig‘adi va qidiruv hamda ulashish uchun toza metama’lumotlar bilan oldindan render qilingan sahifalarni taqdim etadi."
+      },
+      "tesselmapper": {
+        "text": "Prompt asosida ishlaydigan kartografiya ilovasi: tavsifdan maxsus xarita yaratadi. GitHub Pages'da React va TypeScript front-end; Caddy ortidagi Hetzner'da NestJS API; hisoblar va ma'lumotlar uchun Firebase Auth va Firestore; OpenRouter orqali strukturalangan xarita generatsiyasi; sirlar uchun Infisical; Cloudflare DNS, proxy va WAF; tranzaksion email uchun Resend."
+      },
+      "tigridcraft": {
+        "text": "Workbook skriptlash uchun Tiger dasturlash tilini o'rnatgan Rust elektron jadvali GridCraft'ning forki. Tiger ribbon tab, chiqish va xato hisoboti bilan skript dialogi, xato bo'lganda rollback bilan har bir ishga tushirishda bitta bekor qilinadigan qadam, 1,000,000 qadamli VM cheklovi va headless CLI subcommand qo'shadi."
       }
     },
     "sort_label": "Loyihalarni saralash",
@@ -460,23 +467,23 @@
     "description": "Men elektron pochta va LinkedIn xabarlariga javob beraman. Agar mening raqamim bo‘lsa, qo‘ng‘iroq qilaman; uni shu yerda joylamoqchi emasman.",
     "social_aria": "Ijtimoiy aloqa havolalari",
     "eyebrow": "Aloqa",
-    "statement": "Loyihalarim, yozmalarim yoki bu sayt haqida savolingiz bormi? Xabar yuboring, men sizga javob beraman.",
+    "statement": "Loyihalarim, yozuvlarim yoki ushbu sayt haqida savolingiz bormi? Xabar yuboring, tez orada javob beraman.",
     "email_label": "Elektron pochta",
     "copy_email": "Elektron pochtani nusxalash",
     "copy_hint": "Manzil to‘ldirilgan holda pochta mijozingizni ochadi.",
     "based_in_label": "Joylashgan",
     "based_in_value": "Orlando, FL",
-    "working_style_label": "Yo'nalish",
+    "working_style_label": "Yo‘nalish",
     "working_style_value": "Dasturiy ta'minot muhandisligi va dasturchi vositalari",
     "reply_channel_label": "Javob kanali",
     "reply_channel_value": "Email yoki LinkedIn",
     "form": {
       "title": "So'rov yuborish",
-      "text": "Nima so'ramoqchi yoki bo'lishmoqchi ekaningizni yozing. Loyiha ishlari uchun Xizmatlarim'dan foydalaning.",
+      "text": "So‘ramoqchi yoki ulashmoqchi bo‘lgan narsangizni yozing. Loyiha ishlari uchun Xizmatlarimdan foydalaning.",
       "name_label": "Ism",
       "email_label": "Email",
-      "message_label": "Nima so'ramoqchisiz?",
-      "message_hint": "Savol berayotgan sahifa yoki loyihani kiriting.",
+      "message_label": "Nima so‘ramoqchisiz?",
+      "message_hint": "Savol berayotgan sahifa yoki loyihani ko‘rsating.",
       "required": "Majburiy",
       "captcha_label": "Tekshiruv",
       "submit": "So'rov yuborish",
@@ -497,7 +504,7 @@
     },
     "footer_aria": "Sayt sahifalari",
     "footer_tagline": "Katta Full-Stack muhandisi · Orlando, FL",
-    "business_prefix": "Mijoz loyihalari, xatolarni tuzatish, foydalanish imkoniyati bo'yicha ishlar yoki kod ko'rib chiqishlari uchun tashrif buyuring",
+    "business_prefix": "Mijoz loyihalari, xatolarni tuzatish, accessibility ishlari yoki kod ko‘rib chiqish uchun tashrif buyuring",
     "business_link": "Xizmatlarim"
   },
   "formatter": {
@@ -555,7 +562,7 @@
   },
   "tab": {
     "title": "Patrik Gudvin",
-    "description": "7+ yillik tajribaga ega senior full-stack muhandis, SaaS mahsulotlar va ishlab chiqarish veb tizimlarini qurishda tajribaga ega."
+    "description": "SaaS mahsulotlari va production web tizimlarini qurishda 7+ yillik tajribaga ega senior full-stack muhandis."
   },
   "copy": {
     "text": "Nusxalash",
@@ -827,7 +834,7 @@
           "paragraphs": [
             "Engineering Atlas va Language Globe interaktiv vizual funksiyalardir. Ular ro‘yxat ko‘rinishlari yoki matnli alternativalar va klaviatura boshqaruvlarini taqdim etadi, ammo ba’zi 3D va xarita bilan o‘zaro aloqalar ayrim foydalanuvchilar uchun hali ham qiyin bo‘lishi mumkin.",
             "Ba’zi eski loyiha demolari va tajribalar barcha mezonlarga javob bermasligi mumkin. Xabar qilingan muammolarni imkon qadar tez tuzataman.",
-            "So‘rov formasi uchinchi tomon verifikatsiya xizmati bo‘lgan hCaptcha’dan foydalanadi. Agar tekshiruv yuklanmasa yoki uni yakunlay olmasangiz, men bilan boshqa yo‘l orqali bog‘lanish uchun pattygsocials@gmail.com manziliga elektron pochta yuboring.",
+            "So'rov formasi hCaptcha, uchinchi tomon tasdiqlash xizmatidan foydalanadi. Tekshiruv yuklanmasa yoki uni bajarib bo'lmasa, boshqa yo'l bilan bog'lanish uchun pattygsocials@gmail.com manziliga yozing.",
             "Ushbu siyosat va boshqa huquqiy sahifalar ingliz tilida mavjud. Agar ushbu bayonot boshqa tilda yoki formatda kerak bo‘lsa, menga elektron pochta yuboring."
           ]
         },
@@ -840,7 +847,7 @@
         {
           "heading": "Fikr-mulohaza",
           "paragraphs": [
-            "Sahifa, nima qilmoqchi bo‘lganingiz va foydalangan yordamchi texnologiya yoki brauzeringizni pattygsocials@gmail.com manziliga elektron pochta orqali yuboring. Men besh ish kuni ichida javob berishga harakat qilaman va sayt to‘sib qo‘ygan har qanday vazifa uchun foydalanish mumkin bo‘lgan muqobil taklif qilaman."
+            "Sahifa, nima qilmoqchi bo'lganingiz va foydalangan assistive texnologiya yoki brauzeringizni ko'rsatib, pattygsocials@gmail.com manziliga yozing. Men besh ish kuni ichida javob berishga harakat qilaman va sayt to'sadigan har qanday vazifa uchun qulay alternativa taklif qilaman."
           ]
         },
         {
@@ -864,7 +871,7 @@
   "experience": {
     "title": "Tajriba",
     "description": "Patrick Goodwin, katta full-stack muhandisining professional tajribasi va sertifikatlari.",
-    "statement": "SaaS mahsulotlari, sug‘urta platformalari, ta’lim vositalari va onlayn hamjamiyatlarda yetti yillik full-stack muhandislik tajribasi. Quyidagi vaqt chizig‘i va malaka ma’lumotlari ushbu ish ortidagi rollar va sertifikatlarni qamrab oladi."
+    "statement": "SaaS mahsulotlari, sug‘urta platformalari, ta'lim vositalari va onlayn jamoalar bo‘yicha yetti yillik full-stack muhandislik. Quyidagi vaqt jadvali va malakalar ish ortidagi rollar va sertifikatlarni qamrab oladi."
   },
   "services": {
     "title": "Xizmatlar",
@@ -893,7 +900,7 @@
           },
           {
             "title": "Joylashtirish va avtomatlashtirish",
-            "text": "Build va release quvurlari, konteynerlashtirilgan xizmatlar, CI tekshiruvlari va Azure, AWS, Hetzner, Cloudflare, Caddy, Docker hamda GitHub Pages'da hosting. Agar biror narsa har hafta ishlasa, men uni avtomatlashtiraman."
+            "text": "Azure, AWS, Hetzner, Cloudflare, Caddy, Docker va GitHub Pages'da build va release pipeline'lar, konteynerlashtirilgan servislar, CI tekshiruvlari va hosting. Har hafta ishlasa, men uni avtomatlashtiraman."
           },
           {
             "title": "AI va ish jarayonlarini avtomatlashtirish",
@@ -1040,5 +1047,75 @@
   "motion": {
     "pause": "Fon harakatini to‘xtatish",
     "play": "Fon harakatini davom ettirish"
+  },
+  "tigridcraft": {
+    "adds": [
+      {
+        "text": "Avtomatlashtirish yonida Skriptni ishga tushirish tugmasi bilan Tiger tab qo‘shadi.",
+        "title": "Tiger lenta tabi"
+      },
+      {
+        "text": "Ctrl+Enter yoki Cmd+Enter bilan Ishga tushirish, Tozalash va Yopish boshqaruvlari, shuningdek chiqish va xato paneli bo‘lgan ko‘p qatorli kod muharriri.",
+        "title": "Tiger skript dialogi"
+      },
+      {
+        "text": "Har bir ishga tushirish butun ishchi kitob uchun bitta bekor qilish qadamini yozadi va skript xato bersa barcha tahrirlarni ortga qaytaradi.",
+        "title": "Atomik bekor qilish va ortga qaytarish"
+      },
+      {
+        "text": "Ichki VM sukut bo‘yicha 1,000,000 qadamda nazoratsiz sikllarni to‘xtatadi va gridcraft.run, get_cell, get_range, active_sheet hamda sheet_names ni ochib beradi.",
+        "title": "Sukut bo‘yicha 1,000,000 qadam chegarasi"
+      },
+      {
+        "text": ".tg fayllarni ishchi kitob yoki namuna ustida gridcraft-cli tiger orqali to‘g‘ridan-to‘g‘ri ishga tushiradi.",
+        "title": "Grafiksiz CLI quyi buyrug‘i"
+      },
+      {
+        "text": "Skriptlarni .xlsx, .xlsm va GridCraft JSON ishchi kitoblarida tanlash oynasi, ustiga yozishni tasdiqlash va tiklash bilan o‘chirish imkoniyati bilan saqlaydi.",
+        "title": "Ishchi kitobda saqlangan skriptlar"
+      },
+      {
+        "text": "Diskdan olingan ishonchsiz fayllar uchun ochish vaqtidagi “Ishga tushirish” yoki “Ishga tushirmaslik” bildirish paneli bilan ochish va cheklangan tahrirdan keyingi hooklarni ishga tushiradi.",
+        "title": "Hodisa hooklari va ishonch nazorati"
+      },
+      {
+        "text": "Ish stoli ishchi oqimida skriptlarni hamkorlikdagi Stop bekor qilishi bilan ishga tushiradi; to‘xtatilganda ish daftari o‘zgarmaydi.",
+        "title": "Fon rejimida ishga tushirish va Stop"
+      }
+    ],
+    "adds_heading": "Fork nima qo‘shadi",
+    "cli_label": "Grafik interfeysisiz CLI",
+    "description": "Ish daftari skriptlari uchun Tiger ni o‘z ichiga olgan GridCraft fork'i; saqlangan skriptlar, hodisa hooklari, bekor qilinadigan ishga tushirishlar, interaktiv Stop va CLI buyrug‘i bilan.",
+    "intro": "Ish daftari skriptlari uchun Tiger dan foydalanadigan GridCraft fork'i. Skriptlar lenta, CLI va MCP server bilan bir xil buyruq reyestri orqali jarayon ichida ishlaydi va elektron jadval avtomatlashtirish uchun o‘qiladigan tilni taqdim etadi.",
+    "limits": [
+      "Saqlangan skriptlar .xlsx, .xlsm va GridCraft JSON da saqlanib qoladi (100 tagacha skript, har biri 256 KiB); CSV, TSV va HTML kabi tekis eksportlar ularni tashlab yuboradi.",
+      "Ishonchsiz fayllar Ishga tushirish bosilgunga qadar ochish va tahrirlash hooklarini o‘chiradi; ko‘p katakli tahrirlar yuqori chap katakni uzatadi, undo/redo esa hech qachon hooklarni ishga tushirmaydi.",
+      "Fon rejimida Stop ish stoli ishchi oqimida ishlaydi; WebAssembly sinxron ishlaydi, ishga tushirish vaqtida tahrirlash esa eskirgan natijalarni rad etadi."
+    ],
+    "limits_heading": "Joriy cheklovlar",
+    "repo_link": "TigridCraft-ni GitHub'da ko'rish",
+    "sample_heading": "Namuna skript",
+    "sample_intro": "Bu skript D2:E13 dan birlik sonlari va narxlarni o'qiydi, har bir qator jamiini gridcraft.run orqali F ustuniga yozadi va xulosa chiqaradi.",
+    "screenshots": [
+      {
+        "alt": "TigridCraft sales.csv faylini ko'rsatadi, Tiger lenta tabi tanlangan va Skriptni ishga tushirish tugmasi ko'rinadi",
+        "caption": "Ishchi kitobni ko'rayotganda muharrirni ochish uchun Tiger lenta tabidagi (Avtomatlashtirishdan keyin) Skriptni ishga tushirish tugmasini bosing.",
+        "title": "Tiger lenta tabi"
+      },
+      {
+        "alt": "Muharrirda sales skripti bo'lgan Tiger Script dialogi, Yopish, Tozalash va Ishga tushirish tugmalari, hamda To'ldirilgan qatorlar: 12 va Jami daromad: 4237.55 chiqishini ko'rsatadi.",
+        "caption": "Kod yozing yoki joylashtiring, Ctrl+Enter yoki Cmd+Enter bilan ishga tushiring, chiqarilgan natija yoki xatolarni pastki panelda tekshiring.",
+        "title": "Tiger Script dialogi"
+      },
+      {
+        "alt": "Skript ishga tushirilgandan keyin sales.csv varag'i: Daromad ustuni valyuta formatida to'ldirilgan va Jami qatori 144 va $4,237.55 ni ko'rsatadi.",
+        "caption": "Daromad ustuni formatlangan qiymatlar bilan to'ldiriladi va Jami qatori 144 va $4,237.55 ga yangilanadi — bitta bekor qilinadigan qadam sifatida.",
+        "title": "Ishga tushirilgandan keyingi varaq"
+      }
+    ],
+    "screenshots_heading": "Ish daftarida",
+    "screenshots_intro": "Tiger yorlig'i ochiq varaq ustida to'g'ridan-to'g'ri modal muharrirni ochadi. Quyidagi ketma-ketlik sales.csv faylida daromad skriptini ishga tushiradi.",
+    "tiger_link": "Tiger tilini sinab ko'ring",
+    "upstream_link": "Yuqori oqim GridCraft repozitoriyasi"
   }
 }
