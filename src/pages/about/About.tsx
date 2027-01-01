@@ -50,7 +50,7 @@ const About = () => {
 					</div>
 				</header>
 				<div className="about-facts" aria-label={t("about.title")}>
-					<div><strong>6+</strong><span>{t("about.professional_experience.title")}</span></div>
+					<div><strong>7+
 					<div><strong>{Object.keys(entries).length}</strong><span>{t("home.atlas.projects")}</span></div>
 					<div><strong>{technologies}</strong><span>{t("home.atlas.technologies")}</span></div>
 					<LangAwareLink to="/portfolio">{t("home.featured.view_all")}<FiArrowUpRight /></LangAwareLink>

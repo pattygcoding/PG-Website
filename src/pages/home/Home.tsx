@@ -104,7 +104,7 @@ const Home = () => {
 						</div>
 
 						<div className="experience-badge">
-							<strong>6+</strong>
+							<strong>7+
 							<span>YEARS<br />BUILDING</span>
 						</div>
 
